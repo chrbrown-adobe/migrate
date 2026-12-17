@@ -1,0 +1,113 @@
+{
+  "slug": "admission-apply-now",
+  "type": "form",
+  "renderBranch": "A'",
+  "template": "admission-request-information",
+  "modules": [
+    "title",
+    "choice-deck"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "sibling-variance",
+      "archetype": "admission-request-information",
+      "deltas": [
+        "full header (mega-menu) instead of the minimal variant",
+        "no aside: content spans the 1110px container",
+        "choice deck (card-group-gray) instead of the lead form"
+      ],
+      "evidence": "stardust/migrate/variance/form-1.json"
+    }
+  ],
+  "metadata": {
+    "title": "Apply Now | Online Application | SNHU",
+    "description": "Take the first step toward the professional future you deserve by taking advantage of SNHU's quick-and-easy online application process.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Apply Now | Online Application | SNHU",
+    "description": "Take the first step toward the professional future you deserve by taking advantage of SNHU's quick-and-easy online application process.",
+    "url": "https://www.snhu.edu/admission/apply-now"
+  },
+  "migratedAt": "2026-12-16T10:36:07Z",
+  "designSha": "d13099d4330b",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "b7bda0e6c8dd",
+  "sourceProposedSha": "2d0b0eef22f6",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-request-information",
+  "archetypeSha": "e833cd359b9c",
+  "variants": [
+    "header full",
+    "layout full (no aside)"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/form-1.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/form/admission-apply-now.txt — looks-same 🔴 1 = classifier artefact (source h1 > span.main read as body; build h1), nothing-lost 🟡 0",
+    "content-fidelity": "verbatim from stardust/current/pages/admission-apply-now.html via build-form.mjs (choice deck)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "admission/apply-now/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "admission/apply-now/_meta.json",
+  "driverVersion": "1"
+}

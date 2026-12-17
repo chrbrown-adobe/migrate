@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T00:17:46.663Z",
+  "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-psychology",
+  "width": 1440,
+  "vh": 900,
+  "height": 8216,
+  "settle": true,
+  "chunks": 10,
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 21,
+    "intervals": 8,
+    "chains": 13,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8216,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8216,
+    8216
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T00:18:31.467Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T00:17:40.148Z",
+    "contentHash": "sha256:6463316072b000fb53f5f7f13ecb3602f6938e2eb20ea830dbd45cac1babd647"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "online-degrees-graphic-design",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "programs",
+    "copy",
+    "deck",
+    "accordion",
+    "finder"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Graphic Design School Online | SNHU",
+    "description": "Channel your creativity in fields like design, photography or web design with an SNHU online game art and graphic design degrees.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Graphic Design School Online | SNHU",
+    "description": "Channel your creativity in fields like design, photography or web design with an SNHU online game art and graphic design degrees.",
+    "url": "https://www.snhu.edu/online-degrees/graphic-design"
+  },
+  "migratedAt": "2026-12-16T02:40:46Z",
+  "designSha": "fba6f7b467c6",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "71f0d76d91b0",
+  "sourceProposedSha": "c383abf4b82a",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors",
+  "archetypeSha": "4390a54f6af8",
+  "variants": [
+    "hero box subtitle",
+    "deck quotes inline",
+    "breadcrumb wide"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/listing-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/listing/online-degrees-graphic-design.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-graphic-design.html via build-listing.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 16,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-digital-photography",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/aa-in-digital-photography",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu/online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/liberal-arts/ryan-carter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/graphic-design/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/graphic-design/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,73 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T20:25:35.049Z",
+  "url": "https://www.snhu.edu/online-degrees/accelerated-degree-programs",
+  "width": 2560,
+  "vh": 900,
+  "height": 4053,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 7,
+    "chains": 5,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4053,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4053,
+    4053
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T20:26:12.819Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T20:25:31.077Z",
+    "contentHash": "sha256:eaccb8594b889dafb471d197e2d6218b3c6334511ef1e9a07f04f8a7ca916751"
+  }
+}

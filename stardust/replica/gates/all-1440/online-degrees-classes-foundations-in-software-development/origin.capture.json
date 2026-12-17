@@ -1,0 +1,29 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-1440/online-degrees-classes-foundations-in-software-development/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 20,
+    "intervals": 8,
+    "chains": 12,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ]
+}

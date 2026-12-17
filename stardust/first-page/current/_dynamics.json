@@ -1,0 +1,987 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-15T16:19:03.793Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.snhu.edu/"
+  ]
+ },
+ "pages": {
+  "/": {
+   "url": "https://www.snhu.edu/",
+   "status": 200,
+   "host": "www.snhu.edu",
+   "title": "Southern New Hampshire University Online",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://www.snhu.edu/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Menu | | |",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "div",
+      "heading": "",
+      "textLen": 996,
+      "hasForm": true,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Apply Now",
+     "textLen": 170,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "document",
+     "heading": "Apply Now",
+     "textLen": 170,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "Apply Now",
+     "textLen": 170,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "Apply Now",
+     "textLen": 170,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 6,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://www.youtube.com/embed/jUTfclVc0J0?rel=0",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://www.youtube.com/embed/8Nq8tlQW4DA?rel=0",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://www.youtube.com/embed/jii1zTIHMcc?rel=0",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://www.youtube.com/embed/Np-NrjaOOfo?rel=0",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://15200827.fls.doubleclick.net/activityi;src=15200827;type=mm-co0;cat=snhuv0;rcb=6;ord=1;num=6574452771162;npa=0;auiddc=872675304.1797351547;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;ps",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://www.youtube.com/embed/jUTfclVc0J0?rel=0",
+     "title": "Learn anywhere. | SNHU Commercial :60 (12/30/24)",
+     "w": 540,
+     "h": 303
+    },
+    {
+     "src": "https://www.youtube.com/embed/8Nq8tlQW4DA?rel=0",
+     "title": "Affordable College Tuition",
+     "w": 540,
+     "h": 303
+    },
+    {
+     "src": "https://www.youtube.com/embed/jii1zTIHMcc?rel=0",
+     "title": "The SNHU Online Experience",
+     "w": 540,
+     "h": 303
+    },
+    {
+     "src": "https://www.youtube.com/embed/Np-NrjaOOfo?rel=0",
+     "title": "At SNHU, you’re one of us",
+     "w": 540,
+     "h": 303
+    },
+    {
+     "src": null,
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://15200827.fls.doubleclick.net/activityi;src=15200827;type=mm-co0;cat=snhuv0;rcb=6;ord=1;num=6574452771162;npa=0;auiddc=872675304.1797351547;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe6cb1v9204222246z8866589099za20gzb866589099zd866589099xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~117227716~118131808~120213116~120385422~123322203~124411064~124706729~124706737~124896446;epver=2;dc_random=1797351549_YnsxFtIPS4Egs9Fh7VPM7bjzKrH43I7jOw;_dc_test=1;~oref=https%3A%2F%2Fwww.snhu.edu%2F?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.snhu.edu/online-degrees/associate",
+    "https://www.snhu.edu/online-degrees/accounting-and-finance"
+   ],
+   "commerce": {
+    "cart": false,
+    "prices": 14
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "google_tag_manager"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "article-grid",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "col-12 col-lg-6",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    },
+    {
+     "cls": "row no-gutters",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 25,
+   "inlineFetch": true,
+   "mainText": 11009,
+   "domAddedAfterLoad": 83,
+   "hosts": {
+    "www.snhu.edu": 32,
+    "fonts.googleapis.com": 1,
+    "dev.visualwebsiteoptimizer.com": 14,
+    "fonts.gstatic.com": 5,
+    "s.go-mpulse.net": 1,
+    "www.googletagmanager.com": 5,
+    "c.go-mpulse.net": 1,
+    "www.youtube.com": 37,
+    "tagging.snhu.edu": 2,
+    "analytics.google.com": 3,
+    "trial-eum-clientnsv4-s.akamaihd.net": 1,
+    "trial-eum-clienttons-s.akamaihd.net": 1,
+    "www.google.com": 14,
+    "ad.doubleclick.net": 2,
+    "s.pinimg.com": 2,
+    "cdn.schemaapp.com": 2,
+    "cti.w55c.net": 1,
+    "sc-static.net": 2,
+    "analytics.tiktok.com": 14,
+    "c.amazon-adsystem.com": 4,
+    "collector-4113.tvsquared.com": 2,
+    "stats.g.doubleclick.net": 2,
+    "googleads.g.doubleclick.net": 7,
+    "naoj2zqximqwg2zbnb5q-plyuhk-1097334ec-clientnsv4-s.akamaihd.net": 1,
+    "fie3vqlw4agsqjqacqdc4aaamjvsc2d3-plyuhk-a704d77be-clienttons-s.akamaihd.net": 1,
+    "connect.facebook.net": 2,
+    "tags.w55c.net": 2,
+    "tr.snapchat.com": 6,
+    "data.schemaapp.com": 1,
+    "ct.pinterest.com": 6,
+    "15200827.fls.doubleclick.net": 2,
+    "dchdgwbax97gd.cloudfront.net": 2,
+    "cm.g.doubleclick.net": 1,
+    "tr6.snapchat.com": 1,
+    "s.amazon-adsystem.com": 2,
+    "pixel.tapad.com": 2,
+    "a6.pinterest.com": 1,
+    "adservice.google.com": 1,
+    "analytics-ipv6.tiktokw.us": 1,
+    "www.facebook.com": 1,
+    "aceaf976.akstat.io": 1,
+    "cdn.botframework.com": 1,
+    "static.doubleclick.net": 4,
+    "i.ytimg.com": 6,
+    "yt3.ggpht.com": 4,
+    "www.gstatic.com": 4,
+    "jnn-pa.googleapis.com": 4
+   },
+   "thirdPartyHosts": [
+    "fonts.googleapis.com",
+    "dev.visualwebsiteoptimizer.com",
+    "fonts.gstatic.com",
+    "s.go-mpulse.net",
+    "www.googletagmanager.com",
+    "c.go-mpulse.net",
+    "www.youtube.com",
+    "analytics.google.com",
+    "trial-eum-clientnsv4-s.akamaihd.net",
+    "trial-eum-clienttons-s.akamaihd.net",
+    "www.google.com",
+    "ad.doubleclick.net",
+    "s.pinimg.com",
+    "cdn.schemaapp.com",
+    "cti.w55c.net",
+    "sc-static.net",
+    "analytics.tiktok.com",
+    "c.amazon-adsystem.com",
+    "collector-4113.tvsquared.com",
+    "stats.g.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "naoj2zqximqwg2zbnb5q-plyuhk-1097334ec-clientnsv4-s.akamaihd.net",
+    "fie3vqlw4agsqjqacqdc4aaamjvsc2d3-plyuhk-a704d77be-clienttons-s.akamaihd.net",
+    "connect.facebook.net",
+    "tags.w55c.net",
+    "tr.snapchat.com",
+    "data.schemaapp.com",
+    "ct.pinterest.com",
+    "15200827.fls.doubleclick.net",
+    "dchdgwbax97gd.cloudfront.net",
+    "cm.g.doubleclick.net",
+    "tr6.snapchat.com",
+    "s.amazon-adsystem.com",
+    "pixel.tapad.com",
+    "a6.pinterest.com",
+    "adservice.google.com",
+    "analytics-ipv6.tiktokw.us",
+    "www.facebook.com",
+    "aceaf976.akstat.io",
+    "cdn.botframework.com",
+    "static.doubleclick.net",
+    "i.ytimg.com",
+    "yt3.ggpht.com",
+    "www.gstatic.com",
+    "jnn-pa.googleapis.com"
+   ],
+   "scripts": [
+    "https://www.snhu.edu/assets/js/www.min.js?v=Release-49",
+    "https://www.snhu.edu/assets/js/gaScripts.min.js?v=Release-49",
+    "https://www.snhu.edu/assets/js/searchController.min.js?v=Release-49",
+    "https://www.snhu.edu/assets/js/navigationController.min.js?v=Release-49",
+    "https://www.snhu.edu/assets/js/skipNavigationController.min.js?v=Release-49",
+    "https://s.go-mpulse.net/boomerang/6D6TD-6BR5B-4UR9V-8AQ6R-J5VPB",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-TPV7WCR",
+    "https://www.googletagmanager.com/gtag/js?id=G-N9F12HBL50&cx=c&gtm=4e6cb1",
+    "https://www.googletagmanager.com/gtag/js?id=AW-953186589&cx=c&gtm=4e6cb1",
+    "https://www.googletagmanager.com/gtag/js?id=G-JFPHZGFXPH&cx=c&gtm=4e6cb1",
+    "https://s.pinimg.com/ct/core.js",
+    "https://cdn.schemaapp.com/javascript/highlight.js",
+    "https://cti.w55c.net/ct/dx_upx_0DxdWwfKkS.js",
+    "https://sc-static.net/scevent.min.js",
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C00R00E9CSIJN7ECQP50&lib=ttq",
+    "https://c.amazon-adsystem.com/aat/amzn.js",
+    "https://collector-4113.tvsquared.com/tv2track.js",
+    "https://dev.visualwebsiteoptimizer.com/dcdn/settings.js?a=605756&settings_type=4&ts=1797340443&dt=desktop&cc=US",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.g6OgmVpKKqE.2021.O/am=AAAAAAABAOA/d=1/excm=base,root/br=1/rs=AGKMywFWf4o6CzkCVP9KSIqJ-CUhIjkm2g/m=root,base",
+    "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/953186589/?random=1797351547503&cv=11&fst=1797351547503&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cb1v890042803za20ozb866589099",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://s.pinimg.com/ct/lib/main.5a387687.js",
+    "https://tr.snapchat.com/config/edu/7d05ebe5-4ea3-41fd-84a2-a199e712c76e.js?v=3.65.1-2611122036",
+    "https://www.googletagmanager.com/gtag/destination?id=DC-15200827&cx=c&gtm=4e6cb1",
+    "https://dev.visualwebsiteoptimizer.com/cdn/7.0/track-625df7fc4418f78b37781eaacf2204fdbr.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5OA.js",
+    "https://connect.facebook.net/signals/config/1643573952521690?v=2.9.447&r=stable&domain=www.snhu.edu&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=_________________________",
+    "https://ct.pinterest.com/static/ct/token_create.js",
+    "https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js",
+    "https://www.youtube.com/s/player/6a2b8527/player_embed_es6_tcl.vflset/en_US/base.js",
+    "https://cdn.botframework.com/botframework-webchat/4.17.0/webchat.js",
+    "https://static.doubleclick.net/instream/ad_status.js",
+    "https://www.youtube.com/s/player/10935b38/player_embed_es6_tcl.vflset/en_US/base.js",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.g6OgmVpKKqE.2021.O/ck=ytembeds.base.9aTHPFvWYb0.L.W.O/am=AAAAAAABAOA/d=1/exm=base,root/excm=base,root/ed=1/br=1/rs=AGKMywEi5blOApf5am9Y_",
+    "https://www.google.com/js/th/iLfiYfjkdIQdGp_7TtfRuXwQcJWq2o3zpYxxhlDeC6w.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "tagging.snhu.edu",
+     "path": "/g/collect",
+     "query": [
+      "_eu",
+      "_fplc",
+      "_fv",
+      "_nsi",
+      "_p",
+      "_s",
+      "_ss",
+      "_tu",
+      "cid",
+      "dl",
+      "dma",
+      "dr",
+      "dt",
+      "ecid",
+      "en",
+      "ep.gtm_container_id",
+      "ep.gtm_container_version",
+      "ep.scroll_to_text",
+      "frm",
+      "gaf",
+      "gap.sstd",
+      "gcd",
+      "gtm",
+      "npa",
+      "pscdl",
+      "rcb",
+      "richsstsse",
+      "sct",
+      "seg",
+      "sid",
+      "sr",
+      "sst.gch",
+      "sst.lpc",
+      "sst.navt",
+      "sst.sw_exp",
+      "sst.tft",
+      "sst.ude",
+      "tag_exp",
+      "tfd",
+      "tid",
+      "uaa",
+      "uab",
+      "uafvl",
+      "uam",
+      "uamb",
+      "uap",
+      "uapv",
+      "uaw",
+      "ul",
+      "ur",
+      "v"
+     ],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://tagging.snhu.edu/g/collect"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET dev.visualwebsiteoptimizer.com/j.php",
+    "GET dev.visualwebsiteoptimizer.com/cdn/edrv/worker-ba6c906084528f22536afa70eed4ebdd.br.js",
+    "GET dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-abc245ac07d2ef5af5ca1a4b5b94a9ac.br.js",
+    "GET dev.visualwebsiteoptimizer.com/cdn/edrv/nc-0d79264aefb33d0f64a501ffa0fd8f33.br.js",
+    "GET c.go-mpulse.net/api/config.json",
+    "GET trial-eum-clientnsv4-s.akamaihd.net/eum/getdns.txt",
+    "GET trial-eum-clienttons-s.akamaihd.net/eum/getdns.txt",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST www.google.com/rmkt/collect/1014119479/",
+    "POST www.google.com/rmkt/collect/946277426/",
+    "POST www.google.com/rmkt/collect/953186589/",
+    "GET naoj2zqximqwg2zbnb5q-plyuhk-1097334ec-clientnsv4-s.akamaihd.net/eum/results.txt",
+    "GET fie3vqlw4agsqjqacqdc4aaamjvsc2d3-plyuhk-a704d77be-clienttons-s.akamaihd.net/eum/results.txt",
+    "POST analytics.google.com/g/collect",
+    "GET c.amazon-adsystem.com/aat/amzn.js",
+    "GET data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUv",
+    "GET cdn.schemaapp.com/highlighter/prod/SouthernNewHampshireUniversity/v2/aHR0cHM6Ly93d3cuc25odS5lZHU",
+    "GET c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+    "GET dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/opaEv_ng-4f4f857f1cc3f2cad607e9a9ce5bbd07br.js",
+    "GET ct.pinterest.com/user/",
+    "GET ct.pinterest.com/v3/",
+    "GET s.amazon-adsystem.com/iu3",
+    "GET dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/worker-70faafffa0475802f5ee03ca5ff74179br.js",
+    "POST ad.doubleclick.net/activity;src=15200827;type=mm-co0;cat=snhuv0;rcb=6;ord=1;num=6574452771162;npa=",
+    "GET a6.pinterest.com/pcv/v1/",
+    "GET www.google.com/gmp/conversion/_dc_unique_id=3302863376942140911;_dc_ptd=ChAIgOeD2QYQqqjVu6nwse",
+    "POST www.youtube.com/youtubei/v1/log_event",
+    "GET googleads.g.doubleclick.net/pagead/id",
+    "GET www.gstatic.com/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+    "GET www.youtube.com/embed/establish_zw",
+    "POST jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=872675304.1797351547&dt=Southern%20New%20Hampshire%20University%20Online&en=page_view&dl=https%3A%2F%2Fwww.snhu.edu%2F&scrsrc=www.google",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=872675304.1797351547&gtm=45He6cb1v866589099za200zd866589099xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/946277426/?random=1132266880&fst=1797351546504&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45j91e6cb1v9135539564z99167765893za20ozb866589099zd866589099xf1&ur",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/1014119479/?random=1139765185&fst=1797351546505&cv=10&fmt=8&bg=ffffff&guid=ON&u_w=1440&u_h=900&gtm=45j91e6cb1v9135539564z99167765893za20ozb866589099zd866589099xf1&u",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=872675304.1797351547&dt=Southern%20New%20Hampshire%20University%20Online&en=source_update&dl=https%3A%2F%2Fwww.snhu.edu%2F&scrsrc=www.go",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/rmkt/collect/953186589/?random=1797351547503&cv=11&fst=1797351547503&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cb1v890042803za20ozb866589099zd866589099xecxf1&gcd=1",
+     "body": ""
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=0&auid=872675304.1797351547&dt=Southern%20New%20Hampshire%20University%20Online&tid=AW-953186589&en=page_view&dl=https%3A%2F%2Fwww.snhu.edu%2F&scrs",
+     "body": ""
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-JFPHZGFXPH&gtm=45je6cb1v877442639z8866589099za20gzb866589099zd866589099xf1&_p=1797351544715&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAGAC&cid=177666",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/activity;src=15200827;type=mm-co0;cat=snhuv0;rcb=6;ord=1;num=6574452771162;npa=0;auiddc=872675304.1797351547;uaa=;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;f",
+     "body": ""
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261214.00.00\",\"configInfo\":{\"appInstallData\":\"CPrQhdkGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCc2dEcEM_-0xwQjuTRHBCi_tEcEJiNuCIQuOTOHBDa984cEIeszhwQ5LrTHBDTitMcEJ_PgBMQzN-uBRDf0NMcEN68zhwQgc3OHBCZjbEFELXA0xwQvtfTHBDYw9McEOzq0xwQ85XTHBDl3tMcEPWV0xwQu4y4IhCu1s8cENDX0xwQj_vTHBDxtNAcEND00xwQ06TSHBC9irAFEJev0hwQydTTHBCZr9IcEJzV0xw"
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261214.00.00\",\"configInfo\":{\"appInstallData\":\"CPrQhdkGEMn2gBMQyvuAExDAntMcEMGP0BwQvbauBRCO5NEcEKL-0RwQmI24IhC45M4cENr3zhwQh6zOHBDkutMcENOK0xwQuOCAExCfz4ATEMzfrgUQ3tDTHBDevM4cELvb0xwQgc3OHBCZjbEFELXA0xwQvtfTHBDYw9McEOzq0xwQ5d7THBD1ldMcELqMuCIQrtbPHBDQ19McEI_70xwQ8bTQHBDP9NMcENOk0hwQvYqwBRDxnLAFEJav0hwQydTTHBCZr9IcEJ3V0xw"
+    },
+    {
+     "url": "https://www.youtube.com/youtubei/v1/log_event?alt=json",
+     "body": "{\"context\":{\"client\":{\"hl\":\"en\",\"gl\":\"US\",\"clientName\":56,\"clientVersion\":\"2.20261214.00.00\",\"configInfo\":{\"appInstallData\":\"CPrQhdkGEMn2gBMQyvuAExC_ntMcEMGP0BwQvbauBRDP_tMcEI7k0RwQof7RHBCYjbgiELjkzhwQ2vfOHBCHrM4cEOS60xwQ04rTHBCfz4ATEMzfrgUQ39DTHBDevM4cEIHNzhwQmY2xBRC1wNMcEL3X0xwQ2MPTHBCvhs8cEOzq0xwQ5d7THBD1ldMcELqMuCIQrtbPHBDQ19McEI_70xwQ8bTQHBDQ9NMcENOk0hwQvoqwBRDx4tMcEJav0hwQydTTHBCZr9IcEJzV0xw"
+    }
+   ],
+   "textAtLoad": 11009,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-dev-visualwebsiteoptimizer-com",
+   "class": "A",
+   "feature": "unknown third-party host dev.visualwebsiteoptimizer.com",
+   "hint": "inspect",
+   "evidence": [
+    "dev.visualwebsiteoptimizer.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-trial-eum-clientnsv4-s-akamaihd-n",
+   "class": "A",
+   "feature": "unknown third-party host trial-eum-clientnsv4-s.akamaihd.net",
+   "hint": "inspect",
+   "evidence": [
+    "trial-eum-clientnsv4-s.akamaihd.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-trial-eum-clienttons-s-akamaihd-n",
+   "class": "A",
+   "feature": "unknown third-party host trial-eum-clienttons-s.akamaihd.net",
+   "hint": "inspect",
+   "evidence": [
+    "trial-eum-clienttons-s.akamaihd.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.google.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn-schemaapp-com",
+   "class": "A",
+   "feature": "unknown third-party host cdn.schemaapp.com",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.schemaapp.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-c-amazon-adsystem-com",
+   "class": "A",
+   "feature": "unknown third-party host c.amazon-adsystem.com",
+   "hint": "inspect",
+   "evidence": [
+    "c.amazon-adsystem.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-naoj2zqximqwg2zbnb5q-plyuhk-10973",
+   "class": "A",
+   "feature": "unknown third-party host naoj2zqximqwg2zbnb5q-plyuhk-1097334ec-clientnsv4-s.akamaihd.net",
+   "hint": "inspect",
+   "evidence": [
+    "naoj2zqximqwg2zbnb5q-plyuhk-1097334ec-clientnsv4-s.akamaihd.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-fie3vqlw4agsqjqacqdc4aaamjvsc2d3-",
+   "class": "A",
+   "feature": "unknown third-party host fie3vqlw4agsqjqacqdc4aaamjvsc2d3-plyuhk-a704d77be-clienttons-s.akamaihd.net",
+   "hint": "inspect",
+   "evidence": [
+    "fie3vqlw4agsqjqacqdc4aaamjvsc2d3-plyuhk-a704d77be-clienttons-s.akamaihd.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-data-schemaapp-com",
+   "class": "A",
+   "feature": "unknown third-party host data.schemaapp.com",
+   "hint": "inspect",
+   "evidence": [
+    "data.schemaapp.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-s-amazon-adsystem-com",
+   "class": "A",
+   "feature": "unknown third-party host s.amazon-adsystem.com",
+   "hint": "inspect",
+   "evidence": [
+    "s.amazon-adsystem.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-www-gstatic-com",
+   "class": "A",
+   "feature": "unknown third-party host www.gstatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.gstatic.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-jnn-pa-googleapis-com",
+   "class": "A",
+   "feature": "unknown third-party host jnn-pa.googleapis.com",
+   "hint": "inspect",
+   "evidence": [
+    "jnn-pa.googleapis.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-div-form",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → div:form",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "Menu | | |"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "s-site-search-form-search",
+   "class": "S",
+   "feature": "site search form → /search",
+   "hint": "search",
+   "evidence": [
+    "text:q"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-rum-akamai-mpulse",
+   "class": "T",
+   "feature": "RUM: Akamai mPulse",
+   "role": "RUM: Akamai mPulse",
+   "hint": "tags",
+   "evidence": [
+    "s.go-mpulse.net",
+    "c.go-mpulse.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "analytics.google.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "ad.doubleclick.net",
+    "analytics.tiktok.com",
+    "stats.g.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "connect.facebook.net",
+    "ct.pinterest.com",
+    "15200827.fls.doubleclick.net",
+    "cm.g.doubleclick.net",
+    "a6.pinterest.com",
+    "static.doubleclick.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-s-pinimg-com",
+   "class": "T",
+   "feature": "unknown third-party host s.pinimg.com",
+   "hint": "inspect",
+   "evidence": [
+    "s.pinimg.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-cti-w55c-net",
+   "class": "T",
+   "feature": "unknown third-party host cti.w55c.net",
+   "hint": "inspect",
+   "evidence": [
+    "cti.w55c.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sc-static-net",
+   "class": "T",
+   "feature": "unknown third-party host sc-static.net",
+   "hint": "inspect",
+   "evidence": [
+    "sc-static.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-collector-4113-tvsquared-com",
+   "class": "T",
+   "feature": "unknown third-party host collector-4113.tvsquared.com",
+   "hint": "inspect",
+   "evidence": [
+    "collector-4113.tvsquared.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tags-w55c-net",
+   "class": "T",
+   "feature": "unknown third-party host tags.w55c.net",
+   "hint": "inspect",
+   "evidence": [
+    "tags.w55c.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tr-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr.snapchat.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-dchdgwbax97gd-cloudfront-net",
+   "class": "T",
+   "feature": "unknown third-party host dchdgwbax97gd.cloudfront.net",
+   "hint": "inspect",
+   "evidence": [
+    "dchdgwbax97gd.cloudfront.net"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tr6-snapchat-com",
+   "class": "T",
+   "feature": "unknown third-party host tr6.snapchat.com",
+   "hint": "inspect",
+   "evidence": [
+    "tr6.snapchat.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pixel-tapad-com",
+   "class": "T",
+   "feature": "unknown third-party host pixel.tapad.com",
+   "hint": "inspect",
+   "evidence": [
+    "pixel.tapad.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-adservice-google-com",
+   "class": "T",
+   "feature": "unknown third-party host adservice.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "adservice.google.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-analytics-ipv6-tiktokw-us",
+   "class": "T",
+   "feature": "unknown third-party host analytics-ipv6.tiktokw.us",
+   "hint": "inspect",
+   "evidence": [
+    "analytics-ipv6.tiktokw.us"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-facebook-com",
+   "class": "T",
+   "feature": "unknown third-party host www.facebook.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.facebook.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-aceaf976-akstat-io",
+   "class": "T",
+   "feature": "unknown third-party host aceaf976.akstat.io",
+   "hint": "inspect",
+   "evidence": [
+    "aceaf976.akstat.io"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-botframework-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.botframework.com",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.botframework.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-yt3-ggpht-com",
+   "class": "T",
+   "feature": "unknown third-party host yt3.ggpht.com",
+   "hint": "inspect",
+   "evidence": [
+    "yt3.ggpht.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-video-youtube",
+   "class": "V",
+   "feature": "video: YouTube",
+   "role": "video: YouTube",
+   "hint": "media",
+   "evidence": [
+    "www.youtube.com",
+    "i.ytimg.com",
+    "https://www.youtube.com/embed/jUTfclVc0J0?rel=0",
+    "https://www.youtube.com/embed/8Nq8tlQW4DA?rel=0",
+    "https://www.youtube.com/embed/jii1zTIHMcc?rel=0",
+    "https://www.youtube.com/embed/Np-NrjaOOfo?rel=0"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "0×0"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://www.snhu.edu/online-degrees/associate",
+    "https://www.snhu.edu/online-degrees/accounting-and-finance"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-false-prices-14",
+   "class": "X",
+   "feature": "commerce signals (cart: false, prices: 14)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/"
+   ]
+  }
+ ]
+}

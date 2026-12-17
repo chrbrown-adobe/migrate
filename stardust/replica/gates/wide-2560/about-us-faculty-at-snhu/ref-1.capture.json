@@ -1,0 +1,42 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/faculty-at-snhu",
+  "width": 2560,
+  "vh": 900,
+  "height": 2132,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 8,
+    "chains": 5,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/about-us-faculty-at-snhu/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T19:35:46.655Z",
+    "contentHash": "sha256:78bcf6e3c93896903ace3a777daa5521d0e9021bf9e0994cfe90caa707a5f21b"
+  },
+  "at": "2026-12-16T19:35:50.152Z"
+}

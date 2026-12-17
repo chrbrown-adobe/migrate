@@ -1,0 +1,35 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/admission/academic-catalogs",
+  "width": 360,
+  "vh": 900,
+  "height": 1883,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 7,
+    "chains": 5,
+    "delays": [
+      3000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/admission-academic-catalogs-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T21:23:24.300Z",
+    "contentHash": "sha256:91164f70ba9ed94b26d743fc4629a6a8ef8fff9dda3bb81d7c2cad007b9f6dae"
+  },
+  "at": "2026-12-15T21:23:27.471Z"
+}

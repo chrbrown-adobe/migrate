@@ -1,0 +1,35 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/admission/apply-now",
+  "width": 360,
+  "vh": 900,
+  "height": 1520,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 11,
+    "intervals": 7,
+    "chains": 4,
+    "delays": [
+      3000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-360/admission-apply-now/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T10:51:08.796Z",
+    "contentHash": "sha256:0db3612ac9e8b40f6ab91450880c5299f0ed315267523be8f1f293f8b157f8b0"
+  },
+  "at": "2026-12-16T10:51:11.694Z"
+}

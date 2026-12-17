@@ -1,0 +1,153 @@
+{
+  "a": "stardust/replica/gates/wide-2560/admission-academic-catalogs/origin.png",
+  "b": "stardust/replica/gates/wide-2560/admission-academic-catalogs/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2049,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 2546,
+  "pct": 0.05,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/admission-academic-catalogs/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2049,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.05,
+    "differingPixels": 2546,
+    "compared": {
+      "width": 2560,
+      "height": 2049,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2049,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.05,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.page/admission/academic-catalogs",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.page/admission/academic-catalogs",
+      "source": "https://www.snhu.edu/admission/academic-catalogs",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "fb022e5cb161fb9c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "67ae058a8974568a",
+      "instruments": "5014c7b0f991df80",
+      "page content": "81149d1c5d238782",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block catalog-embed": "8ed5de4da5016660"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 47,
+          "controls": 48,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-16T19:51:44.923Z"
+  }
+}

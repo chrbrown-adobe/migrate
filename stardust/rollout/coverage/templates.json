@@ -1,0 +1,335 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T21:37:02.266Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T22:45:51.689Z",
+  "templates": [
+    {
+      "id": "admission-academic-catalogs",
+      "representativeSlug": "admission-academic-catalogs",
+      "pages": [
+        "admission-academic-catalogs"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "admission-online",
+      "representativeSlug": "admission-online",
+      "pages": [
+        "admission-online"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "admission-request-information",
+      "representativeSlug": "admission-request-information",
+      "pages": [
+        "admission-request-information"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "article",
+      "representativeSlug": "about-us-accessibility",
+      "pages": [
+        "about-us-accessibility",
+        "about-us-cares-act",
+        "about-us-contact-us",
+        "about-us-faqs",
+        "about-us-media-library",
+        "about-us-partnerships",
+        "about-us-university-store",
+        "admission-academic-calendars",
+        "admission-technical-requirements",
+        "consumer-information",
+        "consumer-information-campus-complaint-process",
+        "consumer-information-drug-and-alcohol-policy",
+        "consumer-information-financial-aid-offer-terms-and-conditions",
+        "consumer-information-hazing-transparency-reports",
+        "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+        "consumer-information-security-reports-jeanne-clery",
+        "consumer-information-sexual-assault-victims-services",
+        "consumer-information-sexual-offender-registry-information",
+        "consumer-information-state-authorizations",
+        "consumer-information-state-distance-education-complaint-process",
+        "consumer-information-title-ix-sexual-misconduct",
+        "privacy-policy",
+        "privacy-policy-communication-preferences"
+      ],
+      "pageCount": 23,
+      "blocks": [],
+      "delivery": {
+        "verified": 23,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "consumer-information-withdrawal-policy",
+      "representativeSlug": "consumer-information-withdrawal-policy",
+      "pages": [
+        "consumer-information-withdrawal-policy"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "form",
+      "representativeSlug": "admission-apply-now",
+      "pages": [
+        "admission-apply-now"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "fragment",
+      "representativeSlug": "fragments-article-about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+      "pages": [
+        "fragments-article-about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+        "fragments-article-about-us-cares-act-corona-virus-response-and-relief-supplemental-ap",
+        "fragments-article-about-us-cares-act-the-higher-education-emergency-relief-fund-iii-h",
+        "fragments-article-admission-technical-requirements-aviation",
+        "fragments-article-admission-technical-requirements-computer-science",
+        "fragments-article-admission-technical-requirements-computer-science-2",
+        "fragments-article-admission-technical-requirements-engineering-and-construction-management",
+        "fragments-article-admission-technical-requirements-game-design-and-development",
+        "fragments-article-admission-technical-requirements-game-design-and-development-2",
+        "fragments-article-admission-technical-requirements-graphic-design",
+        "fragments-article-admission-technical-requirements-information-technology",
+        "fragments-static-about-us-ai-at-snhu-definitions",
+        "fragments-static-about-us-ai-at-snhu-roles-and-responsibility",
+        "fragments-static-tuition-and-financial-aid-online-online-graduate-programs",
+        "fragments-static-tuition-and-financial-aid-online-online-undergraduate-programs"
+      ],
+      "pageCount": 15,
+      "blocks": [],
+      "delivery": {
+        "verified": 15,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "accordion",
+        "cards",
+        "faculty",
+        "hero",
+        "teasers",
+        "terms",
+        "testimonials",
+        "video"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "listing",
+      "representativeSlug": "about-us-newsroom",
+      "pages": [
+        "about-us-newsroom",
+        "online-degrees",
+        "online-degrees-accelerated-degree-programs",
+        "online-degrees-accounting-and-finance",
+        "online-degrees-associate",
+        "online-degrees-business",
+        "online-degrees-certificates",
+        "online-degrees-classes",
+        "online-degrees-computer-science",
+        "online-degrees-criminal-justice",
+        "online-degrees-cybersecurity",
+        "online-degrees-education",
+        "online-degrees-graphic-design",
+        "online-degrees-health",
+        "online-degrees-liberal-arts",
+        "online-degrees-masters",
+        "online-degrees-math-and-science",
+        "online-degrees-professional-development",
+        "online-degrees-psychology",
+        "online-degrees-social-sciences",
+        "online-degrees-stem",
+        "online-degrees-technology-engineering",
+        "program-finder",
+        "program-finder-minors"
+      ],
+      "pageCount": 24,
+      "blocks": [],
+      "delivery": {
+        "verified": 24,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "online-degrees-bachelors",
+      "representativeSlug": "online-degrees-bachelors",
+      "pages": [
+        "online-degrees-bachelors"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "online-degrees-bachelors-bs-in-business-administration",
+      "representativeSlug": "online-degrees-bachelors-bs-in-business-administration",
+      "pages": [
+        "online-degrees-bachelors-bs-in-business-administration"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "program",
+      "representativeSlug": "online-degrees-bachelors-bs-in-health-science",
+      "pages": [
+        "online-degrees-bachelors-bs-in-health-science",
+        "online-degrees-classes-ai-training-course",
+        "online-degrees-classes-applied-statistics",
+        "online-degrees-classes-cyber-security-foundations",
+        "online-degrees-classes-digital-marketing",
+        "online-degrees-classes-energy-and-society",
+        "online-degrees-classes-entrepreneurship",
+        "online-degrees-classes-financial-accounting",
+        "online-degrees-classes-foundations-in-software-development",
+        "online-degrees-classes-fundamentals-of-design",
+        "online-degrees-classes-fundamentals-of-information-technology",
+        "online-degrees-classes-healthcare-statistics",
+        "online-degrees-classes-human-resource-functions",
+        "online-degrees-classes-introduction-to-communication",
+        "online-degrees-classes-introduction-to-creative-writing",
+        "online-degrees-classes-introduction-to-psychology",
+        "online-degrees-classes-introduction-to-scripting",
+        "online-degrees-classes-introductory-drawing",
+        "online-degrees-classes-managing-and-leading-in-business",
+        "online-degrees-classes-medical-terminology",
+        "online-degrees-classes-project-management",
+        "online-degrees-classes-role-of-data-analysis-in-organizations",
+        "online-degrees-classes-the-heart-of-mathematics",
+        "online-degrees-masters-med-in-curriculum-and-instruction",
+        "online-degrees-masters-ms-in-organizational-leadership"
+      ],
+      "pageCount": 25,
+      "blocks": [],
+      "delivery": {
+        "verified": 25,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "search",
+      "representativeSlug": "search",
+      "pages": [
+        "search"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "static",
+      "representativeSlug": "about-us",
+      "pages": [
+        "about-us",
+        "about-us-accreditations",
+        "about-us-ai-at-snhu",
+        "about-us-diversity-and-inclusion",
+        "about-us-faculty-at-snhu",
+        "about-us-leadership-and-history",
+        "about-us-social-impact",
+        "about-us-social-impact-community-partnerships",
+        "about-us-why-snhu",
+        "admission",
+        "admission-transferring-credits",
+        "admission-transferring-credits-finish-your-degree",
+        "student-experience",
+        "student-experience-career",
+        "student-experience-graduation",
+        "student-experience-graduation-event-schedule",
+        "student-experience-military-student-experience",
+        "tuition-and-financial-aid",
+        "tuition-and-financial-aid-online",
+        "tuition-and-financial-aid-paying-for-college"
+      ],
+      "pageCount": 20,
+      "blocks": [],
+      "delivery": {
+        "verified": 20,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "about-us-leadership-and-history",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "breadcrumb",
+    "hero",
+    "feature",
+    "link-card"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "SNHU Leadership &amp; History",
+    "description": "Southern New Hampshire University has a rich history of helping students break barriers thanks to innovative leadership promoting student-first growth.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "SNHU Leadership &amp; History",
+    "description": "Southern New Hampshire University has a rich history of helping students break barriers thanks to innovative leadership promoting student-first growth.",
+    "url": "https://www.snhu.edu/about-us/leadership-and-history"
+  },
+  "migratedAt": "2026-12-16T05:05:27Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "2b382056e64b",
+  "sourceProposedSha": "d246b34b94f8",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/about-us-leadership-and-history.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-leadership-and-history.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 17,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history/lisa-marsh-ryerson",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/press-releases/president-paul-leblanc",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/board-of-trustees",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/leadership-and-history/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/leadership-and-history/_meta.json",
+  "driverVersion": "1"
+}

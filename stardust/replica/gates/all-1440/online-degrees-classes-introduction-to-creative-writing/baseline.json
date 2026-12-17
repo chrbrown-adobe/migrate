@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T00:17:24.244Z",
+  "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-creative-writing",
+  "width": 1440,
+  "vh": 900,
+  "height": 8060,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 19,
+    "intervals": 8,
+    "chains": 11,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 8060,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    8060,
+    8060
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T00:18:08.863Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T00:17:18.393Z",
+    "contentHash": "sha256:af5cc6412fd3e379304999b4b47042a79ed7f85309cfcf0f6c0cea84ef70dead"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "slug": "online-degrees-bachelors-bs-in-health-science",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors-bs-in-business-administration",
+  "modules": [
+    "page-title",
+    "masthead",
+    "inner-nav",
+    "grid",
+    "vtabs",
+    "accordion",
+    "costs",
+    "calculator",
+    "stats",
+    "carousel",
+    "testimonials",
+    "teasers",
+    "video"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-title",
+    "masthead",
+    "inner-nav",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Health Science Degree Online | SNHU",
+    "description": "Advance in health sciences online with SNHU's degree program.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Health Science Degree Online | SNHU",
+    "description": "Advance in health sciences online with SNHU's degree program.",
+    "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science"
+  },
+  "migratedAt": "2026-12-15T23:19:50Z",
+  "designSha": "095a661c22b5",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "3d3ef1070061",
+  "sourceProposedSha": "8529ea4970e7",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors-bs-in-business-administration",
+  "archetypeSha": "59d9cd7877c7",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/program-1.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/program/online-degrees-bachelors-bs-in-health-science.txt — Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 7",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-bachelors-bs-in-health-science.html via build-program.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 7"
+  },
+  "contentDeviations": [
+    {
+      "kind": "asset-path",
+      "source": "erin-deleski.jpg",
+      "target": "assets/media/erin-deleski-28dafe6a.jpg",
+      "reason": "harvested asset carries the harvest's url-hash suffix (same bytes); content-diff pairs the three thumbnails under one shared source aria-label and reports the file-name change as ICON DIFF — an asset-path transform, nothing lost"
+    }
+  ],
+  "assetsBundled": 23,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/program-finder",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/program-finder",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/associate",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/masters",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/certificates",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/classes",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/accounting-and-finance",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/business",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/criminal-justice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/education",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/graphic-design",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/liberal-arts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/math-and-science",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/psychology",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/social-sciences",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/technology-engineering",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/program-finder",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/classes/general-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/health/leanne-skehan-q-and-a",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/health/meredith-ohara",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu/online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience/military-discounts-and-partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/ways-to-save",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/work-life-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-is-tuition-reimbursement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/community-college-partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-healthcare-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/major-vs-minor-vs-concentration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/health/suejaan-alicia-torres",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/health/what-are-the-different-levels-of-nursing-degrees",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/health/global-summit-2026",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/bachelors/bs-in-health-science/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/bachelors/bs-in-health-science/_meta.json",
+  "driverVersion": "1"
+}

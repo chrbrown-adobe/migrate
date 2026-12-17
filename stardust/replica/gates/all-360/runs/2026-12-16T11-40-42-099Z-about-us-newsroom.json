@@ -1,0 +1,189 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T11:40:42.098Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "about-us-newsroom"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "about-us-newsroom",
+      "path": "/about-us/newsroom",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.59,
+      "textPct": 12.63,
+      "heightDelta": 38,
+      "originH": 10455,
+      "edsH": 10417,
+      "alignedPct": 1.52,
+      "alignedUsed": true,
+      "totalShift": 52,
+      "steps": [
+        {
+          "y": 1786,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2578,
+          "shift": 1,
+          "cumulative": 2
+        },
+        {
+          "y": 2931,
+          "shift": -1,
+          "cumulative": 1
+        },
+        {
+          "y": 6369,
+          "shift": 1,
+          "cumulative": 2
+        },
+        {
+          "y": 6887,
+          "shift": -9,
+          "cumulative": -7
+        },
+        {
+          "y": 7237,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 7648,
+          "shift": -9,
+          "cumulative": -15
+        },
+        {
+          "y": 8289,
+          "shift": 1,
+          "cumulative": -14
+        },
+        {
+          "y": 8333,
+          "shift": -9,
+          "cumulative": -23
+        },
+        {
+          "y": 8498,
+          "shift": 1,
+          "cumulative": -22
+        },
+        {
+          "y": 8578,
+          "shift": -1,
+          "cumulative": -23
+        },
+        {
+          "y": 9697,
+          "shift": -16,
+          "cumulative": -39
+        }
+      ],
+      "offsetBound": 105,
+      "offsetTolerance": 522,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:19.3%",
+        "8000-8500:22.9%",
+        "8500-9000:23.6%",
+        "9000-9500:17.5%"
+      ],
+      "error": null
+    }
+  ]
+}

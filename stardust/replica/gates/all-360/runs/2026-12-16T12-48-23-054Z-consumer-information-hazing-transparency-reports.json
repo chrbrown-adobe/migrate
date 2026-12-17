@@ -1,0 +1,277 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T12:48:23.053Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "consumer-information-hazing-transparency-reports",
+      "consumer-information-state-distance-education-complaint-process"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "consumer-information-hazing-transparency-reports",
+      "path": "/consumer-information/hazing-transparency-reports",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0,
+      "textPct": 0.01,
+      "heightDelta": 0,
+      "originH": 1672,
+      "edsH": 1672,
+      "alignedPct": 0,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "consumer-information-state-distance-education-complaint-process",
+      "path": "/consumer-information/state-distance-education-complaint-process",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.9,
+      "textPct": 10.91,
+      "heightDelta": 41,
+      "originH": 4274,
+      "edsH": 4233,
+      "alignedPct": 1.62,
+      "alignedUsed": true,
+      "totalShift": 57,
+      "steps": [
+        {
+          "y": 1354,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1377,
+          "shift": -3,
+          "cumulative": -4
+        },
+        {
+          "y": 1404,
+          "shift": -3,
+          "cumulative": -7
+        },
+        {
+          "y": 1430,
+          "shift": -4,
+          "cumulative": -11
+        },
+        {
+          "y": 1518,
+          "shift": -1,
+          "cumulative": -12
+        },
+        {
+          "y": 1540,
+          "shift": -3,
+          "cumulative": -15
+        },
+        {
+          "y": 1566,
+          "shift": -4,
+          "cumulative": -19
+        },
+        {
+          "y": 1595,
+          "shift": -3,
+          "cumulative": -22
+        },
+        {
+          "y": 1622,
+          "shift": -3,
+          "cumulative": -25
+        },
+        {
+          "y": 1649,
+          "shift": -3,
+          "cumulative": -28
+        },
+        {
+          "y": 1731,
+          "shift": -2,
+          "cumulative": -30
+        },
+        {
+          "y": 1758,
+          "shift": -3,
+          "cumulative": -33
+        }
+      ],
+      "offsetBound": 43,
+      "offsetTolerance": 213,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 57px total, largest step 4px (strict bound 43px, tolerance 213px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4233:20.3%"
+      ],
+      "error": null
+    }
+  ]
+}

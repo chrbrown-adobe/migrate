@@ -1,0 +1,1684 @@
+{
+  "archetype": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "title": "h1",
+    "crumb": ".breadcrumb",
+    "copy": ".contentCopy",
+    "related": ".related-links",
+    "aside": "aside",
+    "masthead": ".masthead",
+    "faq": ".accordion-item",
+    "deck": ".card-deck",
+    "card": ".card.my-3",
+    "contact": ".card-group",
+    "table": "table"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "title": {
+        "sel": "h1",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 38
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(10, 51, 112)",
+          "padding": "0px 0px 0px 0px",
+          "font": "oswald 32px/38.4px 500",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Withdrawal & Refunds Policies"
+      },
+      "crumb": {
+        "sel": ".breadcrumb",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 24
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 14px/23.8px 400",
+          "borderRadius": "3px",
+          "heading": null,
+          "image": null,
+          "listStyle": null,
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Consumer Information"
+      },
+      "copy": {
+        "sel": ".contentCopy",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 6368
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Withdrawal from SNHU Students wishing to withdraw from the i"
+      },
+      "related": {
+        "sel": ".related-links",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 255,
+            "h": 547
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(239, 239, 239)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Consumer Information Financial Aid Offer Terms and Condition"
+      },
+      "aside": {
+        "sel": "aside",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 285,
+            "h": 6494
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 15px 0px 15px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Consumer Information Financial Aid Offer Terms and Condition"
+      },
+      "masthead": {
+        "sel": ".masthead",
+        "count": 0
+      },
+      "faq": {
+        "sel": ".accordion-item",
+        "count": 0
+      },
+      "deck": {
+        "sel": ".card-deck",
+        "count": 0
+      },
+      "card": {
+        "sel": ".card.my-3",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 255,
+            "h": 547
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(239, 239, 239)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Consumer Information Financial Aid Offer Terms and Condition"
+      },
+      "contact": {
+        "sel": ".card-group",
+        "count": 0
+      },
+      "table": {
+        "sel": "table",
+        "count": 0
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.snhu.edu/privacy-policy",
+      "findings": [
+        {
+          "kind": "MISSING",
+          "probe": "crumb",
+          "msg": "\".breadcrumb\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 8885}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "related",
+          "msg": "\".related-links\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 8972}; heading h2 oswald 22px/26.4px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "card",
+          "msg": "\".card.my-3\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "SNHU Privacy Policy"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 0
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 8885
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Last Updated: March 7, 2025 About this Privacy Policy This P"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 8972
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 0
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/consumer-information",
+      "findings": [
+        {
+          "kind": "MISSING",
+          "probe": "crumb",
+          "msg": "\".breadcrumb\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 163}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "related",
+          "msg": "\".related-links\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 3829}; heading h2 oswald 22px/26.4px 500 rgb(10, 51, 112) → h2 oswald 22px/26.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 0 on the archetype, 51 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "card",
+          "msg": "\".card.my-3\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "contact",
+          "msg": "\".card-group\" matches 0 on the archetype, 1 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 0
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 163
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Southern New Hampshire University (SNHU) is committed to sup"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 3829
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Student Financial Services 877.455.7648 Online St"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 51,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Academic Programs Information about academic programs, inclu"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 0
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 678
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Student Financial Services 877.455.7648 Online St"
+          },
+          "table": {
+            "sel": "table",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/consumer-information/hazing-transparency-reports",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 183}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "related",
+          "msg": "rect{h 547 → 485}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 517}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 547 → 485}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "table",
+          "msg": "\"table\" matches 0 on the archetype, 1 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Hazing Transparency Reports"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 183
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Year Hazing Report 2025 No report 2026 No report"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 485
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 517
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 485
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 183
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Year Hazing Report 2025 No report 2026 No report"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/consumer-information/drug-and-alcohol-policy",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 5606}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "related",
+          "msg": "rect{h 547 → 574}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 5733}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 547 → 574}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "SNHU Drug And Alcohol Policy"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 5606
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Southern New Hampshire University is committed to maintainin"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 574
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 5733
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 574
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/admission/technical-requirements",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "1 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "1 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 109}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "related",
+          "msg": "\".related-links\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 1933}; heading h2 oswald 22px/26.4px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 0 on the archetype, 22 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "card",
+          "msg": "\".card.my-3\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Technical Requirements for Online and Campus Students"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Admission"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 109
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "As a student at Southern New Hampshire University, you’ll be"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 1933
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 22,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Minimum Hardware Required Specifications Minimum Specificati"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 0
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/consumer-information/title-ix-sexual-misconduct",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 787}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "related",
+          "msg": "rect{h 547 → 485}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 2005}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 0 on the archetype, 17 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 547 → 485}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Title IX - Sexual Misconduct"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 787
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "\"No person in the United States shall, on the basis of sex, "
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 485
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 2005
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 17,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "What is Title IX? Title IX is a federal law that protects in"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 485
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Financial Aid Offer Terms and Condition"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/consumer-information/financial-aid-offer-terms-and-conditions",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 15820}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 15946}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "table",
+          "msg": "\"table\" matches 0 on the archetype, 4 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Financial Aid Offer Terms & Conditions"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 15820
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Last Updated: December 9, 2026 General All financial aid off"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 547
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Licensure and Certification Disclosures"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 15946
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Licensure and Certification Disclosures"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 547
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information Licensure and Certification Disclosures"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 303
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Enrollment Status Credit Load Full Time 12 credits (12 compe"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/consumer-information/state-authorizations",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 6368 → 3839}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "related",
+          "msg": "rect{h 547 → 138}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 6494 → 4107}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "1 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "1 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 255 → 825, h 547 → 126}; backgroundColor rgb(239, 239, 239) → rgba(0, 0, 0, 0); heading h2 oswald 22px/26.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "table",
+          "msg": "\"table\" matches 0 on the archetype, 1 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "State Authorizations"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Consumer Information"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 3839
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Southern New Hampshire University (SNHU) is a proud member o"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 138
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "State Authorizations Licensure and Certification Disclosures"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 4107
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "State Authorizations Licensure and Certification Disclosures"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 126
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Licensure and Certification Disclosures SNHU has provided ad"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "table": {
+            "sel": "table",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 3433
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "STATE STATUS Alabama SARA Alaska SARA Arizona SARA Arkansas "
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 8,
+    "varying": 8,
+    "probesVarying": [
+      "crumb",
+      "copy",
+      "related",
+      "aside",
+      "card",
+      "faq",
+      "contact",
+      "table"
+    ]
+  }
+}

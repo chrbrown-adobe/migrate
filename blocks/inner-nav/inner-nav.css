@@ -1,0 +1,52 @@
+/* in-page navigation (program template), sticky under the header */
+main > .section.inner-nav-container {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 100;
+  padding: 0;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  background-color: var(--gentlegrey);
+  box-shadow: 0 2px 3px 1px rgb(0 0 0 / 18%);
+}
+
+main > .section.inner-nav-container > div:first-child {
+  padding-top: 0;
+}
+
+.inner-nav ul,
+.inner-nav ol {
+  display: flex;
+  position: relative;
+  left: 0;
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transition: left 1s cubic-bezier(0, 0, 1, 1);
+}
+
+.inner-nav a:any-link {
+  display: block;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 0.625rem;
+  color: var(--text-strong);
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.inner-nav a:any-link:hover,
+.inner-nav a:any-link:focus-visible {
+  color: var(--text-strong);
+  outline: 0;
+  box-shadow: inset 0 -6px 0 -1px rgb(11 88 159 / 50%);
+}
+
+.inner-nav a:any-link.active {
+  font-weight: 700;
+  box-shadow: inset 0 -6px 0 -1px #0b589f;
+}

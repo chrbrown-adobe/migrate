@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "inner-nav",
+  "title": "In-page navigation",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": "nav.inner-nav-bar ul",
+      "description": "sticky bar under the header (the section is the sticky host)"
+    },
+    {
+      "part": "link",
+      "selector": "li a",
+      "repeats": true,
+      "description": "#anchor link, marked active for the section in view"
+    }
+  ],
+  "properties": [
+    {
+      "name": "links",
+      "type": "list",
+      "part": "link",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

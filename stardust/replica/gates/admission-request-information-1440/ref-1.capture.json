@@ -1,0 +1,42 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/admission/request-information",
+  "width": 1440,
+  "vh": 900,
+  "height": 1346,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 7,
+    "chains": 7,
+    "delays": [
+      2500,
+      3000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/admission-request-information-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T20:59:03.884Z",
+    "contentHash": "sha256:4be37e58eaea99a7fc720e929d097432b852ec94f74ab50d04703854b4063648"
+  },
+  "at": "2026-12-15T20:59:08.957Z"
+}

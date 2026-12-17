@@ -1,0 +1,266 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T14:15:23.853Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "about-us-social-impact",
+      "student-experience-career"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "about-us-social-impact",
+      "path": "/about-us/social-impact",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.68,
+      "textPct": 18.21,
+      "heightDelta": 126,
+      "originH": 4905,
+      "edsH": 4779,
+      "alignedPct": 3.75,
+      "alignedUsed": true,
+      "totalShift": 130,
+      "steps": [
+        {
+          "y": 1054,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 1139,
+          "shift": -1,
+          "cumulative": -25
+        },
+        {
+          "y": 1595,
+          "shift": -9,
+          "cumulative": -34
+        },
+        {
+          "y": 1803,
+          "shift": 1,
+          "cumulative": -33
+        },
+        {
+          "y": 2135,
+          "shift": -43,
+          "cumulative": -76
+        },
+        {
+          "y": 2799,
+          "shift": -42,
+          "cumulative": -118
+        },
+        {
+          "y": 3385,
+          "shift": -9,
+          "cumulative": -127
+        },
+        {
+          "y": 4855,
+          "shift": 1,
+          "cumulative": -126
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 245,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 130px total, largest step 43px (strict bound 49px, tolerance 245px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-social-impact",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:17.6%",
+        "2500-3000:28.4%",
+        "3000-3500:36.7%",
+        "3500-4000:29.5%",
+        "4500-4779:19.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-career",
+      "path": "/student-experience/career",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.83,
+      "textPct": 10.36,
+      "heightDelta": 2,
+      "originH": 5857,
+      "edsH": 5855,
+      "alignedPct": 4.15,
+      "alignedUsed": true,
+      "totalShift": 192,
+      "steps": [
+        {
+          "y": 2948,
+          "shift": 95,
+          "cumulative": 95
+        },
+        {
+          "y": 3424,
+          "shift": -27,
+          "cumulative": 68
+        },
+        {
+          "y": 4088,
+          "shift": -43,
+          "cumulative": 25
+        },
+        {
+          "y": 4612,
+          "shift": -27,
+          "cumulative": -2
+        }
+      ],
+      "offsetBound": 59,
+      "offsetTolerance": 292,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 192px total, largest step 95px (strict bound 59px, tolerance 292px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-career",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:39.7%",
+        "4000-4500:17.4%"
+      ],
+      "error": null
+    }
+  ]
+}

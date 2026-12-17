@@ -1,0 +1,100 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-16T19:02:13.230Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/all-360/online-degrees-masters-med-in-curriculum-and-instruction/live-snapshot.json",
+  "capturedAt": "2026-12-16T01:37:59.767Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 3,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 8,
+   "structural": 1,
+   "missing": 1,
+   "hidden": 0
+  },
+  "variable": [
+   ".related-articles=.teasers.news",
+   "#innerNavbar=.inner-nav"
+  ],
+  "reason": "Related-articles rail is curated on the source and changed after capture (live now lists 'How to Become a Teacher', the capture 'How Does Financial Aid Work?'); delivered verbatim from the capture, compared as counts; In-page nav (360): which links show in the slid strip is scroll-spy state of the settle, not content. Source spy (www.min.js InnerNavigationController) activates the last link only while the line (header+nav+110px) is inside its 141px [data-rendering] container; the settle scrolls in 400px steps, so it hits or skips it by load-time layout. Evidence: healthcare-statistics frozen snapshot shows the strip slid to Tuition & Fees, two live re-captures with the same settle (spy-trace.mjs, 2026-12-16) show it on Online Experience; all nav links are served",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 31,
+   "textNodes": 447,
+   "controls": 115,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.section.inner-nav-container",
+    "path": "nav.inner-nav-bar > ul > li > a",
+    "text": "how to apply",
+    "cutMin": 98,
+    "cutMax": 98
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.section.inner-nav-container",
+    "path": "nav.inner-nav-bar > ul > li > a",
+    "text": "how to apply",
+    "cutMin": 82,
+    "cutMax": 82
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 28,
+   "textNodes": 466,
+   "controls": 113,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 25,
+   "within": 20,
+   "off": 1,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 0,
+   "requiredOff": 4
+  },
+  "required": true,
+  "errors": []
+ }
+}

@@ -1,0 +1,277 @@
+{
+  "a": "stardust/replica/gates/all-1440/about-us-diversity-and-inclusion/origin.png",
+  "b": "stardust/replica/gates/all-1440/about-us-diversity-and-inclusion/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4811,
+    "mode": "overlap"
+  },
+  "heightDelta": 50,
+  "differingPixels": 365307,
+  "pct": 5.27,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/about-us-diversity-and-inclusion/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.54,
+  "textBoxes": 139,
+  "textPixels": 846517,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 20.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.6
+    },
+    {
+      "y0": 4500,
+      "y1": 4811,
+      "pct": 17.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.4,
+    "differingPixels": 98255,
+    "compared": {
+      "width": 1440,
+      "height": 4861,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2116,
+        "shift": -12,
+        "cumulative": -12
+      },
+      {
+        "y": 2195,
+        "shift": -7,
+        "cumulative": -19
+      },
+      {
+        "y": 2653,
+        "shift": -16,
+        "cumulative": -35
+      },
+      {
+        "y": 3623,
+        "shift": -15,
+        "cumulative": -50
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 50,
+    "insertedRows": 0,
+    "deletedRows": 50,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.8,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.1,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.2,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 4500,
+        "y1": 4861,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/about-us-diversity-and-inclusion/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 50,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 50px total — −12px at y=2116, −7px at y=2195, −16px at y=2653, −15px at y=3623 (bound 49px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/diversity-and-inclusion",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/about-us/diversity-and-inclusion",
+      "source": "https://www.snhu.edu/about-us/diversity-and-inclusion",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "18ccb8a484aa9af8",
+      "options": "8a9d0203c520c6bb",
+      "reference": "23223ecc50c357b7",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "ade4cc34748d1e8e",
+      "instruments": "5014c7b0f991df80",
+      "page content": "ca49c85009b56857",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block contact": "d0ed3e6323fb3d30",
+      "block copy": "cd87e314ca9ec8c8",
+      "block deck": "0ea7693c4ae15ceb",
+      "block masthead": "aed56c94e55f82ac",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 100,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 77,
+          "controls": 47,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 7,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T15:57:13.210Z"
+  }
+}

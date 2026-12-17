@@ -1,0 +1,478 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-15T18:18:45.000Z",
+  "tol": 4,
+  "n": 10,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/",
+  "at": "2026-12-15T16:50:15.058Z",
+  "docH": 8093
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/",
+  "at": "2026-12-15T18:18:44.862Z",
+  "docH": 8321
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .card-minimal=.values .value",
+   "family": "home-value-cards",
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.cards-wrapper > div.cards.values > div.value"
+     },
+     "rows": [
+      {
+       "key": "image:icon of hands shaking and a briefcase",
+       "role": "image",
+       "text": "icon of hands shaking and a briefcase",
+       "edsText": "icon of hands shaking and a briefcase",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:career-focused",
+       "role": "heading",
+       "text": "career-focused",
+       "edsText": "career-focused",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39,
+        "sel": "h2#career-focused",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "16/20/640"
+       }
+      },
+      {
+       "key": "text:gain real-world experience to help yours",
+       "role": "text",
+       "text": "gain real-world experience to help yourself stand out to fut",
+       "edsText": "gain real-world experience to help yourself stand out to fut",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "eds": {
+       "x": 165,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.cards-wrapper > div.cards.values > div.value"
+     },
+     "rows": [
+      {
+       "key": "image:icon of a thumbs up and money",
+       "role": "image",
+       "text": "icon of a thumbs up and money",
+       "edsText": "icon of a thumbs up and money",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:affordable",
+       "role": "heading",
+       "text": "affordable",
+       "edsText": "affordable",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39,
+        "sel": "h2#affordable",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "16/20/640"
+       }
+      },
+      {
+       "key": "text:enjoy some of the most affordable tuitio",
+       "role": "text",
+       "text": "enjoy some of the most affordable tuition rates in the natio",
+       "edsText": "enjoy some of the most affordable tuition rates in the natio",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "eds": {
+       "x": 545,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.cards-wrapper > div.cards.values > div.value"
+     },
+     "rows": [
+      {
+       "key": "image:icon of two arrows pointed in opposite d",
+       "role": "image",
+       "text": "icon of two arrows pointed in opposite directions",
+       "edsText": "icon of two arrows pointed in opposite directions",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:transfer-friendly",
+       "role": "heading",
+       "text": "transfer-friendly",
+       "edsText": "transfer-friendly",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39,
+        "sel": "h2#transfer-friendly",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "16/20/640"
+       }
+      },
+      {
+       "key": "text:save time and money by transferring up t",
+       "role": "text",
+       "text": "save time and money by transferring up to 90 academic, milit",
+       "edsText": "save time and money by transferring up to 90 academic, milit",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "eds": {
+       "x": 925,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".article-grid .article-teaser=.programs__grid .teaser",
+   "family": "program-teasers",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (4 / 0 DOM matches)"
+  },
+  {
+   "sel": ".row.py-3=.faculty__list .person",
+   "family": "faculty-rows",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (3 / 0 DOM matches)"
+  },
+  {
+   "sel": ".related-articles .article-teaser=.news__grid .teaser",
+   "family": "news-teasers",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (3 / 0 DOM matches)"
+  },
+  {
+   "sel": ".accordion-trigger=.accordion__trigger",
+   "family": "faq-rows",
+   "required": true,
+   "originMatches": 11,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (11 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 9,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 4,
+  "requiredOff": 0
+ }
+}

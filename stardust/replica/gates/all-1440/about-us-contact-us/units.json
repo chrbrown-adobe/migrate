@@ -1,0 +1,112 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T15:56:16.346Z",
+  "tol": 4,
+  "n": 8,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/about-us/contact-us",
+  "at": "2026-12-16T08:38:43.447Z",
+  "docH": 1404
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/about-us/contact-us",
+  "at": "2026-12-16T15:56:16.264Z",
+  "docH": 1385
+ },
+ "results": [
+  {
+   "sel": ".related-links .link-list > li=.link-card .link-card-body li",
+   "family": null,
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:how to do business with snhu",
+       "role": "link",
+       "text": "how to do business with snhu",
+       "edsText": "how to do business with snhu",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 195,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 195,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1040,
+       "y": 224,
+       "w": 215,
+       "h": 54
+      },
+      "eds": {
+       "x": 1040,
+       "y": 224,
+       "w": 215,
+       "h": 62
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 8
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 1,
+  "within": 1,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,174 @@
+{
+  "a": "stardust/replica/gates/all-1440/about-us-newsroom/origin.png",
+  "b": "stardust/replica/gates/all-1440/about-us-newsroom/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4764,
+    "mode": "overlap"
+  },
+  "heightDelta": 32,
+  "differingPixels": 227173,
+  "pct": 3.31,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/about-us-newsroom/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 5.66,
+  "textBoxes": 241,
+  "textPixels": 1010771,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 14.6
+    },
+    {
+      "y0": 4500,
+      "y1": 4764,
+      "pct": 14.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.38,
+    "differingPixels": 95298,
+    "compared": {
+      "width": 1440,
+      "height": 4796,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3306,
+        "shift": -8,
+        "cumulative": -8
+      },
+      {
+        "y": 3575,
+        "shift": -8,
+        "cumulative": -16
+      },
+      {
+        "y": 4488,
+        "shift": -16,
+        "cumulative": -32
+      }
+    ],
+    "maxOffset": 32,
+    "totalShift": 32,
+    "insertedRows": 0,
+    "deletedRows": 32,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.1,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.4,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.9,
+        "unaligned": 14.6
+      },
+      {
+        "y0": 4500,
+        "y1": 4796,
+        "pct": 1.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/about-us-newsroom/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 32,
+    "pass": true
+  },
+  "reason": null
+}

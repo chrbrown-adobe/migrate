@@ -1,0 +1,240 @@
+{
+  "a": "stardust/replica/gates/wide-2560/online-degrees-classes-human-resource-functions/origin.png",
+  "b": "stardust/replica/gates/wide-2560/online-degrees-classes-human-resource-functions/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7520,
+    "mode": "overlap"
+  },
+  "heightDelta": -56,
+  "differingPixels": 1270857,
+  "pct": 6.6,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/online-degrees-classes-human-resource-functions/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 23.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 25.7
+    },
+    {
+      "y0": 7500,
+      "y1": 7520,
+      "pct": 60
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.52,
+    "differingPixels": 488644,
+    "compared": {
+      "width": 2560,
+      "height": 7577,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1918,
+        "shift": 16,
+        "cumulative": 16
+      },
+      {
+        "y": 7028,
+        "shift": 41,
+        "cumulative": 57
+      },
+      {
+        "y": 7519,
+        "shift": -1,
+        "cumulative": 56
+      }
+    ],
+    "maxOffset": 57,
+    "totalShift": 58,
+    "insertedRows": 57,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.1,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.7,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.7,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.5,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 18.8,
+        "unaligned": 23.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 8,
+        "unaligned": 25.7
+      },
+      {
+        "y0": 7500,
+        "y1": 7520,
+        "pct": 5,
+        "unaligned": 60
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/online-degrees-classes-human-resource-functions/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 75,
+    "totalShift": 58,
+    "pass": true
+  },
+  "reason": null
+}

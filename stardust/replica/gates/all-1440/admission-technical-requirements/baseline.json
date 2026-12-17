@@ -1,0 +1,74 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T08:51:08.225Z",
+  "url": "https://www.snhu.edu/admission/technical-requirements",
+  "width": 1440,
+  "vh": 900,
+  "height": 2484,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 8,
+    "chains": 6,
+    "delays": [
+      3000,
+      4000,
+      4999.899999991059,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2484,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2484,
+    2484
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T08:51:38.322Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T08:51:04.494Z",
+    "contentHash": "sha256:00a6dfa246c6d5bc934b5f9b8b03e2ff14dc991bbf8f00fd4f06c9be0c485481"
+  }
+}

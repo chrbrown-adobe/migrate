@@ -1,0 +1,2001 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:46:38.685Z",
+  "tol": 4,
+  "n": 10,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-creative-writing",
+  "at": "2026-12-16T01:24:38.818Z",
+  "docH": 12253
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-creative-writing",
+  "at": "2026-12-16T18:46:38.591Z",
+  "docH": 12252
+ },
+ "results": [
+  {
+   "sel": ".related-articles .article-teaser=.teasers.news .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:graphic novel creators collaborating at ",
+       "role": "image",
+       "text": "graphic novel creators collaborating at a desk with sketches",
+       "edsText": "graphic novel creators collaborating at a desk with sketches",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:liberal arts | 8min read",
+       "role": "text",
+       "text": "liberal arts | 8min read",
+       "edsText": "liberal arts | 8min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:creative work is teamwork: snhu's first ",
+       "role": "heading",
+       "text": "creative work is teamwork: snhu's first graphic storytelling",
+       "edsText": "creative work is teamwork: snhu's first graphic storytelling",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 75,
+        "sel": "h2#creative-work-is-teamwork-snhus-first-graphic-storytelling-challenge",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:creative work is teamwork: snhu's first ",
+       "role": "link",
+       "text": "creative work is teamwork: snhu's first graphic storytelling",
+       "edsText": "creative work is teamwork: snhu's first graphic storytelling",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 226,
+        "w": 267,
+        "h": 74
+       },
+       "eds": {
+        "x": 16,
+        "y": 226,
+        "w": 267,
+        "h": 74,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 10429,
+       "w": 330,
+       "h": 317
+      },
+      "eds": {
+       "x": 15,
+       "y": 10429,
+       "w": 330,
+       "h": 317
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:illustration of people assembling puzzle",
+       "role": "image",
+       "text": "illustration of people assembling puzzle pieces with symbols",
+       "edsText": "illustration of people assembling puzzle pieces with symbols",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:liberal arts | 11min read",
+       "role": "text",
+       "text": "liberal arts | 11min read",
+       "edsText": "liberal arts | 11min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:why the humanities are important now mor",
+       "role": "heading",
+       "text": "why the humanities are important now more than ever",
+       "edsText": "why the humanities are important now more than ever",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 50,
+        "sel": "h2#why-the-humanities-are-important-now-more-than-ever",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:why the humanities are important now mor",
+       "role": "link",
+       "text": "why the humanities are important now more than ever",
+       "edsText": "why the humanities are important now more than ever",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 226,
+        "w": 296,
+        "h": 49
+       },
+       "eds": {
+        "x": 16,
+        "y": 226,
+        "w": 296,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 10762,
+       "w": 330,
+       "h": 292
+      },
+      "eds": {
+       "x": 15,
+       "y": 10762,
+       "w": 330,
+       "h": 292
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:dr. karen wilkinson, associate dean over",
+       "role": "image",
+       "text": "dr. karen wilkinson, associate dean overseeing online commun",
+       "edsText": "dr. karen wilkinson, associate dean overseeing online commun",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:liberal arts | 7min read",
+       "role": "text",
+       "text": "liberal arts | 7min read",
+       "edsText": "liberal arts | 7min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:academic spotlight: dr. karen wilkinson,",
+       "role": "heading",
+       "text": "academic spotlight: dr. karen wilkinson, associate dean of o",
+       "edsText": "academic spotlight: dr. karen wilkinson, associate dean of o",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 100,
+        "sel": "h2#academic-spotlight-dr-karen-wilkinson-associate-dean-of-online-communication-programs",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:academic spotlight: dr. karen wilkinson,",
+       "role": "link",
+       "text": "academic spotlight: dr. karen wilkinson, associate dean of o",
+       "edsText": "academic spotlight: dr. karen wilkinson, associate dean of o",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 226,
+        "w": 285,
+        "h": 99
+       },
+       "eds": {
+        "x": 16,
+        "y": 226,
+        "w": 285,
+        "h": 99,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 11069,
+       "w": 330,
+       "h": 342
+      },
+      "eds": {
+       "x": 15,
+       "y": 11069,
+       "w": 330,
+       "h": 342
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-trigger=.accordion .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "what are the 4 types of creative writing?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 54,
+       "absY": 9733,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:what are the 4 types of creative writing"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9717,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 9717,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-1-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "how do i start creative writing?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 27,
+       "absY": 9820,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:how do i start creative writing?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9804,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 9804,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-2-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "what skills do you need for creative writing?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 54,
+       "absY": 9881,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:what skills do you need for creative wri"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9865,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 9865,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-3-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "what is the most popular type of creative writing?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 54,
+       "absY": 9968,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:what is the most popular type of creativ"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 9952,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 9952,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-4-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "can you become a writer without a degree?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 54,
+       "absY": 10055,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:can you become a writer without a degree"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 10039,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 10039,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-5-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "is creative writing a skill or talent?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 27,
+       "absY": 10143,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:is creative writing a skill or talent?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 10127,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 10127,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#0226f1a5c26148949332e2d82478de6e > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-6-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "which course is best for creative writing?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 272,
+       "h": 54,
+       "absY": 10203,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:which course is best for creative writin"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 10187,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 10187,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .card=.grid.icon-cards .grid-col",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:finish in just 8 weeks",
+       "role": "heading",
+       "text": "finish in just 8 weeks",
+       "edsText": "finish in just 8 weeks",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 125,
+        "sel": "h3#icon-finish-in-just-weeksfinish-in-just-8-weeks",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:not only is a single course low-commitme",
+       "role": "text",
+       "text": "not only is a single course low-commitment, but it’s a fast ",
+       "edsText": "not only is a single course low-commitment, but it’s a fast ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 136,
+        "w": 330,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 330,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1340,
+       "w": 330,
+       "h": 244
+      },
+      "eds": {
+       "x": 15,
+       "y": 1340,
+       "w": 330,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 14
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:upskill for your career",
+       "role": "heading",
+       "text": "upskill for your career",
+       "edsText": "upskill for your career",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 125,
+        "sel": "h3#icon-upskill-for-your-careerupskill-for-your-career",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:snhu courses focus on real-world, career",
+       "role": "text",
+       "text": "snhu courses focus on real-world, career-focused skills that",
+       "edsText": "snhu courses focus on real-world, career-focused skills that",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 136,
+        "w": 330,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 330,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1600,
+       "w": 330,
+       "h": 244
+      },
+      "eds": {
+       "x": 15,
+       "y": 1597,
+       "w": 330,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 14
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:earn college credits",
+       "role": "heading",
+       "text": "earn college credits",
+       "edsText": "earn college credits",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 125,
+        "sel": "h3#icon-earn-college-creditsearn-college-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:course credits may be transferred to a d",
+       "role": "text",
+       "text": "course credits may be transferred to a degree program at snh",
+       "edsText": "course credits may be transferred to a degree program at snh",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 136,
+        "w": 330,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 330,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1860,
+       "w": 330,
+       "h": 244
+      },
+      "eds": {
+       "x": 15,
+       "y": 1855,
+       "w": 330,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 14
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:catch up or get ahead",
+       "role": "heading",
+       "text": "catch up or get ahead",
+       "edsText": "catch up or get ahead",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 125,
+        "sel": "h2#icon-catch-up-or-get-aheadcatch-up-or-get-ahead",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:online courses can help lighten the cour",
+       "role": "text",
+       "text": "online courses can help lighten the course load required by ",
+       "edsText": "online courses can help lighten the course load required by ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 136,
+        "w": 330,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 330,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7678,
+       "w": 330,
+       "h": 217
+      },
+      "eds": {
+       "x": 15,
+       "y": 7686,
+       "w": 330,
+       "h": 231
+      },
+      "dx": 0,
+      "dy": 8,
+      "dw": 0,
+      "dh": 14
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:transfer your credits",
+       "role": "heading",
+       "text": "transfer your credits",
+       "edsText": "transfer your credits",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 125,
+        "sel": "h2#icon-transfer-your-creditstransfer-your-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:credits you earn can transfer to snhu de",
+       "role": "text",
+       "text": "credits you earn can transfer to snhu degree programs, or to",
+       "edsText": "credits you earn can transfer to snhu degree programs, or to",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 136,
+        "w": 330,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 330,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:depending on their transfer policy",
+       "role": "link",
+       "text": "depending on their transfer policy",
+       "edsText": "depending on their transfer policy",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 193,
+        "w": 263,
+        "h": 20
+       },
+       "eds": {
+        "x": 31,
+        "y": 190,
+        "w": 263,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7911,
+       "w": 330,
+       "h": 217
+      },
+      "eds": {
+       "x": 15,
+       "y": 7917,
+       "w": 330,
+       "h": 231
+      },
+      "dx": 0,
+      "dy": 6,
+      "dw": 0,
+      "dh": 14
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:upskill for career moves",
+       "role": "heading",
+       "text": "upskill for career moves",
+       "edsText": "upskill for career moves",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 125,
+        "sel": "h2#icon-upskill-for-career-movesupskill-for-career-moves",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -3,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:for moving up the ladder or changing fie",
+       "role": "text",
+       "text": "for moving up the ladder or changing fields entirely, new sk",
+       "edsText": "for moving up the ladder or changing fields entirely, new sk",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 136,
+        "w": 330,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 330,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -3,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 8144,
+       "w": 330,
+       "h": 217
+      },
+      "eds": {
+       "x": 15,
+       "y": 8147,
+       "w": 330,
+       "h": 231
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 14
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 16,
+  "within": 37,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,198 @@
+{
+  "slug": "about-us-media-library",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "consumer-information-withdrawal-policy",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "carousel",
+    "deck",
+    "contact"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Southern New Hampshire University Media Library | SNHU",
+    "description": "Southern New Hampshire University offers the following images from our media library for download and use by the media and other organizations by request.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Southern New Hampshire University Media Library | SNHU",
+    "description": "Southern New Hampshire University offers the following images from our media library for download and use by the media and other organizations by request.",
+    "mainEntityOfPage": "https://www.snhu.edu/about-us/media-library"
+  },
+  "migratedAt": "2026-12-16T03:46:58Z",
+  "designSha": "bf9375f2442e",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "a56c13084267",
+  "sourceProposedSha": "a1aa109445e2",
+  "fidelityTier": "sibling",
+  "archetypeSource": "consumer-information-withdrawal-policy",
+  "archetypeSha": "8fd6f7093c92",
+  "variants": [
+    "carousel video",
+    "deck cards cols-3 minimal"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/article-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/article/about-us-media-library.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-media-library.html via build-article.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 33,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/-/media/images/teasers/media-library-preview-downloadable-assets/snhu-classroom-media-kit-high-resolution-image.jpg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/images/teasers/media-library-preview-downloadable-assets/snhu-library-media-kit-high-resolution-image.jpg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/images/teasers/media-library-preview-downloadable-assets/snhu-students-media-kit-high-resolution-image.jpg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/images/teasers/media-library-preview-downloadable-assets/snhu-students-studying-media-kit-high-resolution-image.jpg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/images/teasers/media-library-preview-downloadable-assets/snhu-students-walking-media-kit-high-resolution-image.jpg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/images/teasers/media-library-preview-downloadable-assets/snhu-technology-classroom-media-kit-high-resolution-image.jpg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/media-library/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/media-library/_meta.json",
+  "driverVersion": "1"
+}

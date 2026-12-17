@@ -1,0 +1,702 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T17:27:23.052Z",
+  "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 12334,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter, Inter-fallback, sans-serif",
+    "n": 247
+   }
+  ],
+  "loadedFaces": [
+   "Inter 100 900 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/27.2 400 Inter",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 93,
+    "roles": {
+     "span": 3,
+     "p": 32,
+     "button": 42,
+     "div": 11,
+     "field": 5
+    },
+    "sample": "Cost per credit"
+   },
+   {
+    "key": "16/27.2 700 Inter",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 43,
+    "roles": {
+     "link": 31,
+     "button": 10,
+     "p": 2
+    },
+    "sample": "Academic Programs"
+   },
+   {
+    "key": "16/24 400 Inter",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 22,
+    "roles": {
+     "li": 22
+    },
+    "sample": "Management strategies"
+   },
+   {
+    "key": "39.06/48.83 640 Inter",
+    "fontSize": 39.06,
+    "lineHeight": 48.83,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "h2": 11
+    },
+    "sample": "Why get a business degree?"
+   },
+   {
+    "key": "31.25/39.06 640 Inter",
+    "fontSize": 31.25,
+    "lineHeight": 39.06,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "h3": 9,
+     "h2": 1
+    },
+    "sample": "Skills you’ll learn:"
+   },
+   {
+    "key": "12.8/19.58 400 Inter",
+    "fontSize": 12.8,
+    "lineHeight": 19.58,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "p": 2,
+     "label": 5,
+     "small": 3
+    },
+    "sample": "To learn more about tuition and fees, visit online tuition and financial aid."
+   },
+   {
+    "key": "25/31.25 640 Inter",
+    "fontSize": 25,
+    "lineHeight": 31.25,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "span": 7,
+     "h4": 2
+    },
+    "sample": "$354"
+   },
+   {
+    "key": "20/25 640 Inter",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "a": 2,
+     "h4": 3,
+     "div": 1,
+     "h2": 3
+    },
+    "sample": "Degree Courses"
+   },
+   {
+    "key": "25/31.25 400 Inter",
+    "fontSize": 25,
+    "lineHeight": 31.25,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h1": 1,
+     "h2": 7
+    },
+    "sample": "Bachelor of Science (BS) Program"
+   },
+   {
+    "key": "16/19.2 640 Inter",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Skip to main content"
+   },
+   {
+    "key": "14.4/10 500 Inter uppercase",
+    "fontSize": 14.4,
+    "lineHeight": 10,
+    "fontWeight": "500",
+    "fontFamily": "Inter",
+    "textTransform": "uppercase",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "Overview"
+   },
+   {
+    "key": "20/25 400 Inter",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "a": 5
+    },
+    "sample": "General Education"
+   },
+   {
+    "key": "16/16 640 Inter",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Request Info"
+   },
+   {
+    "key": "16/20 640 Inter",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 1,
+     "div": 2
+    },
+    "sample": "What to expect:"
+   },
+   {
+    "key": "61.04/61 640 Inter",
+    "fontSize": 61.04,
+    "lineHeight": 61,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "div": 2
+    },
+    "sample": "960k"
+   },
+   {
+    "key": "48.83/61.04 640 Inter",
+    "fontSize": 48.83,
+    "lineHeight": 61.04,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "span": 1
+    },
+    "sample": "Online Business Administration Degree"
+   },
+   {
+    "key": "16/25.6 400 Inter",
+    "fontSize": 16,
+    "lineHeight": 25.6,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Openings projected nationally for business and financial occupations each year …"
+   },
+   {
+    "key": "12.8/21.76 400 Inter",
+    "fontSize": 12.8,
+    "lineHeight": 21.76,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Online Degrees"
+   },
+   {
+    "key": "39.06/48.83 400 Inter",
+    "fontSize": 39.06,
+    "lineHeight": 48.83,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Transfer credits and lower your cost by:"
+   },
+   {
+    "key": "20/25 700 Inter",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h5": 1
+    },
+    "sample": "Dr. Enrique N. Barreiro"
+   },
+   {
+    "key": "14/16 700 Inter",
+    "fontSize": 14,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Virtual Assistant"
+   },
+   {
+    "key": "12.8/19.58 700 Inter",
+    "fontSize": 12.8,
+    "lineHeight": 19.58,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "online tuition and financial aid"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgba(0, 0, 0, 0.72)",
+    "n": 104
+   },
+   {
+    "color": "rgb(0, 36, 78)",
+    "n": 53
+   },
+   {
+    "color": "rgb(32, 102, 162)",
+    "n": 32
+   },
+   {
+    "color": "rgb(230, 241, 250)",
+    "n": 25
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 10
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.55)",
+    "n": 10
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.9)",
+    "n": 7
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 5
+   },
+   {
+    "color": "rgb(10, 51, 112)",
+    "n": 3
+   },
+   {
+    "color": "rgb(11, 88, 159)",
+    "n": 2
+   },
+   {
+    "color": "rgb(245, 245, 245)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 150,
+   "right": 17,
+   "content": 1273,
+   "leftCommon": {
+    "x": 165,
+    "n": 65
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":148,"background":"gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Skip to main content"},
+  {"i":1,"region":"main","y":148,"h":182,"background":"none","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4","firstText":"Online Degrees"},
+  {"i":2,"region":"main","y":330,"h":598,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.masthead-minimal","firstText":"Cost per credit"},
+  {"i":3,"region":"main","y":928,"h":58,"background":"rgb(245, 245, 245)","paddingTop":0,"paddingBottom":0,"selectorHint":"nav#innerNavbar.inner-navbar.bg-gentlegrey","firstText":"Overview"},
+  {"i":4,"region":"main","y":986,"h":513,"background":"none","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4","firstText":"Program Overview"},
+  {"i":5,"region":"main","y":1498,"h":2629,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4.bg-gray","firstText":"Courses & Curriculum"},
+  {"i":6,"region":"main","y":4128,"h":314,"background":"rgb(0, 36, 78)","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4.bg-inkblue","firstText":"Apply for free in minutes"},
+  {"i":7,"region":"main","y":4442,"h":1451,"background":"none","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4","firstText":"Online Student Experience"},
+  {"i":8,"region":"main","y":5893,"h":639,"background":"rgb(230, 241, 250)","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4.bg-paleblue","firstText":"Admission"},
+  {"i":9,"region":"main","y":6532,"h":407,"background":"none","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4","firstText":"Accreditations"},
+  {"i":10,"region":"main","y":6939,"h":1390,"background":"rgb(245, 245, 245)","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4.bg-gentlegrey","firstText":"Tuition Cost & Savings"},
+  {"i":11,"region":"main","y":8329,"h":988,"background":"none","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4","firstText":"Career Outlook"},
+  {"i":12,"region":"main","y":9317,"h":475,"background":"rgb(0, 36, 78)","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4.bg-inkblue","firstText":"What SNHU students are saying"},
+  {"i":13,"region":"main","y":9792,"h":806,"background":"none","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4","firstText":"Frequently Asked Questions Get answers about the online bus…"},
+  {"i":14,"region":"main","y":10598,"h":1418,"background":"rgb(0, 36, 78)","paddingTop":0,"paddingBottom":68,"selectorHint":"div.pb-spacing-4.bg-inkblue","firstText":"Related Programs"},
+  {"i":15,"region":"footer","y":12016,"h":317,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"my.SNHU Login"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip to main content","x":152,"y":2,"w":64,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"#main-content","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Southern New Hampshire University","x":165,"y":19,"w":220,"h":61,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,83],"src":"https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F","href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Request Info","x":708,"y":30,"w":163,"h":42,"fontFamily":"Inter","fontSize":16,"lineHeight":16,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"/admission/request-information","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Apply Now","x":887,"y":30,"w":150,"h":42,"fontFamily":"Inter","fontSize":16,"lineHeight":16,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"#ModalCardDeck","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"SNHU Campus","x":1053,"y":30,"w":148,"h":42,"fontFamily":"Inter","fontSize":16,"lineHeight":16,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"https://campus.snhu.edu/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Academic Programs","x":211,"y":108,"w":157,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/program-finder","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Admission","x":526,"y":108,"w":82,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/admission","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Tuition & Financial Aid","x":759,"y":108,"w":172,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/tuition-and-financial-aid","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"About SNHU","x":1074,"y":108,"w":97,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/about-us","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Virtual Assistant","x":1291,"y":819,"w":120,"h":49,"fontFamily":"Inter","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 245)","lines":2,"scroll":"fixed 819"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Online Degrees","x":165,"y":159,"w":93,"h":22,"fontFamily":"Inter","fontSize":12.8,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/online-degrees"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Bachelor's Degrees","x":277,"y":159,"w":119,"h":22,"fontFamily":"Inter","fontSize":12.8,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/online-degrees/bachelors"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"Online Business Administration Degree","x":165,"y":192,"w":1110,"h":61,"fontFamily":"Inter","fontSize":48.83,"lineHeight":61.04,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"Bachelor of Science (BS) Program","x":165,"y":257,"w":1110,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Taylor Strickland, who earned her bachelor's in business administration from SN…","x":0,"y":330,"w":1440,"h":598,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,803],"src":"https://www.snhu.edu/-/media/images/masthead-image/program-page-mastheads/bs-business-admin-masthead.jpg?h=803&iar=0&w=1920&hash=7B6B79BF3CC0817C75A1FF6C1C7569D0"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Cost per credit","x":176,"y":440,"w":328,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$354","x":176,"y":467,"w":328,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Total courses","x":176,"y":524,"w":328,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"40","x":176,"y":552,"w":328,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Term length","x":176,"y":609,"w":328,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"8 weeks","x":176,"y":636,"w":328,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Apply Now","x":176,"y":709,"w":328,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/admission/apply-now/application"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Request Information","x":176,"y":770,"w":328,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/request-information"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Overview","x":165,"y":928,"w":108,"h":58,"fontFamily":"Inter","fontSize":14.4,"lineHeight":10,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"#Overview","scroll":"sticky 148"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Courses & Curriculum","x":273,"y":928,"w":215,"h":58,"fontFamily":"Inter","fontSize":14.4,"lineHeight":10,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"#CoursesAndCurriculum","scroll":"sticky 148"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Online Experience","x":487,"y":928,"w":178,"h":58,"fontFamily":"Inter","fontSize":14.4,"lineHeight":10,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"#OnlineExperience","scroll":"sticky 148"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"How To Apply","x":665,"y":928,"w":142,"h":58,"fontFamily":"Inter","fontSize":14.4,"lineHeight":10,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"#HowToApply","scroll":"sticky 148"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Cost & Savings","x":807,"y":928,"w":153,"h":58,"fontFamily":"Inter","fontSize":14.4,"lineHeight":10,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"#CostAndSavings","scroll":"sticky 148"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Career Outlook","x":960,"y":928,"w":163,"h":58,"fontFamily":"Inter","fontSize":14.4,"lineHeight":10,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"#CareerOutlook","scroll":"sticky 148"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"h2","text":"Program Overview","x":165,"y":1054,"w":1110,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"h2","text":"Why get a business degree?","x":165,"y":1101,"w":502,"h":47,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Learn to be entrepreneurial in your thinking and confident in your decision-mak…","x":165,"y":1182,"w":1110,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Skills you’ll learn:","x":165,"y":1279,"w":1110,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"li","role":null,"text":"Management strategies","x":217,"y":1334,"w":503,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"li","role":null,"text":"International business practices","x":217,"y":1366,"w":503,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"li","role":null,"text":"Team collaboration","x":217,"y":1398,"w":503,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"li","role":null,"text":"Data-driven strategies","x":772,"y":1334,"w":503,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"li","role":null,"text":"Ethical business practices","x":772,"y":1366,"w":503,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"li","role":null,"text":"Audience communication tactics","x":772,"y":1398,"w":503,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Busy Mom, Business Owner — And Now She’s a Bachelor’s Degree Holder","x":165,"y":1566,"w":540,"h":304,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,480],"src":"https://i.ytimg.com/vi/v1vUitmZz8g/sddefault.jpg"},
+  {"section":5,"region":"main","kind":"image","tag":"iframe","role":null,"text":"Busy Mom, Business Owner — And Now She’s a Bachelor’s Degree Holder","x":165,"y":1566,"w":540,"h":304,"fit":"fill","shape":{"pos":"50% 50%"},"src":"https://www.youtube.com/embed/v1vUitmZz8g?rel=0"},
+  {"section":5,"region":"main","kind":"text","tag":"span","role":"h2","text":"Courses & Curriculum","x":735,"y":1566,"w":540,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"span","role":"h2","text":"Online business classes that prepare you for your career","x":735,"y":1614,"w":505,"h":96,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Gain the skills you need to succeed in the modern workforce. You’ll complete th…","x":735,"y":1743,"w":540,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"All undergraduate business degrees are made up of major courses, general educat…","x":735,"y":1868,"w":540,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Online business degree concentrations","x":165,"y":2006,"w":1110,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Choose the general track or add one of over a dozen specializations to your bac…","x":165,"y":2061,"w":1110,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Accounting","x":165,"y":2105,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Business Analytics","x":165,"y":2165,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Customer Experience","x":165,"y":2225,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Entrepreneurship","x":165,"y":2285,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Finance","x":165,"y":2345,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Healthcare Administration","x":165,"y":2406,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Human Resources Management","x":165,"y":2466,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Industrial Organizational Psychology","x":165,"y":2526,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"International Business","x":165,"y":2586,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Management Information Systems","x":165,"y":2646,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Marketing","x":165,"y":2707,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Nonprofit Management","x":165,"y":2767,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Organizational Leadership","x":165,"y":2827,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Project Management","x":165,"y":2887,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Public Administration","x":165,"y":2947,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Sport Management","x":165,"y":3007,"w":1110,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":null,"text":"Degree Courses","x":165,"y":3162,"w":255,"h":57,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":null,"text":"General Education","x":165,"y":3219,"w":255,"h":57,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":null,"text":"Hardware & Software Requirements","x":165,"y":3276,"w":255,"h":82,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Online business degree courses","x":480,"y":3162,"w":765,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"You’ll take courses that provide you with a solid foundation – in some cases fe…","x":480,"y":3217,"w":765,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":5,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Courses may include:","x":480,"y":3341,"w":765,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Financial Accounting","x":480,"y":3389,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"ACC 201","x":496,"y":3405,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Managerial Accounting","x":480,"y":3449,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"ACC 202","x":496,"y":3465,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Business Law I","x":480,"y":3509,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"BUS 206","x":496,"y":3525,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Managing and Leading in Business","x":480,"y":3569,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"BUS 210","x":496,"y":3585,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Critical Business Skills for Success","x":480,"y":3629,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"BUS 225","x":496,"y":3645,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Driving Business Opportunities","x":480,"y":3690,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"BUS 400","x":496,"y":3706,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Global Dimensions in Business","x":480,"y":3750,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"INT 220","x":496,"y":3766,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Principles of Finance","x":480,"y":3810,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"FIN 320","x":496,"y":3826,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Principles of Management","x":480,"y":3870,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"OL 215","x":496,"y":3886,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"div","role":"button","text":"Applied Marketing Strategies","x":480,"y":3930,"w":765,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"div","role":"button","text":"MKT 205","x":496,"y":3946,"w":127,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Visit the course catalog to view the full BS in Business Administration curricu…","x":480,"y":4017,"w":765,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"full BS in Business Administration curriculum","x":747,"y":4020,"w":349,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs#/programs/NyGpX48Ke"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Apply for free in minutes","x":165,"y":4196,"w":825,"h":49,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Our no-commitment application can help you decide if SNHU is the right college …","x":165,"y":4261,"w":825,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Upcoming term starts: March 1, 2027 | May 3, 2027","x":165,"y":4331,"w":825,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Next term starts: January 4, 2027","x":1020,"y":4196,"w":255,"h":78,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Apply Now","x":1020,"y":4290,"w":255,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/admission/apply-now/application"},
+  {"section":7,"region":"main","kind":"text","tag":"span","role":"h2","text":"Online Student Experience","x":165,"y":4510,"w":540,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"span","role":"h2","text":"What’s it like going to SNHU?","x":165,"y":4557,"w":518,"h":47,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Attending college online at SNHU can be a life-changing experience. In fact, 93…","x":735,"y":4526,"w":540,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"What to expect:","x":735,"y":4640,"w":122,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":20,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"h4","text":"","x":765,"y":4662,"w":100,"h":100,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"text","tag":"span","role":"h4","text":"8-week terms","x":749,"y":4762,"w":133,"h":24,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"h4","text":"","x":955,"y":4662,"w":100,"h":100,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"text","tag":"span","role":"h4","text":"Learn around your schedule","x":938,"y":4762,"w":135,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":"h4","text":"","x":1145,"y":4662,"w":100,"h":100,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":7,"region":"main","kind":"text","tag":"span","role":"h4","text":"24/7 online support","x":1142,"y":4762,"w":107,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":null,"text":"Faculty Profile","x":165,"y":4904,"w":255,"h":57,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":null,"text":"Online Classrooms","x":165,"y":4961,"w":255,"h":57,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":null,"text":"Student Support","x":165,"y":5018,"w":255,"h":57,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":null,"text":"About Us","x":165,"y":5075,"w":255,"h":57,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Dedicated Instructors","x":480,"y":4904,"w":765,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Our instructors are at the heart of SNHU's mission of student success. With rea…","x":480,"y":4959,"w":765,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":7,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Featured Faculty","x":480,"y":5057,"w":765,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"h5","text":"Dr. Enrique N. Barreiro","x":480,"y":5104,"w":211,"h":24,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/newsroom/business/enrique-barreiro"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Dr. Enrique N. Barreiro brings more than 20 years of experience as a strategic …","x":480,"y":5145,"w":765,"h":136,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":5},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Dr. Enrique Barreiro, senior associate dean of SNHU's online business programs.","x":941,"y":5301,"w":300,"h":300,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[300,300],"src":"https://www.snhu.edu/-/media/images/body-copy/dr-enrique-barreiro.jpeg?h=300&w=300&hash=99239B4E9BE8ED0FA5AA64BEE3E6E796"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Position Senior Associate Dean, Business","x":480,"y":5297,"w":765,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Joined SNHU 2024","x":480,"y":5367,"w":765,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Education","x":480,"y":5438,"w":765,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"li","role":null,"text":"PhD in Business Administration with a concentration in Management and Organizat…","x":520,"y":5481,"w":725,"h":72,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":7,"region":"main","kind":"text","tag":"li","role":null,"text":"MBA from American InterContinental University","x":520,"y":5561,"w":725,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"li","role":null,"text":"BS in Management and Sports Management from Old Dominion University","x":520,"y":5593,"w":725,"h":48,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"\"I connect by meeting students where they are, listening with empathy and shari…","x":480,"y":5657,"w":765,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Read more about Dr. Enrique N. Barreiro and other online faculty at SNHU.","x":480,"y":5782,"w":765,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"online faculty at SNHU","x":860,"y":5785,"w":175,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/faculty-at-snhu/online"},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"5 ways SNHU makes the admission process \"easy-peasy\" #shorts","x":165,"y":5961,"w":255,"h":453,"fit":"cover","shape":{"pos":"50% 50%","r":"8px","by":[255,453]},"natural":[640,480],"src":"https://i.ytimg.com/vi/Dc0KRqTDbaQ/sddefault.jpg"},
+  {"section":8,"region":"main","kind":"image","tag":"iframe","role":null,"text":"5 ways SNHU makes the admission process \"easy-peasy\" #shorts","x":165,"y":5961,"w":255,"h":453,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[255,453]},"src":"https://www.youtube.com/embed/Dc0KRqTDbaQ?enablejsapi=1&origin=https://www.snhu.edu?rel=0"},
+  {"section":8,"region":"main","kind":"text","tag":"span","role":"h2","text":"Admission","x":450,"y":5961,"w":825,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"span","role":"h2","text":"Applying to SNHU is fast and free","x":450,"y":6008,"w":592,"h":47,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"No application fee. No test scores. And no college essay. Just a simple form wi…","x":450,"y":6089,"w":825,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"All it takes is 3 simple steps","x":450,"y":6159,"w":825,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":8,"region":"main","kind":"control","tag":"div","role":"button","text":"Step 1: Complete the online application – it only takes minutes.","x":450,"y":6214,"w":825,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":8,"region":"main","kind":"control","tag":"div","role":"button","text":"Step 2: Submit additional forms.","x":450,"y":6275,"w":825,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":8,"region":"main","kind":"control","tag":"div","role":"button","text":"Step 3: Make your decision.","x":450,"y":6335,"w":825,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"Talk to an admission counselor: 888.327.SNHU | admissions@snhu.edu","x":450,"y":6421,"w":825,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"888.327.SNHU","x":690,"y":6424,"w":114,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"tel:888.327.SNHU"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"admissions@snhu.edu","x":819,"y":6424,"w":178,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"mailto:admissions@snhu.edu"},
+  {"section":9,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Accreditations","x":165,"y":6600,"w":540,"h":49,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"SNHU is accredited by the institutional accreditor the New England Commission o…","x":165,"y":6665,"w":540,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"New England Commission of Higher Education (NECHE)","x":165,"y":6668,"w":502,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/about-us/accreditations"},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"This program and its concentrations are accredited by the Accreditation Council…","x":165,"y":6762,"w":540,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"ACBSP accreditation page","x":457,"y":6820,"w":204,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accreditations/acbsp"},
+  {"section":9,"region":"main","kind":"image","tag":"img","role":null,"text":"NECHE Logo","x":735,"y":6616,"w":255,"h":255,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://www.snhu.edu/-/media/images/logos/accreditation/neche.png"},
+  {"section":9,"region":"main","kind":"image","tag":"img","role":null,"text":"ACBSP Global Business Accreditation Logo","x":1020,"y":6616,"w":255,"h":255,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://www.snhu.edu/-/media/images/logos/accreditation/acbsp-logos/acbsp-accreditation-transparent-logo.png"},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":"h2","text":"Tuition Cost & Savings","x":165,"y":7007,"w":540,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":"h2","text":"College can be more affordable than you think","x":165,"y":7054,"w":443,"h":96,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"As a nonprofit university, SNHU offers some of the lowest online tuition rates …","x":165,"y":7184,"w":540,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":10,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Online undergraduate tuition","x":165,"y":7309,"w":540,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"Cost per credit","x":309,"y":7380,"w":126,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"Cost per course","x":436,"y":7380,"w":126,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"Cost for 120-credit degree","x":563,"y":7380,"w":126,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"Online Undergraduate Degrees and Certificates","x":181,"y":7494,"w":127,"h":80,"fontFamily":"Inter","fontSize":16,"lineHeight":20,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"$354","x":334,"y":7521,"w":40,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"$1,062","x":461,"y":7521,"w":50,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"$42,480","x":588,"y":7521,"w":65,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"Online Undergraduate Active Duty Military","x":181,"y":7607,"w":127,"h":80,"fontFamily":"Inter","fontSize":16,"lineHeight":20,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"$250","x":334,"y":7634,"w":39,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"$750","x":461,"y":7634,"w":39,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"$30,000","x":588,"y":7634,"w":64,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"To learn more about tuition and fees, visit online tuition and financial aid.","x":165,"y":7725,"w":444,"h":20,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"online tuition and financial aid","x":419,"y":7727,"w":187,"h":15,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/tuition-and-financial-aid/online"},
+  {"section":10,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Transfer credits and lower your cost by:","x":814,"y":7007,"w":383,"h":98,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(11, 88, 159)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":null,"text":"$10,620","x":814,"y":7121,"w":383,"h":81,"fontFamily":"Inter","fontSize":48.83,"lineHeight":61.04,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(11, 88, 159)","lines":1},
+  {"section":10,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":829,"y":7212,"w":20,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"label","role":null,"text":"30","x":829,"y":7242,"w":16,"h":20,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":10,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":913,"y":7214,"w":16,"h":16,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"label","role":null,"text":"45","x":913,"y":7242,"w":16,"h":20,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":10,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":997,"y":7214,"w":16,"h":16,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"label","role":null,"text":"60","x":997,"y":7242,"w":16,"h":20,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":10,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":1081,"y":7214,"w":16,"h":16,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"label","role":null,"text":"75","x":1081,"y":7242,"w":15,"h":20,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":10,"region":"main","kind":"control","tag":"input","role":"field","text":"on","x":1164,"y":7214,"w":16,"h":16,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"label","role":null,"text":"90","x":1164,"y":7242,"w":16,"h":20,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"If 30 of your prior learning credits ($354/credit) are accepted toward your bac…","x":814,"y":7282,"w":383,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Your remaining tuition cost: $31,860","x":814,"y":7352,"w":383,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"We look at the cost per credit multiplied by the number of credits you need to …","x":830,"y":7447,"w":351,"h":137,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":10,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ways to save on online tuition","x":165,"y":7829,"w":1110,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":null,"text":"Transfer your credits","x":185,"y":7912,"w":243,"h":30,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Transfer up to 90 credits toward your bachelor's degree program at SNHU. If you…","x":185,"y":7944,"w":248,"h":136,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":5},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Finish faster","x":185,"y":8194,"w":248,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/transferring-credits"},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":null,"text":"Apply for financial aid","x":515,"y":7912,"w":213,"h":62,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Fill out the FAFSA to see if you’re eligible for grants or work-study. (You cou…","x":515,"y":7976,"w":248,"h":136,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":5},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Lower your cost","x":515,"y":8194,"w":248,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/tuition-and-financial-aid/online"},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":null,"text":"Military discounts and credit","x":845,"y":7912,"w":209,"h":62,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Earn credits in leadership, technology and more – while taking advantage of tui…","x":845,"y":7976,"w":248,"h":136,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":5},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Maximize your benefits","x":845,"y":8194,"w":248,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/student-experience/military-student-experience/military-discounts-and-partnerships"},
+  {"section":10,"region":"main","kind":"text","tag":"span","role":null,"text":"Explore scholarships","x":1175,"y":7912,"w":243,"h":30,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"p","role":null,"text":"Getting free money for college – from SNHU or an outside organization – could h…","x":1175,"y":7944,"w":248,"h":136,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":5},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Earn free money","x":1175,"y":8194,"w":248,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/tuition-and-financial-aid/paying-for-college/ways-to-save"},
+  {"section":11,"region":"main","kind":"text","tag":"span","role":"h2","text":"Career Outlook","x":165,"y":8397,"w":730,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":11,"region":"main","kind":"text","tag":"span","role":"h2","text":"What can I do with an online business degree?","x":165,"y":8444,"w":666,"h":96,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":11,"region":"main","kind":"text","tag":"p","role":null,"text":"The bachelor's in business administration program prepares you for a wide range…","x":165,"y":8574,"w":730,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":11,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Occupations","x":165,"y":8699,"w":730,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":11,"region":"main","kind":"text","tag":"p","role":null,"text":"The online BS in Business Administration is designed to meet the needs of today…","x":165,"y":8754,"w":730,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Financial Analyst","x":165,"y":8879,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Market Research Analyst","x":165,"y":8939,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Sales Manager","x":165,"y":8999,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Operations Manager","x":165,"y":9059,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Human Resource Specialist","x":165,"y":9119,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"text","tag":"p","role":null,"text":"Learn more about what you can do with a business degree.","x":165,"y":9205,"w":730,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"a","role":"link","text":"what you can do with a business degree","x":302,"y":9208,"w":310,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/newsroom/business/what-can-you-do-with-a-business-degree"},
+  {"section":11,"region":"main","kind":"text","tag":"div","role":null,"text":"960k","x":925,"y":8397,"w":350,"h":69,"fontFamily":"Inter","fontSize":61.04,"lineHeight":61,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1},
+  {"section":11,"region":"main","kind":"image","tag":"img","role":null,"text":"An icon of a flow chart arrow pointing upwards","x":925,"y":8469,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.snhu.edu/-/media/images/icons/svg/program-pages/flow-chart.svg?h=20&w=20&hash=B1739C6515DB94EE4CD01F2597CF6B34"},
+  {"section":11,"region":"main","kind":"text","tag":"p","role":null,"text":"Openings projected nationally for business and financial occupations each year …","x":949,"y":8466,"w":326,"h":102,"fontFamily":"Inter","fontSize":16,"lineHeight":25.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":11,"region":"main","kind":"text","tag":"div","role":null,"text":"$79k","x":925,"y":8604,"w":350,"h":69,"fontFamily":"Inter","fontSize":61.04,"lineHeight":61,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1},
+  {"section":11,"region":"main","kind":"image","tag":"img","role":null,"text":"An icon of a piggy bank with a dollar symbol","x":925,"y":8676,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.snhu.edu/-/media/images/icons/svg/program-pages/piggy-bank.svg?h=20&w=20&hash=EBD39437A7ECD353306CF7A3CDFBD16E"},
+  {"section":11,"region":"main","kind":"text","tag":"p","role":null,"text":"Median annual wage nationally for business and financial occupations as of May …","x":949,"y":8673,"w":326,"h":128,"fontFamily":"Inter","fontSize":16,"lineHeight":25.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":5},
+  {"section":11,"region":"main","kind":"text","tag":"p","role":null,"text":"Understanding the numbers When reviewing job growth and salary information, it’…","x":945,"y":8857,"w":310,"h":326,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":12},
+  {"section":12,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What SNHU students are saying","x":165,"y":9385,"w":1110,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":12,"region":"main","kind":"image","tag":"img","role":"button","text":"Jonathan Oubenslimane, who earned his bachelor's in business administration fro…","x":344,"y":9440,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[400,300],"src":"https://www.snhu.edu/-/media/images/body-copy/program-pages-body/jonathan-oubenslimane-testimonial-image.png?h=300&w=400&hash=F62F6CAE9D676CA0FD6E9C3091DE5BE8"},
+  {"section":12,"region":"main","kind":"image","tag":"img","role":"button","text":"Pedro Borges, who earned his bachelor's in business administration from SNHU, w…","x":344,"y":9500,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[400,300],"src":"https://www.snhu.edu/-/media/images/body-copy/program-pages-body/pedro-borges.jpeg?h=300&w=400&hash=B0A6AA504511BB51962E2096BE09BFF6"},
+  {"section":12,"region":"main","kind":"image","tag":"img","role":"button","text":"Kelly Pilotte ’25, who earned her online bachelor's in Business Administration …","x":344,"y":9560,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[400,300],"src":"https://www.snhu.edu/-/media/images/body-copy/program-pages-body/kelly-pilotte.jpg?h=300&w=400&hash=982585BB4346A3DB3D7FDC646CF898E9"},
+  {"section":12,"region":"main","kind":"image","tag":"img","role":"button","text":"Jerron Trice, who earned his bachelor's in business administration from SNHU in…","x":344,"y":9620,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[400,300],"src":"https://www.snhu.edu/-/media/images/body-copy/program-pages-body/jerron-trice.png?h=300&w=400&hash=EEE92F3CF38EDC2B9E86B37803CE3FD4"},
+  {"section":12,"region":"main","kind":"image","tag":"img","role":"button","text":"Gigi Bell, who earned her online bachelor's in business administration from SNH…","x":344,"y":9680,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[400,300],"src":"https://www.snhu.edu/-/media/images/body-copy/program-pages-body/georgina-bell-testimonial-image.png?h=300&w=400&hash=1A0F1C77ADAE1F81E09589AA162DE9B3"},
+  {"section":12,"region":"main","kind":"image","tag":"img","role":null,"text":"Jonathan Oubenslimane, who earned his bachelor's in business administration fro…","x":414,"y":9440,"w":320,"h":240,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[400,300],"src":"https://www.snhu.edu/-/media/images/body-copy/program-pages-body/jonathan-oubenslimane-testimonial-image.png?h=300&w=400&hash=F62F6CAE9D676CA0FD6E9C3091DE5BE8"},
+  {"section":12,"region":"main","kind":"text","tag":"div","role":null,"text":"It really did teach me a lot within marketing analysis, preparing the business …","x":776,"y":9485,"w":320,"h":166,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":6},
+  {"section":12,"region":"main","kind":"text","tag":"p","role":null,"text":"Jonathan Oubenslimane '24","x":776,"y":9654,"w":219,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":12,"region":"main","kind":"control","tag":"a","role":"link","text":"Jonathan Oubenslimane","x":776,"y":9654,"w":189,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1,"href":"/about-us/newsroom/business/snhu-spotlight-jonathan-oubenslimane"},
+  {"section":13,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Frequently Asked Questions Get answers about the online business degree","x":355,"y":9860,"w":730,"h":146,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":3},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"What is the best online college for a business degree?","x":355,"y":10022,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"Can you get an online business degree?","x":355,"y":10082,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"How hard is online business school?","x":355,"y":10143,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"Are online business degrees credible?","x":355,"y":10203,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"Is an online business degree worth it?","x":355,"y":10263,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"How long does it take to get a business degree online?","x":355,"y":10323,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"How much does an online business degree cost?","x":355,"y":10383,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"What’s the difference between a major, minor and concentration?","x":355,"y":10444,"w":730,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Related Programs","x":165,"y":10666,"w":1110,"h":49,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"link","text":"Finance (AS)","x":205,"y":10723,"w":99,"h":35,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1,"href":"/online-degrees/associate/as-in-finance"},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"link","text":"Accounting (AS)","x":205,"y":10758,"w":128,"h":35,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1,"href":"/online-degrees/associate/as-in-accounting"},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"link","text":"Marketing (BS)","x":205,"y":10793,"w":116,"h":35,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1,"href":"/online-degrees/bachelors/bs-in-marketing"},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"link","text":"Operations Management (BS)","x":748,"y":10723,"w":229,"h":35,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1,"href":"/online-degrees/bachelors/bs-in-operations-management"},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"link","text":"MBA","x":748,"y":10758,"w":37,"h":35,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1,"href":"/online-degrees/masters/mba-online"},
+  {"section":14,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Related Articles","x":150,"y":10896,"w":1140,"h":49,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"h2","text":"6 Jobs in Business Management to Consider","x":181,"y":11198,"w":307,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2,"href":"/about-us/newsroom/business/what-to-do-with-a-business-management-degree"},
+  {"section":14,"region":"main","kind":"text","tag":"small","role":null,"text":"Business | 8min Read","x":165,"y":11170,"w":350,"h":28,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":14,"region":"main","kind":"image","tag":"img","role":null,"text":"A blue SNHU folder and a pad of paper with a to-do list nearly complete","x":165,"y":10961,"w":350,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/homepage-newsroom-teasers/business-management-degree-homepage-new.jpg?h=248&w=440&hash=262B880A179D3B0D83E3E79B782260C5"},
+  {"section":14,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":491,"y":10969,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[350,328]}},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"h2","text":"What Can You Do With a Master’s in Organizational Leadership?","x":561,"y":11198,"w":318,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2,"href":"/about-us/newsroom/business/advantages-online-masters-organizational-leadership"},
+  {"section":14,"region":"main","kind":"text","tag":"small","role":null,"text":"Business | 8min Read","x":545,"y":11170,"w":350,"h":28,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":14,"region":"main","kind":"image","tag":"img","role":null,"text":"Business professionals discussing the advantages of an online master's in organ…","x":545,"y":10961,"w":350,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/homepage-newsroom-teasers/masters-organizational-leadership-homepage.jpg?h=248&w=440&hash=A1DD13E94001381EA6D331F4697DC273"},
+  {"section":14,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":871,"y":10969,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[350,328]}},
+  {"section":14,"region":"main","kind":"control","tag":"a","role":"h2","text":"MBA vs. Master’s in Management: Which is Right for You?","x":941,"y":11198,"w":304,"h":74,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":3,"href":"/about-us/newsroom/business/mba-vs-masters-in-management"},
+  {"section":14,"region":"main","kind":"text","tag":"small","role":null,"text":"Business | 4min Read","x":925,"y":11170,"w":350,"h":28,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":14,"region":"main","kind":"image","tag":"img","role":null,"text":"Two people seated at a table during a business meeting, having a discussion, wi…","x":925,"y":10961,"w":350,"h":209,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/homepage-newsroom-teasers/mba-vs-ms-management-homepage.jpg?h=248&w=440&hash=AE016ACD512436F45B64ED3911CC211D"},
+  {"section":14,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1251,"y":10969,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[350,328]}},
+  {"section":14,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Sources & Citations","x":165,"y":11373,"w":1110,"h":49,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"p","role":null,"text":"1Bureau of Labor Statistics, U.S. Department of Labor, Occupational Outlook Han…","x":165,"y":11438,"w":1110,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm (vi…","x":205,"y":11481,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/business-and-financial/home.htm (viewed Sept. 20, 2024)","x":205,"y":11513,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/business-and-financial/financial-analysts.htm (viewed S…","x":205,"y":11545,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/financial-managers.htm (viewed Sept. 20, 202…","x":205,"y":11577,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/healthcare/home.htm (viewed Sept. 20, 2024)","x":205,"y":11609,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm (vi…","x":205,"y":11641,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/human-resources-managers.htm (viewed Sept. 2…","x":205,"y":11673,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm …","x":205,"y":11705,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-manager…","x":205,"y":11737,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/social-and-community-service-managers.htm (v…","x":205,"y":11769,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/entertainment-and-sports/home.htm (viewed Sept. 20, 202…","x":205,"y":11801,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/home.htm (viewed Sept. 20, 2024)","x":205,"y":11833,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"li","role":null,"text":"https://www.bls.gov/ooh/management/training-and-development-managers.htm (viewe…","x":205,"y":11865,"w":1070,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":14,"region":"main","kind":"text","tag":"p","role":null,"text":"Cited projections may not reflect local and/or short-term economic or job condi…","x":165,"y":11905,"w":1110,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":1},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"my.SNHU Login","x":384,"y":12032,"w":145,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://my.snhu.edu/"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Academic Catalogs","x":529,"y":12032,"w":175,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/academic-catalogs"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"University Store","x":704,"y":12032,"w":149,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/university-store"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Admission Portal Login","x":853,"y":12032,"w":203,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://admission.snhu.edu/"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Athletics","x":512,"y":12066,"w":93,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhupenmen.com/landing/index"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"International","x":605,"y":12066,"w":123,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/international"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Employment","x":728,"y":12066,"w":121,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://jobs.snhu.edu"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Library","x":849,"y":12066,"w":79,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/library"},
+  {"section":15,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2026 Southern New Hampshire University","x":0,"y":12132,"w":1440,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":15,"region":"footer","kind":"text","tag":"div","role":null,"text":"2500 North River Road Manchester, NH 03106","x":0,"y":12159,"w":1440,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":249,"y":12218,"w":110,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/contact-us"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":359,"y":12218,"w":199,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site Map","x":558,"y":12218,"w":92,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/sitemap"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":650,"y":12218,"w":133,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility at SNHU","x":783,"y":12218,"w":193,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accessibility"},
+  {"section":15,"region":"footer","kind":"control","tag":"a","role":"link","text":"SMS Terms & Conditions","x":976,"y":12218,"w":215,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy/sms-terms-and-conditions"},
+  {"section":15,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":551,"y":12282,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.facebook.com/snhu"},
+  {"section":15,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":628,"y":12282,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.linkedin.com/school/snhu"},
+  {"section":15,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":705,"y":12282,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.youtube.com/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"},
+  {"section":15,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":783,"y":12282,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.instagram.com/snhu"},
+  {"section":15,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":860,"y":12282,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.tiktok.com/@snhu"}
+ ]
+}

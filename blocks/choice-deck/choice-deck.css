@@ -1,0 +1,80 @@
+/* choice deck (apply-now): measured on the live page (.card-group.card-group-gray) at 1440 / 360 */
+.choice-deck {
+  display: flex;
+  flex-direction: column;
+  margin: 16px 0;
+}
+
+.choice-deck .choice-deck-head {
+  padding: 12px 20px;
+  background-color: var(--gray);
+  box-shadow: 0 -1px 0 0 rgb(0 0 0 / 7%) inset;
+  text-align: center;
+}
+
+.choice-deck .choice-deck-head :is(h2, h3) {
+  margin: 0;
+  font-size: 1.875rem;
+  line-height: 36px;
+}
+
+.choice-deck .choice-deck-cards {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: var(--gray);
+}
+
+.choice-deck .choice-deck-card {
+  display: flex;
+  flex: 0 0 100%;
+  flex-direction: column;
+  max-width: 100%;
+  padding: 20px;
+}
+
+.choice-deck .choice-deck-card :is(h2, h3) {
+  margin: 0 0 8px;
+}
+
+.choice-deck .choice-deck-card p {
+  margin: 0;
+}
+
+/* the CTA 12px under the text; from lg the text keeps 27px more under it (cards 186px tall) */
+.choice-deck .choice-deck-card .button-wrapper {
+  margin-top: 12px;
+}
+
+@media (width >= 992px) {
+  .choice-deck .choice-deck-card {
+    flex-basis: 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .choice-deck .choice-deck-card :is(h2, h3) {
+    font-size: 1.375rem;
+    line-height: 26.4px;
+  }
+
+  .choice-deck .choice-deck-card .button-wrapper {
+    margin-top: 39px;
+  }
+}
+
+/* foundation request (cluster-form): a classic page with no aside keeps its default content in the
+   section container (styles.css sets the wrapper margin to 1rem 0, dropping `0 auto`); the title's
+   top and the deck's bottom margins stay inside main (the source's container holds them), and from
+   lg the source's main ends 17px further down (footer 100px below that) */
+body.classic main > .section:has(> .choice-deck-wrapper) > .default-content-wrapper {
+  margin-inline: auto;
+}
+
+body.classic main > .section:has(> .choice-deck-wrapper) {
+  display: flow-root;
+}
+
+@media (width >= 992px) {
+  body.classic main > .section > .choice-deck-wrapper:last-child {
+    padding-bottom: 17px;
+  }
+}

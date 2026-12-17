@@ -1,0 +1,110 @@
+/* SNHU replica — listing archetype (online-degrees/bachelors). Imports canon.css; adds only this archetype's modules.
+   Values lifted from the live page (stardust/replica/spec/online-degrees-bachelors-*.json, measure.mjs, source rules). */
+
+/* ---------------------------------------------------------------------------------------------------------------
+   listing layout: content column (9/12) + aside (3/12) from 992px; stacked below
+   --------------------------------------------------------------------------------------------------------------- */
+.listing__layout { display: flex; flex-wrap: wrap; margin: 0 -15px; }
+.listing__content, .listing__aside { flex: 0 0 100%; max-width: 100%; padding: 0 15px; min-width: 0; }
+@media (min-width: 992px) {
+  .listing__content { flex: 0 0 75%; max-width: 75%; }
+  .listing__aside { flex: 0 0 25%; max-width: 25%; }
+}
+.listing img { max-width: 100%; height: auto; }
+
+/* masthead box */
+.hero-box { margin: 1rem 0; background-color: var(--gray); }
+.hero-box { position: relative; }
+.hero-box__image { display: block; width: 100%; height: auto; }
+.hero-box__overlay { padding: 1rem; background-color: var(--blue); }
+.hero-box__content { padding: 0.25rem; color: #fff; }
+.hero-box h1 { margin: 1rem 0; color: #fff; }
+.hero-box__title { display: block; margin-bottom: 4px; }
+.hero-box .btn { display: block; width: 100%; margin-bottom: 1rem; }
+.hero-box .btn:first-child { margin-right: 10px; }
+@media (min-width: 768px) {
+  .hero-box__overlay { position: absolute; left: 0; top: 50%; transform: translateY(-50%); background-color: rgba(10, 51, 112, 0.66); }
+  .hero-box__content { padding: 25px; }
+  .hero-box .btn { display: inline-block; width: auto; margin-bottom: 0; }
+}
+
+/* area of study card */
+.area { display: flex; flex-direction: column; background-color: var(--gray); }
+.area__title { margin: 0; padding: 12px 20px; font-size: 1.75rem; color: #fff; background-color: var(--blue); border-bottom: 1px solid rgba(0, 0, 0, 0.125); overflow-wrap: break-word; }
+.area__media { padding: 20px 20px 12px; }
+.area__media img { display: block; width: 100%; }
+.area__body { display: flex; flex-direction: column; flex: 1 0 auto; padding: 0 20px 20px; }
+.area__text ul { margin: 0 0 1rem; padding-left: 40px; }
+.area__text p:last-child { margin-bottom: 0; }
+.area__footer { margin-top: auto; padding-top: 12px; }
+
+/* image tiles (stats, accreditation logos) */
+.tile { padding-bottom: 12px; }
+.tile img { display: block; width: 100%; }
+
+/* faculty profile */
+.profile { display: flex; flex-direction: column; background-color: var(--gray); }
+.profile__media { padding: 20px 20px 12px; }
+.profile__media img { display: block; width: 100%; }
+.profile__body { padding: 0 20px 20px; }
+.profile__body h3 { margin-bottom: 0.5rem; }
+.profile__footer { padding-top: 12px; }
+@media (min-width: 992px) {
+  .profile { flex-direction: row; }
+  .profile__media { flex: 0 0 41.6667%; max-width: 41.6667%; padding: 20px 12px 20px 20px; }
+  .profile__body { flex: 1 1 0; padding: 20px 20px 20px 12px; }
+}
+
+/* related stories */
+.story { display: flex; background-color: #fff; }
+.story__frame { display: flex; flex-direction: column; flex: 1 0 auto; max-width: 100%; box-shadow: inset 1px 1px 0 0 rgba(0, 0, 0, 0.07), inset -1px -1px 0 0 rgba(0, 0, 0, 0.07); }
+.story__media { padding: 20px 20px 12px; }
+.story__media img { display: block; width: 100%; }
+.story__body { flex: 1 0 auto; padding: 0 20px 20px; }
+.story h3 { margin: -2px 0 0; } /* the source title box starts 2px above the content box (measured at 1440 and 360) */
+.story h3 a { display: block; font-family: var(--font); font-size: 1rem; line-height: 1.7; }
+@media (min-width: 992px) {
+  .story h3 { font-size: 1.375rem; }
+}
+.story__text p { margin: 0 0 1rem; }
+.story__text p:last-child { margin-bottom: 0; }
+
+/* student quotes group */
+.quotes { display: flex; flex-direction: column; margin: 1rem 0; }
+.quotes__head { display: flex; padding: 12px 20px; background-color: var(--gray); box-shadow: inset 0 -1px 0 0 rgba(0, 0, 0, 0.07); }
+.quotes__head h2 { margin: 0; }
+.quotes__grid { display: flex; flex-direction: column; background-color: var(--gray); }
+.quote { flex: 1 0 0%; margin: 0; padding: 20px; }
+.quote + .quote { box-shadow: inset 0 1px 0 0 rgba(0, 0, 0, 0.07); }
+.quote__media { padding-bottom: 12px; }
+.quote__media img { display: block; width: 100%; }
+.quote__text p:last-child { margin-bottom: 0; }
+@media (min-width: 576px) {
+  .quotes__grid { flex-direction: row; }
+  .quote + .quote { box-shadow: inset 1px 0 0 0 rgba(0, 0, 0, 0.07); }
+}
+
+/* media cards: the "what to expect" full-bleed video card and the boxed video card */
+.media-card { margin: 1rem 0; }
+.media-card--bleed { display: flow-root; }
+.media-card--bleed > h2 { margin-bottom: 2rem; } /* h2 1rem + the card's own 1rem, which the source's flex row keeps from collapsing */
+.media-card--bleed .media-card__card { margin-top: 0; }
+.media-card__card { display: flex; flex-direction: column; margin: 1rem 0; background-color: transparent; }
+.media-card__body p:last-child { margin-bottom: 0; }
+.media-card__body h3 { margin-bottom: 0.5rem; }
+.media-card--bleed .media-card__media { padding-bottom: 12px; }
+.media-card--bleed .media-card__body { padding: 12px 20px 20px; }
+.media-card--boxed .media-card__card { margin: 0; background-color: #fff; box-shadow: inset 1px 1px 0 0 rgba(0, 0, 0, 0.07), inset -1px -1px 0 0 rgba(0, 0, 0, 0.07); }
+.media-card--boxed .media-card__media { padding: 20px 20px 12px; }
+.media-card--boxed .media-card__body { padding: 0 20px 20px; }
+.media-card .video { border-radius: 0; }
+.listing .video__cover { height: 100%; }
+@media (min-width: 992px) {
+  .media-card__card { flex-direction: row; }
+  .media-card__media { flex: 0 0 41.6667%; max-width: 41.6667%; }
+  .media-card__body { flex: 1 1 0; }
+  .media-card--bleed .media-card__media { padding-bottom: 0; }
+  .media-card--bleed .media-card__body { padding: 0 0 0 20px; }
+  .media-card--boxed .media-card__media { padding: 20px 12px 20px 20px; }
+  .media-card--boxed .media-card__body { padding: 20px 20px 20px 12px; }
+}

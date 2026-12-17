@@ -1,0 +1,79 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "lead-form",
+  "title": "Lead form",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "form",
+      "selector": ".lead-form-form",
+      "description": "the native form (no action, data-endpoint=pending: validates, never posts — decision A3)"
+    },
+    {
+      "part": "row",
+      "selector": ".lead-form-row",
+      "description": "a wrapping flex row of columns (col-lg-2/3/6, col-sm-2/3), 8px gutters"
+    },
+    {
+      "part": "field",
+      "selector": ".lead-form-group.field",
+      "description": "a select (screen-reader label, label as placeholder, green tick when valid) or an input with a floating label"
+    },
+    {
+      "part": "choices",
+      "selector": ".lead-form-group.choices",
+      "description": "a radio or checkbox fieldset: bold legend, custom gold controls, inline when flagged"
+    },
+    {
+      "part": "submit",
+      "selector": ".lead-form-group.submit .lead-form-button",
+      "description": "gold pill button, 20px label, full width below 576px and half the column above"
+    },
+    {
+      "part": "consent",
+      "selector": ".lead-form-group.consent",
+      "description": "the consent note at 80 %"
+    }
+  ],
+  "properties": [
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "field",
+      "required": true,
+      "description": "cell 1: the label; for choices the legend paragraph and one list item per option label; the message, note, heading, consent or button text"
+    },
+    {
+      "name": "config",
+      "type": "text",
+      "part": "form",
+      "required": true,
+      "description": "cell 2: `<kind> [<name>] [flags]` — kinds select, text, tel, email, number, radio, checkbox, message, note, heading, button, submit, consent, config, data; flags required, disabled, hidden, inline, autofocus, row, row-hidden, col=, autocomplete=, pattern=, inputmode=, values=, checked=, msg="
+    },
+    {
+      "name": "messages",
+      "type": "richtext",
+      "part": "field",
+      "required": false,
+      "description": "cell 3: validation messages, one paragraph each (required, then pattern)"
+    },
+    {
+      "name": "initial",
+      "type": "text",
+      "part": "field",
+      "required": false,
+      "description": "cell 4: the initial value (a select's selected option text)"
+    },
+    {
+      "name": "data",
+      "type": "text",
+      "part": "form",
+      "required": false,
+      "description": "a `data <url>` row: the JSON with select option lists by control name and the program catalogue of the attend → level → area → program cascade"
+    }
+  ]
+}

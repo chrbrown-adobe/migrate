@@ -1,0 +1,374 @@
+{
+  "a": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live.png",
+  "b": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 12183,
+    "mode": "overlap"
+  },
+  "heightDelta": 151,
+  "differingPixels": 2361712,
+  "pct": 13.46,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/diff-pub1.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 39.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 10.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 15
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 9.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 7.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.6
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 5.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 6
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 38.4
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 36.6
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 12.7
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 34.5
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 29.5
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 29.2
+    },
+    {
+      "y0": 12000,
+      "y1": 12183,
+      "pct": 44.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.26,
+    "differingPixels": 582585,
+    "compared": {
+      "width": 1440,
+      "height": 12405,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1870,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 3068,
+        "shift": -68,
+        "cumulative": -84
+      },
+      {
+        "y": 4612,
+        "shift": -16,
+        "cumulative": -100
+      },
+      {
+        "y": 6414,
+        "shift": -16,
+        "cumulative": -116
+      },
+      {
+        "y": 7703,
+        "shift": -21,
+        "cumulative": -137
+      },
+      {
+        "y": 8561,
+        "shift": -16,
+        "cumulative": -153
+      },
+      {
+        "y": 9288,
+        "shift": 3,
+        "cumulative": -150
+      },
+      {
+        "y": 10905,
+        "shift": 68,
+        "cumulative": -82
+      },
+      {
+        "y": 11306,
+        "shift": -68,
+        "cumulative": -150
+      },
+      {
+        "y": 12333,
+        "shift": -1,
+        "cumulative": -151
+      }
+    ],
+    "maxOffset": 153,
+    "totalShift": 293,
+    "insertedRows": 71,
+    "deletedRows": 222,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.4,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 13.6,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 39.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.1,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 10.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.6,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 16,
+        "unaligned": 15
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.2,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 5.1,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 5.2,
+        "unaligned": 6
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 1.8,
+        "unaligned": 38.4
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 36.6
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 12,
+        "unaligned": 34.5
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 13.6,
+        "unaligned": 29.5
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0,
+        "unaligned": 29.2
+      },
+      {
+        "y0": 12000,
+        "y1": 12334,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/diff-pub1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 123,
+    "totalShift": 293,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 293px total — −16px at y=1870, −68px at y=3068, −16px at y=4612, −16px at y=6414, −21px at y=7703, −16px at y=8561, … 4 more (bound 123px)"
+}

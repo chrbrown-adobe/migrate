@@ -1,0 +1,26 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cta-row",
+  "title": "CTA row",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "buttons",
+      "selector": ".cta-row-body",
+      "description": "a wrapping flex row of button paragraphs, 10px apart"
+    }
+  ],
+  "properties": [
+    {
+      "name": "buttons",
+      "type": "richtext",
+      "part": "buttons",
+      "required": true,
+      "description": "one CTA paragraph per button (strong+em = accent, strong = primary, em = outline)"
+    }
+  ]
+}

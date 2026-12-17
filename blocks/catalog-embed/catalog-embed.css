@@ -1,0 +1,16 @@
+/* catalog embed: the Kuali app's look comes from its own stylesheet + runtime theme */
+.catalog-embed .catalog-embed-config {
+  display: none;
+}
+
+/* the one site-base rule the live page lays over the Kuali widget (bootstrap reboot `label`) */
+.catalog-embed label {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+/* foundation request (cluster-form): a classic page with no aside keeps its default content in the
+   section container (styles.css sets the wrapper margin to 1rem 0, dropping `0 auto`) */
+body.classic main > .section:has(> .catalog-embed-wrapper) > .default-content-wrapper {
+  margin-inline: auto;
+}

@@ -1,0 +1,407 @@
+{
+  "a": "stardust/replica/gates/all-360/admission-transferring-credits-finish-your-degree/origin.png",
+  "b": "stardust/replica/gates/all-360/admission-transferring-credits-finish-your-degree/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6578,
+    "mode": "overlap"
+  },
+  "heightDelta": 139,
+  "differingPixels": 341067,
+  "pct": 14.4,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/admission-transferring-credits-finish-your-degree/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.4,
+  "textBoxes": 152,
+  "textPixels": 685042,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 12.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 8.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 10.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 23.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 54.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 22.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6578,
+      "pct": 59.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.34,
+    "differingPixels": 105409,
+    "compared": {
+      "width": 360,
+      "height": 6748,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 283,
+        "shift": 5,
+        "cumulative": 5
+      },
+      {
+        "y": 903,
+        "shift": -97,
+        "cumulative": -92
+      },
+      {
+        "y": 1163,
+        "shift": -2,
+        "cumulative": -94
+      },
+      {
+        "y": 1578,
+        "shift": -2,
+        "cumulative": -96
+      },
+      {
+        "y": 1745,
+        "shift": -1,
+        "cumulative": -97
+      },
+      {
+        "y": 1825,
+        "shift": -20,
+        "cumulative": -117
+      },
+      {
+        "y": 1993,
+        "shift": -21,
+        "cumulative": -138
+      },
+      {
+        "y": 2215,
+        "shift": -21,
+        "cumulative": -159
+      },
+      {
+        "y": 2747,
+        "shift": 13,
+        "cumulative": -146
+      },
+      {
+        "y": 3346,
+        "shift": -1,
+        "cumulative": -147
+      },
+      {
+        "y": 3483,
+        "shift": 1,
+        "cumulative": -146
+      },
+      {
+        "y": 3563,
+        "shift": -1,
+        "cumulative": -147
+      },
+      {
+        "y": 3846,
+        "shift": 8,
+        "cumulative": -139
+      },
+      {
+        "y": 4086,
+        "shift": 1,
+        "cumulative": -138
+      },
+      {
+        "y": 4201,
+        "shift": -1,
+        "cumulative": -139
+      },
+      {
+        "y": 4817,
+        "shift": 1,
+        "cumulative": -138
+      },
+      {
+        "y": 4946,
+        "shift": -1,
+        "cumulative": -139
+      },
+      {
+        "y": 5523,
+        "shift": 1,
+        "cumulative": -138
+      },
+      {
+        "y": 5752,
+        "shift": -1,
+        "cumulative": -139
+      },
+      {
+        "y": 6343,
+        "shift": 1,
+        "cumulative": -138
+      },
+      {
+        "y": 6525,
+        "shift": -1,
+        "cumulative": -139
+      }
+    ],
+    "maxOffset": 159,
+    "totalShift": 201,
+    "insertedRows": 31,
+    "deletedRows": 170,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.5,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 25.7,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.2,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.2,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 8.1,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 7.3,
+        "unaligned": 23.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": 54.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.2,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.7,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.7,
+        "unaligned": 7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.5,
+        "unaligned": 7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.7,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6717,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/admission-transferring-credits-finish-your-degree/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 67,
+    "totalShift": 201,
+    "pass": false
+  },
+  "reason": "offsets: 21 step(s), 201px total — +5px at y=283, −97px at y=903, −2px at y=1163, −2px at y=1578, −1px at y=1745, −20px at y=1825, … 15 more (bound 67px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits/finish-your-degree",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits/finish-your-degree",
+      "source": "https://www.snhu.edu/admission/transferring-credits/finish-your-degree",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "18ccb8a484aa9af8",
+      "options": "bf5047b0a5c65691",
+      "reference": "0b88a1dd0c5264a2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9b4ac60b086774eb",
+      "instruments": "5014c7b0f991df80",
+      "page content": "aee5c4f5c7f41fb5",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block carousel": "a3eae2b1261d1d12",
+      "block deck": "0ea7693c4ae15ceb",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block panels": "7d47c80810d422ea",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 159,
+          "controls": 74,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 87,
+          "controls": 56,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 11,
+          "within": 11,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T18:11:51.573Z"
+  }
+}

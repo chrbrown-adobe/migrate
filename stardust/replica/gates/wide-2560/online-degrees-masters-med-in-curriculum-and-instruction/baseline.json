@@ -1,0 +1,77 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T21:40:24.513Z",
+  "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+  "width": 2560,
+  "vh": 900,
+  "height": 11912,
+  "settle": true,
+  "chunks": 14,
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 21,
+    "intervals": 7,
+    "chains": 14,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 11912,
+    "pct": 0.25,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    11912,
+    11912
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T21:41:27.631Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T21:40:18.003Z",
+    "contentHash": "sha256:46a4e193fdcfdc7baa06cac5820dfbe3fe1ad4b4b069108adb2ea4539990626f"
+  }
+}

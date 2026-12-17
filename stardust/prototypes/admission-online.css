@@ -1,0 +1,77 @@
+/* SNHU replica — static archetype (admission/online: about / admission / student-experience content page on the
+   classic template: full-width masthead + 9/12 content bands + contact/finder sidebar). Imports canon.css + classic.css
+   (classic chrome/base, breadcrumb, copy, feature, deck, faq, finder, contact); adds only this archetype's modules.
+   Values lifted from the live page (stardust/replica/spec/admission-online-*.json, source rules in screen.min.css). */
+
+/* layout: content column (9/12) + aside (3/12) from 992px; stacked below (bootstrap row/col, 15px gutters) */
+.static__layout { display: flex; flex-wrap: wrap; margin: 0 -15px; }
+.static__content, .static__aside { flex: 0 0 100%; max-width: 100%; padding: 0 15px; min-width: 0; }
+@media (min-width: 992px) {
+  .static__content { flex: 0 0 75%; max-width: 75%; }
+  .static__aside { flex: 0 0 25%; max-width: 25%; }
+}
+.static img { max-width: 100%; height: auto; }
+
+/* masthead (masthead-c masthead-cover): the cover image fills an empty overlay box of min-height 30vh, 40vh from 768px */
+.masthead { position: relative; display: flex; flex-direction: column; overflow: hidden; background-color: var(--gray); }
+.masthead .masthead__image { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.masthead--cover { min-height: 30vh; }
+@media (min-width: 768px) {
+  .masthead--cover { min-height: 40vh; }
+}
+
+/* term-start alert (alert alert-bordered termStart my-3): centred flex box below 576px, shrink-to-fit row above */
+.term-start { display: flex; align-items: center; justify-content: center; margin: 1rem 0; padding: 0.25rem; border: 1px solid #c3c6ca; border-radius: 0.1875rem; }
+.term-start__icon { flex: none; width: 40px; height: 40px; }
+.static .term-start__icon { height: 40px; }
+.term-start__dates { margin: 0; }
+.term-start__item { display: block; margin: 0 0.3rem 0 0.5rem; }
+@media (min-width: 576px) {
+  .term-start { width: fit-content; justify-content: flex-start; padding: 0.5rem; }
+  .term-start__item { display: inline-block; margin: 0 0.5rem; }
+}
+
+/* button row */
+.cta-row { display: flex; flex-wrap: wrap; }
+.cta-row .btn { margin: 0 10px 1rem 0; }
+.cta-row .btn:last-child { margin-right: 0; }
+
+/* copy additions on this template: h1 / h4 inside copy, rules, stacked region lists */
+.copy h1, .copy h4 { margin: 0 0 1rem; }
+:where(.tpl-classic) h4 { font-size: 1.625rem; }
+.copy hr { margin: 1rem 0; border: 0; border-top: 1px solid rgba(0, 0, 0, 0.1); }
+.static .video { border-radius: 0; }
+.static .video__cover { height: 100%; }
+.stacked { display: flex; flex-wrap: wrap; }
+.stacked > div { width: 100%; }
+.stacked ul { margin-top: 0; margin-bottom: 0; }
+@media (min-width: 992px) {
+  .stacked { flex-wrap: nowrap; }
+}
+
+/* deck cells: three columns from 992px */
+@media (min-width: 992px) {
+  .deck--cols-3 .deck__cell { flex-basis: 33.3333%; max-width: 33.3333%; }
+}
+.deck__head h3 { margin-bottom: 0.15rem; }
+
+/* gray text panel (card--color-block gray / bg-gray): step icons, figures */
+.panel { padding: 20px; text-align: center; background-color: var(--gray); }
+.panel h3 { margin: 0 0 0.5rem; }
+.panel p:last-child { margin-bottom: 0; }
+.panel .h4 { font-family: var(--font-head); font-size: 1.625rem; font-weight: 500; line-height: 1; color: var(--heading); }
+.panel__step { font-size: 1.375rem; }
+.panel__step svg { display: block; width: 100%; max-width: 100px; height: auto; margin: 0 auto; fill: currentColor; }
+@media (min-width: 992px) {
+  .deck--cols-3 .panel h3 { font-size: 1.375rem; }
+}
+
+/* plain text card (quote): the floated portrait is contained by the card */
+.text-card { display: flow-root; margin: 1rem 0; padding: 20px; background-color: #fff; }
+.text-card h3 { margin: 0 0 0.5rem; }
+.text-card p:last-child { margin-bottom: 0; }
+.text-card .float-right { float: right; }
+.text-card .float-left { float: left; }
+
+/* accordion trigger hover (motion-observe: live trigger colour #0a3370 → rgba(0,0,0,.55) over the 0.1s transition) */
+.static .faq__trigger:hover { color: var(--text); }

@@ -1,0 +1,207 @@
+{
+  "slug": "about-us-accessibility",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "consumer-information-withdrawal-policy",
+  "modules": [
+    "title",
+    "copy",
+    "deck",
+    "link-card"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Disability &amp; Accessibility Services | SNHU",
+    "description": "SNHU complies with disability and accessibility guidelines by making reasonable accommodations for eligible students with disabilities.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Disability &amp; Accessibility Services | SNHU",
+    "description": "SNHU complies with disability and accessibility guidelines by making reasonable accommodations for eligible students with disabilities.",
+    "mainEntityOfPage": "https://www.snhu.edu/about-us/accessibility"
+  },
+  "migratedAt": "2026-12-16T03:43:23Z",
+  "designSha": "bf9375f2442e",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "c6988f0a18d5",
+  "sourceProposedSha": "5f62f105e156",
+  "fidelityTier": "sibling",
+  "archetypeSource": "consumer-information-withdrawal-policy",
+  "archetypeSha": "8fd6f7093c92",
+  "variants": [
+    "deck cards cols-2 minimal"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/article-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/article/about-us-accessibility.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-accessibility.html via build-article.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 10,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility/guidelines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/-/media/files/pdfs/snhu-ada-504-grievances-policy.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/guidelines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/report-an-accessibility-barrier",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/ada-grievances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/guidelines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/student-rights-and-responsibilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accessibility/privacy-and-release-of-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/student-experience/military-student-experience/military-with-disabilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/accessibility/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/accessibility/_meta.json",
+  "driverVersion": "1"
+}

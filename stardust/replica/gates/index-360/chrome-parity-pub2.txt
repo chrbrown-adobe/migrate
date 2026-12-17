@@ -1,0 +1,15 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.snhu.edu/ (live side from the live snapshot stardust/replica/gates/index-360/live-snapshot.json, frozen 2026-12-15T16:55:30.627Z — no live navigation)
+  build: https://main--e6d01cfb--aemcoder.aem.page/
+
+■ header: ✓ parity — 4 paired of 4/4 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 360×57; selector body > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×57; selector body > header
+  advisory     REST STATE: 3 live / 3 build text(s) inside panels not shown at rest left out (live: off-canvas 3; build: off-canvas 3) — --strict-names counts them
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,11005 360×741; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,11005 360×741; selector body > footer
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

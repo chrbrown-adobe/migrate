@@ -10,6 +10,7 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
 } from './aem.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
@@ -74,6 +75,35 @@ function buildWidgetAutoBlocks(main) {
 }
 
 /**
+ * Builds video blocks from player links authored as default content: a paragraph holding only a
+ * YouTube / Vimeo link (its text is the video title), optionally preceded by a paragraph holding
+ * only the cover picture, becomes a `video` block (D1: embeds are auto-blocked, never authored).
+ * @param {Element} main The container element
+ */
+function buildVideoAutoBlocks(main) {
+  const hosts = ['www.youtube.com', 'www.youtube-nocookie.com', 'player.vimeo.com'];
+  main.querySelectorAll(':scope > div > p > a[href]').forEach((a) => {
+    let url;
+    try {
+      url = new URL(a.href);
+    } catch {
+      return;
+    }
+    const p = a.parentElement;
+    if (!hosts.includes(url.hostname) || p.textContent.trim() !== a.textContent.trim()) return;
+    if (p.querySelectorAll('a').length !== 1) return;
+    const elems = [];
+    const prev = p.previousElementSibling;
+    if (prev?.tagName === 'P' && prev.querySelector('picture, img') && !prev.textContent.trim()) {
+      elems.push(prev);
+    }
+    const block = buildBlock('video', { elems: [...elems] });
+    p.replaceWith(block);
+    block.querySelector(':scope > div > div').append(a);
+  });
+}
+
+/**
  * Builds all synthetic blocks in a container element.
  * @param {Element} main The container element
  */
@@ -97,6 +127,7 @@ function buildAutoBlocks(main) {
       });
     }
     buildWidgetAutoBlocks(main);
+    buildVideoAutoBlocks(main);
   } catch (error) {
     // eslint-disable-next-line no-console
     console.error('Auto Blocking failed', error);
@@ -143,6 +174,43 @@ function decorateButtons(main) {
 }
 
 /**
+ * Classic template: the sections styled `aside` become the 3/12 sidebar of a content + sidebar row,
+ * every other section up to the last aside its 9/12 main column; sections styled `full-width`
+ * (a masthead) stay outside the row, before it. The sections are moved, never rebuilt.
+ * @param {Element} main The main element
+ */
+function buildClassicLayout(main) {
+  if (!document.body.classList.contains('classic')) return;
+  const sections = [...main.querySelectorAll(':scope > div.section')];
+  const asides = sections.filter((s) => s.classList.contains('aside'));
+  if (!asides.length) return;
+  const row = sections
+    .slice(0, sections.indexOf(asides[asides.length - 1]) + 1)
+    .filter((s) => !s.classList.contains('full-width'));
+  const layout = document.createElement('div');
+  layout.className = 'classic-layout';
+  const content = document.createElement('div');
+  content.className = 'classic-content';
+  const aside = document.createElement('aside');
+  aside.className = 'classic-aside';
+  row[0].before(layout);
+  row.forEach((s) => (s.classList.contains('aside') ? aside : content).append(s));
+  layout.append(content, aside);
+}
+
+/**
+ * Header variant from the page's `nav` metadata: `/nav-minimal` → body.header-minimal (reserves
+ * the minimal header's height before the header block loads).
+ */
+function decorateHeaderVariant() {
+  const nav = getMetadata('nav');
+  if (!nav) return;
+  const name = new URL(nav, window.location).pathname.split('/').pop();
+  const variant = name.match(/^nav-([a-z0-9-]+)$/);
+  if (variant) document.body.classList.add(`header-${variant[1]}`);
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -151,6 +219,7 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
+  buildClassicLayout(main);
   decorateBlocks(main);
   decorateButtons(main);
 }
@@ -160,8 +229,10 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
+  import('./martech.js').then((m) => m.loadConsent());
   document.documentElement.lang = 'en';
   decorateTemplateAndTheme();
+  decorateHeaderVariant();
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
@@ -196,7 +267,13 @@ async function loadLazy(doc) {
   loadFooter(doc.querySelector('body > footer'));
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
-  loadFonts();
+  loadFonts().then(() => {
+    // classic template: the source has every Oswald weight of its menu loaded at rest (an opened
+    // mega menu renders 600/700), so an opened menu never paints a fallback face
+    if (document.body.classList.contains('classic') && document.fonts) {
+      ['600 1rem Oswald', '700 1rem Oswald'].forEach((f) => document.fonts.load(f));
+    }
+  });
 }
 
 /**

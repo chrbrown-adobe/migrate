@@ -1,0 +1,78 @@
+origin: the live snapshot stardust/replica/gates/admission-online-360/live-snapshot.json (frozen 2026-12-15T20:45:52.333Z) — no live navigation
+unit-geometry @ 360px, tol 4px — https://www.snhu.edu/admission/online vs http://localhost:8791/admission-online-proposed.html
+unit 1 of static-deck-panels (required) .card-deck-body .col-lg-4 > .card--color-block=.deck--cols-3 .panel: origin 15,830 330×174 vs served 15,830 330×174 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "1. apply online" | 20,20 290×126 | 20,20 290×126 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#Layer_1#1" | 115,20 100×100 | 115,20 100×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of static-deck-panels (required) .card-deck-body .col-lg-4 > .card--color-block=.deck--cols-3 .panel: origin 15,1037 330×174 vs served 15,1037 330×174 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "2. confirm details" | 20,20 290×126 | 20,20 290×126 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#Layer_1#1" | 115,20 100×100 | 115,20 100×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of static-deck-panels (required) .card-deck-body .col-lg-4 > .card--color-block=.deck--cols-3 .panel: origin 15,1243 330×174 vs served 15,1243 330×174 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "3. transfer your credits" | 20,20 290×126 | 20,20 290×126 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#a#1" | 115,20 100×100 | 115,20 100×100 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of static-deck-panels (required) .card-deck-body .col-lg-4 > .card--color-block=.deck--cols-3 .panel: origin 15,4706 330×114 vs served 15,4706 330×114 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "for an associate degree:" | 20,20 290×34 | 20,20 290×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 45 credits" | 84,55 162×39 | 84,55 162×39 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of static-deck-panels (required) .card-deck-body .col-lg-4 > .card--color-block=.deck--cols-3 .panel: origin 15,4852 330×114 vs served 15,4852 330×114 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "for a bachelor's degree:" | 20,20 290×34 | 20,20 290×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 90 credits" | 83,55 164×39 | 83,55 164×39 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of static-deck-panels (required) .card-deck-body .col-lg-4 > .card--color-block=.deck--cols-3 .panel: origin 15,4997 330×114 vs served 15,4997 330×114 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "for a master's degree:" | 20,20 290×34 | 20,20 290×34 | 0 | 0 | 0 | 0 | ✓ |
+| text "up to 12 credits" | 85,55 160×39 | 85,55 160×39 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,6656 330×87 vs served 15,6656 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "undergraduate admission requirements" | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,6744 330×87 vs served 15,6744 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "graduate admission requirements" | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7224 330×60 vs served 15,7224 330×60 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "can you apply for college online?" | 20,16 290×27 | 20,16 290×27 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7284 330×60 vs served 15,7284 330×60 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "do i ever need to travel to nh?" | 20,16 290×27 | 20,16 290×27 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7344 330×87 vs served 15,7344 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "what states are snhu students from?" | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7432 330×87 vs served 15,7432 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "how long does it take to get accepte" | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 7 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7519 330×87 vs served 15,7519 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "is it hard to get into snhu online?" | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 8 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7606 330×60 vs served 15,7606 330×60 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "how do i get into snhu online?" | 20,16 290×27 | 20,16 290×27 | 0 | 0 | 0 | 0 | ✓ |
+unit 9 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7667 330×87 vs served 15,7667 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "is an snhu online degree respected?" | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 10 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7754 330×60 vs served 15,7754 330×60 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "do employers recognize snhu?" | 20,16 290×27 | 20,16 290×27 | 0 | 0 | 0 | 0 | ✓ |
+unit 11 of static-faq-rows (required) .accordion-item .accordion-trigger=.faq__trigger: origin 15,7814 330×87 vs served 15,7814 330×87 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "do online degrees say online on the " | 20,16 290×54 | 20,16 290×54 | 0 | 0 | 0 | 0 | ✓ |
+Units: 17 compared; elements within 23, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/admission-online-360/units-iter1.json

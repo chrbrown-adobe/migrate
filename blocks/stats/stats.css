@@ -1,0 +1,47 @@
+/* career statistics + note box (program template) */
+.stats p {
+  margin: 0;
+}
+
+.stats .stats-value {
+  padding-bottom: 0.5rem;
+  font-size: clamp(3.0519rem, 2.3475rem + 1.9567vw, 3.815rem);
+  font-weight: 640;
+  line-height: 3.8125rem;
+  color: var(--brightblue);
+}
+
+.stats .stats-label {
+  display: flex;
+  align-items: flex-start;
+  padding-bottom: 1.25rem;
+  line-height: 1.6;
+}
+
+.stats .stats-icon {
+  flex: 0 0 auto;
+}
+
+.stats .stats-icon img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 0.1875rem 0.25rem 0 0;
+}
+
+.stats .stats-text p {
+  margin-bottom: 1rem;
+}
+
+.stats .stats-note {
+  padding: 1.25rem;
+  background-color: var(--gray);
+}
+
+.stats .stats-note > :last-child {
+  margin-bottom: 1rem;
+}
+
+main > .section:not(.ink) .stats strong {
+  color: var(--text-strong);
+}

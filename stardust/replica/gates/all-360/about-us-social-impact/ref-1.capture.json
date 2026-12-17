@@ -1,0 +1,44 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/social-impact",
+  "width": 360,
+  "vh": 900,
+  "height": 10424,
+  "chunks": 12,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 18,
+    "intervals": 9,
+    "chains": 9,
+    "delays": [
+      3000,
+      4000,
+      4999.9000000059605,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-360/about-us-social-impact/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T18:03:12.354Z",
+    "contentHash": "sha256:715597c0b2b0c08f87bc59f4a1c91d41f90a26ab2cb0f7ba454322cd212a2ab5"
+  },
+  "at": "2026-12-16T18:03:15.715Z"
+}

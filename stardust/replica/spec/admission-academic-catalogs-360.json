@@ -1,0 +1,274 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T17:35:14.799Z",
+  "url": "https://www.snhu.edu/admission/academic-catalogs",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.snhu.edu/admission/academic-catalogs#/home",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 1883,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "OpenSans, OpenSansFallback",
+    "n": 28
+   },
+   {
+    "stack": "OpenSans, OpenSansFallback, sans-serif",
+    "n": 4
+   },
+   {
+    "stack": "Oswald, OswaldFallback",
+    "n": 2
+   },
+   {
+    "stack": "\"Material Icons\"",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "OpenSans normal normal",
+   "OpenSans 700 normal",
+   "Oswald 500 normal",
+   "Inter 400 normal",
+   "Inter 700 normal",
+   "Material Icons 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/27.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 17,
+    "roles": {
+     "link": 16,
+     "b": 1
+    },
+    "sample": "International Programs"
+   },
+   {
+    "key": "16/27.2 400 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "p": 3,
+     "div": 3
+    },
+    "sample": "Welcome to the Southern New Hampshire University Academic Catalog. Use the menu…"
+   },
+   {
+    "key": "20/20 400 OpenSans",
+    "fontSize": 20,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "|"
+   },
+   {
+    "key": "12/13.2 700 OpenSans",
+    "fontSize": 12,
+    "lineHeight": 13.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Request Info"
+   },
+   {
+    "key": "32/38.4 500 Oswald",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Academic Catalog"
+   },
+   {
+    "key": "24/24 400 Material Icons",
+    "fontSize": 24,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Material Icons",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "menu"
+   },
+   {
+    "key": "16/19.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Skip to main content"
+   },
+   {
+    "key": "16/56 500 Oswald",
+    "fontSize": 16,
+    "lineHeight": 56,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Catalog"
+   },
+   {
+    "key": "14/16 700 OpenSans",
+    "fontSize": 14,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Virtual Assistant"
+   },
+   {
+    "key": "14/23.8 400 OpenSans",
+    "fontSize": 14,
+    "lineHeight": 23.8,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Admission"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(32, 102, 162)",
+    "n": 17
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.55)",
+    "n": 7
+   },
+   {
+    "color": "rgb(0, 36, 78)",
+    "n": 6
+   },
+   {
+    "color": "rgb(10, 51, 112)",
+    "n": 2
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 2
+   },
+   {
+    "color": "rgb(245, 245, 245)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 4,
+   "right": 15,
+   "content": 341,
+   "leftCommon": {
+    "x": 15,
+    "n": 6
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":50,"background":"gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Skip to main content"},
+  {"i":1,"region":"main","y":66,"h":24,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"nav","firstText":"Admission"},
+  {"i":2,"region":"main","y":106,"h":38,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"h1.my-3.pt-spacing-0","firstText":"Academic Catalog"},
+  {"i":3,"region":"main","y":161,"h":385,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.my-3.contentCopy","firstText":"Welcome to the Southern New Hampshire University Academic C…"},
+  {"i":4,"region":"main","y":562,"h":495,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div","firstText":"menu"},
+  {"i":5,"region":"footer","y":1157,"h":726,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"my.SNHU Login"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip to main content","x":2,"y":2,"w":64,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"#main-content","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Southern New Hampshire University","x":15,"y":13,"w":90,"h":27,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,90],"src":"https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545","href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Request Info","x":106,"y":5,"w":63,"h":40,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"/admission/request-information","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Apply Now","x":168,"y":5,"w":54,"h":40,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"#ModalCardDeck","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"SNHU Campus","x":222,"y":5,"w":68,"h":40,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"https://campus.snhu.edu/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":14,"w":25,"h":3,"fontFamily":"OpenSans","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":22,"w":25,"h":3,"fontFamily":"OpenSans","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":30,"w":25,"h":3,"fontFamily":"OpenSans","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Virtual Assistant","x":211,"y":819,"w":120,"h":49,"fontFamily":"OpenSans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 245)","lines":2,"scroll":"fixed 819"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Admission","x":15,"y":66,"w":68,"h":24,"fontFamily":"OpenSans","fontSize":14,"lineHeight":23.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h1","text":"Academic Catalog","x":15,"y":106,"w":330,"h":38,"fontFamily":"Oswald","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Welcome to the Southern New Hampshire University Academic Catalog. Use the menu…","x":15,"y":161,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Note: It's a good idea for all students to contact their admission counselor to…","x":15,"y":313,"w":330,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"You can also view International Programs or visit our Program Finder to get eve…","x":15,"y":437,"w":330,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"International Programs","x":15,"y":439,"w":242,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/admission/academic-catalogs/international-catalog"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Program Finder","x":180,"y":466,"w":124,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/program-finder"},
+  {"section":4,"region":"main","kind":"control","tag":"button","role":"button","text":"menu","x":4,"y":566,"w":48,"h":48,"fontFamily":"Material Icons","fontSize":24,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Catalog","x":57,"y":562,"w":51,"h":56,"fontFamily":"Oswald","fontSize":16,"lineHeight":56,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":4,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":316,"y":581,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#/search","scroll":"sticky 0"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Fall 2026 University Catalog","x":32,"y":620,"w":293,"h":379,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[612,792],"src":"data:image/png;base64,/9j/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eH…","href":"https://www.snhu.edu/admission/academic-catalogs#/programs"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"my.SNHU Login","x":106,"y":1173,"w":147,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://my.snhu.edu/"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Academic Catalogs","x":93,"y":1207,"w":174,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/academic-catalogs"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"University Store","x":104,"y":1240,"w":153,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/university-store"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Admission Portal Login","x":76,"y":1274,"w":207,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://admission.snhu.edu/"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Athletics","x":133,"y":1307,"w":95,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhupenmen.com/landing/index"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"International","x":115,"y":1341,"w":130,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/international"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Employment","x":117,"y":1375,"w":125,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://jobs.snhu.edu"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Library","x":139,"y":1408,"w":81,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/library"},
+  {"section":5,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2026","x":0,"y":1475,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"b","role":null,"text":"Southern New Hampshire University","x":34,"y":1504,"w":293,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"div","role":null,"text":"2500 North River Road","x":0,"y":1529,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"div","role":null,"text":"Manchester, NH 03106","x":0,"y":1556,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":125,"y":1615,"w":111,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/contact-us"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":77,"y":1649,"w":206,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site Map","x":133,"y":1683,"w":93,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/sitemap"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":113,"y":1716,"w":134,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility at SNHU","x":83,"y":1750,"w":194,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accessibility"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"SMS Terms & Conditions","x":72,"y":1783,"w":217,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy/sms-terms-and-conditions"}
+ ]
+}

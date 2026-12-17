@@ -1,0 +1,354 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "classic"
+      ],
+      "startedAt": "2026-12-15T21:37:49.371Z",
+      "pages": 1,
+      "blocks": 3,
+      "endedAt": "2026-12-15T22:01:54.673Z",
+      "gates": {
+        "360": {
+          "index": "preview 0.77% dh0, live 0.77% dh0"
+        },
+        "1440": {
+          "index": "preview 0.34% dh0, live 0.34% dh0"
+        },
+        "crop": "header 0.46%/4.74% (360 residual inherited), footer 0.00%/0.30%",
+        "chrome": "0 deltas at 1440"
+      },
+      "verdict": "foundation: pages 1/1 live (/nav-minimal), blocks 3 (header, footer, breadcrumb), gate 1440 0.34% / 360 0.77%, requests 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "slug": "online-degrees-bachelors-bs-in-business-administration",
+      "startedAt": "2026-12-15T22:02:06.659Z",
+      "pages": 1,
+      "blocks": 13,
+      "endedAt": "2026-12-15T23:02:01.351Z",
+      "gates": {
+        "360": {
+          "archetype": "1.72% (aligned 0.24%) dh2"
+        },
+        "1440": {
+          "archetype": "1.81% (aligned 0.08%) dh6"
+        },
+        "crop": "header 0.46%/4.74% (360 inherited residual), footer 0.00%/0.00%",
+        "chrome": "within tolerance"
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 9 new + 4 reused, gate 1440 1.81 % / 360 1.72 %, requests 1",
+      "encoder": "node stardust/scripts/local/eds-program.mjs <slug> (siblings need harvest.mjs + build-program.mjs + migrate render first; course pages online-degrees-classes-* use modules the encoder does not know)"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "slug": "online-degrees-bachelors",
+      "startedAt": "2026-12-16T01:17:15.695Z",
+      "pages": 1,
+      "blocks": 5,
+      "endedAt": "2026-12-16T02:05:21.944Z",
+      "gates": {
+        "360": {
+          "archetype": "PASS aligned 0.91% (3.17%) Δh 71, content 0, clip 0 (units waived: spans + dropped empty paragraphs; accept-residual at round cap)"
+        },
+        "1440": {
+          "archetype": "PASS aligned 0.04% Δh 1, content 0, clip 0 (units waived: span-vs-paragraph rows)"
+        },
+        "crop": "header/footer = foundation (frozen, unchanged)",
+        "chrome": "foundation unchanged"
+      },
+      "verdict": "archetype-listing: pages 1/1 live, blocks 5, gate 1440 0.04% Δh 1 / 360 0.91% (aligned) Δh 71, requests 1",
+      "encoder": "node stardust/scripts/local/eds-listing.mjs <slug>"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "slug": "consumer-information-withdrawal-policy",
+      "startedAt": "2026-12-16T03:16:15.488Z",
+      "pages": 1,
+      "blocks": 1,
+      "endedAt": "2026-12-16T03:27:37.610Z",
+      "gates": {
+        "360": {
+          "archetype": "PASS 0% dh0, content 0/0, clip 0, units 8/8 (round 1)"
+        },
+        "1440": {
+          "archetype": "PASS 0.01% (aligned 0.01%) dh0, content 0/0, clip 0, units 8/8 (round 2)"
+        },
+        "crop": "header/footer bands bounded ≤0.63% @1440, 0% @360 (whole-page diff)",
+        "chrome": "foundation unchanged"
+      },
+      "verdict": "archetype-article: pages 1/1 live, blocks 1, gate 1440 0.01% / 360 0%, requests 0"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "static"
+      ],
+      "slug": "admission-online",
+      "startedAt": "2026-12-16T03:48:39.105Z",
+      "pages": 1,
+      "blocks": 4,
+      "endedAt": "2026-12-16T04:09:16.083Z",
+      "gates": {
+        "360": {
+          "archetype": "PASS 0.05% dh1, content 0/0, clip 0, units 0 off (round 1)"
+        },
+        "1440": {
+          "archetype": "PASS 0.08% (text 0.5%) dh1, content 0/0, clip 0, units 0/11 off (round 2)"
+        },
+        "crop": "bounded by page diff: top band ≤0.2% @1440, whole page 0.05% @360",
+        "chrome": "foundation unchanged"
+      },
+      "verdict": "archetype-static: pages 1/1 live, blocks 4 new (+2 additive), gate 1440 0.08% / 360 0.05%, requests 2"
+    },
+    "archetype-form": {
+      "kind": "archetype",
+      "templates": [
+        "form"
+      ],
+      "slug": "admission-request-information",
+      "status": "done",
+      "startedAt": "2026-12-16T07:17:10.005Z",
+      "pages": 1,
+      "blocks": 1,
+      "endedAt": "2026-12-16T09:24:29.824Z",
+      "gates": {
+        "360": {
+          "archetype": "PASS 0.93% aligned (5.74% unaligned) dh20, content 0/0, clip 0, units 0 off (round 1)"
+        },
+        "1440": {
+          "archetype": "PASS 0% dh0, content 0/0, clip 0, units 0 off (round 2)"
+        },
+        "crop": "header band 0% both widths (whole-page diff)",
+        "chrome": "foundation /nav-minimal unchanged"
+      },
+      "verdict": "archetype-form: pages 1/1 live, blocks 1, gate 1440 0% / 360 0.93% aligned (5.74% unaligned), requests 0",
+      "encoder": "node stardust/scripts/local/eds-form.mjs <slug>"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "unique"
+      ],
+      "slug": "admission-academic-catalogs",
+      "startedAt": "2026-12-16T10:23:41.763Z",
+      "endedAt": "2026-12-16T12:01:00.490Z",
+      "pages": 1,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "archetype": "PASS 0% dh0, content 0/0, clip 0"
+        },
+        "1440": {
+          "archetype": "PASS 0.09% dh0, content 0/0, clip 0"
+        },
+        "chrome": "foundation unchanged"
+      },
+      "verdict": "archetype-unique: pages 1/1 live, blocks 2 (new catalog-embed, breadcrumb), gate 1440 0.09% / 360 0%, requests 1"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "startedAt": "2026-12-15T23:05:00Z",
+      "pages": 24,
+      "blocks": 2,
+      "endedAt": "2026-12-16T03:15:11.572Z",
+      "gates": {
+        "360": {
+          "siblings": "26/26 delivered (24 measured PASS + med-in drift override + digital-marketing units accept-residual)"
+        },
+        "1440": {
+          "siblings": "26/26 delivered (25 measured PASS + med-in override: source drift related-articles)"
+        },
+        "crop": "foundation chrome unchanged",
+        "chrome": "foundation unchanged"
+      },
+      "verdict": "cluster-program: pages 24/24 live, blocks 2, gate 1440 26/26 / 360 26/26, requests 1"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "startedAt": "2026-12-16T03:16:15.488Z",
+      "pages": 22,
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "siblings": "22/22 (19 PASS + residuals online-degrees 2.99% dh108, associate 1.49% dh55, program-finder 11.36% mobile control differs)",
+          "confirm": "2026-12-16 confirmation: 15 PASS + 3 overrides + 4 reference-unstable re-run with --live-origin (4 PASS) = 22/22"
+        },
+        "1440": {
+          "siblings": "21/22 (18 PASS + residuals online-degrees 3.16% dh64, associate 1.34% dh16, program-finder 0.31% dh34; program-finder-minors no row)",
+          "confirm": "2026-12-16 confirmation (--skip-existing, preview host): 19 PASS + 3 documented overrides = 22/22"
+        }
+      },
+      "verdictDraft": "cluster-listing: pages 22/22 live, blocks 4 new + deck/feature/hero variants, gate 1440 21/22 / 360 22/22, requests 0",
+      "endedAt": "2026-12-16T10:23:14.551Z",
+      "verdict": "cluster-listing: pages 22/22 live, blocks 4, gate 1440 22/22 (3 residuals) / 360 22/22 (3 residuals), requests 1"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "startedAt": "2026-12-16T07:16:53.322Z",
+      "pages": 22,
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "siblings": "12/22 PASS (before fixes); 4 FAIL were related-links units (now scoped to 17 pages in stardust/replica/units.json), media-library carousel (fixed); 5 unstable refs",
+          "confirm": "2026-12-16 session 3: --skip-existing 19 PASS + media-library PASS after carousel track fix (round 3) + hazing, state-distance --live-origin PASS = 22/22, no residuals"
+        },
+        "1440": {
+          "siblings": "17/22 PASS after fixes; FAIL media-library + financial-aid-offer (old EDS captures reused, fixes unmeasured), state-authorizations dh-920 (table rows 76 vs 60 px); 2 unstable refs",
+          "confirm": "2026-12-16 session 3: table inline fix → 6/6 changed pages PASS; confirmation --skip-existing 21 PASS + sexual-assault & drug-and-alcohol --live-origin PASS = 22/22, no residuals"
+        }
+      },
+      "verdictDraft": "cluster-article: pages 22/22 live (+11 fragments), blocks 1 new + 2 additive, gate 1440 20/22 / 360 pending, requests 1",
+      "endedAt": "2026-12-16T12:50:21.086Z",
+      "verdict": "cluster-article: pages 22/22 live (+11 fragments), blocks 1 new (table) + variants contact groups, table inline, carousel video, gate 1440 22/22 / 360 22/22 (0 residuals), requests 1"
+    },
+    "cluster-static": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "startedAt": "2026-12-16T10:23:41.763Z",
+      "pages": 21,
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "siblings": "round 1: 15/21 PASS + professional-development override; FAIL transferring-credits (stat figure box), accreditations (one 225 px offset step: h4 icon cards), paying-for-college 11.42 %; 3 reference-unstable",
+          "confirm": "2026-12-16 session 2: confirmation over 21 (--skip-existing, then --live-origin) = 21/21 (professional-development via documented units override), no residuals"
+        },
+        "1440": {
+          "siblings": "round 3 (session 2, after scoping the static unit families by page): 13/21 PASS — FAIL social-impact, finish-your-degree, career (content), transferring-credits, professional-development (units), why-snhu 11.51 %, ai-at-snhu Δh +307, diversity Δh −297; all fixed in round 4–5",
+          "confirm": "2026-12-16 session 2: confirmation over 21 (--skip-existing + --live-origin for reference-unstable about-us, ai-at-snhu, leadership) = 21/21 (professional-development via documented units override); transferring-credits fresh PASS 1.16 % after the extended round"
+        }
+      },
+      "verdictDraft": "cluster-static: pages 21/21 live (+4 fragments), blocks 0 new + additive variants, gate 1440 13/21 → 21/21, 360 15/21 → 21/21, requests 0",
+      "endedAt": "2026-12-16T15:46:05.991Z",
+      "verdict": "cluster-static: pages 21/21 live (+4 fragments), blocks 0 new + variants (hero kicker, text-card box/small, accordion open, copy gap, deck plain/bleed/byline, panels stat, feature teaser, contact groups reuse, breadcrumb chevron, h4 icon cards), gate 1440 21/21 / 360 21/21 (0 residuals, 1 documented units override), requests 0"
+    },
+    "cluster-form": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "form"
+      ],
+      "startedAt": "2026-12-16T10:23:41.763Z",
+      "endedAt": "2026-12-16T12:01:00.490Z",
+      "pages": 1,
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "siblings": "1/1 PASS 0% dh0 (round 4, --live-origin)"
+        },
+        "1440": {
+          "siblings": "1/1 PASS 0.24% dh0 (round 2)"
+        },
+        "chrome": "foundation unchanged"
+      },
+      "verdict": "cluster-form: pages 1/1 live, blocks 1 new (choice-deck), gate 1440 0.24% / 360 0%, requests 1"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "program",
+        "listing",
+        "article",
+        "static",
+        "form",
+        "unique"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-16T15:48:36.654Z",
+      "endedAt": "2026-12-16T19:22:42.457Z",
+      "gates": {
+        "360": {
+          "pass": 90,
+          "override": 10,
+          "fail": 0,
+          "of": 100
+        },
+        "1440": {
+          "pass": 91,
+          "override": 9,
+          "fail": 0,
+          "of": 100
+        }
+      },
+      "verdict": "gate-all: pages 100/100 live, published-origin gate 1440 100/100 (91 + 9 overrides) / 360 100/100 (90 + 10 overrides), requests 1 applied (classic h4) + 9 kept block-scoped"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "program",
+        "listing",
+        "article",
+        "static",
+        "form",
+        "unique"
+      ],
+      "startedAt": "2026-12-16T19:23:38.681Z",
+      "pages": 100,
+      "endedAt": "2026-12-16T22:13:27.949Z",
+      "gates": {
+        "360": "gate-all 100/100 (90 + 10 overrides), see unit gate-all",
+        "1440": "gate-all 100/100 (91 + 9 overrides), see unit gate-all",
+        "wide": "2560: 0 over threshold, 0 off in height of 67 measured; 33 reference-unstable (source font faces vary between captures), report only"
+      },
+      "verdict": "final: foundation-freeze check unchanged, requests applied once + refreeze; gate-all-1440 100/100, gate-all-360 100/100; wide 2560px: 0 page(s) over threshold or off in height (67 measured, 33 reference-unstable); coverage --gate 100 deployed"
+    },
+    "refused-pages": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing",
+        "article",
+        "program"
+      ],
+      "startedAt": "2026-12-16T10:23:41.763Z",
+      "endedAt": "2026-12-16T12:01:00.490Z",
+      "pages": 3,
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "siblings": "3/3 PASS: 0.1% / 5.52% (tolerance) / 1.52%"
+        },
+        "1440": {
+          "siblings": "3/3 PASS: partnerships 0.07%, ai-training-course 3.12% (roster offset tolerance), newsroom 1.38%"
+        }
+      },
+      "verdict": "refused-pages: pages 3/3 live, blocks 1 new (explore), gate 1440 3/3 / 360 3/3, requests 3; residual newsroom Explore More categories client-loaded (default state only)"
+    }
+  }
+}

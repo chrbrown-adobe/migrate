@@ -1,0 +1,68 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "costs",
+  "title": "Tuition table",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "aside",
+      "class": "aside"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "header",
+      "selector": ".costs-header",
+      "description": "column heads (first cell read to screen readers only)"
+    },
+    {
+      "part": "row",
+      "selector": ".costs-row",
+      "repeats": true,
+      "description": "student type + values; a toggle on phones"
+    },
+    {
+      "part": "note",
+      "selector": ".costs-note",
+      "description": "small print"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heads",
+      "type": "list",
+      "part": "header",
+      "of": [
+        {
+          "name": "head",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "rows",
+      "type": "list",
+      "part": "row",
+      "of": [
+        {
+          "name": "type",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "value",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "note",
+      "type": "richtext",
+      "part": "note"
+    }
+  ]
+}

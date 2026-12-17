@@ -1,0 +1,79 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T11:23:50.706Z",
+  "url": "https://www.snhu.edu/student-experience/graduation",
+  "width": 1440,
+  "vh": 900,
+  "height": 5555,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 7,
+    "chains": 7,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5555,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5555,
+    5555
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T11:24:29.195Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T11:23:46.890Z",
+    "contentHash": "sha256:b71479469e3a8c6be8a75a4d13cfab29132f4d0fe1b97ae4f0e34140f5aaa7e2"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "archetype": "https://www.snhu.edu/admission/request-information",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "title": "h1",
+    "column": ".col-lg-9",
+    "aside": "aside",
+    "deck": ".card-deck",
+    "card": ".card",
+    "crumb": ".breadcrumb",
+    "copy": ".contentCopy"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "title": {
+        "sel": "h1",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 38
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(10, 51, 112)",
+          "padding": "0px 0px 0px 0px",
+          "font": "oswald 32px/38.4px 500",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Get info about SNHU!"
+      },
+      "column": {
+        "sel": ".col-lg-9",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 855,
+            "h": 848
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 15px 0px 15px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h1 oswald 32px/38.4px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Get info about SNHU! [{\"ExperienceAchievement\":{\"Text\":\"AA D"
+      },
+      "aside": {
+        "sel": "aside",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 285,
+            "h": 848
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 15px 0px 15px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": ""
+      },
+      "deck": {
+        "sel": ".card-deck",
+        "count": 0
+      },
+      "card": {
+        "sel": ".card",
+        "count": 0
+      },
+      "crumb": {
+        "sel": ".breadcrumb",
+        "count": 0
+      },
+      "copy": {
+        "sel": ".contentCopy",
+        "count": 0
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.snhu.edu/admission/apply-now",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 1110}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "column",
+          "msg": "\".col-lg-9\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "aside",
+          "msg": "\"aside\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "card",
+          "msg": "\".card\" matches 0 on the archetype, 3 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Apply Now"
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 370,
+                "h": 186
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "20px 20px 20px 20px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Students For All Online Programs Continue"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 0
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 0
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 1,
+    "varying": 1,
+    "probesVarying": [
+      "title",
+      "column",
+      "aside",
+      "card"
+    ]
+  }
+}

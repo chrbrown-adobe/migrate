@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T01:21:54.741Z",
+  "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-communication",
+  "width": 360,
+  "vh": 900,
+  "height": 11616,
+  "settle": true,
+  "chunks": 13,
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 34,
+    "intervals": 8,
+    "chains": 26,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 11616,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    11616,
+    11616
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T01:22:39.406Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T01:21:48.878Z",
+    "contentHash": "sha256:c4b22351c3d03bc89ce2d0efcf0535bb08a28951d0b215550b4ecfe6d1851fd1"
+  }
+}

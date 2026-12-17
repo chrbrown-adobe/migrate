@@ -1,0 +1,304 @@
+{
+  "home-value-cards": {
+    "origin": ".card-deck-body .card-minimal",
+    "build": ".values .value",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "home"
+    ],
+    "eds": ".cards.values .value"
+  },
+  "program-teasers": {
+    "origin": ".article-grid .article-teaser",
+    "build": ".programs__grid .teaser",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "home"
+    ],
+    "eds": ".teasers.programs .teaser"
+  },
+  "faculty-rows": {
+    "origin": ".row.py-3",
+    "build": ".faculty__list .person",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "home"
+    ],
+    "eds": ".faculty .faculty-list .person"
+  },
+  "news-teasers": {
+    "origin": ".related-articles .article-teaser",
+    "build": ".news__grid .teaser",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "online-degrees-bachelors-bs-in-business-administration"
+    ],
+    "templates": [
+      "home",
+      "program"
+    ],
+    "eds": ".teasers.news .teaser"
+  },
+  "faq-rows": {
+    "origin": ".accordion-trigger",
+    "build": ".accordion__trigger",
+    "n": 10,
+    "required": true,
+    "pages": [
+      "index",
+      "online-degrees-bachelors-bs-in-business-administration"
+    ],
+    "templates": [
+      "home",
+      "program"
+    ],
+    "eds": ".accordion .accordion-trigger"
+  },
+  "program-expect": {
+    "origin": ".card-deck-body .card",
+    "build": ".expect__item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "online-degrees-bachelors-bs-in-business-administration",
+      "online-degrees-masters-ms-in-organizational-leadership",
+      "online-degrees-masters-med-in-curriculum-and-instruction",
+      "online-degrees-bachelors-bs-in-health-science"
+    ],
+    "eds": ".grid .grid-expect-item"
+  },
+  "program-courses": {
+    "origin": ".course-accordion-item [data-toggle-trigger]",
+    "build": ".course__trigger",
+    "n": 10,
+    "required": true,
+    "pages": [
+      "online-degrees-bachelors-bs-in-business-administration",
+      "online-degrees-masters-ms-in-organizational-leadership",
+      "online-degrees-masters-med-in-curriculum-and-instruction",
+      "online-degrees-bachelors-bs-in-health-science"
+    ],
+    "eds": ".vtabs .vtabs-course-trigger"
+  },
+  "listing-area-cards": {
+    "origin": ".card-deck-body .col-lg-6 > .card--color-block",
+    "build": ".deck--areas .area",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "online-degrees",
+      "online-degrees-associate",
+      "online-degrees-bachelors"
+    ],
+    "eds": ".deck:is(.areas, .cards.cols-2.gray) .deck-card",
+    "note": "cluster-listing: eds selector widened to the sibling deck variants that carry the same source unit; page-scoped: the listing siblings that carry the unit on either side (cluster-listing gate round 1)"
+  },
+  "listing-stat-tiles": {
+    "origin": ".card-deck-body .col-lg-4 > .card-minimal",
+    "build": ".deck--tiles .tile",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "online-degrees",
+      "online-degrees-accelerated-degree-programs",
+      "online-degrees-bachelors",
+      "online-degrees-classes"
+    ],
+    "eds": ".deck:is(.tiles, .cards.cols-3.minimal) .deck-card",
+    "note": "cluster-listing: eds selector widened to the sibling deck variants that carry the same source unit; page-scoped: the listing siblings that carry the unit on either side (cluster-listing gate round 1)"
+  },
+  "listing-logo-tiles": {
+    "origin": ".card-deck-body .col-lg-3 > .card-minimal",
+    "build": ".deck--logos .tile",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "online-degrees-bachelors"
+    ],
+    "eds": ".deck.logos .deck-card",
+    "note": "page-scoped: the listing siblings that carry the unit on either side (cluster-listing gate round 1)"
+  },
+  "listing-faculty-profiles": {
+    "origin": ".card-deck-body .col-lg-12 > .card--color-block",
+    "build": ".deck--faculty .profile",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "online-degrees",
+      "online-degrees-bachelors"
+    ],
+    "eds": ".deck:is(.profiles, .cards.cols-1.gray) .deck-card",
+    "note": "cluster-listing: eds selector widened to the sibling deck variants that carry the same source unit; page-scoped: the listing siblings that carry the unit on either side (cluster-listing gate round 1)"
+  },
+  "listing-story-cards": {
+    "origin": ".card-deck-body .col-lg-4 > .card:not(.card-minimal)",
+    "build": ".deck--articles .story",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "online-degrees-bachelors"
+    ],
+    "eds": ".deck.stories .deck-card",
+    "note": "page-scoped: the listing siblings that carry the unit on either side (cluster-listing gate round 1)"
+  },
+  "listing-student-quotes": {
+    "origin": ".card-group-gray .card-group-body .card",
+    "build": ".quotes__grid .quote",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "online-degrees-associate",
+      "online-degrees-bachelors",
+      "online-degrees-business",
+      "online-degrees-certificates",
+      "online-degrees-graphic-design",
+      "online-degrees-health",
+      "online-degrees-psychology"
+    ],
+    "eds": ".deck.quotes:not(.aside) .deck-cell",
+    "note": "cluster-listing: eds selector widened to the sibling deck variants that carry the same source unit; page-scoped: the listing siblings that carry the unit on either side (cluster-listing gate round 1)"
+  },
+  "listing-faq-rows": {
+    "origin": ".accordion-item .accordion-trigger",
+    "build": ".faq__trigger",
+    "n": 8,
+    "required": true,
+    "pages": [
+      "online-degrees-bachelors"
+    ],
+    "templates": [
+      "listing"
+    ],
+    "eds": ":is(.accordion.classic .accordion-trigger, .program-finder .program-finder-trigger)",
+    "note": "cluster-listing: eds selector widened to the sibling deck variants that carry the same source unit; the finder trigger (source button > span title) keys its title span"
+  },
+  "article-related-links": {
+    "origin": ".related-links .link-list > li",
+    "build": ".related__list > li",
+    "n": 8,
+    "required": true,
+    "pages": [
+      "about-us-accessibility",
+      "about-us-contact-us",
+      "about-us-faqs",
+      "about-us-university-store",
+      "admission-academic-calendars",
+      "consumer-information-campus-complaint-process",
+      "consumer-information-drug-and-alcohol-policy",
+      "consumer-information-financial-aid-offer-terms-and-conditions",
+      "consumer-information-hazing-transparency-reports",
+      "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+      "consumer-information-security-reports-jeanne-clery",
+      "consumer-information-sexual-assault-victims-services",
+      "consumer-information-sexual-offender-registry-information",
+      "consumer-information-state-authorizations",
+      "consumer-information-state-distance-education-complaint-process",
+      "consumer-information-title-ix-sexual-misconduct",
+      "consumer-information-withdrawal-policy"
+    ],
+    "eds": ".link-card .link-card-body li",
+    "note": "cluster-article: keyed by page (the article pages whose source sidebar carries related links); the article template also has pages without them (no unit on either side)"
+  },
+  "static-deck-panels": {
+    "origin": ".card-deck-body .col-lg-4 > .card--color-block",
+    "build": ".deck--cols-3 .panel",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "admission-online",
+      "admission-transferring-credits",
+      "tuition-and-financial-aid-paying-for-college"
+    ],
+    "eds": ":is(.panels.cols-3 .panel, .deck.cards.cols-3.gray .deck-card)",
+    "note": "scoped to the static pages whose source has a col-lg-4 color-block deck (cluster-static); cols-2 panels (col-lg-6 on the source) are not this family; a col-lg-4 color-block deck with card images encodes as deck (cards, cols-3, gray) — same family"
+  },
+  "static-faq-rows": {
+    "origin": ".accordion-item .accordion-trigger",
+    "build": ".faq__trigger",
+    "n": 11,
+    "required": true,
+    "pages": [
+      "admission-online",
+      "student-experience",
+      "tuition-and-financial-aid",
+      "admission-transferring-credits",
+      "tuition-and-financial-aid-online",
+      "about-us-accreditations",
+      "about-us-diversity-and-inclusion",
+      "about-us-ai-at-snhu",
+      "admission-transferring-credits-finish-your-degree"
+    ],
+    "eds": ".accordion.classic .accordion-trigger",
+    "note": "scoped to the static pages that carry an accordion (cluster-static)"
+  },
+  "form-fields": {
+    "origin": "#vue-app .form-row input.form-control[autocomplete]",
+    "build": ".lead-form__row .lead-form__input[autocomplete]",
+    "n": 7,
+    "required": true,
+    "pages": [
+      "admission-request-information"
+    ],
+    "templates": [
+      "form"
+    ],
+    "eds": ".lead-form .lead-form-input[autocomplete]"
+  },
+  "form-selects": {
+    "origin": "#vue-app .custom-select[required]",
+    "build": ".lead-form__select[required]",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "admission-request-information"
+    ],
+    "templates": [
+      "form"
+    ],
+    "eds": ".lead-form .lead-form-select[required]"
+  },
+  "program-icon-cards": {
+    "origin": ".card-deck-body .card",
+    "build": ".icon-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "online-degrees-classes-the-heart-of-mathematics",
+      "online-degrees-classes-fundamentals-of-information-technology",
+      "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "online-degrees-classes-cyber-security-foundations",
+      "online-degrees-classes-introduction-to-psychology",
+      "online-degrees-classes-introduction-to-communication",
+      "online-degrees-classes-fundamentals-of-design",
+      "online-degrees-classes-human-resource-functions",
+      "online-degrees-classes-entrepreneurship",
+      "online-degrees-classes-digital-marketing",
+      "online-degrees-classes-project-management",
+      "online-degrees-classes-introduction-to-creative-writing",
+      "online-degrees-classes-medical-terminology",
+      "online-degrees-classes-introductory-drawing",
+      "online-degrees-classes-introduction-to-scripting",
+      "online-degrees-classes-foundations-in-software-development",
+      "online-degrees-classes-managing-and-leading-in-business",
+      "online-degrees-classes-financial-accounting",
+      "online-degrees-classes-energy-and-society",
+      "online-degrees-classes-applied-statistics",
+      "online-degrees-classes-healthcare-statistics"
+    ],
+    "eds": ".grid.icon-cards .grid-col"
+  }
+}

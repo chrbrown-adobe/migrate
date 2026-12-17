@@ -1,0 +1,145 @@
+{
+  "a": "stardust/replica/gates/wide-2560/consumer-information-sexual-assault-victims-services/origin.png",
+  "b": "stardust/replica/gates/wide-2560/consumer-information-sexual-assault-victims-services/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1064,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 2032,
+  "pct": 0.07,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/consumer-information-sexual-assault-victims-services/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1064,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.07,
+    "differingPixels": 2032,
+    "compared": {
+      "width": 2560,
+      "height": 1064,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1064,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.07,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/sexual-assault-victims-services",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/sexual-assault-victims-services",
+      "source": "https://www.snhu.edu/consumer-information/sexual-assault-victims-services",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7d4307e16c41e02c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "4143e179a765fb65",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "7af3fa335822766b",
+      "instruments": "5014c7b0f991df80",
+      "page content": "0996e1c71aabda37",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block contact": "d0ed3e6323fb3d30",
+      "block link-card": "e7d4c274f4f7550c"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 43,
+          "controls": 42,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 1,
+          "within": 1,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T20:22:04.449Z"
+  }
+}

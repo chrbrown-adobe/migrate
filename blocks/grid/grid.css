@@ -1,0 +1,398 @@
+/* grid rows of the program template (the source's 12-column col-lg-* rows) */
+
+/* stylelint-disable no-descending-specificity */
+
+/* section grounds the foundation does not carry yet (foundation-requests.md) */
+main > .section.grid-container.pale {
+  background-color: var(--paleblue);
+}
+
+main > .section.grid-container.gentle {
+  background-color: var(--gentlegrey);
+}
+
+.grid .grid-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 30px;
+}
+
+.grid .grid-row + .grid-row {
+  margin-top: var(--space-4);
+}
+
+.grid .grid-col + .grid-col {
+  padding-top: 1rem;
+}
+
+@media (width >= 992px) {
+  .grid.cols-6-6 .grid-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid.cols-9-3 .grid-row {
+    grid-template-columns: 825px 255px;
+  }
+
+  .grid.cols-3-9 .grid-row {
+    grid-template-columns: 255px minmax(0, 1fr);
+  }
+
+  .grid.cols-8-4 .grid-row {
+    grid-template-columns: 730px minmax(0, 1fr);
+  }
+
+  .grid .grid-col + .grid-col {
+    padding-top: 0;
+  }
+
+  .grid .grid-col.grid-logos {
+    padding-top: 1rem;
+  }
+}
+
+/* spacing between rows of a section, as the source's stacked rows */
+main > .section > .grid-wrapper + div,
+main > .section > div + .grid-wrapper {
+  margin-top: var(--space-4);
+}
+
+/* the news rail carries its own top spacing */
+main > .section > .grid-wrapper + .teasers-wrapper {
+  margin-top: 0;
+}
+
+/* a row after the news rail: the rail's phone layout ends without the card gap */
+main > .section > .teasers-wrapper + .grid-wrapper {
+  margin-top: calc(var(--space-4) + 1rem);
+}
+
+@media (width >= 992px) {
+  main > .section > .teasers-wrapper + .grid-wrapper {
+    margin-top: var(--space-4);
+  }
+}
+
+/* section heading: kicker (em) + title */
+.grid h2 em {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: var(--fs-display-4);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.grid h2:has(em) {
+  margin-bottom: 2rem;
+}
+
+/* copy opening a side column sits 1rem down on desktop, as the source's padded copy */
+@media (width >= 992px) {
+  .grid .grid-col + .grid-col:not(.grid-logos) > p:first-child {
+    padding-top: 1rem;
+  }
+}
+
+.grid h4 {
+  font-size: var(--fs-display-4);
+}
+
+.grid h5 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--inkblue);
+}
+
+.grid li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.grid p,
+.grid li {
+  overflow-wrap: break-word;
+}
+
+main > .section:not(.ink) .grid strong {
+  color: var(--text-strong);
+}
+
+main > .section.ink .grid a:any-link:not(.button) {
+  color: var(--paleblue);
+}
+
+/* check-mark lists: an item opening with the check icon */
+.grid ul:has(.icon-check) {
+  margin: 0;
+  padding-left: 3.25rem;
+  list-style: none;
+}
+
+.grid ul:has(.icon-check) li {
+  position: relative;
+  clear: left;
+}
+
+.grid li .icon-check {
+  position: absolute;
+  top: 0.281rem;
+  left: -1.75rem;
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.grid li .icon-check img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.grid .grid-lists {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid .grid-lists ul {
+  flex: 1 1 0;
+}
+
+@media (width >= 992px) {
+  .grid .grid-lists {
+    flex-direction: row;
+  }
+}
+
+/* media */
+.grid .grid-col .video {
+  border-radius: 0;
+}
+
+.grid.cols-3-9 .grid-col-3 .video {
+  aspect-ratio: 9 / 16;
+  border-radius: 0.5rem;
+}
+
+/* what to expect: icon cards */
+.grid .grid-expect {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid .grid-expect-item {
+  margin: 0 0 1rem;
+}
+
+.grid .grid-expect h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5625rem;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.grid .grid-expect .icon {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.grid .grid-expect .icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.grid h3:has(+ .grid-expect) {
+  margin: 0;
+  padding: 1rem 0 2.4px;
+}
+
+@media (width >= 992px) {
+  .grid .grid-expect {
+    flex-direction: row;
+    margin: 0 -15px;
+  }
+
+  .grid .grid-expect-item {
+    flex: 1 1 0;
+    margin: 0 15px 1rem;
+  }
+
+  .grid .grid-expect h4 {
+    font-size: 1.25rem;
+    line-height: 1.25;
+  }
+
+  .grid h3:has(+ .grid-expect) {
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+}
+
+/* logo row */
+.grid .grid-logos {
+  display: grid;
+  grid-auto-flow: row;
+  grid-auto-columns: 1fr;
+  place-items: center;
+  row-gap: 1.875rem;
+}
+
+.grid .grid-logos p {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .grid .grid-logos {
+    grid-auto-flow: column;
+    column-gap: 1.875rem;
+  }
+}
+
+/* apply band: next term + one wide CTA */
+.grid.cols-9-3 h3 {
+  text-align: center;
+}
+
+.grid.cols-9-3 h3 strong {
+  color: var(--goldenyellow);
+}
+
+.grid.cols-9-3 a.button {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+main > .section.ink .grid.cols-9-3 a.button.accent {
+  color: var(--blue);
+}
+
+/* related links */
+.grid.links h2 {
+  margin-bottom: 0.5rem;
+}
+
+.grid.links ul {
+  margin: 0;
+  padding-left: 2.5rem;
+}
+
+.grid.links li {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.grid.links a:any-link {
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+@media (width >= 992px) {
+  .grid.links ul {
+    columns: 2 auto;
+  }
+}
+
+/* a sub-module moved into a column (flow) */
+.grid .grid-col > [class$='-wrapper'] {
+  margin: 0;
+  padding: 0;
+}
+
+.grid .grid-col > .default-content-wrapper > :last-child {
+  margin-bottom: 1rem;
+}
+
+/* course pages: decorative icon cards, three across (the source's card deck: col-lg-4, card margin 0 15px 1rem) */
+main > .section > .grid-wrapper + .grid-wrapper:has(> .grid.icon-cards) {
+  margin-top: 0;
+}
+
+.grid.icon-cards .grid-col + .grid-col {
+  padding-top: 0;
+}
+
+.grid.icon-cards .grid-col {
+  padding-bottom: 1rem;
+  text-align: center;
+}
+
+.grid.icon-cards :is(h2, h3, h4) {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.grid.icon-cards .icon {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.grid.icon-cards .icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.grid.icon-cards p {
+  margin: 0;
+  text-align: center;
+}
+
+/* nowrap: cards the source authored in one column stay one row past the viewport below 992px */
+@media (width < 992px) {
+  /* the source clips the overflow at the page (body), not at the section: scoped to these pages */
+  body:has(main .grid.icon-cards.nowrap) {
+    overflow-x: clip;
+  }
+
+  .grid.icon-cards.nowrap .grid-row {
+    grid-auto-columns: 100%;
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    column-gap: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .grid.cols-4-4-4 .grid-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* a copy row authored centred (course rating band) */
+.grid.center-text :is(h2, h3, p) {
+  text-align: center;
+}
+
+/* rows that continue the copy column they were split from: no row gap (the copy after icon cards, a note box) */
+main > .section > .grid-wrapper:has(> .grid.cont),
+main > .section > .grid-wrapper + .stats-wrapper:has(> .stats:not(.aside)),
+main > .section > .grid-wrapper + .costs-wrapper:has(> .costs:not(.aside)) {
+  margin-top: 0;
+}
+
+/* a title-only section heading: the copy column sits 1rem further down, as the source's padded copy */
+.grid.title-gap h2 {
+  margin-bottom: 2rem;
+}
+
+/* a column holding one photo (not a logo row): flush top, rounded as the source's img-rounded-corners */
+.grid.photo .grid-col.grid-logos {
+  display: block;
+  padding-top: 0;
+}
+
+.grid.photo .grid-logos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}

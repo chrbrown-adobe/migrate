@@ -1,0 +1,1753 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:10:12.497Z",
+  "tol": 4,
+  "n": 11,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/admission/online",
+  "at": "2026-12-15T20:45:52.333Z",
+  "docH": 9252
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/admission/online",
+  "at": "2026-12-16T18:10:12.292Z",
+  "docH": 9251
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .col-lg-4 > .card--color-block=:is(.panels.cols-3 .panel, .deck.cards.cols-3.gray .deck-card)",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel.panel-step"
+     },
+     "rows": [
+      {
+       "key": "heading:1. apply online",
+       "role": "heading",
+       "text": "1. apply online",
+       "edsText": "1. apply online",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 126
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 126,
+        "sel": "h3#apply-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 20,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 20,
+        "w": 100,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 115,
+       "y": 20,
+       "w": 100,
+       "h": 100,
+       "absY": 850,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "500",
+       "color": "rgb(10, 51, 112)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 830,
+       "w": 330,
+       "h": 174
+      },
+      "eds": {
+       "x": 15,
+       "y": 830,
+       "w": 330,
+       "h": 174
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel.panel-step"
+     },
+     "rows": [
+      {
+       "key": "heading:2. confirm details",
+       "role": "heading",
+       "text": "2. confirm details",
+       "edsText": "2. confirm details",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 126
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 126,
+        "sel": "h3#confirm-details",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 20,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 20,
+        "w": 100,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 115,
+       "y": 20,
+       "w": 100,
+       "h": 100,
+       "absY": 1057,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "500",
+       "color": "rgb(10, 51, 112)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1037,
+       "w": 330,
+       "h": 174
+      },
+      "eds": {
+       "x": 15,
+       "y": 1037,
+       "w": 330,
+       "h": 174
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel.panel-step"
+     },
+     "rows": [
+      {
+       "key": "heading:3. transfer your credits",
+       "role": "heading",
+       "text": "3. transfer your credits",
+       "edsText": "3. transfer your credits",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 126
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 126,
+        "sel": "h3#transfer-your-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 20,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 20,
+        "w": 100,
+        "h": 100,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 115,
+       "y": 20,
+       "w": 100,
+       "h": 100,
+       "absY": 1263,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "500",
+       "color": "rgb(10, 51, 112)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1243,
+       "w": 330,
+       "h": 174
+      },
+      "eds": {
+       "x": 15,
+       "y": 1243,
+       "w": 330,
+       "h": 174
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "heading:for an associate degree:",
+       "role": "heading",
+       "text": "for an associate degree:",
+       "edsText": "for an associate degree:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 34,
+        "sel": "h3#for-an-associate-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:up to 45 credits",
+       "role": "text",
+       "text": "up to 45 credits",
+       "edsText": "up to 45 credits",
+       "byPosition": false,
+       "origin": {
+        "x": 84,
+        "y": 55,
+        "w": 162,
+        "h": 39
+       },
+       "eds": {
+        "x": 84,
+        "y": 55,
+        "w": 162,
+        "h": 39,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/26/500",
+        "eds": "26/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4706,
+       "w": 330,
+       "h": 114
+      },
+      "eds": {
+       "x": 15,
+       "y": 4706,
+       "w": 330,
+       "h": 114
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "heading:for a bachelor's degree:",
+       "role": "heading",
+       "text": "for a bachelor's degree:",
+       "edsText": "for a bachelor's degree:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 34,
+        "sel": "h3#for-a-bachelors-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:up to 90 credits",
+       "role": "text",
+       "text": "up to 90 credits",
+       "edsText": "up to 90 credits",
+       "byPosition": false,
+       "origin": {
+        "x": 83,
+        "y": 55,
+        "w": 164,
+        "h": 39
+       },
+       "eds": {
+        "x": 83,
+        "y": 55,
+        "w": 164,
+        "h": 39,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/26/500",
+        "eds": "26/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4852,
+       "w": 330,
+       "h": 114
+      },
+      "eds": {
+       "x": 15,
+       "y": 4852,
+       "w": 330,
+       "h": 114
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "heading:for a master's degree:",
+       "role": "heading",
+       "text": "for a master's degree:",
+       "edsText": "for a master's degree:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 34,
+        "sel": "h3#for-a-masters-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:up to 12 credits",
+       "role": "text",
+       "text": "up to 12 credits",
+       "edsText": "up to 12 credits",
+       "byPosition": false,
+       "origin": {
+        "x": 85,
+        "y": 55,
+        "w": 160,
+        "h": 39
+       },
+       "eds": {
+        "x": 85,
+        "y": 55,
+        "w": 160,
+        "h": 39,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/26/500",
+        "eds": "26/26/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4997,
+       "w": 330,
+       "h": 114
+      },
+      "eds": {
+       "x": 15,
+       "y": 4997,
+       "w": 330,
+       "h": 114
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-item .accordion-trigger=.accordion.classic .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 11,
+   "edsMatches": 11,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#8337cb8e82ba4122889228198634af58-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:undergraduate admission requirements",
+       "role": "text",
+       "text": "undergraduate admission requirements",
+       "edsText": "undergraduate admission requirements",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h2#undergraduate-admission-requirements",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "undergraduate admission requirements",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 209,
+       "h": 49,
+       "absY": 6674,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:undergraduate admission requirements"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6656,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6656,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#8337cb8e82ba4122889228198634af58-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:graduate admission requirements",
+       "role": "text",
+       "text": "graduate admission requirements",
+       "edsText": "graduate admission requirements",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h2#graduate-admission-requirements",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "graduate admission requirements",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 162,
+       "h": 49,
+       "absY": 6762,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:graduate admission requirements"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6744,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6744,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can you apply for college online?",
+       "role": "text",
+       "text": "can you apply for college online?",
+       "edsText": "can you apply for college online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#can-you-apply-for-college-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-0-t",
+       "text": "can you apply for college online?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 262,
+       "h": 22,
+       "absY": 7242,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can you apply for college online?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7224,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7224,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do i ever need to travel to nh?",
+       "role": "text",
+       "text": "do i ever need to travel to nh?",
+       "edsText": "do i ever need to travel to nh?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#do-i-ever-need-to-travel-to-nh",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-1-t",
+       "text": "do i ever need to travel to nh?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 245,
+       "h": 22,
+       "absY": 7302,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do i ever need to travel to nh?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7284,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7284,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what states are snhu students from?",
+       "role": "text",
+       "text": "what states are snhu students from?",
+       "edsText": "what states are snhu students from?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-states-are-snhu-students-from",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-2-t",
+       "text": "what states are snhu students from?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 252,
+       "h": 49,
+       "absY": 7362,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what states are snhu students from?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7344,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7344,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how long does it take to get accepted to",
+       "role": "text",
+       "text": "how long does it take to get accepted to snhu online?",
+       "edsText": "how long does it take to get accepted to snhu online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#how-long-does-it-take-to-get-accepted-to-snhu-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-3-t",
+       "text": "how long does it take to get accepted to snhu online?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 223,
+       "h": 49,
+       "absY": 7450,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how long does it take to get accepted to"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7432,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7432,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is it hard to get into snhu online?",
+       "role": "text",
+       "text": "is it hard to get into snhu online?",
+       "edsText": "is it hard to get into snhu online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#is-it-hard-to-get-into-snhu-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-4-t",
+       "text": "is it hard to get into snhu online?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 208,
+       "h": 49,
+       "absY": 7537,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is it hard to get into snhu online?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7519,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7519,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how do i get into snhu online?",
+       "role": "text",
+       "text": "how do i get into snhu online?",
+       "edsText": "how do i get into snhu online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#how-do-i-get-into-snhu-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-5-t",
+       "text": "how do i get into snhu online?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 248,
+       "h": 22,
+       "absY": 7624,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how do i get into snhu online?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7606,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7606,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-6"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is an snhu online degree respected?",
+       "role": "text",
+       "text": "is an snhu online degree respected?",
+       "edsText": "is an snhu online degree respected?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#is-an-snhu-online-degree-respected",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-6-t",
+       "text": "is an snhu online degree respected?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 201,
+       "h": 49,
+       "absY": 7685,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is an snhu online degree respected?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7667,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7667,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-7"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do employers recognize snhu?",
+       "role": "text",
+       "text": "do employers recognize snhu?",
+       "edsText": "do employers recognize snhu?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#do-employers-recognize-snhu",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-7-t",
+       "text": "do employers recognize snhu?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 248,
+       "h": 22,
+       "absY": 7772,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do employers recognize snhu?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7754,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7754,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 10,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#db612b2b169749a5a9dcd0f39023bf65-8"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do online degrees say online on the dipl",
+       "role": "text",
+       "text": "do online degrees say online on the diploma?",
+       "edsText": "do online degrees say online on the diploma?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#do-online-degrees-say-online-on-the-diploma",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-8-t",
+       "text": "do online degrees say online on the diploma?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 253,
+       "h": 49,
+       "absY": 7832,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do online degrees say online on the dipl"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7814,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7814,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 17,
+  "within": 23,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

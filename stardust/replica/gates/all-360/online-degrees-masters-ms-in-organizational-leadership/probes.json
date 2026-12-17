@@ -1,0 +1,99 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-16T19:05:57.992Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/all-360/online-degrees-masters-ms-in-organizational-leadership/live-snapshot.json",
+  "capturedAt": "2026-12-15T23:56:37.082Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 5,
+   "missingButtons": 3,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 3,
+   "findings": 11,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [
+   "#innerNavbar=.inner-nav"
+  ],
+  "reason": "In-page nav (360): which links show in the slid strip is scroll-spy state of the settle, not content. Source spy (www.min.js InnerNavigationController) activates the last link only while the line (header+nav+110px) is inside its 141px [data-rendering] container; the settle scrolls in 400px steps, so it hits or skips it by load-time layout. Evidence: healthcare-statistics frozen snapshot shows the strip slid to Tuition & Fees, two live re-captures with the same settle (spy-trace.mjs, 2026-12-16) show it on Online Experience; all nav links are served",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 31,
+   "textNodes": 343,
+   "controls": 104,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.section.inner-nav-container",
+    "path": "nav.inner-nav-bar > ul > li > a",
+    "text": "how to apply",
+    "cutMin": 98,
+    "cutMax": 98
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.section.inner-nav-container",
+    "path": "nav.inner-nav-bar > ul > li > a",
+    "text": "how to apply",
+    "cutMin": 82,
+    "cutMax": 82
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 28,
+   "textNodes": 357,
+   "controls": 102,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 22,
+   "within": 24,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

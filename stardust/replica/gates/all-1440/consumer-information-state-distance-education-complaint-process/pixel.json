@@ -1,0 +1,207 @@
+{
+  "a": "stardust/replica/gates/all-1440/consumer-information-state-distance-education-complaint-process/origin.png",
+  "b": "stardust/replica/gates/all-1440/consumer-information-state-distance-education-complaint-process/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2064,
+    "mode": "overlap"
+  },
+  "heightDelta": 3,
+  "differingPixels": 56906,
+  "pct": 1.91,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/consumer-information-state-distance-education-complaint-process/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.53,
+  "textBoxes": 103,
+  "textPixels": 690748,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2
+    },
+    {
+      "y0": 2000,
+      "y1": 2064,
+      "pct": 5.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.49,
+    "differingPixels": 14639,
+    "compared": {
+      "width": 1440,
+      "height": 2067,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 914,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 1013,
+        "shift": -1,
+        "cumulative": -3
+      }
+    ],
+    "maxOffset": 3,
+    "totalShift": 3,
+    "insertedRows": 0,
+    "deletedRows": 3,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 2
+      },
+      {
+        "y0": 2000,
+        "y1": 2067,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/consumer-information-state-distance-education-complaint-process/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 21,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/state-distance-education-complaint-process",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/state-distance-education-complaint-process",
+      "source": "https://www.snhu.edu/consumer-information/state-distance-education-complaint-process",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7d4307e16c41e02c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "1c4610d8d1b922e6",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "4ba6fd92494426f7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "82005a2a3a91f69f",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block link-card": "e7d4c274f4f7550c"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 77,
+          "controls": 50,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 77,
+          "controls": 46,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 7,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T16:08:51.788Z"
+  }
+}

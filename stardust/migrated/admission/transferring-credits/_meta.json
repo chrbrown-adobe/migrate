@@ -1,0 +1,153 @@
+{
+  "slug": "admission-transferring-credits",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "text-card",
+    "deck",
+    "panels",
+    "carousel",
+    "accordion",
+    "link-card",
+    "contact"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Transfer College Credits | Online at SNHU",
+    "description": "When you apply to SNHU, we'll perform an official credit evaluation free of charge to help you transfer up 90 credits of previous coursework.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Transfer College Credits | Online at SNHU",
+    "description": "When you apply to SNHU, we'll perform an official credit evaluation free of charge to help you transfer up 90 credits of previous coursework.",
+    "url": "https://www.snhu.edu/admission/transferring-credits"
+  },
+  "migratedAt": "2026-12-16T05:11:10Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "6a4928a4b882",
+  "sourceProposedSha": "e9b80522be3b",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box subtitle",
+    "deck cards cols-2",
+    "deck cards cols-3 gray",
+    "carousel video"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-1.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/admission-transferring-credits.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 9",
+    "content-fidelity": "verbatim from stardust/current/pages/admission-transferring-credits.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 9"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 30,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/online/term-start-dates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/community-college-partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/work-life-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/military-transfer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-to-get-a-bachelors-degree-faster",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/community-college-partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/work-life-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/military-transfer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "admission/transferring-credits/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "admission/transferring-credits/_meta.json",
+  "driverVersion": "1"
+}

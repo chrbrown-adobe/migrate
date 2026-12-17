@@ -1,0 +1,42 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "contact",
+  "title": "Contact box",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "groups",
+      "class": "groups",
+      "description": "article contact cards with several groups (media library, consumer information, sexual assault): one ruled group per row, as the source contact card draws each label block"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".contact-head",
+      "description": "blue title bar"
+    },
+    {
+      "part": "address",
+      "selector": "address",
+      "description": "label line, phone and mail links"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true
+    },
+    {
+      "name": "address",
+      "type": "richtext",
+      "part": "address",
+      "required": true,
+      "description": "one paragraph per line; the line without a link is the bold label"
+    }
+  ]
+}

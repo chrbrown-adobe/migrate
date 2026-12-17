@@ -1,0 +1,179 @@
+{
+  "a": "stardust/replica/gates/wide-2560/about-us-diversity-and-inclusion/origin.png",
+  "b": "stardust/replica/gates/wide-2560/about-us-diversity-and-inclusion/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4811,
+    "mode": "overlap"
+  },
+  "heightDelta": 50,
+  "differingPixels": 422346,
+  "pct": 3.43,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/about-us-diversity-and-inclusion/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2
+    },
+    {
+      "y0": 4500,
+      "y1": 4811,
+      "pct": 17
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.25,
+    "differingPixels": 155298,
+    "compared": {
+      "width": 2560,
+      "height": 4861,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2116,
+        "shift": -12,
+        "cumulative": -12
+      },
+      {
+        "y": 2195,
+        "shift": -7,
+        "cumulative": -19
+      },
+      {
+        "y": 2653,
+        "shift": -16,
+        "cumulative": -35
+      },
+      {
+        "y": 3623,
+        "shift": -15,
+        "cumulative": -50
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 50,
+    "insertedRows": 0,
+    "deletedRows": 50,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.3,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.7,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.1,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 2
+      },
+      {
+        "y0": 4500,
+        "y1": 4861,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/about-us-diversity-and-inclusion/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 50,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 50px total — −12px at y=2116, −7px at y=2195, −16px at y=2653, −15px at y=3623 (bound 49px)"
+}

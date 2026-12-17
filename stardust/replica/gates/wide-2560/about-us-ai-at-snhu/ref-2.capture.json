@@ -1,0 +1,38 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/ai-at-snhu",
+  "width": 2560,
+  "vh": 900,
+  "height": 5587,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 8,
+    "chains": 6,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "at": "2026-12-16T19:29:56.743Z"
+}

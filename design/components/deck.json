@@ -1,0 +1,98 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "deck",
+  "title": "Card deck",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "areas",
+      "class": "areas"
+    },
+    {
+      "name": "tiles",
+      "class": "tiles"
+    },
+    {
+      "name": "logos",
+      "class": "logos"
+    },
+    {
+      "name": "profiles",
+      "class": "profiles"
+    },
+    {
+      "name": "stories",
+      "class": "stories"
+    },
+    {
+      "name": "quotes",
+      "class": "quotes"
+    },
+    {
+      "name": "plain",
+      "class": "plain",
+      "description": "quotes with the source minimal card-group header: title on white, no gray bar"
+    },
+    {
+      "name": "bleed",
+      "class": "bleed",
+      "description": "cards from the source .card-full-bleed: image edge to edge, 22/26 titles from 992px"
+    },
+    {
+      "name": "byline",
+      "class": "byline",
+      "description": "stories whose cards carry a date + category byline at 0.8rem"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".deck-head",
+      "description": "the deck heading"
+    },
+    {
+      "part": "card",
+      "selector": ".deck-card",
+      "repeats": true,
+      "description": "one card: optional title heading, media, body (text + footer CTA)"
+    },
+    {
+      "part": "foot",
+      "selector": ".deck-foot",
+      "description": "optional CTA row after the cards"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "part": "card",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "body",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "foot"
+    }
+  ]
+}

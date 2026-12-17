@@ -1,0 +1,252 @@
+.accordion .accordion-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 1rem 2.625rem 1rem 1rem;
+  border-bottom: 1px solid rgb(0 0 0 / 72%);
+  font: 400 1rem/1.7 var(--font);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.accordion .accordion-trigger p {
+  margin: 0;
+}
+
+.accordion .accordion-trigger::after {
+  content: ' ';
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-right: 2px solid rgb(0 0 0 / 72%);
+  border-bottom: 2px solid rgb(0 0 0 / 72%);
+  rotate: 45deg;
+}
+
+.accordion .accordion-trigger:hover:not([aria-expanded='true']) {
+  border-bottom-color: var(--inkblue);
+  font-weight: 700;
+  color: var(--inkblue);
+}
+
+.accordion .accordion-trigger:hover::after {
+  border-color: var(--inkblue);
+}
+
+.accordion .accordion-trigger[aria-expanded='true'] {
+  border-bottom-color: transparent;
+  font-weight: 700;
+  color: var(--inkblue);
+}
+
+.accordion .accordion-trigger[aria-expanded='true']::after {
+  top: 1.4rem;
+  border-color: var(--inkblue);
+  rotate: 225deg;
+}
+
+.accordion .accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  padding: 0 1.25rem;
+}
+
+.accordion .accordion-trigger[aria-expanded='true'] + .accordion-panel {
+  grid-template-rows: 1fr;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--inkblue);
+}
+
+.accordion .accordion-inner {
+  overflow: hidden;
+}
+
+.accordion .accordion-content > :last-child {
+  margin-bottom: 0;
+}
+
+/* FAQ: centred title, a 730px column on desktop */
+.accordion.faq {
+  margin: 0 auto;
+  padding-bottom: 1rem;
+}
+
+.accordion.faq .accordion-title h3 {
+  text-align: center;
+}
+
+/* references */
+.accordion.references {
+  padding-bottom: 1rem;
+}
+
+@media (width >= 992px) {
+  .accordion.faq,
+  .accordion.references {
+    max-width: 730px;
+    margin: 0 auto;
+    padding-bottom: 1.625rem;
+  }
+}
+
+/* program pages: a left-aligned title (heading + lead) and the source's block spacing */
+.accordion.program {
+  padding-bottom: 1rem;
+}
+
+.accordion.program .accordion-title h2 em,
+.accordion.faq .accordion-title h2 em {
+  font-size: var(--fs-display-4);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.accordion.faq .accordion-title h2 {
+  text-align: center;
+}
+
+.accordion.program .accordion-content li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.accordion.program .accordion-content .button-wrapper {
+  display: inline-block;
+  margin: 0 1rem 1rem 0;
+}
+
+/* a portrait inside an answer, floated as on the source */
+.accordion .accordion-content p img {
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 8px;
+}
+
+.accordion .accordion-content::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+@media (width >= 768px) {
+  .accordion .accordion-content p img {
+    float: right;
+    margin: 4px 4px 20px 20px;
+  }
+}
+
+@media (width >= 992px) {
+  .accordion.program {
+    padding-bottom: 1.625rem;
+  }
+}
+
+/* classic (classic template FAQ / references): flat rows with a plus / minus mark, odd rows
+   tinted, the open answer on gray. Lifted from stardust/prototypes/classic.css (.faq) */
+.accordion.classic {
+  margin: 1rem 0;
+}
+
+.accordion.classic .accordion-items {
+  border-top: 1px solid rgb(0 0 0 / 7%);
+}
+
+.accordion.classic .accordion-items .accordion-trigger {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgb(0 0 0 / 7%);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.accordion.classic .accordion-items .accordion-trigger :is(h2, h3, h4) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+/* the question runs the full row; the mark sits in its last 1.5rem, as the source's title + icon */
+.accordion.classic .accordion-items .accordion-trigger :is(p, h2, h3, h4) {
+  padding-right: 1.5rem;
+}
+
+.accordion.classic .accordion-items .accordion-trigger:nth-child(4n + 1) {
+  background-color: rgb(239 239 239 / 25%);
+}
+
+.accordion.classic .accordion-items .accordion-trigger:hover,
+.accordion.classic .accordion-items .accordion-trigger[aria-expanded='true'] {
+  border-bottom-color: rgb(0 0 0 / 7%);
+  background-color: var(--gray);
+  color: var(--text);
+  transition: all 0.1s ease;
+}
+
+.accordion.classic .accordion-items .accordion-trigger::before,
+.accordion.classic .accordion-items .accordion-trigger::after,
+.accordion.classic .accordion-items .accordion-trigger[aria-expanded='true']::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 1.25rem;
+  width: 13px;
+  height: 3px;
+  border: 0;
+  background-color: var(--brightblue);
+  rotate: none;
+}
+
+.accordion.classic .accordion-items .accordion-trigger::after {
+  rotate: -90deg;
+}
+
+.accordion.classic .accordion-items .accordion-trigger[aria-expanded='true']::after {
+  rotate: none;
+}
+
+.accordion.classic .accordion-items .accordion-panel {
+  padding: 0;
+}
+
+.accordion.classic .accordion-items .accordion-trigger[aria-expanded='true'] + .accordion-panel {
+  padding: 1em 1.5em;
+  border-bottom: 1px solid rgb(0 0 0 / 7%);
+  background-color: var(--gray);
+}
+
+.accordion.classic .accordion-content > :last-child {
+  margin-bottom: 1rem;
+}
+
+.accordion.classic .accordion-content :is(ul, ol) {
+  margin: 0 0 1rem;
+  padding-left: 40px;
+}
+
+.accordion.classic .accordion-content li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.accordion.classic .accordion-content p img {
+  border-radius: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accordion.classic .accordion-items .accordion-trigger:hover {
+    transition: none;
+  }
+}
+
+/* an answer loaded from its fragment (article template: answers holding tables): the fragment's
+   sections are the runs between the source's <hr> rules, drawn back as a rule between them */
+.accordion .accordion-content .section + .section::before {
+  content: '';
+  display: block;
+  margin: 1rem 0;
+  border-top: 1px solid rgb(0 0 0 / 10%);
+}

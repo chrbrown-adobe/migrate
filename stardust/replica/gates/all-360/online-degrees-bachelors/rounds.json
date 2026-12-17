@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round cap at 360: units residual = 3 span-vs-paragraph rows (DA cannot carry inline spans) + story card 70 px short (pipeline drops empty &nbsp; paragraphs); pixel 0.91 % aligned, Δh 71, content 0/0 pass; overrides.json waives units",
+          "at": "2026-12-16T02:04:48.736Z",
+          "counted": 0
+        }
+      ]
+    }
+  }
+}

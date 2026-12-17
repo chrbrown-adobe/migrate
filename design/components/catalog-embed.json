@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "catalog-embed",
+  "title": "Catalog embed",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "config",
+      "selector": ".catalog-embed-config",
+      "description": "the authored config rows, kept hidden"
+    },
+    {
+      "part": "mount",
+      "selector": "#kuali-catalog",
+      "description": "the Kuali catalog app's mount; the runtime hydrates and themes it"
+    }
+  ],
+  "properties": [
+    {
+      "name": "subdomain",
+      "type": "text",
+      "part": "config",
+      "required": true,
+      "description": "the Kuali tenant origin (https://<tenant>.kuali.co)"
+    },
+    {
+      "name": "catalog",
+      "type": "text",
+      "part": "config",
+      "required": true,
+      "description": "the Kuali catalog id"
+    }
+  ]
+}

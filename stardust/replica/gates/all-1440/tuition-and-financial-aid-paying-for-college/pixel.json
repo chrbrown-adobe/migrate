@@ -1,0 +1,296 @@
+{
+  "a": "stardust/replica/gates/all-1440/tuition-and-financial-aid-paying-for-college/origin.png",
+  "b": "stardust/replica/gates/all-1440/tuition-and-financial-aid-paying-for-college/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6440,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 52677,
+  "pct": 0.57,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/tuition-and-financial-aid-paying-for-college/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.37,
+  "textBoxes": 242,
+  "textPixels": 1752947,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6440,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.57,
+    "differingPixels": 52677,
+    "compared": {
+      "width": 1440,
+      "height": 6440,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.4,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6440,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 0.58,
+      "steps": 1,
+      "totalShift": 1
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid/paying-for-college",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid/paying-for-college",
+      "source": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "5ca643b5ec6560c5",
+      "options": "8a9d0203c520c6bb",
+      "reference": "7c678f3014d3d9cd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "519fdd448a79ee41",
+      "instruments": "5014c7b0f991df80",
+      "page content": "9eb506185c1c6146",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block carousel": "a3eae2b1261d1d12",
+      "block contact": "d0ed3e6323fb3d30",
+      "block deck": "0ea7693c4ae15ceb",
+      "block feature": "a193f909943c7871",
+      "block hero": "8119051ba1a0d5d1",
+      "block link-card": "e7d4c274f4f7550c",
+      "block panels": "7d47c80810d422ea",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 3,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 3,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 139,
+          "controls": 59,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 139,
+          "controls": 55,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 3,
+          "within": 6,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T16:42:19.746Z"
+  }
+}

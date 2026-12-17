@@ -1,0 +1,1142 @@
+{
+  "generatedAt": "2026-12-16T22:48:20.805Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.snhu.edu/",
+    "liveHost": "main--e6d01cfb--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 116,
+    "prototyped": 116,
+    "deployed": 116,
+    "optimised": 17
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 99,
+    "optimised": 17
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "deployed",
+      "templateId": "index",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-accessibility",
+      "path": "/about-us/accessibility",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-accreditations",
+      "path": "/about-us/accreditations",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-ai-at-snhu",
+      "path": "/about-us/ai-at-snhu",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-cares-act",
+      "path": "/about-us/cares-act",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-contact-us",
+      "path": "/about-us/contact-us",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-diversity-and-inclusion",
+      "path": "/about-us/diversity-and-inclusion",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "path": "/about-us/faculty-at-snhu",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-faqs",
+      "path": "/about-us/faqs",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "path": "/about-us/leadership-and-history",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-media-library",
+      "path": "/about-us/media-library",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-newsroom",
+      "path": "/about-us/newsroom",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-partnerships",
+      "path": "/about-us/partnerships",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-social-impact",
+      "path": "/about-us/social-impact",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-social-impact-community-partnerships",
+      "path": "/about-us/social-impact/community-partnerships",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-university-store",
+      "path": "/about-us/university-store",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us-why-snhu",
+      "path": "/about-us/why-snhu",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission",
+      "path": "/admission",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-academic-calendars",
+      "path": "/admission/academic-calendars",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-academic-catalogs",
+      "path": "/admission/academic-catalogs",
+      "stage": "deployed",
+      "templateId": "admission-academic-catalogs",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-apply-now",
+      "path": "/admission/apply-now",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-online",
+      "path": "/admission/online",
+      "stage": "deployed",
+      "templateId": "admission-online",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-request-information",
+      "path": "/admission/request-information",
+      "stage": "optimised",
+      "templateId": "admission-request-information",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "admission-technical-requirements",
+      "path": "/admission/technical-requirements",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-transferring-credits",
+      "path": "/admission/transferring-credits",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "admission-transferring-credits-finish-your-degree",
+      "path": "/admission/transferring-credits/finish-your-degree",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "consumer-information",
+      "path": "/consumer-information",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "consumer-information-campus-complaint-process",
+      "path": "/consumer-information/campus-complaint-process",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-drug-and-alcohol-policy",
+      "path": "/consumer-information/drug-and-alcohol-policy",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+      "path": "/consumer-information/financial-aid-offer-terms-and-conditions",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-hazing-transparency-reports",
+      "path": "/consumer-information/hazing-transparency-reports",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+      "path": "/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement",
+      "stage": "deployed",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "consumer-information-security-reports-jeanne-clery",
+      "path": "/consumer-information/security-reports-jeanne-clery",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-sexual-assault-victims-services",
+      "path": "/consumer-information/sexual-assault-victims-services",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-sexual-offender-registry-information",
+      "path": "/consumer-information/sexual-offender-registry-information",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-state-authorizations",
+      "path": "/consumer-information/state-authorizations",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-state-distance-education-complaint-process",
+      "path": "/consumer-information/state-distance-education-complaint-process",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-title-ix-sexual-misconduct",
+      "path": "/consumer-information/title-ix-sexual-misconduct",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "consumer-information-withdrawal-policy",
+      "path": "/consumer-information/withdrawal-policy",
+      "stage": "deployed",
+      "templateId": "consumer-information-withdrawal-policy",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "fragments-article-about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+      "path": "/fragments/article/about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": true,
+      "openFindings": 2
+    },
+    {
+      "slug": "fragments-article-about-us-cares-act-corona-virus-response-and-relief-supplemental-ap",
+      "path": "/fragments/article/about-us-cares-act-corona-virus-response-and-relief-supplemental-ap",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "fragments-article-about-us-cares-act-the-higher-education-emergency-relief-fund-iii-h",
+      "path": "/fragments/article/about-us-cares-act-the-higher-education-emergency-relief-fund-iii-h",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-aviation",
+      "path": "/fragments/article/admission-technical-requirements-aviation",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 4
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-computer-science",
+      "path": "/fragments/article/admission-technical-requirements-computer-science",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-computer-science-2",
+      "path": "/fragments/article/admission-technical-requirements-computer-science-2",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 4
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-engineering-and-construction-management",
+      "path": "/fragments/article/admission-technical-requirements-engineering-and-construction-management",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 4
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-game-design-and-development",
+      "path": "/fragments/article/admission-technical-requirements-game-design-and-development",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-game-design-and-development-2",
+      "path": "/fragments/article/admission-technical-requirements-game-design-and-development-2",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-graphic-design",
+      "path": "/fragments/article/admission-technical-requirements-graphic-design",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 2
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-information-technology",
+      "path": "/fragments/article/admission-technical-requirements-information-technology",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "fragments-static-about-us-ai-at-snhu-definitions",
+      "path": "/fragments/static/about-us-ai-at-snhu-definitions",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 4
+    },
+    {
+      "slug": "fragments-static-about-us-ai-at-snhu-roles-and-responsibility",
+      "path": "/fragments/static/about-us-ai-at-snhu-roles-and-responsibility",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 4
+    },
+    {
+      "slug": "fragments-static-tuition-and-financial-aid-online-online-graduate-programs",
+      "path": "/fragments/static/tuition-and-financial-aid-online-online-graduate-programs",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "fragments-static-tuition-and-financial-aid-online-online-undergraduate-programs",
+      "path": "/fragments/static/tuition-and-financial-aid-online-online-undergraduate-programs",
+      "stage": "deployed",
+      "templateId": "fragment",
+      "isTemplate": false,
+      "openFindings": 3
+    },
+    {
+      "slug": "online-degrees",
+      "path": "/online-degrees",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-accelerated-degree-programs",
+      "path": "/online-degrees/accelerated-degree-programs",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-accounting-and-finance",
+      "path": "/online-degrees/accounting-and-finance",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-associate",
+      "path": "/online-degrees/associate",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-bachelors",
+      "path": "/online-degrees/bachelors",
+      "stage": "deployed",
+      "templateId": "online-degrees-bachelors",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-business-administration",
+      "path": "/online-degrees/bachelors/bs-in-business-administration",
+      "stage": "deployed",
+      "templateId": "online-degrees-bachelors-bs-in-business-administration",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-health-science",
+      "path": "/online-degrees/bachelors/bs-in-health-science",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-business",
+      "path": "/online-degrees/business",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-certificates",
+      "path": "/online-degrees/certificates",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes",
+      "path": "/online-degrees/classes",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-ai-training-course",
+      "path": "/online-degrees/classes/ai-training-course",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-applied-statistics",
+      "path": "/online-degrees/classes/applied-statistics",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-cyber-security-foundations",
+      "path": "/online-degrees/classes/cyber-security-foundations",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-digital-marketing",
+      "path": "/online-degrees/classes/digital-marketing",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-energy-and-society",
+      "path": "/online-degrees/classes/energy-and-society",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-entrepreneurship",
+      "path": "/online-degrees/classes/entrepreneurship",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-financial-accounting",
+      "path": "/online-degrees/classes/financial-accounting",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-foundations-in-software-development",
+      "path": "/online-degrees/classes/foundations-in-software-development",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-design",
+      "path": "/online-degrees/classes/fundamentals-of-design",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-information-technology",
+      "path": "/online-degrees/classes/fundamentals-of-information-technology",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-healthcare-statistics",
+      "path": "/online-degrees/classes/healthcare-statistics",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-human-resource-functions",
+      "path": "/online-degrees/classes/human-resource-functions",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-communication",
+      "path": "/online-degrees/classes/introduction-to-communication",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-creative-writing",
+      "path": "/online-degrees/classes/introduction-to-creative-writing",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-psychology",
+      "path": "/online-degrees/classes/introduction-to-psychology",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-scripting",
+      "path": "/online-degrees/classes/introduction-to-scripting",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-introductory-drawing",
+      "path": "/online-degrees/classes/introductory-drawing",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-managing-and-leading-in-business",
+      "path": "/online-degrees/classes/managing-and-leading-in-business",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-medical-terminology",
+      "path": "/online-degrees/classes/medical-terminology",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-project-management",
+      "path": "/online-degrees/classes/project-management",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "path": "/online-degrees/classes/role-of-data-analysis-in-organizations",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-classes-the-heart-of-mathematics",
+      "path": "/online-degrees/classes/the-heart-of-mathematics",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-computer-science",
+      "path": "/online-degrees/computer-science",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-criminal-justice",
+      "path": "/online-degrees/criminal-justice",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-cybersecurity",
+      "path": "/online-degrees/cybersecurity",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "online-degrees-education",
+      "path": "/online-degrees/education",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-graphic-design",
+      "path": "/online-degrees/graphic-design",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-health",
+      "path": "/online-degrees/health",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-liberal-arts",
+      "path": "/online-degrees/liberal-arts",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-masters",
+      "path": "/online-degrees/masters",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+      "path": "/online-degrees/masters/med-in-curriculum-and-instruction",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-masters-ms-in-organizational-leadership",
+      "path": "/online-degrees/masters/ms-in-organizational-leadership",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-math-and-science",
+      "path": "/online-degrees/math-and-science",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-professional-development",
+      "path": "/online-degrees/professional-development",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "online-degrees-psychology",
+      "path": "/online-degrees/psychology",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-social-sciences",
+      "path": "/online-degrees/social-sciences",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-stem",
+      "path": "/online-degrees/stem",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "online-degrees-technology-engineering",
+      "path": "/online-degrees/technology-engineering",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "privacy-policy",
+      "path": "/privacy-policy",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "privacy-policy-communication-preferences",
+      "path": "/privacy-policy/communication-preferences",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "program-finder",
+      "path": "/program-finder",
+      "stage": "deployed",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "program-finder-minors",
+      "path": "/program-finder/minors",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "search",
+      "path": "/search",
+      "stage": "deployed",
+      "templateId": "search",
+      "isTemplate": true,
+      "openFindings": 3
+    },
+    {
+      "slug": "student-experience",
+      "path": "/student-experience",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "student-experience-career",
+      "path": "/student-experience/career",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "student-experience-graduation",
+      "path": "/student-experience/graduation",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "student-experience-graduation-event-schedule",
+      "path": "/student-experience/graduation/event-schedule",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "student-experience-military-student-experience",
+      "path": "/student-experience/military-student-experience",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "tuition-and-financial-aid",
+      "path": "/tuition-and-financial-aid",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "path": "/tuition-and-financial-aid/online",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "path": "/tuition-and-financial-aid/paying-for-college",
+      "stage": "deployed",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 1
+    }
+  ],
+  "templates": [
+    {
+      "id": "admission-academic-catalogs",
+      "archetype": "admission-academic-catalogs",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "admission-online",
+      "archetype": "admission-online",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "admission-request-information",
+      "archetype": "admission-request-information",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "article",
+      "archetype": "about-us-accessibility",
+      "pageCount": 23,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 11,
+        "optimised": 12
+      }
+    },
+    {
+      "id": "consumer-information-withdrawal-policy",
+      "archetype": "consumer-information-withdrawal-policy",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "form",
+      "archetype": "admission-apply-now",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "fragment",
+      "archetype": "fragments-article-about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+      "pageCount": 15,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 15,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "index",
+      "archetype": "index",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "listing",
+      "archetype": "about-us-newsroom",
+      "pageCount": 24,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 21,
+        "optimised": 3
+      }
+    },
+    {
+      "id": "online-degrees-bachelors",
+      "archetype": "online-degrees-bachelors",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "online-degrees-bachelors-bs-in-business-administration",
+      "archetype": "online-degrees-bachelors-bs-in-business-administration",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "program",
+      "archetype": "online-degrees-bachelors-bs-in-health-science",
+      "pageCount": 25,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 25,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "search",
+      "archetype": "search",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "static",
+      "archetype": "about-us",
+      "pageCount": 20,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 19,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 9,
+    "converted": 9
+  },
+  "quality": {
+    "overall": 21,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 0,
+      "content-conversion": null,
+      "ai-search": 0,
+      "cross-page": 62
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 107,
+      "P3": 14
+    },
+    "history": [
+      21,
+      21,
+      21
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "platform-migration": 116,
+      "out-of-scope": 21,
+      "design-pass": 5
+    },
+    "byAutofix": {
+      "pending": 119
+    }
+  }
+}

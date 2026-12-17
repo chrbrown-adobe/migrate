@@ -1,0 +1,57 @@
+{
+  "round": "iter1",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/diff-iter1.png",
+    "json": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/pixel-iter1.json",
+    "pct": 0.01,
+    "alignedPct": 0.01,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T19:17:11.788Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 1,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/units-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live-snapshot.json",
+    "capturedAt": "2026-12-15T19:17:01.033Z",
+    "contentHash": "sha256:8f6d1be55140317c70cd4d7db1e048b68979a65d51f10269af5bc4e25a84f200"
+  },
+  "structural": 9,
+  "nothingLost": 0,
+  "at": "2026-12-15T19:19:54.524Z"
+}

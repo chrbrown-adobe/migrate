@@ -1,0 +1,480 @@
+{
+  "a": "stardust/replica/gates/all-360/online-degrees-classes/origin.png",
+  "b": "stardust/replica/gates/all-360/online-degrees-classes/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8884,
+    "mode": "overlap"
+  },
+  "heightDelta": 76,
+  "differingPixels": 431447,
+  "pct": 13.49,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/online-degrees-classes/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.75,
+  "textBoxes": 198,
+  "textPixels": 979069,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 22.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 22.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 18.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 24.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 17
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 8.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 8.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 11.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 13.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 15.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 20.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 4.1
+    },
+    {
+      "y0": 8500,
+      "y1": 8884,
+      "pct": 16.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.44,
+    "differingPixels": 78943,
+    "compared": {
+      "width": 360,
+      "height": 8982,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 432,
+        "shift": -9,
+        "cumulative": -9
+      },
+      {
+        "y": 671,
+        "shift": 1,
+        "cumulative": -8
+      },
+      {
+        "y": 724,
+        "shift": -1,
+        "cumulative": -9
+      },
+      {
+        "y": 874,
+        "shift": 1,
+        "cumulative": -8
+      },
+      {
+        "y": 997,
+        "shift": -2,
+        "cumulative": -10
+      },
+      {
+        "y": 1272,
+        "shift": -2,
+        "cumulative": -12
+      },
+      {
+        "y": 1303,
+        "shift": 1,
+        "cumulative": -11
+      },
+      {
+        "y": 1520,
+        "shift": -2,
+        "cumulative": -13
+      },
+      {
+        "y": 1825,
+        "shift": 1,
+        "cumulative": -12
+      },
+      {
+        "y": 2240,
+        "shift": -1,
+        "cumulative": -13
+      },
+      {
+        "y": 2763,
+        "shift": -1,
+        "cumulative": -14
+      },
+      {
+        "y": 2828,
+        "shift": 1,
+        "cumulative": -13
+      },
+      {
+        "y": 3638,
+        "shift": -1,
+        "cumulative": -14
+      },
+      {
+        "y": 3790,
+        "shift": 1,
+        "cumulative": -13
+      },
+      {
+        "y": 3905,
+        "shift": -1,
+        "cumulative": -14
+      },
+      {
+        "y": 6144,
+        "shift": -8,
+        "cumulative": -22
+      },
+      {
+        "y": 6176,
+        "shift": -8,
+        "cumulative": -30
+      },
+      {
+        "y": 6208,
+        "shift": -8,
+        "cumulative": -38
+      },
+      {
+        "y": 6240,
+        "shift": -8,
+        "cumulative": -46
+      },
+      {
+        "y": 6272,
+        "shift": -8,
+        "cumulative": -54
+      },
+      {
+        "y": 6304,
+        "shift": -8,
+        "cumulative": -62
+      },
+      {
+        "y": 6336,
+        "shift": -8,
+        "cumulative": -70
+      },
+      {
+        "y": 6408,
+        "shift": -8,
+        "cumulative": -78
+      },
+      {
+        "y": 7038,
+        "shift": -12,
+        "cumulative": -90
+      },
+      {
+        "y": 8233,
+        "shift": 16,
+        "cumulative": -74
+      },
+      {
+        "y": 8291,
+        "shift": -1,
+        "cumulative": -75
+      },
+      {
+        "y": 8959,
+        "shift": -1,
+        "cumulative": -76
+      }
+    ],
+    "maxOffset": 90,
+    "totalShift": 120,
+    "insertedRows": 22,
+    "deletedRows": 98,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.4,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.7,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.6,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.3,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.1,
+        "unaligned": 22.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 22.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.4,
+        "unaligned": 18.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 24.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 17
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 12.8,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 13.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 7.3,
+        "unaligned": 15.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 4.9,
+        "unaligned": 20.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 5.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 8500,
+        "y1": 8960,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/online-degrees-classes/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 90,
+    "totalShift": 120,
+    "pass": false
+  },
+  "reason": "offsets: 27 step(s), 120px total — −9px at y=432, +1px at y=671, −1px at y=724, +1px at y=874, −2px at y=997, −2px at y=1272, … 21 more (bound 90px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes",
+      "source": "https://www.snhu.edu/online-degrees/classes",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "d3c92b1388ef245c",
+      "options": "bf5047b0a5c65691",
+      "reference": "cebcd512bf54af31",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "86f82580df14784b",
+      "instruments": "5014c7b0f991df80",
+      "page content": "4131d7723ac2228d",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block columns": "a786ec11420d91f9",
+      "block deck": "0ea7693c4ae15ceb",
+      "block feature": "a193f909943c7871",
+      "block hero": "8119051ba1a0d5d1",
+      "block inquiry": "bd86fb16d52926ed"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 2,
+          "countDeltas": 1,
+          "findings": 3,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 175,
+          "controls": 75,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 112,
+          "controls": 49,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 11,
+          "within": 18,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T18:30:07.321Z"
+  }
+}

@@ -1,0 +1,378 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T17:31:11.468Z",
+  "url": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 7045,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "OpenSans, OpenSansFallback",
+    "n": 103
+   },
+   {
+    "stack": "Oswald, OswaldFallback",
+    "n": 12
+   },
+   {
+    "stack": "OpenSans, OpenSansFallback, sans-serif",
+    "n": 4
+   }
+  ],
+  "loadedFaces": [
+   "OpenSans normal normal",
+   "OpenSans 700 normal",
+   "OpenSans normal italic",
+   "OpenSans 700 italic",
+   "Oswald 400 normal",
+   "Oswald 500 normal",
+   "Oswald 600 normal",
+   "Oswald 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/27.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 48,
+    "roles": {
+     "link": 33,
+     "p": 15
+    },
+    "sample": "Course Add and Drop"
+   },
+   {
+    "key": "16/27.2 400 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 40,
+    "roles": {
+     "p": 38,
+     "div": 2
+    },
+    "sample": "Students wishing to withdraw from the institution can do so by completing the W…"
+   },
+   {
+    "key": "16/24 400 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "li": 13
+    },
+    "sample": "Serious: Reserved for circumstances that fall well outside the norm of everyday…"
+   },
+   {
+    "key": "16/27.2 700 Oswald",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Academic Programs"
+   },
+   {
+    "key": "30/36 500 Oswald",
+    "fontSize": 30,
+    "lineHeight": 36,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Withdrawal from SNHU"
+   },
+   {
+    "key": "28/33.6 500 Oswald",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "Course/Institutional Withdrawal"
+   },
+   {
+    "key": "16/16 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Request Info"
+   },
+   {
+    "key": "32/38.4 500 Oswald",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Withdrawal & Refunds Policies"
+   },
+   {
+    "key": "22/26.4 500 Oswald",
+    "fontSize": 22,
+    "lineHeight": 26.4,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Consumer Information"
+   },
+   {
+    "key": "16/19.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Skip to main content"
+   },
+   {
+    "key": "14/16 700 OpenSans",
+    "fontSize": 14,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Virtual Assistant"
+   },
+   {
+    "key": "14/23.8 400 OpenSans",
+    "fontSize": 14,
+    "lineHeight": 23.8,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Consumer Information"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgba(0, 0, 0, 0.55)",
+    "n": 68
+   },
+   {
+    "color": "rgb(32, 102, 162)",
+    "n": 34
+   },
+   {
+    "color": "rgb(10, 51, 112)",
+    "n": 9
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 4
+   },
+   {
+    "color": "rgb(0, 36, 78)",
+    "n": 3
+   },
+   {
+    "color": "rgb(245, 245, 245)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 165,
+   "right": 165,
+   "content": 1110,
+   "leftCommon": {
+    "x": 165,
+    "n": 64
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":149,"background":"gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Skip to main content"},
+  {"i":1,"region":"main","y":149,"h":6494,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.col-12.col-lg-9","firstText":"Consumer Information"},
+  {"i":2,"region":"main","y":149,"h":6494,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"aside.col-12.col-lg-3","firstText":"Consumer Information"},
+  {"i":3,"region":"footer","y":6743,"h":302,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"my.SNHU Login"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip to main content","x":152,"y":2,"w":64,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"#main-content","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Southern New Hampshire University","x":165,"y":19,"w":220,"h":61,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,83],"src":"https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F","href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Request Info","x":701,"y":30,"w":167,"h":42,"fontFamily":"OpenSans","fontSize":16,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"/admission/request-information","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Apply Now","x":884,"y":30,"w":152,"h":42,"fontFamily":"OpenSans","fontSize":16,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"#ModalCardDeck","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"SNHU Campus","x":1053,"y":30,"w":148,"h":42,"fontFamily":"OpenSans","fontSize":16,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"https://campus.snhu.edu/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Academic Programs","x":225,"y":108,"w":131,"h":27,"fontFamily":"Oswald","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/program-finder","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Admission","x":534,"y":108,"w":67,"h":27,"fontFamily":"Oswald","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/admission","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Tuition & Financial Aid","x":772,"y":108,"w":146,"h":27,"fontFamily":"Oswald","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/tuition-and-financial-aid","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"About SNHU","x":1083,"y":108,"w":78,"h":27,"fontFamily":"Oswald","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/about-us","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Virtual Assistant","x":1291,"y":819,"w":120,"h":49,"fontFamily":"OpenSans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 245)","lines":2,"scroll":"fixed 819"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":165,"y":165,"w":149,"h":24,"fontFamily":"OpenSans","fontSize":14,"lineHeight":23.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"Withdrawal & Refunds Policies","x":165,"y":204,"w":825,"h":38,"fontFamily":"Oswald","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Withdrawal from SNHU","x":165,"y":259,"w":825,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Students wishing to withdraw from the institution can do so by completing the W…","x":165,"y":311,"w":825,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Submission of the completed form will withdraw students from the university and…","x":165,"y":408,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The official withdrawal date is the date the form is submitted, unless students…","x":165,"y":560,"w":825,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The University reserves the right to withdraw students who fail to meet academi…","x":165,"y":767,"w":825,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Course Withdrawal Policy","x":165,"y":837,"w":825,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Graduate and undergraduate students may drop courses prior to the start of term…","x":165,"y":889,"w":825,"h":163,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":6},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Course Add and Drop","x":165,"y":918,"w":817,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"https://www.snhu.edu/admission/academic-catalogs#/policy/rk4CwGM7q"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"In all cases, the date of withdrawal is the date the completed form is received…","x":165,"y":1068,"w":825,"h":245,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":9},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Satisfactory Academic Progress (SAP)","x":562,"y":1179,"w":295,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs#/policy/Hkso_MDrq"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Scholastic Standing","x":165,"y":1179,"w":812,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"https://www.snhu.edu/admission/academic-catalogs#/policy/H16cndVNc"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Merely ceasing to attend classes does not constitute an official withdrawal for…","x":165,"y":1329,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Exception: No student is allowed to drop or withdraw from FYS-101, except in th…","x":165,"y":1481,"w":825,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Direct Assessment Competency-Based Student Withdrawal","x":165,"y":1605,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"When the student initiates the withdrawal process in the first 14 days of any t…","x":165,"y":1649,"w":825,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Military Withdrawal","x":165,"y":1855,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"After week 1, enrolled military personnel may withdraw from a class(es), if mil…","x":165,"y":1898,"w":825,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Medical Withdrawal","x":165,"y":2104,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"In cases of medical withdrawals, a student may be allowed to withdraw from a te…","x":165,"y":2148,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Emergency Withdrawal","x":165,"y":2300,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The goal of the Emergency Withdrawal policy is to support students who may be e…","x":165,"y":2343,"w":825,"h":163,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":6},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Emergency Withdrawal","x":189,"y":2399,"w":185,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://cm.maxient.com/reportingform.php?SouthernNHUnivCOCE&layout_id=75"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Withdrawal and Refunds","x":757,"y":2454,"w":197,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs?bc=true&bcCurrent=Withdrawal%20and%20Refunds&bcGroup=Student%20Account%20and%20Fees&bcItemType=policies#/policy/rJEBcoxL5"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"In order for an Emergency Withdrawal to be considered, the circumstance must be…","x":165,"y":2522,"w":825,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Serious: Reserved for circumstances that fall well outside the norm of everyday…","x":205,"y":2592,"w":785,"h":48,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Unforeseen: Reserved for circumstances that are outside a student’s control and…","x":205,"y":2648,"w":785,"h":96,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Documented: All Emergency Withdrawal requests must be accompanied by supporting…","x":205,"y":2752,"w":785,"h":48,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Examples of serious, unforeseen, extenuating circumstances include unexpected e…","x":165,"y":2816,"w":825,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Emergency Withdrawals are not granted for circumstances that are foreseeable or…","x":165,"y":2941,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Mandatory Leave On occasion, when a student’s immediate needs, including medica…","x":205,"y":3093,"w":785,"h":120,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Deadlines","x":165,"y":3229,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"All Emergency Withdrawal requests must be received no later than end of day on …","x":165,"y":3272,"w":825,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Emergency Withdrawal","x":187,"y":3274,"w":185,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://cm.maxient.com/reportingform.php?SouthernNHUnivCOCE&layout_id=75"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"An Emergency Withdrawal, just like any withdrawal after the first week of the t…","x":165,"y":3370,"w":825,"h":163,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Approval of an Emergency Withdrawal request and possible financial consideratio…","x":165,"y":3549,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Withdrawal Disputes","x":165,"y":3592,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Withdrawal disputes must be submitted within thirty (30) days after the end of …","x":165,"y":3635,"w":825,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Students should refer to the Financial Aid Enrollment Status Criteria policy fo…","x":165,"y":3733,"w":825,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Financial Aid Enrollment Status Criteria policy","x":379,"y":3735,"w":366,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs#/policy/H1pSE4Vc-"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Withdrawal and Refunds","x":165,"y":3803,"w":825,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Course/Institutional Withdrawal","x":165,"y":3855,"w":825,"h":34,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Undergraduate students may drop a course during the first week of a term, and t…","x":165,"y":3905,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The following policies apply to ALL students taking online, face-to-face or hyb…","x":165,"y":4057,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Submission of Withdrawals","x":165,"y":4100,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Requests to withdraw must be submitted via the student’s academic advisor via t…","x":165,"y":4143,"w":825,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tuition Refund","x":165,"y":4268,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Online & On Campus Students","x":165,"y":4311,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Course/ Institutional Withdrawals:","x":165,"y":4354,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"During Week 1 (Drop period): No tuition charged or 100% refund if full payment …","x":205,"y":4397,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"During Week 2: 50% tuition charged or 50% refund if full payment is submitted","x":205,"y":4429,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"After Week 2: 100% tuition charged or no refund if full payment is submitted","x":205,"y":4461,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"*Fees are non-refundable.","x":165,"y":4501,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Direct Assessment Competency-Based Education Students:","x":165,"y":4545,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Students have 14 days from the start of the term to cancel enrollment and recei…","x":165,"y":4588,"w":825,"h":163,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":6},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Room and Board","x":165,"y":4767,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Room and board are canceled/reduced based on calendar days, according to the fo…","x":165,"y":4810,"w":825,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Room and board charges:","x":165,"y":4880,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"100% refund before the first day of the term (includes fees).*","x":205,"y":4924,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"90% refund from day 1 to day 10 of the term.","x":205,"y":4956,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"50% refund from day 11 to day 25 of the term.","x":205,"y":4988,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"25% refund from day 26 to day 52 of the term.","x":205,"y":5020,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"No refund after day 52 of the term.","x":205,"y":5052,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Note: The refund calculation is based on calendar days.","x":205,"y":5084,"w":785,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"*Meal plan refunds are based on the above schedule, unless more dollars have be…","x":165,"y":5124,"w":825,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"*Fees are non-refundable.","x":165,"y":5221,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"MA Counseling Residency Refund Policy","x":165,"y":5264,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Students may withdraw from the residency course before the start of residency a…","x":165,"y":5308,"w":825,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Mountainview Low-Residency MFA (campus) Residency Fee","x":165,"y":5432,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Residencies: The Mountainview Low-Residency MFA program has two residencies per…","x":165,"y":5475,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Nursing Immersion Refund Policy","x":165,"y":5627,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Students may withdraw from the immersion prior to the start of the term and rec…","x":165,"y":5671,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Study Abroad and National Student Exchange Refund Policy","x":165,"y":5823,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Please review the Study Abroad and National Student Exchange (Campus Only) Poli…","x":165,"y":5866,"w":825,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Study Abroad and National Student Exchange (Campus Only)","x":299,"y":5868,"w":484,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs?bc=true&bcCurrent=Study%20Abroad%20and%20National%20Student%20Exchange%20(Campus%20Only)%20&bcGroup=Academic%20Program%20Policies&bcItemType=policies#/policy/rylcNOV45"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Financial Aid Disbursements","x":165,"y":5909,"w":825,"h":34,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"All tuition charges and withdrawal requests are subject to review, and students…","x":165,"y":5959,"w":825,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"For students receiving Federal Title IV Financial Aid (Direct Loans, Plus, Fede…","x":165,"y":6056,"w":825,"h":299,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":11},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Please contact the Student Financial Services office at 1-877-455-7648 or via e…","x":165,"y":6371,"w":825,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"studentfinance@snhu.edu","x":165,"y":6400,"w":210,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"mailto:mailto:studentfinance@snhu.edu"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Participation Policy Unofficial Withdrawal","x":165,"y":6442,"w":825,"h":34,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Ongoing participation in courses and completion of assignments are two critical…","x":165,"y":6491,"w":825,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Course Participation","x":507,"y":6575,"w":163,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs#/policy/ry4FM1bXq"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Unearned F","x":707,"y":6575,"w":92,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhu.edu/admission/academic-catalogs?bc=true&bcCurrent=Unearned%20F&bcItemType=policies#/policy/HkFCimHW9"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Consumer Information","x":1020,"y":165,"w":255,"h":47,"fontFamily":"Oswald","fontSize":22,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Financial Aid Offer Terms and Conditions","x":1040,"y":226,"w":202,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/consumer-information/financial-aid-offer-terms-and-conditions"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Licensure and Certification Disclosures","x":1040,"y":288,"w":195,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/consumer-information/state-authorizations/licensure-and-certification-disclosures"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Security Reports Jeanne Clery","x":1040,"y":351,"w":191,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/consumer-information/security-reports-jeanne-clery"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"State Authorizations","x":1040,"y":413,"w":165,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information/state-authorizations"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"State Distance Education Complaint Process","x":1040,"y":448,"w":199,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/consumer-information/state-distance-education-complaint-process"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Title IX - Sexual Misconduct","x":1040,"y":511,"w":122,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/consumer-information/title-ix-sexual-misconduct"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Drug & Alcohol Policy","x":1040,"y":573,"w":170,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information/drug-and-alcohol-policy"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Non Discrimination, Equal Access & Equal Opportunity Statement","x":1040,"y":608,"w":209,"h":76,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":3,"href":"/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"my.SNHU Login","x":380,"y":6759,"w":147,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://my.snhu.edu/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Academic Catalogs","x":527,"y":6759,"w":174,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/academic-catalogs"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"University Store","x":700,"y":6759,"w":153,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/university-store"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Admission Portal Login","x":853,"y":6759,"w":207,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://admission.snhu.edu/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Athletics","x":504,"y":6793,"w":95,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhupenmen.com/landing/index"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"International","x":599,"y":6793,"w":130,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/international"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Employment","x":729,"y":6793,"w":125,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://jobs.snhu.edu"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Library","x":855,"y":6793,"w":81,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/library"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2026 Southern New Hampshire University","x":0,"y":6859,"w":1440,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"2500 North River Road Manchester, NH 03106","x":0,"y":6886,"w":1440,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":243,"y":6946,"w":111,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/contact-us"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":354,"y":6946,"w":206,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site Map","x":560,"y":6946,"w":93,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/sitemap"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":653,"y":6946,"w":134,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility at SNHU","x":787,"y":6946,"w":194,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accessibility"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"SMS Terms & Conditions","x":980,"y":6946,"w":217,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy/sms-terms-and-conditions"}
+ ]
+}

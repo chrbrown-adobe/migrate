@@ -1,0 +1,28 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-0e66119",
+  "title": "Candidate 0e66119",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "teasers",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "teaser-image",
+      "type": "image"
+    },
+    {
+      "name": "teaser-title",
+      "type": "link"
+    },
+    {
+      "name": "teaser-meta",
+      "type": "text"
+    }
+  ]
+}

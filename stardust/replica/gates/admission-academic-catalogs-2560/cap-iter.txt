@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/first-page/sizing.json)
+live   https://www.snhu.edu/admission/academic-catalogs
+  shell     1140px  max-width #main-content > div.container  (tier 1, holds 100% of the text)
+  modules  4 sections: capped 812 ×1 · full-bleed ×3
+  contentMaxWidth 1140px (shell) · shellMaxWidth 1140px · root #main-content
+build  http://localhost:8791/admission-academic-catalogs-proposed.html
+  shell     1140px  max-width #main-content > div.container  (tier 1, holds 100% of the text)
+  modules  4 sections: capped 812 ×1 · full-bleed ×3
+  contentMaxWidth 1140px (shell) · shellMaxWidth 1140px · root #main-content
+rows
+  ✓ wrapper cap: live 1140px = build 1140px (±20)
+  ✓ module 1/4: full-bleed on both
+  ✓ module 2/4: full-bleed on both
+  ✓ module 3/4: full-bleed on both
+  ✓ module 4/4: 812px = 812px
+cap-probe: PASS at 2560 — 0 of 5 rows failed (evidence stardust/replica/gates/admission-academic-catalogs-2560/cap-iter.json)

@@ -1,0 +1,336 @@
+{
+  "a": "stardust/replica/gates/all-1440/online-degrees-classes-healthcare-statistics/origin.png",
+  "b": "stardust/replica/gates/all-1440/online-degrees-classes-healthcare-statistics/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7619,
+    "mode": "overlap"
+  },
+  "heightDelta": -15,
+  "differingPixels": 336179,
+  "pct": 3.06,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/online-degrees-classes-healthcare-statistics/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 6.33,
+  "textBoxes": 187,
+  "textPixels": 1283473,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 20.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 8.8
+    },
+    {
+      "y0": 7500,
+      "y1": 7619,
+      "pct": 18.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.33,
+    "differingPixels": 35844,
+    "compared": {
+      "width": 1440,
+      "height": 7635,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4738,
+        "shift": 16,
+        "cumulative": 16
+      },
+      {
+        "y": 7618,
+        "shift": -1,
+        "cumulative": 15
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 17,
+    "insertedRows": 16,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.1,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.1,
+        "unaligned": 20.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.5,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 7500,
+        "y1": 7619,
+        "pct": 0.8,
+        "unaligned": 18.5
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/online-degrees-classes-healthcare-statistics/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 76,
+    "totalShift": 17,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/healthcare-statistics",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/healthcare-statistics",
+      "source": "https://www.snhu.edu/online-degrees/classes/healthcare-statistics",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "6a3c97863cd10baf",
+      "options": "8a9d0203c520c6bb",
+      "reference": "be3692f3524ce5f3",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "714e2a8abd99b789",
+      "instruments": "5014c7b0f991df80",
+      "page content": "e70289ba26204293",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block costs": "64e345b76182db36",
+      "block grid": "3333536889b90f25",
+      "block inner-nav": "76e6ddb0660caedb",
+      "block masthead": "aed56c94e55f82ac",
+      "block page-title": "cb4eb93ed3e74f8f",
+      "block stats": "eecc2123f26bf0b2",
+      "block teasers": "0bc05318ac1c5a73",
+      "block testimonials": "aad02dff5965554a",
+      "block vtabs": "258d12adeeeecd64"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 4,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 167,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 166,
+          "controls": 58,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 14,
+          "within": 37,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T16:24:18.632Z"
+  }
+}

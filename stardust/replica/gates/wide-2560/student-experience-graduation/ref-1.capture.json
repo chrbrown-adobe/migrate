@@ -1,0 +1,41 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/student-experience/graduation",
+  "width": 2560,
+  "vh": 900,
+  "height": 5555,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 11,
+    "intervals": 7,
+    "chains": 4,
+    "delays": [
+      3000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/student-experience-graduation/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T22:03:31.686Z",
+    "contentHash": "sha256:b71479469e3a8c6be8a75a4d13cfab29132f4d0fe1b97ae4f0e34140f5aaa7e2"
+  },
+  "at": "2026-12-16T22:03:35.175Z"
+}

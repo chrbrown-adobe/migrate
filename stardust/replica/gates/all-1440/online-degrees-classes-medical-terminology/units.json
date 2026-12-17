@@ -1,0 +1,1879 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T16:27:49.805Z",
+  "tol": 4,
+  "n": 10,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/classes/medical-terminology",
+  "at": "2026-12-16T00:21:55.549Z",
+  "docH": 7554
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/medical-terminology",
+  "at": "2026-12-16T16:27:49.691Z",
+  "docH": 7569
+ },
+ "results": [
+  {
+   "sel": ".related-articles .article-teaser=.teasers.news .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:suejaan alicia torres, a bachelor of sci",
+       "role": "image",
+       "text": "suejaan alicia torres, a bachelor of science in healthcare a",
+       "edsText": "suejaan alicia torres, a bachelor of science in healthcare a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:health | 2min read",
+       "role": "text",
+       "text": "health | 2min read",
+       "edsText": "health | 2min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:how suejaan alicia torres found her path",
+       "role": "heading",
+       "text": "how suejaan alicia torres found her path to healthcare admin",
+       "edsText": "how suejaan alicia torres found her path to healthcare admin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 75,
+        "sel": "h2#how-suejaan-alicia-torres-found-her-path-to-healthcare-administration-at-snhu",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:how suejaan alicia torres found her path",
+       "role": "link",
+       "text": "how suejaan alicia torres found her path to healthcare admin",
+       "edsText": "how suejaan alicia torres found her path to healthcare admin",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 237,
+        "w": 312,
+        "h": 74
+       },
+       "eds": {
+        "x": 16,
+        "y": 237,
+        "w": 312,
+        "h": 74,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 6755,
+       "w": 350,
+       "h": 328
+      },
+      "eds": {
+       "x": 165,
+       "y": 6771,
+       "w": 350,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:three nurses at different career levels ",
+       "role": "image",
+       "text": "three nurses at different career levels walking in a hospita",
+       "edsText": "three nurses at different career levels walking in a hospita",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:health | 12min read",
+       "role": "text",
+       "text": "health | 12min read",
+       "edsText": "health | 12min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:what are the different types of nursing ",
+       "role": "heading",
+       "text": "what are the different types of nursing degrees?",
+       "edsText": "what are the different types of nursing degrees?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50,
+        "sel": "h2#what-are-the-different-types-of-nursing-degrees",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:what are the different types of nursing ",
+       "role": "link",
+       "text": "what are the different types of nursing degrees?",
+       "edsText": "what are the different types of nursing degrees?",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 237,
+        "w": 300,
+        "h": 49
+       },
+       "eds": {
+        "x": 16,
+        "y": 237,
+        "w": 300,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 6755,
+       "w": 350,
+       "h": 328
+      },
+      "eds": {
+       "x": 545,
+       "y": 6771,
+       "w": 350,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:a collection of illustrated symbols rela",
+       "role": "image",
+       "text": "a collection of illustrated symbols related to health and me",
+       "edsText": "a collection of illustrated symbols related to health and me",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:health | 5min read",
+       "role": "text",
+       "text": "health | 5min read",
+       "edsText": "health | 5min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:the human factor in healthcare: snhu’s 6",
+       "role": "heading",
+       "text": "the human factor in healthcare: snhu’s 6th annual global sum",
+       "edsText": "the human factor in healthcare: snhu’s 6th annual global sum",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 75,
+        "sel": "h2#the-human-factor-in-healthcare-snhus-6th-annual-global-summit",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:the human factor in healthcare: snhu’s 6",
+       "role": "link",
+       "text": "the human factor in healthcare: snhu’s 6th annual global sum",
+       "edsText": "the human factor in healthcare: snhu’s 6th annual global sum",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 237,
+        "w": 312,
+        "h": 74
+       },
+       "eds": {
+        "x": 16,
+        "y": 237,
+        "w": 312,
+        "h": 74,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 6755,
+       "w": 350,
+       "h": 328
+      },
+      "eds": {
+       "x": 925,
+       "y": 6771,
+       "w": 350,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-trigger=.accordion .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#7bad1fe7186e40b7a2bf545722460054 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "can i learn medical terminology online?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 672,
+       "h": 27,
+       "absY": 6259,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:can i learn medical terminology online?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6228,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6243,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 15,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#7bad1fe7186e40b7a2bf545722460054 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-1-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "how long does it take to finish a medical terminology course",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 672,
+       "h": 27,
+       "absY": 6320,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:how long does it take to finish a medica"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6288,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6304,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#7bad1fe7186e40b7a2bf545722460054 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-2-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "how much does a medical terminology class cost?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 672,
+       "h": 27,
+       "absY": 6380,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:how much does a medical terminology clas"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6348,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6364,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#7bad1fe7186e40b7a2bf545722460054 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-3-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "is it worth taking a medical terminology class?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 672,
+       "h": 27,
+       "absY": 6440,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:is it worth taking a medical terminology"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6408,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6424,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#7bad1fe7186e40b7a2bf545722460054 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.faq > div.accordion-items > div#accordion-1-4-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "how many hours a day should i study medical terminology?",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 672,
+       "h": 27,
+       "absY": 6500,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:how many hours a day should i study medi"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6468,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6484,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .card=.grid.icon-cards .grid-col",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:finish in just 8 weeks",
+       "role": "heading",
+       "text": "finish in just 8 weeks",
+       "edsText": "finish in just 8 weeks",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125,
+        "sel": "h3#icon-finish-in-just-weeksfinish-in-just-8-weeks",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:not only is a single course low-commitme",
+       "role": "text",
+       "text": "not only is a single course low-commitment, but it’s a fast ",
+       "edsText": "not only is a single course low-commitment, but it’s a fast ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1252,
+       "w": 350,
+       "h": 242
+      },
+      "eds": {
+       "x": 165,
+       "y": 1252,
+       "w": 350,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 16
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:upskill for your career",
+       "role": "heading",
+       "text": "upskill for your career",
+       "edsText": "upskill for your career",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125,
+        "sel": "h3#icon-upskill-for-your-careerupskill-for-your-career",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:snhu courses focus on real-world, career",
+       "role": "text",
+       "text": "snhu courses focus on real-world, career-focused skills that",
+       "edsText": "snhu courses focus on real-world, career-focused skills that",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 1252,
+       "w": 350,
+       "h": 242
+      },
+      "eds": {
+       "x": 545,
+       "y": 1252,
+       "w": 350,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 16
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:earn college credits",
+       "role": "heading",
+       "text": "earn college credits",
+       "edsText": "earn college credits",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125,
+        "sel": "h3#icon-earn-college-creditsearn-college-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:course credits may be transferred to a d",
+       "role": "text",
+       "text": "course credits may be transferred to a degree program at snh",
+       "edsText": "course credits may be transferred to a degree program at snh",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 1252,
+       "w": 350,
+       "h": 242
+      },
+      "eds": {
+       "x": 925,
+       "y": 1252,
+       "w": 350,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 16
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:catch up or get ahead",
+       "role": "heading",
+       "text": "catch up or get ahead",
+       "edsText": "catch up or get ahead",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125,
+        "sel": "h2#icon-catch-up-or-get-aheadcatch-up-or-get-ahead",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:online courses can help lighten the cour",
+       "role": "text",
+       "text": "online courses can help lighten the course load required by ",
+       "edsText": "online courses can help lighten the course load required by ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 5004,
+       "w": 350,
+       "h": 215
+      },
+      "eds": {
+       "x": 165,
+       "y": 5020,
+       "w": 350,
+       "h": 231
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 16
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:transfer your credits",
+       "role": "heading",
+       "text": "transfer your credits",
+       "edsText": "transfer your credits",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125,
+        "sel": "h2#icon-transfer-your-creditstransfer-your-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:credits you earn can transfer to snhu de",
+       "role": "text",
+       "text": "credits you earn can transfer to snhu degree programs, or to",
+       "edsText": "credits you earn can transfer to snhu degree programs, or to",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:depending on their transfer policy",
+       "role": "link",
+       "text": "depending on their transfer policy",
+       "edsText": "depending on their transfer policy",
+       "byPosition": false,
+       "origin": {
+        "x": 85,
+        "y": 163,
+        "w": 263,
+        "h": 47
+       },
+       "eds": {
+        "x": 85,
+        "y": 163,
+        "w": 263,
+        "h": 47,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 5004,
+       "w": 350,
+       "h": 215
+      },
+      "eds": {
+       "x": 545,
+       "y": 5020,
+       "w": 350,
+       "h": 231
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 16
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid.cols-4-4-4 > div.grid-row > div.grid-col.grid-col-4"
+     },
+     "rows": [
+      {
+       "key": "heading:upskill for career moves",
+       "role": "heading",
+       "text": "upskill for career moves",
+       "edsText": "upskill for career moves",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 125,
+        "sel": "h2#icon-upskill-for-career-movesupskill-for-career-moves",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 125,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "text:for moving up the ladder or changing fie",
+       "role": "text",
+       "text": "for moving up the ladder or changing fields entirely, new sk",
+       "edsText": "for moving up the ladder or changing fields entirely, new sk",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 350,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 5004,
+       "w": 350,
+       "h": 215
+      },
+      "eds": {
+       "x": 925,
+       "y": 5020,
+       "w": 350,
+       "h": 231
+      },
+      "dx": 0,
+      "dy": 16,
+      "dw": 0,
+      "dh": 16
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 14,
+  "within": 37,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

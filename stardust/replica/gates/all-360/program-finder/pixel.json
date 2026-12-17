@@ -1,0 +1,97 @@
+{
+  "a": "stardust/replica/gates/all-360/program-finder/origin.png",
+  "b": "stardust/replica/gates/all-360/program-finder/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1503,
+    "mode": "overlap"
+  },
+  "heightDelta": -30326,
+  "differingPixels": 61445,
+  "pct": 11.36,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/program-finder/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.53,
+  "textBoxes": 37,
+  "textPixels": 100485,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 14.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 13.1
+    },
+    {
+      "y0": 1500,
+      "y1": 1503,
+      "pct": 64.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 11.36,
+    "differingPixels": 61445,
+    "compared": {
+      "width": 360,
+      "height": 1503,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 14.5,
+        "unaligned": 14.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.1,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 13.1,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 1500,
+        "y1": 1503,
+        "pct": 64.8,
+        "unaligned": 64.8
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 95.81,
+      "steps": 1,
+      "totalShift": 30326
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 11.36% > 10%"
+}

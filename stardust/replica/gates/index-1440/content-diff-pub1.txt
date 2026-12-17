@@ -1,0 +1,57 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.live (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 536 ms
+
+Content diff @ 1440px (profile "generic", roots: #main-content, header, footer)
+source side: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-15T16:50:15.058Z) — no live navigation
+root "#main-content"
+  source: 137 text nodes — 20 headings, 0 eyebrows, 32 CTAs, 85 body; 28 img
+  build: 137 text nodes — 20 headings, 0 eyebrows, 32 CTAs, 85 body; 28 img
+  editable texts (outermost h*/p/ul/ol): source 78 / build 112
+  attributes (placeholder/aria-label/title): source 15 / build 32; icons: source 13 / build 13
+  accepted (invisible, nothing lost): 3 SAME IMAGE — "keyon-tuiteleleapaga-hp-testimonial.jpg ↔ media_1c5171a49734ff44b2b1b24f9b02a84be2895e21f.jpg", "ali-lamoureux-hp-testimonial.jpg ↔ media_14f8e6a9a4664894d68524e4420015700ecbb7697.jpg", "fatma-pease-salem-hp-testimonial.jpg ↔ media_18f07b74786139ba2b7756691b39c1d75fbfe1117.jpg"; 1 SAME ICON — "glyph ↔ 0 0 60 61 / 3 shape(s)"
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 12
+  attributes (placeholder/aria-label/title): source 25 / build 34; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 5 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 34 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 4 (owner 0, auto 4) · advisory 34
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Find a Program" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Keyon Tuiteleleapaga" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Ali Lamoureux" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Fatma Salem Pease" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Discover why accreditation matters" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="See how we can serve you" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Read Dr. Garrin's Q&A" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Read Dr. Winfield’s Q&A" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Read Dr. Wallace's Q&A" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Net Price Calculator" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="financial aid tools" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="earn your bachelor's degree faster" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Find the SNHU term start date that works best fo" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="what being a nonprofit university means to colle" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="generous transfer policy" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="200 affordable, career-focused programs" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON KIND [#main-content]: source empty icon box (0×0) vs build inline svg 0 0 60 61 / 3 shape(s) (0×0) at "after i graduated, i started a new job. ". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [#main-content]: source empty icon box (0×0) vs build inline svg 0 0 60 61 / 3 shape(s) (0×0) at "at snhu, having the support that i had r". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [header]: build <a> title="Academic Programs" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Academic Programs" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Admission" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Admission" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Tuition & Financial Aid" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Tuition & Financial Aid" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="About SNHU" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="About SNHU" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build image facebook-white.svg (29×29) at "follow us on facebook". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build image linkedin-white.svg (29×29) at "follow us on linkedin". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build image youtube-white.svg (29×29) at "follow us on youtube". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build image instagram-white.svg (29×29) at "follow us on instagram". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build image tiktok-white.svg (29×29) at "follow us on tiktok". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

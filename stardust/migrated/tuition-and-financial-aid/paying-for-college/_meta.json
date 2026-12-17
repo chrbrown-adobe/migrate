@@ -1,0 +1,177 @@
+{
+  "slug": "tuition-and-financial-aid-paying-for-college",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "panels",
+    "carousel",
+    "text-card",
+    "feature",
+    "deck",
+    "link-card",
+    "contact"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "How to Pay for College | SNHU",
+    "description": "Keep your college costs low and make smart financial decisions with these helpful steps and resources to help you determine how to pay for college.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "How to Pay for College | SNHU",
+    "description": "Keep your college costs low and make smart financial decisions with these helpful steps and resources to help you determine how to pay for college.",
+    "url": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college"
+  },
+  "migratedAt": "2026-12-16T05:05:27Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "7e7a45e3fee1",
+  "sourceProposedSha": "322a91ed0413",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box",
+    "carousel video",
+    "panels cols-2",
+    "deck stories"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/tuition-and-financial-aid-paying-for-college.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/tuition-and-financial-aid-paying-for-college.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 26,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/student-experience/military-student-experience/military-discounts-and-partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/financial-aid-101",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/understanding-your-financial-award",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/financial-literacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/student-loans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/student-loans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-to-get-a-scholarship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-is-a-student-loan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-is-a-scholarship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/financial-aid-101",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/financial-literacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/student-loans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/ways-to-save",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "tuition-and-financial-aid/paying-for-college/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "tuition-and-financial-aid/paying-for-college/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,4971 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-15T20:11:27.186Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/bachelors",
+  "at": "2026-12-15T20:08:03.248Z",
+  "docH": 28513
+ },
+ "eds": {
+  "url": "http://localhost:8791/online-degrees-bachelors-proposed.html",
+  "at": "2026-12-15T20:11:27.058Z",
+  "docH": 28512
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .col-lg-6 > .card--color-block=.deck--areas .area",
+   "family": "listing-area-cards",
+   "required": true,
+   "originMatches": 13,
+   "edsMatches": 13,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:accounting & finance",
+       "role": "heading",
+       "text": "accounting & finance",
+       "edsText": "accounting & finance",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:snhu graduate, tanzania fair, working wi",
+       "role": "image",
+       "text": "snhu graduate, tanzania fair, working with coworkers.",
+       "edsText": "snhu graduate, tanzania fair, working with coworkers.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:did you know snhu was founded as an acco",
+       "role": "text",
+       "text": "did you know snhu was founded as an accounting school in 193",
+       "edsText": "did you know snhu was founded as an accounting school in 193",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 136
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 136,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:popular programs include:",
+       "role": "text",
+       "text": "popular programs include:",
+       "edsText": "popular programs include:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 406,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 406,
+        "w": 290,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:accounting degree online",
+       "role": "link",
+       "text": "accounting degree online",
+       "edsText": "accounting degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 451,
+        "w": 203,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 451,
+        "w": 203,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:finance degree online",
+       "role": "link",
+       "text": "finance degree online",
+       "edsText": "finance degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 478,
+        "w": 175,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 478,
+        "w": 175,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:accounting & finance",
+       "role": "link",
+       "text": "accounting & finance",
+       "edsText": "accounting & finance",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 532,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 532,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2044,
+       "w": 330,
+       "h": 597
+      },
+      "eds": {
+       "x": 15,
+       "y": 2043,
+       "w": 330,
+       "h": 597
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:business",
+       "role": "heading",
+       "text": "business",
+       "edsText": "business",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:jean bisson, who earned his online degre",
+       "role": "image",
+       "text": "jean bisson, who earned his online degree in business, stand",
+       "edsText": "jean bisson, who earned his online degree in business, stand",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:all industries need professionals with s",
+       "role": "text",
+       "text": "all industries need professionals with solid business and ma",
+       "edsText": "all industries need professionals with solid business and ma",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:popular programs include:",
+       "role": "text",
+       "text": "popular programs include:",
+       "edsText": "popular programs include:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 460,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 460,
+        "w": 290,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:data analytics degree online",
+       "role": "link",
+       "text": "data analytics degree online",
+       "edsText": "data analytics degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 506,
+        "w": 227,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 506,
+        "w": 227,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:human resource management degree online",
+       "role": "link",
+       "text": "human resource management degree online",
+       "edsText": "human resource management degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 533,
+        "w": 244,
+        "h": 49
+       },
+       "eds": {
+        "x": 60,
+        "y": 533,
+        "w": 244,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:marketing degree online",
+       "role": "link",
+       "text": "marketing degree online",
+       "edsText": "marketing degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 587,
+        "w": 196,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 587,
+        "w": 196,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:operations management degree online",
+       "role": "link",
+       "text": "operations management degree online",
+       "edsText": "operations management degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 614,
+        "w": 200,
+        "h": 49
+       },
+       "eds": {
+        "x": 60,
+        "y": 614,
+        "w": 200,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:sports management degree online",
+       "role": "link",
+       "text": "sports management degree online",
+       "edsText": "sports management degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 669,
+        "w": 221,
+        "h": 49
+       },
+       "eds": {
+        "x": 60,
+        "y": 669,
+        "w": 221,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:business",
+       "role": "link",
+       "text": "business",
+       "edsText": "business",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 749,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 749,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2672,
+       "w": 330,
+       "h": 814
+      },
+      "eds": {
+       "x": 15,
+       "y": 2672,
+       "w": 330,
+       "h": 814
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:computer science",
+       "role": "heading",
+       "text": "computer science",
+       "edsText": "computer science",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:jef dewitt '22, who graduated from an on",
+       "role": "image",
+       "text": "jef dewitt '22, who graduated from an online computer scienc",
+       "edsText": "jef dewitt '22, who graduated from an online computer scienc",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:develop applied programming, problem-sol",
+       "role": "text",
+       "text": "develop applied programming, problem-solving and software de",
+       "edsText": "develop applied programming, problem-solving and software de",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:computer science",
+       "role": "link",
+       "text": "computer science",
+       "edsText": "computer science",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 456,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 456,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3519,
+       "w": 330,
+       "h": 522
+      },
+      "eds": {
+       "x": 15,
+       "y": 3518,
+       "w": 330,
+       "h": 522
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:criminal justice",
+       "role": "heading",
+       "text": "criminal justice",
+       "edsText": "criminal justice",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:southern new hampshire university online",
+       "role": "image",
+       "text": "southern new hampshire university online college graduate sh",
+       "edsText": "southern new hampshire university online college graduate sh",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:take steps toward a rewarding career in ",
+       "role": "text",
+       "text": "take steps toward a rewarding career in advocacy, law or pub",
+       "edsText": "take steps toward a rewarding career in advocacy, law or pub",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 272
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 272,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:criminal justice",
+       "role": "link",
+       "text": "criminal justice",
+       "edsText": "criminal justice",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 538,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 538,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4072,
+       "w": 330,
+       "h": 603
+      },
+      "eds": {
+       "x": 15,
+       "y": 4072,
+       "w": 330,
+       "h": 603
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:cybersecurity",
+       "role": "heading",
+       "text": "cybersecurity",
+       "edsText": "cybersecurity",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:2025 online cybersecurity program gradua",
+       "role": "image",
+       "text": "2025 online cybersecurity program graduate josiah lee holdin",
+       "edsText": "2025 online cybersecurity program graduate josiah lee holdin",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:want to tackle the growing challenge of ",
+       "role": "text",
+       "text": "want to tackle the growing challenge of cybersecurity? build",
+       "edsText": "want to tackle the growing challenge of cybersecurity? build",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:cybersecurity",
+       "role": "link",
+       "text": "cybersecurity",
+       "edsText": "cybersecurity",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 456,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 456,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4707,
+       "w": 330,
+       "h": 522
+      },
+      "eds": {
+       "x": 15,
+       "y": 4707,
+       "w": 330,
+       "h": 522
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:game art & graphic design",
+       "role": "heading",
+       "text": "game art & graphic design",
+       "edsText": "game art & graphic design",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 92
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 92,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:snhu graduate derald wise talking on his",
+       "role": "image",
+       "text": "snhu graduate derald wise talking on his cellphone while wor",
+       "edsText": "snhu graduate derald wise talking on his cellphone while wor",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 112,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 112,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:fulfill your creative passions in game a",
+       "role": "text",
+       "text": "fulfill your creative passions in game art and development, ",
+       "edsText": "fulfill your creative passions in game art and development, ",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 288,
+        "w": 290,
+        "h": 109
+       },
+       "eds": {
+        "x": 20,
+        "y": 288,
+        "w": 290,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:popular programs include:",
+       "role": "text",
+       "text": "popular programs include:",
+       "edsText": "popular programs include:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 412,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 412,
+        "w": 290,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:graphic design degree online",
+       "role": "link",
+       "text": "graphic design degree online",
+       "edsText": "graphic design degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 458,
+        "w": 232,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 458,
+        "w": 232,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:photography degree online",
+       "role": "link",
+       "text": "photography degree online",
+       "edsText": "photography degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 485,
+        "w": 216,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 485,
+        "w": 216,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:game design & development degree online",
+       "role": "link",
+       "text": "game design & development degree online",
+       "edsText": "game design & development degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 512,
+        "w": 229,
+        "h": 49
+       },
+       "eds": {
+        "x": 60,
+        "y": 512,
+        "w": 229,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:game art & graphic design",
+       "role": "link",
+       "text": "game art & graphic design",
+       "edsText": "game art & graphic design",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 592,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 592,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 5261,
+       "w": 330,
+       "h": 658
+      },
+      "eds": {
+       "x": 15,
+       "y": 5261,
+       "w": 330,
+       "h": 658
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:health",
+       "role": "heading",
+       "text": "health",
+       "edsText": "health",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:online college graduate kristina libby, ",
+       "role": "image",
+       "text": "online college graduate kristina libby, who earned her nursi",
+       "edsText": "online college graduate kristina libby, who earned her nursi",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:help fill roles in the fast-growing and ",
+       "role": "text",
+       "text": "help fill roles in the fast-growing and in-demand healthcare",
+       "edsText": "help fill roles in the fast-growing and in-demand healthcare",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 190,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:popular programs include:",
+       "role": "text",
+       "text": "popular programs include:",
+       "edsText": "popular programs include:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 460,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 460,
+        "w": 290,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:health sciences degree",
+       "role": "link",
+       "text": "health sciences degree",
+       "edsText": "health sciences degree",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 506,
+        "w": 183,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 506,
+        "w": 183,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:health information management degree",
+       "role": "link",
+       "text": "health information management degree",
+       "edsText": "health information management degree",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 533,
+        "w": 166,
+        "h": 49
+       },
+       "eds": {
+        "x": 60,
+        "y": 533,
+        "w": 166,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:healthcare administration degree",
+       "role": "link",
+       "text": "healthcare administration degree",
+       "edsText": "healthcare administration degree",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 587,
+        "w": 212,
+        "h": 49
+       },
+       "eds": {
+        "x": 60,
+        "y": 587,
+        "w": 212,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:public health degree",
+       "role": "link",
+       "text": "public health degree",
+       "edsText": "public health degree",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 641,
+        "w": 164,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 641,
+        "w": 164,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:health",
+       "role": "link",
+       "text": "health",
+       "edsText": "health",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 695,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 695,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 5950,
+       "w": 330,
+       "h": 760
+      },
+      "eds": {
+       "x": 15,
+       "y": 5950,
+       "w": 330,
+       "h": 760
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 9,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-6 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.area"
+     },
+     "rows": [
+      {
+       "key": "heading:liberal arts",
+       "role": "heading",
+       "text": "liberal arts",
+       "edsText": "liberal arts",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 59,
+        "sel": "h3.area__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "image:jolene stertz, who earned her online deg",
+       "role": "image",
+       "text": "jolene stertz, who earned her online degree at snhu, working",
+       "edsText": "jolene stertz, who earned her online degree at snhu, working",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 79,
+        "w": 290,
+        "h": 163,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:develop the soft skills today’s employer",
+       "role": "text",
+       "text": "develop the soft skills today’s employers want – like commun",
+       "edsText": "develop the soft skills today’s employers want – like commun",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 136
+       },
+       "eds": {
+        "x": 20,
+        "y": 254,
+        "w": 290,
+        "h": 136,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:popular programs include:",
+       "role": "text",
+       "text": "popular programs include:",
+       "edsText": "popular programs include:",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 406,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 406,
+        "w": 290,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:communication degree online",
+       "role": "link",
+       "text": "communication degree online",
+       "edsText": "communication degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 451,
+        "w": 241,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 451,
+        "w": 241,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:creative writing degree online",
+       "role": "link",
+       "text": "creative writing degree online",
+       "edsText": "creative writing degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 478,
+        "w": 242,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 478,
+        "w": 242,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:english degree online",
+       "role": "link",
+       "text": "english degree online",
+       "edsText": "english degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 506,
+        "w": 170,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 506,
+        "w": 170,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:history degree online",
+       "role": "link",
+       "text": "history degree online",
+       "edsText": "history degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 533,
+        "w": 172,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 533,
+        "w": 172,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:general studies degree online",
+       "role": "link",
+       "text": "general studies degree online",
+       "edsText": "general studies degree online",
+       "byPosition": false,
+       "origin": {
+        "x": 60,
+        "y": 560,
+        "w": 238,
+        "h": 22
+       },
+       "eds": {
+        "x": 60,
+        "y": 560,
+        "w": 238,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:liberal arts",
+       "role": "link",
+       "text": "liberal arts",
+       "edsText": "liberal arts",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 613,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 613,
+        "w": 290,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6742,
+       "w": 330,
+       "h": 678
+      },
+      "eds": {
+       "x": 15,
+       "y": 6742,
+       "w": 330,
+       "h": 678
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .col-lg-4 > .card-minimal=.deck--tiles .tile",
+   "family": "listing-stat-tiles",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:150+ bachelor's degrees",
+       "role": "image",
+       "text": "150+ bachelor's degrees",
+       "edsText": "150+ bachelor's degrees",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 10856,
+       "w": 330,
+       "h": 198
+      },
+      "eds": {
+       "x": 15,
+       "y": 10855,
+       "w": 330,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:67% increase in weekly earnings with a b",
+       "role": "image",
+       "text": "67% increase in weekly earnings with a bachelor's degree",
+       "edsText": "67% increase in weekly earnings with a bachelor's degree",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 11085,
+       "w": 330,
+       "h": 198
+      },
+      "eds": {
+       "x": 15,
+       "y": 11085,
+       "w": 330,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:38% decrease in unemployment rate with a",
+       "role": "image",
+       "text": "38% decrease in unemployment rate with a bachelor's degree",
+       "edsText": "38% decrease in unemployment rate with a bachelor's degree",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 186
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 186,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 11315,
+       "w": 330,
+       "h": 198
+      },
+      "eds": {
+       "x": 15,
+       "y": 11315,
+       "w": 330,
+       "h": 198
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .col-lg-3 > .card-minimal=.deck--logos .tile",
+   "family": "listing-logo-tiles",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-3 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:neche",
+       "role": "image",
+       "text": "neche",
+       "edsText": "neche",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 330
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 330,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 20243,
+       "w": 330,
+       "h": 342
+      },
+      "eds": {
+       "x": 15,
+       "y": 20243,
+       "w": 330,
+       "h": 342
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-3 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:acbsp global business acreditation logo",
+       "role": "image",
+       "text": "acbsp global business acreditation logo",
+       "edsText": "acbsp global business acreditation logo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 330
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 330,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 20617,
+       "w": 330,
+       "h": 342
+      },
+      "eds": {
+       "x": 15,
+       "y": 20617,
+       "w": 330,
+       "h": 342
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-3 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:ccne logo",
+       "role": "image",
+       "text": "ccne logo",
+       "edsText": "ccne logo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 330
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 330,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 20991,
+       "w": 330,
+       "h": 342
+      },
+      "eds": {
+       "x": 15,
+       "y": 20991,
+       "w": 330,
+       "h": 342
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-3 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > div.tile"
+     },
+     "rows": [
+      {
+       "key": "image:cahiim accredited logo",
+       "role": "image",
+       "text": "cahiim accredited logo",
+       "edsText": "cahiim accredited logo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 306
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 306,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 21365,
+       "w": 330,
+       "h": 318
+      },
+      "eds": {
+       "x": 15,
+       "y": 21365,
+       "w": 330,
+       "h": 318
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .col-lg-12 > .card--color-block=.deck--faculty .profile",
+   "family": "listing-faculty-profiles",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-12 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.profile"
+     },
+     "rows": [
+      {
+       "key": "image:dr. michael baker, associate professor f",
+       "role": "image",
+       "text": "dr. michael baker, associate professor for online bachelor's",
+       "edsText": "dr. michael baker, associate professor for online bachelor's",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:dr. michael baker",
+       "role": "heading",
+       "text": "dr. michael baker",
+       "edsText": "dr. michael baker",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 34,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:dr. michael baker has taught at snhu sin",
+       "role": "text",
+       "text": "dr. michael baker has taught at snhu since 2014, joining the",
+       "edsText": "dr. michael baker has taught at snhu since 2014, joining the",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 364,
+        "w": 290,
+        "h": 381
+       },
+       "eds": {
+        "x": 20,
+        "y": 364,
+        "w": 290,
+        "h": 381,
+        "sel": "div.profile__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:associate professor, accounting and taxa",
+       "role": "text",
+       "text": "associate professor, accounting and taxation",
+       "edsText": "associate professor, accounting and taxation",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 366,
+        "w": 289,
+        "h": 49
+       },
+       "eds": {
+        "x": 20,
+        "y": 366,
+        "w": 289,
+        "h": 49,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:michael baker q and a",
+       "role": "link",
+       "text": "michael baker q and a",
+       "edsText": "michael baker q and a",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 756,
+        "w": 246,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 756,
+        "w": 246,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 21831,
+       "w": 330,
+       "h": 821
+      },
+      "eds": {
+       "x": 15,
+       "y": 21831,
+       "w": 330,
+       "h": 821
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-12 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.profile"
+     },
+     "rows": [
+      {
+       "key": "image:dr. kiki berk, associate professor for m",
+       "role": "image",
+       "text": "dr. kiki berk, associate professor for master's and bachelor",
+       "edsText": "dr. kiki berk, associate professor for master's and bachelor",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:dr. kiki berk",
+       "role": "heading",
+       "text": "dr. kiki berk",
+       "edsText": "dr. kiki berk",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 34,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:dr. kiki berk has immersed herself in ph",
+       "role": "text",
+       "text": "dr. kiki berk has immersed herself in philosophy: first with",
+       "edsText": "dr. kiki berk has immersed herself in philosophy: first with",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 364,
+        "w": 290,
+        "h": 326
+       },
+       "eds": {
+        "x": 20,
+        "y": 364,
+        "w": 290,
+        "h": 326,
+        "sel": "div.profile__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:associate professor, philosophy",
+       "role": "text",
+       "text": "associate professor, philosophy",
+       "edsText": "associate professor, philosophy",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 366,
+        "w": 253,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 366,
+        "w": 253,
+        "h": 22,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:kiki berk q&a",
+       "role": "link",
+       "text": "kiki berk q&a",
+       "edsText": "kiki berk q&a",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 702,
+        "w": 178,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 702,
+        "w": 178,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 22685,
+       "w": 330,
+       "h": 767
+      },
+      "eds": {
+       "x": 15,
+       "y": 22684,
+       "w": 330,
+       "h": 767
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-12 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.profile"
+     },
+     "rows": [
+      {
+       "key": "image:lyndsay goss, faculty lead and instructo",
+       "role": "image",
+       "text": "lyndsay goss, faculty lead and instructor for bachelor's deg",
+       "edsText": "lyndsay goss, faculty lead and instructor for bachelor's deg",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:lyndsay goss",
+       "role": "heading",
+       "text": "lyndsay goss",
+       "edsText": "lyndsay goss",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 34,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:lyndsay goss began her academic career a",
+       "role": "text",
+       "text": "lyndsay goss began her academic career as an adjunct faculty",
+       "edsText": "lyndsay goss began her academic career as an adjunct faculty",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 364,
+        "w": 290,
+        "h": 381
+       },
+       "eds": {
+        "x": 20,
+        "y": 364,
+        "w": 290,
+        "h": 381,
+        "sel": "div.profile__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:faculty lead, nursing and health profess",
+       "role": "text",
+       "text": "faculty lead, nursing and health professions",
+       "edsText": "faculty lead, nursing and health professions",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 366,
+        "w": 265,
+        "h": 49
+       },
+       "eds": {
+        "x": 20,
+        "y": 366,
+        "w": 265,
+        "h": 49,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "link:lyndsay goss q&a",
+       "role": "link",
+       "text": "lyndsay goss q&a",
+       "edsText": "lyndsay goss q&a",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 756,
+        "w": 213,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 756,
+        "w": 213,
+        "h": 45,
+        "sel": "a.btn.btn-primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 23484,
+       "w": 330,
+       "h": 821
+      },
+      "eds": {
+       "x": 15,
+       "y": 23483,
+       "w": 330,
+       "h": 821
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .col-lg-4 > .card:not(.card-minimal)=.deck--articles .story",
+   "family": "listing-story-cards",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.story"
+     },
+     "rows": [
+      {
+       "key": "box:div.card-body#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 655
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 655,
+        "sel": "div.story__frame",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:a woman in a green shirt sitting at a de",
+       "role": "image",
+       "text": "a woman in a green shirt sitting at a desk with a laptop, wo",
+       "edsText": "a woman in a green shirt sitting at a desk with a laptop, wo",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:what jobs can you get with a bachelor's ",
+       "role": "heading",
+       "text": "what jobs can you get with a bachelor's degree?",
+       "edsText": "what jobs can you get with a bachelor's degree?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "link:what jobs can you get with a bachelor's ",
+       "role": "link",
+       "text": "what jobs can you get with a bachelor's degree?",
+       "edsText": "what jobs can you get with a bachelor's degree?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "text:october 08, 2021",
+       "role": "text",
+       "text": "october 08, 2021",
+       "edsText": "october 08, 2021",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 376,
+        "w": 128,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 376,
+        "w": 128,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:in today's evolving job market, having a",
+       "role": "text",
+       "text": "in today's evolving job market, having a bachelor's degree i",
+       "edsText": "in today's evolving job market, having a bachelor's degree i",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 420,
+        "w": 286,
+        "h": 212
+       },
+       "eds": {
+        "x": 20,
+        "y": 420,
+        "w": 286,
+        "h": 212,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 25043,
+       "w": 330,
+       "h": 655
+      },
+      "eds": {
+       "x": 15,
+       "y": 25042,
+       "w": 330,
+       "h": 655
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.story"
+     },
+     "rows": [
+      {
+       "key": "box:div.card-body#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 671
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 671,
+        "sel": "div.story__frame",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:a confident bethanie thomas after finish",
+       "role": "image",
+       "text": "a confident bethanie thomas after finishing her bachelor’s d",
+       "edsText": "a confident bethanie thomas after finishing her bachelor’s d",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:bethanie thomas: mapping her future whil",
+       "role": "heading",
+       "text": "bethanie thomas: mapping her future while earning her degree",
+       "edsText": "bethanie thomas: mapping her future while earning her degree",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "link:bethanie thomas: mapping her future whil",
+       "role": "link",
+       "text": "bethanie thomas: mapping her future while earning her degree",
+       "edsText": "bethanie thomas: mapping her future while earning her degree",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "text:july 19, 2021",
+       "role": "text",
+       "text": "july 19, 2021",
+       "edsText": "july 19, 2021",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 374,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 374,
+        "w": 290,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:even before she enlisted in the military",
+       "role": "text",
+       "text": "even before she enlisted in the military, bethanie thomas kn",
+       "edsText": "even before she enlisted in the military, bethanie thomas kn",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 418,
+        "w": 290,
+        "h": 163
+       },
+       "eds": {
+        "x": 20,
+        "y": 418,
+        "w": 290,
+        "h": 163,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 25730,
+       "w": 330,
+       "h": 671
+      },
+      "eds": {
+       "x": 15,
+       "y": 25729,
+       "w": 330,
+       "h": 671
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck__grid > div.deck__cell > article.story"
+     },
+     "rows": [
+      {
+       "key": "box:div.card-body#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 585
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 585,
+        "sel": "div.story__frame",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:three business professionals reviewing a",
+       "role": "image",
+       "text": "three business professionals reviewing a presentation on a l",
+       "edsText": "three business professionals reviewing a presentation on a l",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:the top business degrees in demand and t",
+       "role": "heading",
+       "text": "the top business degrees in demand and their potential payof",
+       "edsText": "the top business degrees in demand and their potential payof",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "link:the top business degrees in demand and t",
+       "role": "link",
+       "text": "the top business degrees in demand and their potential payof",
+       "edsText": "the top business degrees in demand and their potential payof",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 320,
+        "w": 290,
+        "h": 54,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "text:november 10, 2021 a degree can give you ",
+       "role": "text",
+       "text": "november 10, 2021 a degree can give you a leg up on the comp",
+       "edsText": "november 10, 2021 a degree can give you a leg up on the comp",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 374,
+        "w": 290,
+        "h": 190
+       },
+       "eds": {
+        "x": 20,
+        "y": 374,
+        "w": 290,
+        "h": 190,
+        "sel": "div.story__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 26433,
+       "w": 330,
+       "h": 585
+      },
+      "eds": {
+       "x": 15,
+       "y": 26432,
+       "w": 330,
+       "h": 585
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-group-gray .card-group-body .card=.quotes__grid .quote",
+   "family": "listing-student-quotes",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-group-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "section.quotes > div.quotes__grid > figure.quote"
+     },
+     "rows": [
+      {
+       "key": "image:2021 snhu graduate kyle bernelle",
+       "role": "image",
+       "text": "2021 snhu graduate kyle bernelle",
+       "edsText": "2021 snhu graduate kyle bernelle",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:bs in game programming and development",
+       "role": "text",
+       "text": "bs in game programming and development",
+       "edsText": "bs in game programming and development",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 245
+       },
+       "eds": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 245,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:\"i was searching for a degree that would",
+       "role": "text",
+       "text": "\"i was searching for a degree that would teach me the skills",
+       "edsText": "\"i was searching for a degree that would teach me the skills",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 324,
+        "w": 283,
+        "h": 131
+       },
+       "eds": {
+        "x": 20,
+        "y": 324,
+        "w": 283,
+        "h": 131,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:kyle c. bernelle '21",
+       "role": "text",
+       "text": "kyle c. bernelle '21",
+       "edsText": "kyle c. bernelle '21",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 487,
+        "w": 150,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 487,
+        "w": 150,
+        "h": 22,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 16573,
+       "w": 330,
+       "h": 587
+      },
+      "eds": {
+       "x": 15,
+       "y": 16573,
+       "w": 330,
+       "h": 587
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-group-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "section.quotes > div.quotes__grid > figure.quote"
+     },
+     "rows": [
+      {
+       "key": "image:jazmyn kirksey, a 2021 snhu graduate",
+       "role": "image",
+       "text": "jazmyn kirksey, a 2021 snhu graduate",
+       "edsText": "jazmyn kirksey, a 2021 snhu graduate",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:\"i wanted to make sure that the college ",
+       "role": "text",
+       "text": "\"i wanted to make sure that the college i chose had a long h",
+       "edsText": "\"i wanted to make sure that the college i chose had a long h",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 324,
+        "w": 282,
+        "h": 131
+       },
+       "eds": {
+        "x": 20,
+        "y": 324,
+        "w": 282,
+        "h": 131,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:jazmyn kirksey '21",
+       "role": "text",
+       "text": "jazmyn kirksey '21",
+       "edsText": "jazmyn kirksey '21",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 476,
+        "w": 148,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 476,
+        "w": 148,
+        "h": 22,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      },
+      {
+       "key": "text:bs business administration",
+       "role": "text",
+       "text": "bs business administration",
+       "edsText": "bs business administration",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 503,
+        "w": 204,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 503,
+        "w": 204,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17160,
+       "w": 330,
+       "h": 548
+      },
+      "eds": {
+       "x": 15,
+       "y": 17160,
+       "w": 330,
+       "h": 548
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-group-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "section.quotes > div.quotes__grid > figure.quote"
+     },
+     "rows": [
+      {
+       "key": "image:matt malatt, 2021 snhu graduate, standin",
+       "role": "image",
+       "text": "matt malatt, 2021 snhu graduate, standing in his cap and gow",
+       "edsText": "matt malatt, 2021 snhu graduate, standing in his cap and gow",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:bs environmental science",
+       "role": "text",
+       "text": "bs environmental science",
+       "edsText": "bs environmental science",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 190
+       },
+       "eds": {
+        "x": 20,
+        "y": 322,
+        "w": 290,
+        "h": 190,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:\"the material was presented by instructo",
+       "role": "text",
+       "text": "\"the material was presented by instructors who were also wor",
+       "edsText": "\"the material was presented by instructors who were also wor",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 324,
+        "w": 284,
+        "h": 104
+       },
+       "eds": {
+        "x": 20,
+        "y": 324,
+        "w": 284,
+        "h": 104,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:matt malatt '21",
+       "role": "text",
+       "text": "matt malatt '21",
+       "edsText": "matt malatt '21",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 460,
+        "w": 123,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 460,
+        "w": 123,
+        "h": 22,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17708,
+       "w": 330,
+       "h": 532
+      },
+      "eds": {
+       "x": 15,
+       "y": 17708,
+       "w": 330,
+       "h": 532
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-item .accordion-trigger=.faq__trigger",
+   "family": "listing-faq-rows",
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-0"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-0-t"
+     },
+     "rows": [
+      {
+       "key": "text:can i get a degree online?",
+       "role": "text",
+       "text": "can i get a degree online?",
+       "edsText": "can i get a degree online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24390,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 24390,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-1"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-1-t"
+     },
+     "rows": [
+      {
+       "key": "text:what degrees can i get online?",
+       "role": "text",
+       "text": "what degrees can i get online?",
+       "edsText": "what degrees can i get online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24450,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 24450,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-2"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-2-t"
+     },
+     "rows": [
+      {
+       "key": "text:how much does an online bachelor’s degre",
+       "role": "text",
+       "text": "how much does an online bachelor’s degree cost?",
+       "edsText": "how much does an online bachelor’s degree cost?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24511,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 24510,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-3"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-3-t"
+     },
+     "rows": [
+      {
+       "key": "text:what is the fastest way to get a bachelo",
+       "role": "text",
+       "text": "what is the fastest way to get a bachelor’s degree online?",
+       "edsText": "what is the fastest way to get a bachelor’s degree online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24598,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 24598,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-4"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-4-t"
+     },
+     "rows": [
+      {
+       "key": "text:what is the easiest degree to get online",
+       "role": "text",
+       "text": "what is the easiest degree to get online?",
+       "edsText": "what is the easiest degree to get online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24685,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 24685,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-5"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-5-t"
+     },
+     "rows": [
+      {
+       "key": "text:do online degrees say \"online\"?",
+       "role": "text",
+       "text": "do online degrees say \"online\"?",
+       "edsText": "do online degrees say \"online\"?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24773,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 24772,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#205b769fcdd44951bda23e127c85824d-6"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-6-t"
+     },
+     "rows": [
+      {
+       "key": "text:is an online degree recognized/respected",
+       "role": "text",
+       "text": "is an online degree recognized/respected?",
+       "edsText": "is an online degree recognized/respected?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 24833,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 24832,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f7e759f60a0b4a25a54418395f965da5-0"
+     },
+     "eds": {
+      "path": "div.faq__item > h3.faq__heading > button#faq-7-t"
+     },
+     "rows": [
+      {
+       "key": "text:sources & citations (1, 2)",
+       "role": "text",
+       "text": "sources & citations (1, 2)",
+       "edsText": "sources & citations (1, 2)",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "span.faq__title",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 27102,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 27102,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 32,
+  "within": 115,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

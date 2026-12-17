@@ -1,0 +1,544 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T17:58:17.555Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/about-us/accessibility",
+  "at": "2026-12-16T10:27:02.028Z",
+  "docH": 4996
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/about-us/accessibility",
+  "at": "2026-12-16T17:58:17.443Z",
+  "docH": 4990
+ },
+ "results": [
+  {
+   "sel": ".related-links .link-list > li=.link-card .link-card-body li",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:online accessibility center (oac)",
+       "role": "link",
+       "text": "online accessibility center (oac)",
+       "edsText": "online accessibility center (oac)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 263,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 263,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 3892,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 3886,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:campus accessibility center (cac)",
+       "role": "link",
+       "text": "campus accessibility center (cac)",
+       "edsText": "campus accessibility center (cac)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 271,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 271,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 3928,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 3922,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:ada/504 grievances",
+       "role": "link",
+       "text": "ada/504 grievances",
+       "edsText": "ada/504 grievances",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 160,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 160,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 3963,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 3957,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:ict accessibility guidelines",
+       "role": "link",
+       "text": "ict accessibility guidelines",
+       "edsText": "ict accessibility guidelines",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 216,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 216,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 3998,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 3992,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:student rights & responsibilities",
+       "role": "link",
+       "text": "student rights & responsibilities",
+       "edsText": "student rights & responsibilities",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 263,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 263,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 4033,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 4027,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:privacy and release of information",
+       "role": "link",
+       "text": "privacy and release of information",
+       "edsText": "privacy and release of information",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 280,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 280,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 4068,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 4062,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:military accessibility",
+       "role": "link",
+       "text": "military accessibility",
+       "edsText": "military accessibility",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 165,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 165,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 4104,
+       "w": 290,
+       "h": 27
+      },
+      "eds": {
+       "x": 35,
+       "y": 4098,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -6,
+      "dw": 0,
+      "dh": 8
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 7,
+  "within": 7,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

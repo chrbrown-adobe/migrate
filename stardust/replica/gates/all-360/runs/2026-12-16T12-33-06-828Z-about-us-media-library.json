@@ -1,0 +1,182 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T12:33:06.827Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "about-us-media-library"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "about-us-media-library",
+      "path": "/about-us/media-library",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 45.35,
+      "textPct": 36.14,
+      "heightDelta": 276,
+      "originH": 4597,
+      "edsH": 4321,
+      "alignedPct": 7.79,
+      "alignedUsed": true,
+      "totalShift": 276,
+      "steps": [
+        {
+          "y": 736,
+          "shift": -194,
+          "cumulative": -194
+        },
+        {
+          "y": 1312,
+          "shift": -2,
+          "cumulative": -196
+        },
+        {
+          "y": 1678,
+          "shift": -2,
+          "cumulative": -198
+        },
+        {
+          "y": 2389,
+          "shift": -39,
+          "cumulative": -237
+        },
+        {
+          "y": 2792,
+          "shift": -37,
+          "cumulative": -274
+        },
+        {
+          "y": 3210,
+          "shift": -2,
+          "cumulative": -276
+        }
+      ],
+      "offsetBound": 46,
+      "offsetTolerance": 229,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height"
+      ],
+      "unwaived": [
+        "pixel",
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 6 step(s), 276px total — −194px at y=736, −2px at y=1312, −2px at y=1678, −39px at y=2389, −37px at y=2792, −2px at y=3210 (bound 46px) — over the roster tolerance 229px",
+        "Δh 276px > 5% of 4597"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/about-us-media-library",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:25.7%",
+        "1000-1500:78.1%",
+        "1500-2000:75.8%",
+        "2000-2500:85.3%",
+        "2500-3000:70.3%",
+        "3000-3500:40.4%",
+        "4000-4321:18.7%"
+      ],
+      "error": null
+    }
+  ]
+}

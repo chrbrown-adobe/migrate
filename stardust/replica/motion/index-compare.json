@@ -1,0 +1,166 @@
+{
+  "live": "stardust/replica/motion/index.json",
+  "build": "stardust/replica/motion/index-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 2,
+  "counts": {
+    "behaviors": 21,
+    "parity": 12,
+    "missing": 2,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 2
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "button.search-toggle → .search-toggle",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button.search-toggle → .search-toggle: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".accordion-trigger → .accordion__trigger",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .accordion-trigger → .accordion__trigger: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "img.testimonial-thumbnail[aria-expanded=\"false\"] → .testimonials__thumb[aria-selected=\"false\"]",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget img.testimonial-thumbnail[aria-expanded=\"false\"] → .testimonials__thumb[aria-selected=\"false\"]: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "a.btn-cta:not(.skip-navigation) → a.btn-cta:not(.skip-link)",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover a.btn-cta:not(.skip-navigation) → a.btn-cta:not(.skip-link): parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "a.btn-primary",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover a.btn-primary: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "article.article-teaser → .teaser",
+      "state": "parity",
+      "note": "a.color, img.transform, img.transition, self.boxShadow, self.transition, span.background; 400ms; paired by order",
+      "line": "motion hover article.article-teaser → .teaser: parity (a.color, img.transform, img.transition, self.boxShadow, self.transition, span.background; 400ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "li.nav-menuItem → .nav-item",
+      "state": "parity",
+      "note": "self.background; n/a; paired by order",
+      "line": "motion hover li.nav-menuItem → .nav-item: parity (self.background; n/a; paired by order)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition background-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-bottom-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-left-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-right-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-top-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 400ms",
+      "line": "motion transition box-shadow: parity (2 event(s) on live, 2 on build, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "margin-top",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition margin-top: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "max-height",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 250ms",
+      "line": "motion transition max-height: parity (2 event(s) on live, 2 on build, 250ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 400ms",
+      "line": "motion transition transform: parity (2 event(s) on live, 2 on build, 400ms)"
+    },
+    {
+      "cls": "class",
+      "name": "active",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class active: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "desktop-show",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class desktop-show: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-active",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-active: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

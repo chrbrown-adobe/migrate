@@ -1,0 +1,784 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T22:11:47.446Z",
+  "tol": 4,
+  "n": 11,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/student-experience",
+  "at": "2026-12-16T22:11:23.899Z",
+  "docH": 6181
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/student-experience",
+  "at": "2026-12-16T22:11:47.358Z",
+  "docH": 6200
+ },
+ "results": [
+  {
+   "sel": ".accordion-item .accordion-trigger=.accordion.classic .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:academic support",
+       "role": "text",
+       "text": "academic support",
+       "edsText": "academic support",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#academic-support",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "academic support",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 145,
+       "h": 22,
+       "absY": 2370,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:academic support"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2333,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2352,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:online library",
+       "role": "text",
+       "text": "online library",
+       "edsText": "online library",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#online-library",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "online library",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 114,
+       "h": 22,
+       "absY": 2430,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:online library"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2393,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2412,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:career services",
+       "role": "text",
+       "text": "career services",
+       "edsText": "career services",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#career-services",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-2-t",
+       "text": "career services",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 123,
+       "h": 22,
+       "absY": 2490,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:career services"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2453,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2472,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:accessibility center",
+       "role": "text",
+       "text": "accessibility center",
+       "edsText": "accessibility center",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#accessibility-center",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-3-t",
+       "text": "accessibility center",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 157,
+       "h": 22,
+       "absY": 2550,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:accessibility center"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2513,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2532,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:health and well-being",
+       "role": "text",
+       "text": "health and well-being",
+       "edsText": "health and well-being",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#health-and-well-being",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-4-t",
+       "text": "health and well-being",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 176,
+       "h": 22,
+       "absY": 2611,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:health and well-being"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2574,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2593,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:online bookstore",
+       "role": "text",
+       "text": "online bookstore",
+       "edsText": "online bookstore",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#online-bookstore",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-5-t",
+       "text": "online bookstore",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 139,
+       "h": 22,
+       "absY": 2671,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:online bookstore"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2634,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2653,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-6"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:tech support",
+       "role": "text",
+       "text": "tech support",
+       "edsText": "tech support",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#tech-support",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-6-t",
+       "text": "tech support",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 105,
+       "h": 22,
+       "absY": 2731,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:tech support"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2694,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2713,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#74bb15ba5dfb4ce6b4ffbbef33513377-7"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:student financial services",
+       "role": "text",
+       "text": "student financial services",
+       "edsText": "student financial services",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#student-financial-services",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-7-t",
+       "text": "student financial services",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 209,
+       "h": 22,
+       "absY": 2791,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:student financial services"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2754,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2773,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 19,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

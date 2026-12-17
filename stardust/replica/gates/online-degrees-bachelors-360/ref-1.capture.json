@@ -1,0 +1,43 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/online-degrees/bachelors",
+  "width": 360,
+  "vh": 900,
+  "height": 28513,
+  "chunks": 32,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 18,
+    "intervals": 8,
+    "chains": 10,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/online-degrees-bachelors-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T20:08:03.248Z",
+    "contentHash": "sha256:e7b93c72031655b45ab580c2804042c3728df33ce1d965cd144f838a356bf637"
+  },
+  "at": "2026-12-15T20:08:07.212Z"
+}

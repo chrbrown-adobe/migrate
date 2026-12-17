@@ -1,0 +1,1857 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-15T21:35:27.210Z",
+  "tol": 4,
+  "n": 10,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+  "at": "2026-12-15T19:22:27.662Z",
+  "docH": 20628
+ },
+ "eds": {
+  "url": "http://localhost:8791/online-degrees-bachelors-bs-in-business-administration-proposed.html",
+  "at": "2026-12-15T21:35:26.984Z",
+  "docH": 20627
+ },
+ "results": [
+  {
+   "sel": ".related-articles .article-teaser=.news__grid .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.news.related-articles > div.news__grid > article.teaser.teaser--news"
+     },
+     "rows": [
+      {
+       "key": "image:a blue snhu folder and a pad of paper wi",
+       "role": "image",
+       "text": "a blue snhu folder and a pad of paper with a to-do list near",
+       "edsText": "a blue snhu folder and a pad of paper with a to-do list near",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:business | 8min read",
+       "role": "text",
+       "text": "business | 8min read",
+       "edsText": "business | 8min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28,
+        "sel": "small.teaser__meta",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:6 jobs in business management to conside",
+       "role": "heading",
+       "text": "6 jobs in business management to consider",
+       "edsText": "6 jobs in business management to consider",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 50,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:6 jobs in business management to conside",
+       "role": "link",
+       "text": "6 jobs in business management to consider",
+       "edsText": "6 jobs in business management to consider",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 226,
+        "w": 240,
+        "h": 49
+       },
+       "eds": {
+        "x": 16,
+        "y": 226,
+        "w": 240,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17432,
+       "w": 330,
+       "h": 292
+      },
+      "eds": {
+       "x": 15,
+       "y": 17432,
+       "w": 330,
+       "h": 292
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.news.related-articles > div.news__grid > article.teaser.teaser--news"
+     },
+     "rows": [
+      {
+       "key": "image:business professionals discussing the ad",
+       "role": "image",
+       "text": "business professionals discussing the advantages of an onlin",
+       "edsText": "business professionals discussing the advantages of an onlin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:business | 8min read",
+       "role": "text",
+       "text": "business | 8min read",
+       "edsText": "business | 8min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28,
+        "sel": "small.teaser__meta",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:what can you do with a master’s in organ",
+       "role": "heading",
+       "text": "what can you do with a master’s in organizational leadership",
+       "edsText": "what can you do with a master’s in organizational leadership",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 75,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:what can you do with a master’s in organ",
+       "role": "link",
+       "text": "what can you do with a master’s in organizational leadership",
+       "edsText": "what can you do with a master’s in organizational leadership",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 226,
+        "w": 247,
+        "h": 74
+       },
+       "eds": {
+        "x": 16,
+        "y": 226,
+        "w": 247,
+        "h": 74,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17739,
+       "w": 330,
+       "h": 317
+      },
+      "eds": {
+       "x": 15,
+       "y": 17740,
+       "w": 330,
+       "h": 317
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.news.related-articles > div.news__grid > article.teaser.teaser--news"
+     },
+     "rows": [
+      {
+       "key": "image:two people seated at a table during a bu",
+       "role": "image",
+       "text": "two people seated at a table during a business meeting, havi",
+       "edsText": "two people seated at a table during a business meeting, havi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 198,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 298,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 306,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:business | 4min read",
+       "role": "text",
+       "text": "business | 4min read",
+       "edsText": "business | 4min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 198,
+        "w": 330,
+        "h": 28,
+        "sel": "small.teaser__meta",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:mba vs. master’s in management: which is",
+       "role": "heading",
+       "text": "mba vs. master’s in management: which is right for you?",
+       "edsText": "mba vs. master’s in management: which is right for you?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 226,
+        "w": 330,
+        "h": 75,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:mba vs. master’s in management: which is",
+       "role": "link",
+       "text": "mba vs. master’s in management: which is right for you?",
+       "edsText": "mba vs. master’s in management: which is right for you?",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 226,
+        "w": 273,
+        "h": 74
+       },
+       "eds": {
+        "x": 16,
+        "y": 226,
+        "w": 273,
+        "h": 74,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 18072,
+       "w": 330,
+       "h": 317
+      },
+      "eds": {
+       "x": 15,
+       "y": 18072,
+       "w": 330,
+       "h": 317
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-trigger=.accordion__trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 32,
+   "edsMatches": 49,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2713,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 2713,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-1-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2773,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 2773,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-2-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2834,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 2834,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-3-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2894,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 2894,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-4-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2954,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 2954,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-5-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3014,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 3014,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-6-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3074,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 3074,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-7-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3135,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 3135,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-8-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3222,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 3222,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div#0cca478a67eb4d92a1c0f63cf283ef90 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.grid__col > div.accordion > button#acc-9-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3282,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 3282,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .card=.expect__item",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.expect > div.expect__cards > div.expect__item"
+     },
+     "rows": [
+      {
+       "key": "heading:8-week terms",
+       "role": "heading",
+       "text": "8-week terms",
+       "edsText": "8-week terms",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128,
+        "sel": "h4.expect__card",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "25/28/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "svg#a",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "25/28/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6198,
+       "w": 330,
+       "h": 136
+      },
+      "eds": {
+       "x": 15,
+       "y": 6198,
+       "w": 330,
+       "h": 136
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.expect > div.expect__cards > div.expect__item"
+     },
+     "rows": [
+      {
+       "key": "heading:learn around your schedule",
+       "role": "heading",
+       "text": "learn around your schedule",
+       "edsText": "learn around your schedule",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128,
+        "sel": "h4.expect__card",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "25/28/640"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "svg#Layer_1",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "25/28/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6349,
+       "w": 330,
+       "h": 136
+      },
+      "eds": {
+       "x": 15,
+       "y": 6350,
+       "w": 330,
+       "h": 136
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.expect > div.expect__cards > div.expect__item"
+     },
+     "rows": [
+      {
+       "key": "heading:24/7 online support",
+       "role": "heading",
+       "text": "24/7 online support",
+       "edsText": "24/7 online support",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 128,
+        "sel": "h4.expect__card",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "25/28/640"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 115,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "svg#Layer_1",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/28/640",
+        "eds": "25/28/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6501,
+       "w": 330,
+       "h": 136
+      },
+      "eds": {
+       "x": 15,
+       "y": 6502,
+       "w": 330,
+       "h": 136
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".course-accordion-item [data-toggle-trigger]=.course__trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 17,
+   "edsMatches": 17,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-16-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4247,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4247,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-17-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4307,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4307,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-18-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4367,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4367,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-19-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4427,
+       "w": 308,
+       "h": 87
+      },
+      "eds": {
+       "x": 26,
+       "y": 4427,
+       "w": 308,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-20-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4515,
+       "w": 308,
+       "h": 87
+      },
+      "eds": {
+       "x": 26,
+       "y": 4515,
+       "w": 308,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-21-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4602,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4602,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-22-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4662,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4662,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-23-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4723,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4723,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-24-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4783,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4783,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div#580b5c728dd44a1e9f062bb7b6e5cb2f > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div#vt0-pane-0 > div.accordion.courses > button#acc-25-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4843,
+       "w": 308,
+       "h": 60
+      },
+      "eds": {
+       "x": 26,
+       "y": 4843,
+       "w": 308,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 26,
+  "within": 24,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

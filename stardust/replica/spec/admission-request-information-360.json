@@ -1,0 +1,257 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T17:34:11.178Z",
+  "url": "https://www.snhu.edu/admission/request-information",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.snhu.edu/admission/request-information",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 2159,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "OpenSans, OpenSansFallback",
+    "n": 30
+   },
+   {
+    "stack": "OpenSans, OpenSansFallback, sans-serif",
+    "n": 3
+   },
+   {
+    "stack": "Oswald, OswaldFallback",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "OpenSans normal normal",
+   "OpenSans 700 normal",
+   "Oswald 400 normal",
+   "Oswald 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/27.2 400 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 24,
+    "roles": {
+     "field": 13,
+     "label": 8,
+     "div": 3
+    },
+    "sample": "Online"
+   },
+   {
+    "key": "16/27.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "legend": 1,
+     "link": 14,
+     "b": 1
+    },
+    "sample": "Have you served in the U.S. Military or are you a military dependent?"
+   },
+   {
+    "key": "32/38.4 500 Oswald",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Get info about SNHU!"
+   },
+   {
+    "key": "20/24 700 OpenSans",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Get Info"
+   },
+   {
+    "key": "16/19.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Skip to main content"
+   },
+   {
+    "key": "12.8/21.76 400 OpenSans",
+    "fontSize": 12.8,
+    "lineHeight": 21.76,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "small": 1
+    },
+    "sample": "By clicking “Get Info”, I provide my elec. sig. and agree to receive marketing …"
+   },
+   {
+    "key": "12.8/21.76 700 OpenSans",
+    "fontSize": 12.8,
+    "lineHeight": 21.76,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "SMS Terms and Conditions apply"
+   },
+   {
+    "key": "12/13.2 700 OpenSans",
+    "fontSize": 12,
+    "lineHeight": 13.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "1.800.668.1249"
+   },
+   {
+    "key": "12/20.4 400 OpenSans",
+    "fontSize": 12,
+    "lineHeight": 20.4,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "label": 1
+    },
+    "sample": "First Name"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgba(0, 0, 0, 0.55)",
+    "n": 28
+   },
+   {
+    "color": "rgb(32, 102, 162)",
+    "n": 15
+   },
+   {
+    "color": "rgb(10, 51, 112)",
+    "n": 3
+   },
+   {
+    "color": "rgb(0, 36, 78)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 15,
+    "n": 24
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":50,"background":"gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Skip to main content"},
+  {"i":1,"region":"main","y":66,"h":38,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"h1.my-3.pt-spacing-0","firstText":"Get info about SNHU!"},
+  {"i":2,"region":"main","y":121,"h":1192,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div#vue-app.my-3.inqAppForm","firstText":"Online"},
+  {"i":3,"region":"footer","y":1433,"h":726,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"my.SNHU Login"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip to main content","x":2,"y":2,"w":64,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"#main-content","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Southern New Hampshire University","x":15,"y":13,"w":90,"h":27,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,90],"src":"https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545","href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"1.800.668.1249","x":245,"y":12,"w":100,"h":27,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"tel:18006681249","scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"Get info about SNHU!","x":15,"y":66,"w":330,"h":38,"fontFamily":"Oswald","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"Online","x":15,"y":121,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"Bachelor's","x":15,"y":182,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"Business","x":15,"y":243,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"BS Business Admin","x":15,"y":304,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppFirstname","x":15,"y":366,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"First Name","x":25,"y":351,"w":73,"h":20,"fontFamily":"OpenSans","fontSize":12,"lineHeight":20.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppLastname","x":15,"y":427,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Last Name","x":15,"y":427,"w":111,"h":39,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppPhone","x":15,"y":488,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Phone","x":15,"y":488,"w":80,"h":39,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppEmail","x":15,"y":549,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Email","x":15,"y":549,"w":73,"h":39,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppStAddress","x":15,"y":610,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Street Address","x":15,"y":610,"w":141,"h":39,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppCity","x":15,"y":671,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"City","x":15,"y":671,"w":60,"h":39,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"State","x":15,"y":733,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"input","role":"field","text":"inqAppZip","x":15,"y":794,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Zip","x":15,"y":794,"w":55,"h":39,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"United States","x":15,"y":855,"w":330,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"legend","role":null,"text":"Have you served in the U.S. Military or are you a military dependent?","x":15,"y":916,"w":330,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"No","x":39,"y":979,"w":22,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"label","role":null,"text":"Yes","x":101,"y":979,"w":26,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Get Info","x":15,"y":1046,"w":330,"h":50,"fontFamily":"OpenSans","fontSize":20,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"small","role":null,"text":"By clicking “Get Info”, I provide my elec. sig. and agree to receive marketing …","x":15,"y":1116,"w":330,"h":196,"fontFamily":"OpenSans","fontSize":12.8,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":9},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"SMS Terms and Conditions apply","x":15,"y":1269,"w":288,"h":40,"fontFamily":"OpenSans","fontSize":12.8,"lineHeight":21.76,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/privacy-policy/sms-terms-and-conditions"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"my.SNHU Login","x":106,"y":1449,"w":147,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://my.snhu.edu/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Academic Catalogs","x":93,"y":1483,"w":174,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/academic-catalogs"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"University Store","x":104,"y":1516,"w":153,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/university-store"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Admission Portal Login","x":76,"y":1550,"w":207,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://admission.snhu.edu/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Athletics","x":133,"y":1583,"w":95,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhupenmen.com/landing/index"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"International","x":115,"y":1617,"w":130,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/international"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Employment","x":117,"y":1650,"w":125,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://jobs.snhu.edu"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Library","x":139,"y":1684,"w":81,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/library"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2026","x":0,"y":1750,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"b","role":null,"text":"Southern New Hampshire University","x":34,"y":1780,"w":293,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"2500 North River Road","x":0,"y":1805,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Manchester, NH 03106","x":0,"y":1832,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":125,"y":1891,"w":111,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/contact-us"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":77,"y":1925,"w":206,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site Map","x":133,"y":1958,"w":93,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/sitemap"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":113,"y":1992,"w":134,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility at SNHU","x":83,"y":2025,"w":194,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accessibility"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"SMS Terms & Conditions","x":72,"y":2059,"w":217,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy/sms-terms-and-conditions"}
+ ]
+}

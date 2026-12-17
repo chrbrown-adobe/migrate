@@ -1,0 +1,2302 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.snhu.edu/",
+ "at": "2026-12-15T16:55:35.864Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Skip to main content",
+     "key": "skip to main content",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div:nth-of-type(1)>div>a",
+     "expanded": null,
+     "rect": [
+      2,
+      2,
+      64,
+      24
+     ],
+     "actions": {
+      "click": {
+       "opened": false,
+       "navigates": "https://www.snhu.edu/"
+      },
+      "key": null
+     }
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(1)>div>a",
+     "href": "https://www.snhu.edu/",
+     "expanded": null,
+     "rect": [
+      15,
+      3,
+      90,
+      49
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Request Info",
+     "key": "request info",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>nav>div>ul>li:nth-of-type(1)>a",
+     "href": "https://www.snhu.edu/admission/request-information",
+     "expanded": null,
+     "rect": [
+      113,
+      8,
+      82,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Apply Now",
+     "key": "apply now",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>nav>div>ul>li:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      195,
+      8,
+      68,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/international-application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://campus.snhu.edu/admission"
+         }
+        ],
+        "headings": [
+         "Apply Now",
+         "Online Students",
+         "International Students",
+         "Campus Students"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Close Modal",
+         "Continue",
+         "Continue",
+         "Continue"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         0,
+         360,
+         557
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        }
+       ],
+       "shot": "390-001-Apply-Now-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/international-application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://campus.snhu.edu/admission"
+         }
+        ],
+        "headings": [
+         "Apply Now",
+         "Online Students",
+         "International Students",
+         "Campus Students"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Close Modal",
+         "Continue",
+         "Continue",
+         "Continue"
+        ],
+        "options": 0,
+        "rect": [
+         20,
+         0,
+         360,
+         557
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        }
+       ],
+       "shot": "390-002-Apply-Now-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Close Modal",
+       "key": "close modal",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>button",
+       "expanded": null,
+       "rect": [
+        321,
+        0,
+        59,
+        52
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 8
+        },
+        "key": {
+         "opened": false,
+         "hides": 8
+        }
+       }
+      },
+      {
+       "name": "Continue",
+       "key": "continue",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div>div>div>div>div>div:nth-of-type(2)>div>div>a",
+       "expanded": null,
+       "rect": [
+        20,
+        169,
+        136,
+        45
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/application"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/application"
+        }
+       }
+      },
+      {
+       "name": "Continue",
+       "key": "continue",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>div>div>div:nth-of-type(2)>div>div>a",
+       "expanded": null,
+       "rect": [
+        20,
+        341,
+        136,
+        45
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/international-application"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/international-application"
+        }
+       }
+      },
+      {
+       "name": "Continue",
+       "key": "continue",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(3)>div>div>div>div>div>div:nth-of-type(2)>div>div>a",
+       "expanded": null,
+       "rect": [
+        20,
+        512,
+        136,
+        45
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "SNHU Campus",
+     "key": "snhu campus",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>nav>div>ul>li:nth-of-type(3)>a",
+     "href": "https://campus.snhu.edu/",
+     "expanded": null,
+     "rect": [
+      263,
+      8,
+      66,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Menu | | |",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>nav>div>button",
+     "expanded": "false",
+     "rect": [
+      334,
+      7,
+      44,
+      44
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search",
+         "Academic Programs",
+         "Admission",
+         "Tuition & Financial Aid",
+         "About SNHU"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         57,
+         390,
+         787
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "span.bar"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "span.bar"
+        },
+        {
+         "kind": "animation",
+         "prop": "slidenav",
+         "ms": 250,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.collapse"
+        }
+       ],
+       "shot": "390-003-Menu--click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search",
+         "Academic Programs",
+         "Admission",
+         "Tuition & Financial Aid",
+         "About SNHU"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         57,
+         390,
+         787
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "span.bar"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "span.bar"
+        },
+        {
+         "kind": "animation",
+         "prop": "slidenav",
+         "ms": 250,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.collapse"
+        }
+       ],
+       "shot": "390-004-Menu--key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-q",
+       "expanded": null,
+       "rect": [
+        15,
+        83,
+        360,
+        41
+       ],
+       "actions": {},
+       "search": {
+        "probe": "skip",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.snhu.edu/search?q={q}"
+       }
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#headerSearchContainer>div>form>div>button",
+       "expanded": null,
+       "rect": [
+        276,
+        84,
+        82,
+        46
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Academic Programs",
+       "key": "academic programs",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#menu>ul>li:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        33,
+        156,
+        324,
+        27
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "Academic Programs",
+            "href": "https://www.snhu.edu/program-finder"
+           },
+           {
+            "text": "Campus",
+            "href": "https://campus.snhu.edu/"
+           },
+           {
+            "text": "Online Degrees",
+            "href": "https://www.snhu.edu/online-degrees"
+           },
+           {
+            "text": "Associate Degrees",
+            "href": "https://www.snhu.edu/online-degrees/associate"
+           },
+           {
+            "text": "Bachelor's Degrees",
+            "href": "https://www.snhu.edu/online-degrees/bachelors"
+           },
+           {
+            "text": "Master's Degrees",
+            "href": "https://www.snhu.edu/online-degrees/masters"
+           },
+           {
+            "text": "Certificate Programs",
+            "href": "https://www.snhu.edu/online-degrees/certificates"
+           },
+           {
+            "text": "Individual Courses",
+            "href": "https://www.snhu.edu/online-degrees/classes"
+           },
+           {
+            "text": "Professional Development",
+            "href": "https://www.snhu.edu/online-degrees/professional-development#Professional%20Skills"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-005-Academic-Programs-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "Academic Programs",
+            "href": "https://www.snhu.edu/program-finder"
+           },
+           {
+            "text": "Campus",
+            "href": "https://campus.snhu.edu/"
+           },
+           {
+            "text": "Online Degrees",
+            "href": "https://www.snhu.edu/online-degrees"
+           },
+           {
+            "text": "Associate Degrees",
+            "href": "https://www.snhu.edu/online-degrees/associate"
+           },
+           {
+            "text": "Bachelor's Degrees",
+            "href": "https://www.snhu.edu/online-degrees/bachelors"
+           },
+           {
+            "text": "Master's Degrees",
+            "href": "https://www.snhu.edu/online-degrees/masters"
+           },
+           {
+            "text": "Certificate Programs",
+            "href": "https://www.snhu.edu/online-degrees/certificates"
+           },
+           {
+            "text": "Individual Courses",
+            "href": "https://www.snhu.edu/online-degrees/classes"
+           },
+           {
+            "text": "Professional Development",
+            "href": "https://www.snhu.edu/online-degrees/professional-development#Professional%20Skills"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-006-Academic-Programs-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#menu>ul>li:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+         "expanded": null,
+         "rect": [
+          13,
+          136,
+          364,
+          59
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 10
+          },
+          "key": {
+           "opened": false,
+           "hides": 10
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Admission",
+       "key": "admission",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#menu>ul>li:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        33,
+        216,
+        324,
+        27
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "Admission",
+            "href": "https://www.snhu.edu/admission"
+           },
+           {
+            "text": "Online Admission",
+            "href": "https://www.snhu.edu/admission/online"
+           },
+           {
+            "text": "Online Student Experience",
+            "href": "https://www.snhu.edu/student-experience"
+           },
+           {
+            "text": "Military Student Experience",
+            "href": "https://www.snhu.edu/student-experience/military-student-experience"
+           },
+           {
+            "text": "Technical Requirements",
+            "href": "https://www.snhu.edu/admission/technical-requirements"
+           },
+           {
+            "text": "Transferring Credits",
+            "href": "https://www.snhu.edu/admission/transferring-credits"
+           },
+           {
+            "text": "Academic Calendars",
+            "href": "https://www.snhu.edu/admission/academic-calendars"
+           },
+           {
+            "text": "Request Information",
+            "href": "https://www.snhu.edu/admission/request-information"
+           },
+           {
+            "text": "Apply Now",
+            "href": "https://www.snhu.edu/admission/apply-now"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-007-Admission-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "Admission",
+            "href": "https://www.snhu.edu/admission"
+           },
+           {
+            "text": "Online Admission",
+            "href": "https://www.snhu.edu/admission/online"
+           },
+           {
+            "text": "Online Student Experience",
+            "href": "https://www.snhu.edu/student-experience"
+           },
+           {
+            "text": "Military Student Experience",
+            "href": "https://www.snhu.edu/student-experience/military-student-experience"
+           },
+           {
+            "text": "Technical Requirements",
+            "href": "https://www.snhu.edu/admission/technical-requirements"
+           },
+           {
+            "text": "Transferring Credits",
+            "href": "https://www.snhu.edu/admission/transferring-credits"
+           },
+           {
+            "text": "Academic Calendars",
+            "href": "https://www.snhu.edu/admission/academic-calendars"
+           },
+           {
+            "text": "Request Information",
+            "href": "https://www.snhu.edu/admission/request-information"
+           },
+           {
+            "text": "Apply Now",
+            "href": "https://www.snhu.edu/admission/apply-now"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-008-Admission-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#menu>ul>li:nth-of-type(2)>ul>li:nth-of-type(1)>a",
+         "expanded": null,
+         "rect": [
+          13,
+          136,
+          364,
+          59
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 10
+          },
+          "key": {
+           "opened": false,
+           "hides": 10
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Tuition & Financial Aid",
+       "key": "tuition financial aid",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#menu>ul>li:nth-of-type(3)>button",
+       "expanded": null,
+       "rect": [
+        33,
+        277,
+        324,
+        27
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "Tuition & Financial Aid",
+            "href": "https://www.snhu.edu/tuition-and-financial-aid"
+           },
+           {
+            "text": "Online Tuition & Financial Aid",
+            "href": "https://www.snhu.edu/tuition-and-financial-aid/online"
+           },
+           {
+            "text": "How to Pay for College",
+            "href": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-009-Tuition-Financial-Aid-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "Tuition & Financial Aid",
+            "href": "https://www.snhu.edu/tuition-and-financial-aid"
+           },
+           {
+            "text": "Online Tuition & Financial Aid",
+            "href": "https://www.snhu.edu/tuition-and-financial-aid/online"
+           },
+           {
+            "text": "How to Pay for College",
+            "href": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-010-Tuition-Financial-Aid-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#menu>ul>li:nth-of-type(3)>ul>li:nth-of-type(1)>a",
+         "expanded": null,
+         "rect": [
+          13,
+          136,
+          364,
+          59
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 4
+          },
+          "key": {
+           "opened": false,
+           "hides": 4
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "About SNHU",
+       "key": "about snhu",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#menu>ul>li:nth-of-type(4)>button",
+       "expanded": null,
+       "rect": [
+        33,
+        337,
+        324,
+        27
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "About SNHU",
+            "href": "https://www.snhu.edu/about-us"
+           },
+           {
+            "text": "Accreditations",
+            "href": "https://www.snhu.edu/about-us/accreditations"
+           },
+           {
+            "text": "Alumni & Giving",
+            "href": "https://bridge.snhu.edu/alumni"
+           },
+           {
+            "text": "Newsroom",
+            "href": "https://www.snhu.edu/about-us/newsroom"
+           },
+           {
+            "text": "Commencement",
+            "href": "https://www.snhu.edu/student-experience/graduation"
+           },
+           {
+            "text": "Leadership & History",
+            "href": "https://www.snhu.edu/about-us/leadership-and-history"
+           },
+           {
+            "text": "Social Impact",
+            "href": "https://www.snhu.edu/about-us/social-impact"
+           },
+           {
+            "text": "Faculty at SNHU",
+            "href": "https://www.snhu.edu/about-us/faculty-at-snhu"
+           },
+           {
+            "text": "Partnerships",
+            "href": "https://www.snhu.edu/about-us/partnerships"
+           },
+           {
+            "text": "Area Information",
+            "href": "https://campus.snhu.edu/about-us/area-information"
+           },
+           {
+            "text": "Commonly Asked Questions",
+            "href": "https://www.snhu.edu/about-us/faqs"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-011-About-SNHU-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Back",
+            "href": "https://www.snhu.edu/#"
+           },
+           {
+            "text": "About SNHU",
+            "href": "https://www.snhu.edu/about-us"
+           },
+           {
+            "text": "Accreditations",
+            "href": "https://www.snhu.edu/about-us/accreditations"
+           },
+           {
+            "text": "Alumni & Giving",
+            "href": "https://bridge.snhu.edu/alumni?_gl=1*1evgyjt*_gcl_au*MTIzNzI3NjU1NS4xNzk3MzUxNDgy*_ga*MTU1NDI4NjE3OS4xNzk3MzUxNTIy*_ga_JFPHZGFXPH*czE3OTczNTE1MjIkbzEkZzEkdDE3OTczNTQwNjkkajEyJGwwJGgw*_fplc*U01BWmNKMXpzcnVtMDQlMkZmcGdNaDZnTnV3NFdvc2ZpWXllcWhiUjZNVmdJVzVISThpZjhNVzVZU1V0VEIlMkZMREVkenZOd2FDUWtjaERQdDhwbFY0M0FHTEh5a2NGMEJrNlV3aFZ3a000RGhMbnJBR05ERHJmN0tKOUpRbEJyQSUzRCUzRA.."
+           },
+           {
+            "text": "Newsroom",
+            "href": "https://www.snhu.edu/about-us/newsroom"
+           },
+           {
+            "text": "Commencement",
+            "href": "https://www.snhu.edu/student-experience/graduation"
+           },
+           {
+            "text": "Leadership & History",
+            "href": "https://www.snhu.edu/about-us/leadership-and-history"
+           },
+           {
+            "text": "Social Impact",
+            "href": "https://www.snhu.edu/about-us/social-impact"
+           },
+           {
+            "text": "Faculty at SNHU",
+            "href": "https://www.snhu.edu/about-us/faculty-at-snhu"
+           },
+           {
+            "text": "Partnerships",
+            "href": "https://www.snhu.edu/about-us/partnerships"
+           },
+           {
+            "text": "Area Information",
+            "href": "https://campus.snhu.edu/about-us/area-information"
+           },
+           {
+            "text": "Commonly Asked Questions",
+            "href": "https://www.snhu.edu/about-us/faqs"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           136,
+           390,
+           708
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "animation",
+           "prop": "slidenav",
+           "ms": 250,
+           "delay": 0,
+           "easing": "linear",
+           "target": "ul.dropdown-menu"
+          }
+         ],
+         "shot": "390-012-About-SNHU-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Back",
+         "key": "back",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#menu>ul>li:nth-of-type(4)>ul>li:nth-of-type(1)>a",
+         "expanded": null,
+         "rect": [
+          13,
+          136,
+          364,
+          59
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 12
+          },
+          "key": {
+           "opened": false,
+           "hides": 12
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Virtual Assistant",
+     "key": "virtual assistant",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#open-ai-chat",
+     "expanded": null,
+     "rect": [
+      241,
+      763,
+      120,
+      49
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 57,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 57,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 57,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 57,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 12,
+   "truncated": null,
+   "loads": 2,
+   "requests": 55,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Skip to main content",
+     "key": "skip to main content",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div:nth-of-type(1)>div>a",
+     "expanded": null,
+     "rect": [
+      152,
+      2,
+      64,
+      24
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(1)>div>a",
+     "href": "https://www.snhu.edu/",
+     "expanded": null,
+     "rect": [
+      165,
+      19,
+      220,
+      61
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Request Info",
+     "key": "request info",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>nav>div>ul>li:nth-of-type(1)>a",
+     "href": "https://www.snhu.edu/admission/request-information",
+     "expanded": null,
+     "rect": [
+      708,
+      30,
+      163,
+      42
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Apply Now",
+     "key": "apply now",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>nav>div>ul>li:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      887,
+      30,
+      150,
+      42
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/international-application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://campus.snhu.edu/admission"
+         }
+        ],
+        "headings": [
+         "Apply Now",
+         "Online Students",
+         "International Students",
+         "Campus Students"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Close Modal",
+         "Continue",
+         "Continue",
+         "Continue"
+        ],
+        "options": 0,
+        "rect": [
+         375,
+         324,
+         700,
+         232
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        }
+       ],
+       "shot": "1440-001-Apply-Now-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://www.snhu.edu/admission/apply-now/international-application"
+         },
+         {
+          "text": "Continue",
+          "href": "https://campus.snhu.edu/admission"
+         }
+        ],
+        "headings": [
+         "Apply Now",
+         "Online Students",
+         "International Students",
+         "Campus Students"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Close Modal",
+         "Continue",
+         "Continue",
+         "Continue"
+        ],
+        "options": 0,
+        "rect": [
+         375,
+         324,
+         700,
+         232
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        }
+       ],
+       "shot": "1440-002-Apply-Now-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Close Modal",
+       "key": "close modal",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>button",
+       "expanded": null,
+       "rect": [
+        1016,
+        324,
+        59,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 8
+        },
+        "key": {
+         "opened": false,
+         "hides": 8
+        }
+       }
+      },
+      {
+       "name": "Continue",
+       "key": "continue",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(1)>div>div>div>div>div>div:nth-of-type(2)>div>div>a",
+       "expanded": null,
+       "rect": [
+        375,
+        511,
+        136,
+        45
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/application"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/application"
+        }
+       }
+      },
+      {
+       "name": "Continue",
+       "key": "continue",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(2)>div>div>div>div>div>div:nth-of-type(2)>div>div>a",
+       "expanded": null,
+       "rect": [
+        618,
+        511,
+        136,
+        45
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/international-application"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.snhu.edu/admission/apply-now/international-application"
+        }
+       }
+      },
+      {
+       "name": "Continue",
+       "key": "continue",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#ModalCardDeck>div>div>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(3)>div>div>div>div>div>div:nth-of-type(2)>div>div>a",
+       "expanded": null,
+       "rect": [
+        862,
+        511,
+        136,
+        45
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "SNHU Campus",
+     "key": "snhu campus",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>nav>div>ul>li:nth-of-type(3)>a",
+     "href": "https://campus.snhu.edu/",
+     "expanded": null,
+     "rect": [
+      1053,
+      30,
+      148,
+      42
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Search SNHU",
+     "key": "search snhu",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "body>header>div:nth-of-type(1)>div>div:nth-of-type(2)>div:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      1241,
+      35,
+      33,
+      33
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         96,
+         1440,
+         126
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.show-lg"
+        },
+        {
+         "kind": "transition",
+         "prop": "margin-top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "ul.navbar-nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "input.form-control"
+        }
+       ],
+       "shot": "1440-003-Search-SNHU-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Search"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         96,
+         1440,
+         126
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.btn"
+        },
+        {
+         "kind": "transition",
+         "prop": "max-height",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.show-lg"
+        },
+        {
+         "kind": "transition",
+         "prop": "margin-top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease",
+         "target": "ul.navbar-nav"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "input.form-control"
+        }
+       ],
+       "shot": "1440-004-Search-SNHU-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-q",
+       "expanded": null,
+       "rect": [
+        165,
+        112,
+        1110,
+        41
+       ],
+       "actions": {},
+       "search": {
+        "probe": "skip",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.snhu.edu/search?q={q}"
+       }
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#headerSearchContainer>div>form>div>button",
+       "expanded": null,
+       "rect": [
+        1176,
+        114,
+        82,
+        46
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Academic Programs",
+     "key": "academic programs",
+     "role": "link",
+     "kind": "link",
+     "sel": "#menu>ul>li:nth-of-type(1)>a",
+     "href": "https://www.snhu.edu/program-finder",
+     "expanded": null,
+     "rect": [
+      211,
+      108,
+      157,
+      27
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Campus",
+          "href": "https://campus.snhu.edu/"
+         },
+         {
+          "text": "Online Degrees",
+          "href": "https://www.snhu.edu/online-degrees"
+         },
+         {
+          "text": "Associate Degrees",
+          "href": "https://www.snhu.edu/online-degrees/associate"
+         },
+         {
+          "text": "Bachelor's Degrees",
+          "href": "https://www.snhu.edu/online-degrees/bachelors"
+         },
+         {
+          "text": "Master's Degrees",
+          "href": "https://www.snhu.edu/online-degrees/masters"
+         },
+         {
+          "text": "Certificate Programs",
+          "href": "https://www.snhu.edu/online-degrees/certificates"
+         },
+         {
+          "text": "Individual Courses",
+          "href": "https://www.snhu.edu/online-degrees/classes"
+         },
+         {
+          "text": "Professional Development",
+          "href": "https://www.snhu.edu/online-degrees/professional-development#Professional%20Skills"
+         },
+         {
+          "text": "Accounting & Finance",
+          "href": "https://www.snhu.edu/online-degrees/accounting-and-finance"
+         },
+         {
+          "text": "Business & MBA",
+          "href": "https://www.snhu.edu/online-degrees/business"
+         },
+         {
+          "text": "Criminal Justice",
+          "href": "https://www.snhu.edu/online-degrees/criminal-justice"
+         },
+         {
+          "text": "Education",
+          "href": "https://www.snhu.edu/online-degrees/education"
+         },
+         {
+          "text": "Game Art & Graphic Design",
+          "href": "https://www.snhu.edu/online-degrees/graphic-design"
+         },
+         {
+          "text": "Healthcare",
+          "href": "https://www.snhu.edu/online-degrees/health"
+         },
+         {
+          "text": "Liberal Arts",
+          "href": "https://www.snhu.edu/online-degrees/liberal-arts"
+         },
+         {
+          "text": "Math & Science",
+          "href": "https://www.snhu.edu/online-degrees/math-and-science"
+         },
+         {
+          "text": "Nursing",
+          "href": "https://www.snhu.edu/online-degrees/health/nursing"
+         },
+         {
+          "text": "Psychology",
+          "href": "https://www.snhu.edu/online-degrees/psychology"
+         },
+         {
+          "text": "Social Sciences",
+          "href": "https://www.snhu.edu/online-degrees/social-sciences"
+         },
+         {
+          "text": "Technology & Engineering",
+          "href": "https://www.snhu.edu/online-degrees/technology-engineering"
+         },
+         {
+          "text": "View all degrees",
+          "href": "https://www.snhu.edu/program-finder"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         148,
+         1440,
+         500
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.nav-link"
+        }
+       ],
+       "shot": "1440-005-Academic-Programs-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Admission",
+     "key": "admission",
+     "role": "link",
+     "kind": "link",
+     "sel": "#menu>ul>li:nth-of-type(2)>a",
+     "href": "https://www.snhu.edu/admission",
+     "expanded": null,
+     "rect": [
+      526,
+      108,
+      82,
+      27
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Online Admission",
+          "href": "https://www.snhu.edu/admission/online"
+         },
+         {
+          "text": "Online Student Experience",
+          "href": "https://www.snhu.edu/student-experience"
+         },
+         {
+          "text": "Military Student Experience",
+          "href": "https://www.snhu.edu/student-experience/military-student-experience"
+         },
+         {
+          "text": "Technical Requirements",
+          "href": "https://www.snhu.edu/admission/technical-requirements"
+         },
+         {
+          "text": "Transferring Credits",
+          "href": "https://www.snhu.edu/admission/transferring-credits"
+         },
+         {
+          "text": "Academic Calendars",
+          "href": "https://www.snhu.edu/admission/academic-calendars"
+         },
+         {
+          "text": "Request Information",
+          "href": "https://www.snhu.edu/admission/request-information"
+         },
+         {
+          "text": "Apply Now",
+          "href": "https://www.snhu.edu/admission/apply-now"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         148,
+         1440,
+         218
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.nav-link"
+        }
+       ],
+       "shot": "1440-006-Admission-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Tuition & Financial Aid",
+     "key": "tuition financial aid",
+     "role": "link",
+     "kind": "link",
+     "sel": "#menu>ul>li:nth-of-type(3)>a",
+     "href": "https://www.snhu.edu/tuition-and-financial-aid",
+     "expanded": null,
+     "rect": [
+      759,
+      108,
+      172,
+      27
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Online Tuition & Financial Aid",
+          "href": "https://www.snhu.edu/tuition-and-financial-aid/online"
+         },
+         {
+          "text": "How to Pay for College",
+          "href": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         148,
+         1440,
+         107
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.nav-link"
+        }
+       ],
+       "shot": "1440-007-Tuition-Financial-Aid-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "About SNHU",
+     "key": "about snhu",
+     "role": "link",
+     "kind": "link",
+     "sel": "#menu>ul>li:nth-of-type(4)>a",
+     "href": "https://www.snhu.edu/about-us",
+     "expanded": null,
+     "rect": [
+      1074,
+      108,
+      97,
+      27
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Accreditations",
+          "href": "https://www.snhu.edu/about-us/accreditations"
+         },
+         {
+          "text": "Alumni & Giving",
+          "href": "https://bridge.snhu.edu/alumni"
+         },
+         {
+          "text": "Newsroom",
+          "href": "https://www.snhu.edu/about-us/newsroom"
+         },
+         {
+          "text": "Commencement",
+          "href": "https://www.snhu.edu/student-experience/graduation"
+         },
+         {
+          "text": "Leadership & History",
+          "href": "https://www.snhu.edu/about-us/leadership-and-history"
+         },
+         {
+          "text": "Social Impact",
+          "href": "https://www.snhu.edu/about-us/social-impact"
+         },
+         {
+          "text": "Faculty at SNHU",
+          "href": "https://www.snhu.edu/about-us/faculty-at-snhu"
+         },
+         {
+          "text": "Partnerships",
+          "href": "https://www.snhu.edu/about-us/partnerships"
+         },
+         {
+          "text": "Area Information",
+          "href": "https://campus.snhu.edu/about-us/area-information"
+         },
+         {
+          "text": "Commonly Asked Questions",
+          "href": "https://www.snhu.edu/about-us/faqs"
+         },
+         {
+          "text": "Employment",
+          "href": "https://jobs.snhu.edu/"
+         },
+         {
+          "text": "Library",
+          "href": "https://campus.snhu.edu/student-life/library"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         148,
+         1440,
+         273
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.nav-link"
+        }
+       ],
+       "shot": "1440-008-About-SNHU-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Virtual Assistant",
+     "key": "virtual assistant",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#open-ai-chat",
+     "expanded": null,
+     "rect": [
+      1291,
+      819,
+      120,
+      49
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Close SNHU Virtual Assistant Chat Bot",
+         "Show me popular programs",
+         "Send me more info",
+         "I want to apply now",
+         "Continue application in progress",
+         "I want to talk to a human",
+         "Send"
+        ],
+        "options": 0,
+        "rect": [
+         947,
+         237,
+         480,
+         650
+        ]
+       },
+       "expanded": null,
+       "focus": "elsewhere",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "1440-009-Virtual-Assistant-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": false
+     },
+     "children": []
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 148,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 148,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 148,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 148,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 9,
+   "truncated": null,
+   "loads": 4,
+   "requests": 101,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "skip"
+}

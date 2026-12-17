@@ -1,0 +1,32 @@
+/* SNHU replica — article siblings (encoder input, build-article.mjs sibling mode; never a gated prototype).
+   Loaded after canon.css, classic.css, the archetype's css and listing-siblings.css (shared card deck / feature
+   modules). Adds only what the article siblings carry beyond those: tables in copy, centred card decks, the
+   aside CTA button and the video carousel (media library). */
+
+/* tables in copy (source: bootstrap-less body tables, full width, ruled cells) */
+.copy table { width: 100%; margin: 0 0 1rem; border-collapse: collapse; }
+.copy th, .copy td { padding: 0.5rem; border: 1px solid #dee2e6; vertical-align: top; text-align: left; }
+.copy th { font-weight: 700; }
+
+/* card deck whose copy is centred (contact cards) */
+.deck--center .card-item__body { text-align: center; }
+
+/* aside CTA button(s) under the contact card */
+.aside-cta { margin: 1rem 0; }
+.aside-cta .btn { display: block; width: 100%; white-space: normal; }
+
+/* video carousel: one slide at a time; the source's round arrows (3rem, rgba(0,36,78,.6), chevron drawn by an
+   ::after " " box), in flow under the track (centred, as the source's .carousel-arrows.text-center) */
+.video-carousel { margin: 1rem 0; position: relative; }
+.video-carousel__slide[hidden] { display: none; }
+.video-carousel .video { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.video-carousel .video__cover, .video-carousel .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.video-carousel .video iframe { display: none; }
+.video-carousel .video.is-playing iframe { display: block; }
+.video-carousel__body h2 { margin: 1rem 0 0; }
+.video-carousel__arrows { text-align: center; }
+.video-carousel__prev, .video-carousel__next { display: inline-block; position: relative; margin: 1rem 0.5rem 0; width: 3rem; height: 3rem; padding: 0; border: none; border-radius: 50%; background-color: rgba(0, 36, 78, 0.6); cursor: pointer; }
+.video-carousel__prev:hover, .video-carousel__next:hover, .video-carousel__prev:focus, .video-carousel__next:focus { background-color: rgba(0, 36, 78, 0.8); }
+.video-carousel__prev:disabled, .video-carousel__next:disabled { opacity: 0.4; cursor: default; }
+.video-carousel__prev::after, .video-carousel__next::after { content: " "; position: absolute; top: 50%; left: 60%; width: 15px; height: 15px; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: translate(-50%, -50%) rotate(135deg); }
+.video-carousel__next::after { left: 42%; transform: translate(-50%, -50%) rotate(-45deg); }

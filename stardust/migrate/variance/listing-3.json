@@ -1,0 +1,1839 @@
+{
+  "archetype": "https://www.snhu.edu/online-degrees/bachelors",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "masthead": ".masthead",
+    "copy": ".contentCopy",
+    "deck": ".card-deck",
+    "quotes": ".card-group-gray",
+    "faq": ".accordion-item",
+    "aside": "aside",
+    "proglist": ".program-list",
+    "card": ".card.my-3"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "masthead": {
+        "sel": ".masthead",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 315
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(239, 239, 239)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+          "image": {
+            "w": 825,
+            "h": 315
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Bachelor’s Degrees Online Apply Online Apply to Campus"
+      },
+      "copy": {
+        "sel": ".contentCopy",
+        "count": 8,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 134
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 4,
+        "text": "Affordable, Accredited Online Bachelor’s Degrees Southern Ne"
+      },
+      "deck": {
+        "sel": ".card-deck",
+        "count": 5,
+        "first": {
+          "rect": {
+            "w": 855,
+            "h": 4946
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+          "image": {
+            "w": 358,
+            "h": 202
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 5,
+        "text": "Areas of Study Accounting & Finance Did you know SNHU was fo"
+      },
+      "quotes": {
+        "sel": ".card-group-gray",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 619
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+          "image": {
+            "w": 235,
+            "h": 235
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "What SNHU Students Are Saying \"I was searching for a degree "
+      },
+      "faq": {
+        "sel": ".accordion-item",
+        "count": 8,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 60
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(239, 239, 239, 0.25)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+          "image": {
+            "w": 0,
+            "h": 0
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 3,
+        "text": "Can I get a degree online? Yes. As part of our commitment to"
+      },
+      "aside": {
+        "sel": "aside",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 285,
+            "h": 13140
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 15px 0px 15px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Find Your Program Select Degree Level Select a Degree Level "
+      },
+      "proglist": {
+        "sel": ".program-list",
+        "count": 0
+      },
+      "card": {
+        "sel": ".card.my-3",
+        "count": 34,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 239
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+          "image": {
+            "w": 344,
+            "h": 229
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 13,
+        "text": "Popular Bachelor’s Programs These programs are featured beca"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.snhu.edu/online-degrees/math-and-science",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 374}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "8 → 7 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 3520}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "proglist",
+          "msg": "\".program-list\" matches 0 on the archetype, 3 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 255, h 239 → 261}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h2 oswald 22px/26.4px 500 rgb(255, 255, 255); image [object Object] → null"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Science Degrees & Math Majors Attend Online"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 374
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Whether you love numbers, enjoy diving into big data or have"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 7,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "What are some science majors? Within the realm of science, y"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 3520
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 1448
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "List of Programs Bachelor's Anthropology (BA) Environmental "
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 261
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/professional-development",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{w 825 → 1440, h 315 → 360}; heading h1 oswald 32px/38.4px 500 rgb(255, 255, 255) → null; image{w 825 → 1440, h 315 → 360}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 98}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "5 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "5 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 4946 → 400}; image [object Object] → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 8 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 1505}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h3 oswald 22px/26.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 5 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 398, h 239 → 156}; image [object Object] → null"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 360
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 360
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 98
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Whether you're looking to invest in your career growth, or f"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 400
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Professional Skills Put new skills to work on real projects."
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 1505
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Online Admission 888.327.SNHU admissions@snhu.edu"
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 5,
+            "first": {
+              "rect": {
+                "w": 398,
+                "h": 156
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "Professional Skills Put new skills to work on real projects."
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/psychology",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 372}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "quotes",
+          "msg": "rect{h 619 → 535}; image{w 235 → 320, h 235 → 240}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 3640}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "proglist",
+          "msg": "\".program-list\" matches 0 on the archetype, 3 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 413, h 239 → 475}; padding 0px 0px 0px 0px → 20px 20px 20px 20px; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null; image{w 344 → 320, h 229 → 240}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Psychology Degrees Study Online"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 372
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Earn one of several psychology degrees available online or o"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 535
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 320,
+                "h": 240
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "What SNHU students are saying \"Having this understanding of "
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 8,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "What can you do with a degree in psychology? Because of its "
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 3640
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 413,
+                "h": 475
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "20px 20px 20px 20px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 320,
+                "h": 240
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "\"Having this understanding of procedures and understanding t"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/social-sciences",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 250}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "8 → 7 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 4239}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "proglist",
+          "msg": "\".program-list\" matches 0 on the archetype, 4 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 255, h 239 → 261}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h2 oswald 22px/26.4px 500 rgb(255, 255, 255); image [object Object] → null"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 316
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 316
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Social Sciences Degrees Online Majors"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 250
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Deepen your understanding of human behavior, social groups a"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 7,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "What does \"social sciences\" mean? Social sciences refers to "
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 4239
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 2049
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "List of Programs Bachelor's Anthropology (BA) Environmental "
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 261
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/stem",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 304}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "8 → 6 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "heading h3 opensans 16px/27.2px 400 rgb(10, 51, 112) → h2 opensans 16px/27.2px 400 rgb(10, 51, 112); image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 5348}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h2 oswald 22px/26.4px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "proglist",
+          "msg": "\".program-list\" matches 0 on the archetype, 4 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 255, h 239 → 138}; backgroundColor rgba(0, 0, 0, 0) → rgb(239, 239, 239); heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h2 oswald 22px/26.4px 500 rgb(10, 51, 112); image [object Object] → null"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online STEM Degree Programs"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 304
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "At Southern New Hampshire University, we're focused on offer"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 6,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Go Beyond the Classroom with Experiential Learning As an onl"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 5348
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online STEM Programs STEM Experiential Learning"
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 1688
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "List of Programs Bachelor's Computer Information Systems (BS"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 138
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online STEM Programs STEM Experiential Learning"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/technology-engineering",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 304}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 5594}"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "proglist",
+          "msg": "\".program-list\" matches 0 on the archetype, 4 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 255, h 239 → 261}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h2 oswald 22px/26.4px 500 rgb(255, 255, 255); image [object Object] → null"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Technology & Engineering Degrees Online Programs"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 304
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "Technology and engineering are closely linked fields that sh"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 8,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "How do you get a technology degree? Technology plays a role "
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 5594
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 1568
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "List of Programs Bachelor's Computer Information Systems (BS"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 261
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/program-finder",
+      "findings": [
+        {
+          "kind": "MISSING",
+          "probe": "masthead",
+          "msg": "\".masthead\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{w 825 → 1110, h 134 → 82}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h1 oswald 32px/38.4px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "8 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "rect{w 825 → 255, h 60 → 138}; backgroundColor rgba(239, 239, 239, 0.25) → rgba(0, 0, 0, 0); heading h3 opensans 16px/27.2px 400 rgb(10, 51, 112) → h2 opensans 16px/27.2px 400 rgb(10, 51, 112); image [object Object] → null"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "aside",
+          "msg": "\"aside\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "card",
+          "msg": "\".card.my-3\" matches 34 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 0
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 82
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Choose from more than 300 programs on camp"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 138
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Location Select All Locations Online On Campus"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 0
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/program-finder/minors",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "8 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "4 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 134 → 290}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 5 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "quotes",
+          "msg": "\".card-group-gray\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "8 → 11 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "heading h3 opensans 16px/27.2px 400 rgb(10, 51, 112) → h2 opensans 16px/27.2px 400 rgb(10, 51, 112); image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 13140 → 1633}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "34 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "13 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 239 → 190}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h3 oswald 28px/33.6px 500 rgb(10, 51, 112); image{w 344 → 150, h 229 → 150}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Academic Minors Request Info Apply Now"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 290
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Enhance your major. Choose a minor. If you’re looking to foc"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "quotes": {
+            "sel": ".card-group-gray",
+            "count": 0
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 11,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Accounting & Finance Accounting Finance"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 1633
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Find Your Program Select Degree Level Select a Degree Level "
+          },
+          "proglist": {
+            "sel": ".program-list",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 190
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 28px/33.6px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 150,
+                "h": 150
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "What SNHU Faculty are Saying \"For its lean size, a minor can"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 8,
+    "varying": 8,
+    "probesVarying": [
+      "copy",
+      "deck",
+      "quotes",
+      "faq",
+      "aside",
+      "proglist",
+      "card",
+      "masthead"
+    ]
+  }
+}

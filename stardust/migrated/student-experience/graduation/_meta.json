@@ -1,0 +1,160 @@
+{
+  "slug": "student-experience-graduation",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "masthead",
+    "breadcrumb",
+    "deck",
+    "link-card",
+    "contact"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "masthead",
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Graduation | Commencement | SNHU",
+    "description": "On campus or online, graduation is the goal. As an SNHU graduate, you'll have access to alumni benefits and career resources.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Graduation | Commencement | SNHU",
+    "description": "On campus or online, graduation is the goal. As an SNHU graduate, you'll have access to alumni benefits and career resources.",
+    "url": "https://www.snhu.edu/student-experience/graduation"
+  },
+  "migratedAt": "2026-12-16T05:05:27Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "3c3f0b8567ad",
+  "sourceProposedSha": "757ebe0bce6f",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "masthead cover title",
+    "deck cards cols-3",
+    "deck quotes",
+    "deck cards cols-2 minimal",
+    "deck cards cols-2",
+    "deck stories cols-1"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-1.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/student-experience-graduation.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/student-experience-graduation.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 26,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation/graduates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/student-experience/graduation/graduation-faqs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/spring-2026-commencement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/fall-2025-commencement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/spring-2025-commencement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/fall-2024-commencement",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/student-experience/graduation/past-commencements",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/student-experience/graduation/glossary-of-terms",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.snhu.edu/onlineprogram",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "student-experience/graduation/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "student-experience/graduation/_meta.json",
+  "driverVersion": "1"
+}

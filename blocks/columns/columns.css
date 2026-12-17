@@ -31,3 +31,22 @@
     order: unset;
   }
 }
+
+/* lists (classic listing): stacked lists, side by side from 992px (the source's .stacked-uls) */
+.columns.lists {
+  margin: 0 0 1rem;
+}
+
+.columns.lists > div {
+  gap: 0;
+  align-items: flex-start;
+}
+
+.columns.lists :is(ul, ol) {
+  margin: 0;
+  padding-left: 40px;
+}
+
+.columns.lists li {
+  line-height: 1.5;
+}

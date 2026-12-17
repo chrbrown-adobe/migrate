@@ -1,0 +1,196 @@
+{
+  "a": "stardust/replica/gates/wide-2560/admission/origin.png",
+  "b": "stardust/replica/gates/wide-2560/admission/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3033,
+    "mode": "overlap"
+  },
+  "heightDelta": -68,
+  "differingPixels": 576424,
+  "pct": 7.42,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/admission/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 8.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3033,
+      "pct": 92.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6,
+    "differingPixels": 476436,
+    "compared": {
+      "width": 2560,
+      "height": 3103,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1527,
+        "shift": 33,
+        "cumulative": 33
+      },
+      {
+        "y": 2275,
+        "shift": 27,
+        "cumulative": 60
+      },
+      {
+        "y": 2500,
+        "shift": 10,
+        "cumulative": 70
+      },
+      {
+        "y": 3031,
+        "shift": -2,
+        "cumulative": 68
+      }
+    ],
+    "maxOffset": 70,
+    "totalShift": 72,
+    "insertedRows": 70,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 6.1,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 10.9,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.3,
+        "unaligned": 11
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.2,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3033,
+        "pct": 6.1,
+        "unaligned": 92.4
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/admission/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 30,
+    "totalShift": 72,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 72px total — +33px at y=1527, +27px at y=2275, +10px at y=2500, −2px at y=3031 (bound 30px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/admission",
+      "source": "https://www.snhu.edu/admission",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "be905aad7615242a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "bf50ea020075d583",
+      "instruments": "5014c7b0f991df80",
+      "page content": "251509adcc3cc0de",
+      "shared code": "e01a88f195c9ab96",
+      "block contact": "d0ed3e6323fb3d30",
+      "block deck": "0ea7693c4ae15ceb",
+      "block feature": "a193f909943c7871",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block link-card": "e7d4c274f4f7550c",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 95,
+          "controls": 61,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-16T19:49:37.500Z"
+  }
+}

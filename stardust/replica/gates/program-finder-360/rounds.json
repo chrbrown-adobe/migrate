@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T06-06-46-342Z",
+          "at": "2026-12-16T07:03:51.572Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T09-13-35-867Z",
+          "at": "2026-12-16T09:17:53.882Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T10-03-32-220Z",
+          "at": "2026-12-16T10:18:56.664Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T17-53-21-292Z",
+          "at": "2026-12-16T19:12:53.179Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "source serves a different client-rendered mobile finder with an empty results state at 360 (1503 px); served keeps filters + full table (31829 px), content 0/0; pixel 11.36 %, Δh -30326 measured in 2 rounds; re-prototype of the mobile control flagged to the main agent; overrides.json waives pixel/height/units",
+          "at": "2026-12-16T09:18:28.935Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

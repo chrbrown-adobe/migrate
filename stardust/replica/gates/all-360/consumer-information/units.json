@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T11:05:32.900Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/consumer-information",
+  "at": "2026-12-16T10:45:05.682Z",
+  "docH": 6503
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information",
+  "at": "2026-12-16T11:05:32.810Z",
+  "docH": 6503
+ },
+ "results": [
+  {
+   "sel": ".related-links .link-list > li=.link-card .link-card-body li",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

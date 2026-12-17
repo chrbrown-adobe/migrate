@@ -1,0 +1,233 @@
+/* testimonials (container-driven, as on the source) */
+.testimonials {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 730px;
+  margin: 0 auto;
+}
+
+.testimonials .testimonials-title h2 {
+  margin-bottom: 1rem;
+  font-size: var(--fs-h3);
+  font-weight: 640;
+  line-height: 1.25;
+}
+
+.testimonials .testimonials-group {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonials .testimonials-thumbs {
+  display: block;
+  width: 100%;
+  max-width: 366px;
+}
+
+.testimonials .testimonials-thumb {
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  margin: 0 1rem 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  opacity: 0.6;
+  cursor: pointer;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.testimonials .testimonials-thumb:last-child {
+  margin-right: 0;
+}
+
+.testimonials .testimonials-thumb.is-active {
+  opacity: 1;
+}
+
+.testimonials .testimonials-thumb:hover,
+.testimonials .testimonials-thumb:focus {
+  box-shadow: 0 3px 5px 0 rgb(0 0 0 / 30%), 0 1px 18px 0 rgb(0 0 0 / 10%), 0 3px 5px -3px rgb(0 0 0 / 32%);
+}
+
+.testimonials .testimonials-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.testimonials .testimonial {
+  display: block;
+  margin-top: 1.625rem;
+}
+
+.testimonials .testimonial[hidden] {
+  display: none;
+}
+
+.testimonials .testimonial-media {
+  position: relative;
+  max-width: 366px;
+  margin-bottom: 1.625rem;
+}
+
+.testimonials .testimonial-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.testimonials .testimonial-mark {
+  position: absolute;
+  right: 1.5625rem;
+  bottom: -1.125rem;
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
+.testimonials .testimonial-mark svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.testimonials .testimonial-quote p {
+  max-width: 366px;
+  margin: 0;
+  padding: 0 1rem 1rem;
+  font-size: var(--fs-display-5);
+  font-weight: 640;
+  line-height: 1.25;
+}
+
+.testimonials .testimonial-quote p::before {
+  content: '\201C';
+  position: absolute;
+  margin-left: -0.7rem;
+}
+
+.testimonials .testimonial-quote p::after {
+  content: '\201D';
+}
+
+.testimonials .testimonial-name p {
+  max-width: 366px;
+  margin: 0;
+  padding: 0 1rem;
+  font-weight: 700;
+}
+
+.testimonials .testimonial-name a,
+.testimonials .testimonial-name strong {
+  color: var(--text-strong);
+  font-weight: 700;
+}
+
+@container (width > 575px) {
+  .testimonials .testimonials-title h2 {
+    text-align: center;
+  }
+
+  .testimonials .testimonials-group {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .testimonials .testimonials-thumbs {
+    display: flex;
+    flex-direction: column;
+    width: 44px;
+    max-width: 320px;
+    height: 100%;
+  }
+
+  .testimonials .testimonials-thumb {
+    margin: 0 0 1rem;
+  }
+
+  .testimonials .testimonials-thumb:last-child {
+    margin-bottom: 0;
+  }
+
+  .testimonials .testimonial:not([hidden]) {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 1.625rem;
+  }
+
+  .testimonials .testimonial-media {
+    flex-shrink: 0;
+    align-self: flex-start;
+    max-width: 320px;
+    margin-bottom: 1.625rem;
+  }
+
+  .testimonials .testimonial-mark {
+    bottom: -1.875rem;
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (width >= 992px) {
+  .testimonials .testimonial-media {
+    margin-bottom: 2.625rem;
+  }
+}
+
+@container (width > 575px) {
+  .testimonials .testimonial-body {
+    padding-left: 2.625rem;
+  }
+
+  .testimonials .testimonial-quote p {
+    max-width: 320px;
+    padding: 0 0 1rem;
+  }
+
+  .testimonials .testimonial-name p {
+    max-width: 320px;
+    padding: 0;
+  }
+}
+
+.testimonials .testimonial-degree p {
+  max-width: 366px;
+  margin: 0;
+  padding: 0 1rem;
+  font-weight: 400;
+}
+
+@media (width >= 992px) {
+  .testimonials .testimonial-degree p {
+    max-width: 320px;
+    padding: 0;
+  }
+}
+
+/* on the ink band (program template): full width, pale copy */
+main > .section.ink .testimonials {
+  max-width: none;
+}
+
+main > .section.ink .testimonials .testimonial-quote p,
+main > .section.ink .testimonials .testimonial-name p,
+main > .section.ink .testimonials .testimonial-name a,
+main > .section.ink .testimonials .testimonial-name strong {
+  color: var(--paleblue);
+}
+
+main > .section.ink .testimonials .testimonial-degree p {
+  color: var(--paleblue);
+}

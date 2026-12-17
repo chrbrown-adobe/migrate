@@ -1,0 +1,6019 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T19:10:52.616Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/student-experience-military-student-experience/live-snapshot.json",
+   "capturedAt": "2026-12-16T13:44:22.986Z",
+   "contentHash": "sha256:f07f8de1846e85342bd7023cb8014fbeb7191be29fae90a46bb33896e79010a4"
+  }
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/student-experience/military-student-experience",
+  "at": "2026-12-16T13:44:22.986Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 9019,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-3.col-lg-4 > div.navbar.logo > a.navbar-brand",
+    "x": 15,
+    "y": 3,
+    "w": 90,
+    "h": 43,
+    "n": 8,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.navbar.logo > a.navbar-brand > img.mobileLogoImg",
+    "x": 15,
+    "y": 13,
+    "w": 90,
+    "h": 27,
+    "n": 10,
+    "text": "southern new hampshire university",
+    "file": "snhu-mobile-header"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 106,
+    "y": 5,
+    "w": 63,
+    "h": 40,
+    "n": 16,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 168,
+    "y": 5,
+    "w": 54,
+    "h": 40,
+    "n": 18,
+    "text": "apply now",
+    "href": "/student-experience/military-student-experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 222,
+    "y": 5,
+    "w": 68,
+    "h": 40,
+    "n": 20,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.navbar.navbar-nav > div.container > button.d-lg-none.navbar-toggler",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "n": 85,
+    "text": "| | |"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.navbar.navbar-nav > div.container > button.d-lg-none.navbar-toggler",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "n": 85,
+    "label": "trigger",
+    "value": "| | |",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "n": 251,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.breadcrumb > li.breadcrumb-item > a",
+    "x": 15,
+    "y": 66,
+    "w": 173,
+    "h": 24,
+    "n": 263,
+    "text": "online student experience",
+    "href": "/student-experience"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.masthead.my-3 > div.container > img",
+    "x": 15,
+    "y": 106,
+    "w": 330,
+    "h": 126,
+    "n": 266,
+    "text": "picture of a soldier with humvees in the background",
+    "file": "military-experience-masthead"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.overlay > div.content > h1.my-3.pt-spacing-0",
+    "x": 35,
+    "y": 268,
+    "w": 290,
+    "h": 158,
+    "n": 269,
+    "level": 1,
+    "text": "online college experience for military students earn a flexible degree from a school that understands your service."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > h1.my-3.pt-spacing-0 > span.main.d-block",
+    "x": 35,
+    "y": 268,
+    "w": 290,
+    "h": 115,
+    "n": 270,
+    "text": "Online College Experience for Military Students"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > h1.my-3.pt-spacing-0 > span.bottom.display-4--normal",
+    "x": 35,
+    "y": 387,
+    "w": 290,
+    "h": 38,
+    "n": 271,
+    "text": "Earn a flexible degree from a school that understands your service."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div > a.btn.btn-cta",
+    "x": 35,
+    "y": 442,
+    "w": 290,
+    "h": 45,
+    "n": 273,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div > a.btn.btn-cta",
+    "x": 35,
+    "y": 503,
+    "w": 290,
+    "h": 45,
+    "n": 274,
+    "text": "apply now",
+    "href": "/admission/apply-now/application"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 600,
+    "w": 330,
+    "h": 72,
+    "n": 276,
+    "level": 2,
+    "text": "proud military supporter since wwii"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 688,
+    "w": 330,
+    "h": 163,
+    "n": 277,
+    "text": "Our military learners have always been part of our history. From clerical classe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 867,
+    "w": 330,
+    "h": 109,
+    "n": 278,
+    "text": "Today, we remain committed to military service members and their families throug"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3",
+    "x": 15,
+    "y": 1008,
+    "w": 330,
+    "h": 34,
+    "n": 289,
+    "level": 3,
+    "text": "service members"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 1049,
+    "w": 330,
+    "h": 109,
+    "n": 291,
+    "text": "If you're active duty — including National Guard or Selected Reserve — you're el"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3",
+    "x": 15,
+    "y": 1190,
+    "w": 330,
+    "h": 34,
+    "n": 299,
+    "level": 3,
+    "text": "military spouses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 1232,
+    "w": 330,
+    "h": 109,
+    "n": 301,
+    "text": "You're eligible for a tuition discount, too. You may also qualify for a scholars"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3",
+    "x": 15,
+    "y": 1372,
+    "w": 330,
+    "h": 34,
+    "n": 309,
+    "level": 3,
+    "text": "veterans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 1414,
+    "w": 330,
+    "h": 82,
+    "n": 311,
+    "text": "Your experience matters. As a veteran, we’ll help maximize your VA benefits and "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > img",
+    "x": 175,
+    "y": 1548,
+    "w": 150,
+    "h": 150,
+    "n": 319,
+    "text": "anya bender",
+    "file": "anya-bender"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3",
+    "x": 35,
+    "y": 1548,
+    "w": 290,
+    "h": 101,
+    "n": 320,
+    "level": 3,
+    "text": "what snhu students are saying"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 35,
+    "y": 1658,
+    "w": 112,
+    "h": 49,
+    "n": 323,
+    "text": "Anya B. ’25, Air Force"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 1727,
+    "w": 290,
+    "h": 109,
+    "n": 324,
+    "text": "“If you’re in the military and you’re thinking about going back to school, you c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 1872,
+    "w": 330,
+    "h": 72,
+    "n": 326,
+    "level": 2,
+    "text": "why military learners choose snhu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3.text-center",
+    "x": 35,
+    "y": 1996,
+    "w": 290,
+    "h": 34,
+    "n": 336,
+    "level": 3,
+    "text": "tuition discounts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 2037,
+    "w": 290,
+    "h": 82,
+    "n": 338,
+    "text": "For active-duty personnel and their spouses, National Guard and Selected Reserve"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.col > a.btn.btn-primary",
+    "x": 35,
+    "y": 2131,
+    "w": 290,
+    "h": 45,
+    "n": 342,
+    "text": "find ways to save",
+    "href": "/student-experience/military-student-experience/military-discounts-and-partnerships"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3.text-center",
+    "x": 35,
+    "y": 2248,
+    "w": 290,
+    "h": 34,
+    "n": 350,
+    "level": 3,
+    "text": "up to 90 transfer credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 2289,
+    "w": 290,
+    "h": 54,
+    "n": 352,
+    "text": "For military education and training, as well as prior college coursework"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.col > a.btn.btn-primary",
+    "x": 35,
+    "y": 2356,
+    "w": 290,
+    "h": 45,
+    "n": 356,
+    "text": "learn about credits",
+    "href": "/admission/transferring-credits/military-transfer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3.text-center",
+    "x": 35,
+    "y": 2473,
+    "w": 290,
+    "h": 34,
+    "n": 364,
+    "level": 3,
+    "text": "1 dedicated support team"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 2515,
+    "w": 290,
+    "h": 54,
+    "n": 366,
+    "text": "Standing in your corner from day 1, to graduation and beyond"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.col > a.btn.btn-primary",
+    "x": 35,
+    "y": 2581,
+    "w": 290,
+    "h": 45,
+    "n": 370,
+    "text": "find your resources",
+    "href": "/student-experience/military-student-experience/military-support"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-media > div.ytplaceholder.embed-responsive > img.ytcover",
+    "x": 15,
+    "y": 2678,
+    "w": 330,
+    "h": 186,
+    "n": 377,
+    "text": "meet rob: balancing school, work and military service",
+    "file": "sddefault"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 15,
+    "y": 2876,
+    "w": 330,
+    "h": 72,
+    "n": 381,
+    "level": 2,
+    "text": "meet rob: snhu military student"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > div.card-text",
+    "x": 15,
+    "y": 2956,
+    "w": 330,
+    "h": 190,
+    "n": 382,
+    "text": "As a member of the U.S. Army Reserve with big career goals, Rob knew he needed a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 3162,
+    "w": 330,
+    "h": 36,
+    "n": 384,
+    "level": 2,
+    "text": "get started today"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 3214,
+    "w": 330,
+    "h": 82,
+    "n": 385,
+    "text": "At SNHU, we’ve always got your back. Our committed support team is at the ready "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul.circle--check > li",
+    "x": 67,
+    "y": 3312,
+    "w": 278,
+    "h": 24,
+    "n": 387,
+    "text": "Submit your application"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul.circle--check > li",
+    "x": 67,
+    "y": 3344,
+    "w": 278,
+    "h": 48,
+    "n": 388,
+    "text": "Get credit for previous education and experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul.circle--check > li",
+    "x": 67,
+    "y": 3400,
+    "w": 278,
+    "h": 24,
+    "n": 389,
+    "text": "Maximize your military benefits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul.circle--check > li",
+    "x": 67,
+    "y": 3432,
+    "w": 278,
+    "h": 24,
+    "n": 390,
+    "text": "Discover your financial aid options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 3472,
+    "w": 330,
+    "h": 82,
+    "n": 392,
+    "text": "Questions? Connect with an Admission Counselor today at 888.387.0861 or ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > p > a",
+    "x": 15,
+    "y": 3528,
+    "w": 178,
+    "h": 22,
+    "n": 393,
+    "text": "admissions@snhu.edu",
+    "href": "admissions@snhu.edu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.row > a.btn.btn-cta",
+    "x": 15,
+    "y": 3569,
+    "w": 167,
+    "h": 45,
+    "n": 396,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-deck > div.card-deck-header.row > h2",
+    "x": 15,
+    "y": 3646,
+    "w": 330,
+    "h": 72,
+    "n": 399,
+    "level": 2,
+    "text": "explore more military content"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 35,
+    "y": 3757,
+    "w": 290,
+    "h": 290,
+    "n": 407,
+    "text": "lisa rogers, a 2024 snhu graduate with her bachelor’s in ant",
+    "file": "lisa-rogers-blog-image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3",
+    "x": 35,
+    "y": 4057,
+    "w": 290,
+    "h": 54,
+    "n": 410,
+    "level": 3,
+    "text": "snhu spotlight: lisa rogers, ba in anthropology"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h3 > a",
+    "x": 35,
+    "y": 4057,
+    "w": 290,
+    "h": 54,
+    "n": 411,
+    "text": "snhu spotlight: lisa rogers, ba in anthropology",
+    "href": "/about-us/newsroom/social-sciences/snhu-spotlight-lisa-rogers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 4111,
+    "w": 290,
+    "h": 218,
+    "n": 413,
+    "text": "Lisa Rogers ‘24 didn’t have a typical college experience. She started her bachel"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 35,
+    "y": 4401,
+    "w": 290,
+    "h": 290,
+    "n": 420,
+    "text": "a graphic with two silhouette profiles in white and red with",
+    "file": "2024-military-spouse-appreciation-day-bl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3",
+    "x": 35,
+    "y": 4701,
+    "w": 290,
+    "h": 54,
+    "n": 423,
+    "level": 3,
+    "text": "5 military spouses awarded full-tuition scholarships to snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h3 > a",
+    "x": 35,
+    "y": 4701,
+    "w": 290,
+    "h": 54,
+    "n": 424,
+    "text": "5 military spouses awarded full-tuition scholarships to snhu",
+    "href": "/about-us/newsroom/military/5-military-spouses-awarded-full-tuition-scholarships-to-snhu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 4755,
+    "w": 290,
+    "h": 218,
+    "n": 426,
+    "text": "Operation Homefront and Southern New Hampshire University awarded five military "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 35,
+    "y": 5045,
+    "w": 290,
+    "h": 290,
+    "n": 433,
+    "text": "michael shimkus in front of a uso banner",
+    "file": "uso-michael-shimkus-article-blog"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h3",
+    "x": 35,
+    "y": 5345,
+    "w": 290,
+    "h": 82,
+    "n": 436,
+    "level": 3,
+    "text": "air force veteran turns snhu degree into an opportunity to still serve"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h3 > a",
+    "x": 35,
+    "y": 5345,
+    "w": 290,
+    "h": 82,
+    "n": 437,
+    "text": "air force veteran turns snhu degree into an opportunity to still serve",
+    "href": "/about-us/newsroom/military/air-force-veteran-turns-snhu-degree-into-an-opportunity-to-still-serve"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 5426,
+    "w": 290,
+    "h": 218,
+    "n": 439,
+    "text": "Charting a unique path from the Air Force to earning his degree, Michael Shimkus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 5696,
+    "w": 330,
+    "h": 495,
+    "n": 446,
+    "text": "military friendly school gold 2025-26 badge and military tim",
+    "file": "military-friendly-best-for-vets-lockup"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 15,
+    "y": 6219,
+    "w": 330,
+    "h": 97,
+    "n": 450,
+    "level": 2,
+    "text": "military student experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 35,
+    "y": 6330,
+    "w": 194,
+    "h": 22,
+    "n": 459,
+    "text": "getting started at snhu",
+    "href": "/student-experience/military-student-experience/getting-started-at-snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 35,
+    "y": 6365,
+    "w": 165,
+    "h": 22,
+    "n": 461,
+    "text": "military accessibility",
+    "href": "/student-experience/military-student-experience/military-with-disabilities"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 35,
+    "y": 6400,
+    "w": 269,
+    "h": 22,
+    "n": 463,
+    "text": "military discounts & partnerships",
+    "href": "/student-experience/military-student-experience/military-discounts-and-partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 35,
+    "y": 6435,
+    "w": 132,
+    "h": 22,
+    "n": 465,
+    "text": "military spouses",
+    "href": "/student-experience/military-student-experience/military-spouse"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 35,
+    "y": 6470,
+    "w": 131,
+    "h": 22,
+    "n": 467,
+    "text": "military support",
+    "href": "/student-experience/military-student-experience/military-support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 35,
+    "y": 6506,
+    "w": 223,
+    "h": 22,
+    "n": 469,
+    "text": "campus military experience",
+    "href": "/student-life/campus-based-learning-for-military-veterans"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 15,
+    "y": 6571,
+    "w": 330,
+    "h": 61,
+    "n": 475,
+    "level": 2,
+    "text": "request information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 6654,
+    "w": 113,
+    "h": 39,
+    "n": 484,
+    "text": "First Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 6715,
+    "w": 111,
+    "h": 39,
+    "n": 488,
+    "text": "Last Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 6776,
+    "w": 146,
+    "h": 39,
+    "n": 492,
+    "text": "Phone Number"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 6837,
+    "w": 73,
+    "h": 39,
+    "n": 496,
+    "text": "Email"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#sideInqCountry",
+    "x": 35,
+    "y": 6898,
+    "w": 290,
+    "h": 41,
+    "n": 502,
+    "label": "select country",
+    "value": "united states",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqState",
+    "x": 35,
+    "y": 6960,
+    "w": 290,
+    "h": 41,
+    "n": 508,
+    "label": "select a state",
+    "value": "select a state",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqModality",
+    "x": 35,
+    "y": 7021,
+    "w": 290,
+    "h": 41,
+    "n": 518,
+    "label": "select a location",
+    "value": "select a location",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqDegree",
+    "x": 35,
+    "y": 7082,
+    "w": 290,
+    "h": 41,
+    "n": 523,
+    "label": "select academic level",
+    "value": "select academic level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqCategories",
+    "x": 35,
+    "y": 7143,
+    "w": 290,
+    "h": 41,
+    "n": 528,
+    "label": "select an area of study",
+    "value": "select an area of study",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqExperienceAchievement",
+    "x": 35,
+    "y": 7204,
+    "w": 290,
+    "h": 41,
+    "n": 533,
+    "label": "select a program",
+    "value": "select a program",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > fieldset > legend",
+    "x": 35,
+    "y": 7266,
+    "w": 290,
+    "h": 54,
+    "n": 591,
+    "text": "Have you served in the U.S. Military or are you a military dependent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset > div.custom-control.custom-radio > label.custom-control-label",
+    "x": 121,
+    "y": 7328,
+    "w": 26,
+    "h": 27,
+    "n": 597,
+    "text": "Yes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > button.btn.btn-lg",
+    "x": 35,
+    "y": 7375,
+    "w": 290,
+    "h": 50,
+    "n": 600,
+    "text": "submit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > small",
+    "x": 35,
+    "y": 7445,
+    "w": 290,
+    "h": 218,
+    "n": 602,
+    "text": "By clicking “Submit”, I provide my elec. sig. and agree to receive marketing ema"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > small > a",
+    "x": 35,
+    "y": 7620,
+    "w": 237,
+    "h": 40,
+    "n": 603,
+    "text": "sms terms and conditions apply",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 15,
+    "y": 7704,
+    "w": 330,
+    "h": 61,
+    "n": 644,
+    "level": 2,
+    "text": "find your program"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > select#degree-level",
+    "x": 35,
+    "y": 7787,
+    "w": 290,
+    "h": 41,
+    "n": 653,
+    "label": "select degree level",
+    "value": "select a degree level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > select#category",
+    "x": 35,
+    "y": 7848,
+    "w": 290,
+    "h": 41,
+    "n": 656,
+    "label": "select category",
+    "value": "all categories",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > a.btn.btn-cta",
+    "x": 35,
+    "y": 7909,
+    "w": 290,
+    "h": 45,
+    "n": 658,
+    "text": "find program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-group > div.row.no-gutters > h3",
+    "x": 35,
+    "y": 8007,
+    "w": 119,
+    "h": 34,
+    "n": 661,
+    "level": 3,
+    "text": "contact us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > address > div.font-weight-bold",
+    "x": 35,
+    "y": 8072,
+    "w": 290,
+    "h": 27,
+    "n": 671,
+    "text": "Military Admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > div > a",
+    "x": 35,
+    "y": 8101,
+    "w": 100,
+    "h": 22,
+    "n": 673,
+    "text": "888.387.0861",
+    "href": "888.387.0861"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > div > a",
+    "x": 35,
+    "y": 8129,
+    "w": 178,
+    "h": 22,
+    "n": 675,
+    "text": "admissions@snhu.edu",
+    "href": "admissions@snhu.edu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 106,
+    "y": 8310,
+    "w": 147,
+    "h": 34,
+    "n": 681,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 93,
+    "y": 8343,
+    "w": 174,
+    "h": 34,
+    "n": 683,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 104,
+    "y": 8377,
+    "w": 153,
+    "h": 34,
+    "n": 685,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 76,
+    "y": 8411,
+    "w": 207,
+    "h": 34,
+    "n": 687,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 133,
+    "y": 8444,
+    "w": 95,
+    "h": 34,
+    "n": 690,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 115,
+    "y": 8478,
+    "w": 130,
+    "h": 34,
+    "n": 692,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 117,
+    "y": 8511,
+    "w": 125,
+    "h": 34,
+    "n": 694,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 139,
+    "y": 8545,
+    "w": 81,
+    "h": 34,
+    "n": 696,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 8611,
+    "w": 360,
+    "h": 27,
+    "n": 701,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > b",
+    "x": 34,
+    "y": 8641,
+    "w": 293,
+    "h": 22,
+    "n": 702,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 8666,
+    "w": 360,
+    "h": 27,
+    "n": 704,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 8693,
+    "w": 360,
+    "h": 27,
+    "n": 705,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 125,
+    "y": 8752,
+    "w": 111,
+    "h": 34,
+    "n": 710,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 77,
+    "y": 8786,
+    "w": 206,
+    "h": 34,
+    "n": 712,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 133,
+    "y": 8819,
+    "w": 93,
+    "h": 34,
+    "n": 714,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 113,
+    "y": 8853,
+    "w": 134,
+    "h": 34,
+    "n": 716,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 83,
+    "y": 8886,
+    "w": 194,
+    "h": 34,
+    "n": 718,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 72,
+    "y": 8920,
+    "w": 217,
+    "h": 34,
+    "n": 720,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 34,
+    "y": 8969,
+    "w": 52,
+    "h": 50,
+    "n": 724,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 94,
+    "y": 8969,
+    "w": 52,
+    "h": 50,
+    "n": 727,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 154,
+    "y": 8969,
+    "w": 52,
+    "h": 50,
+    "n": 730,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 214,
+    "y": 8969,
+    "w": 52,
+    "h": 50,
+    "n": 733,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 274,
+    "y": 8969,
+    "w": 52,
+    "h": 50,
+    "n": 736,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 3,
+    "textNodes": 98,
+    "controls": 55,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/military-student-experience",
+  "at": "2026-12-16T19:10:52.433Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9010,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.container.header-top > a.brand",
+    "x": 15,
+    "y": 3,
+    "w": 83,
+    "h": 43,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > a.brand > img.brand-mobile",
+    "x": 15,
+    "y": 13,
+    "w": 90,
+    "h": 27,
+    "text": "southern new hampshire university",
+    "file": "media_1c06848594a241c9d3d37935666eb48db9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 106,
+    "y": 5,
+    "w": 63,
+    "h": 40,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 168,
+    "y": 5,
+    "w": 54,
+    "h": 40,
+    "text": "apply now",
+    "href": "/student-experience/military-student-experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 222,
+    "y": 5,
+    "w": 68,
+    "h": 40,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.mega-menu > div.container > button.nav-toggle",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "text": "| | |"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.mega-menu > div.container > button.nav-toggle",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "label": "trigger",
+    "value": "| | |",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "label": "trigger",
+    "value": "virtual assistant",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 66,
+    "w": 173,
+    "h": 24,
+    "text": "online student experience",
+    "href": "/student-experience"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-media > picture > img",
+    "x": 15,
+    "y": 106,
+    "w": 330,
+    "h": 126,
+    "text": "picture of a soldier with humvees in the background",
+    "file": "media_180286e26e7df1ee306a34fdb8b08021a0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-heading > h1#online-college-experience-for-military-studentsearn-a-flexible-degree-from-a-school-that-understands-your-service",
+    "x": 35,
+    "y": 268,
+    "w": 290,
+    "h": 163,
+    "level": 1,
+    "text": "online college experience for military students earn a flexible degree from a school that understands your service."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-heading > h1#online-college-experience-for-military-studentsearn-a-flexible-degree-from-a-school-that-understands-your-service > em",
+    "x": 35,
+    "y": 383,
+    "w": 290,
+    "h": 48,
+    "text": "Earn a flexible degree from a school that understands your service."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.accent",
+    "x": 35,
+    "y": 447,
+    "w": 290,
+    "h": 45,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.accent",
+    "x": 35,
+    "y": 508,
+    "w": 290,
+    "h": 45,
+    "text": "apply now",
+    "href": "/admission/apply-now/application"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#proud-military-supporter-since-wwii",
+    "x": 15,
+    "y": 606,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "proud military supporter since wwii"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 694,
+    "w": 330,
+    "h": 163,
+    "text": "Our military learners have always been part of our history. From clerical classe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 873,
+    "w": 330,
+    "h": 109,
+    "text": "Today, we remain committed to military service members and their families throug"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#service-members",
+    "x": 15,
+    "y": 1013,
+    "w": 330,
+    "h": 34,
+    "level": 3,
+    "text": "service members"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 15,
+    "y": 1054,
+    "w": 330,
+    "h": 109,
+    "text": "If you're active duty — including National Guard or Selected Reserve — you're el"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#military-spouses",
+    "x": 15,
+    "y": 1195,
+    "w": 330,
+    "h": 34,
+    "level": 3,
+    "text": "military spouses"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 15,
+    "y": 1235,
+    "w": 330,
+    "h": 109,
+    "text": "You're eligible for a tuition discount, too. You may also qualify for a scholars"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#veterans",
+    "x": 15,
+    "y": 1376,
+    "w": 330,
+    "h": 34,
+    "level": 3,
+    "text": "veterans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 15,
+    "y": 1417,
+    "w": 330,
+    "h": 82,
+    "text": "Your experience matters. As a veteran, we’ll help maximize your VA benefits and "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p.text-card-portrait > picture > img",
+    "x": 175,
+    "y": 1550,
+    "w": 150,
+    "h": 150,
+    "text": "anya bender",
+    "file": "media_1b90f2fab282c15d5cea4bf5799f2ecfe3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-card.block > div.text-card-body > h3#what-snhu-students-are-saying",
+    "x": 35,
+    "y": 1550,
+    "w": 290,
+    "h": 101,
+    "level": 3,
+    "text": "what snhu students are saying"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 35,
+    "y": 1661,
+    "w": 112,
+    "h": 49,
+    "text": "Anya B. ’25, Air Force"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-card.block > div.text-card-body > p",
+    "x": 35,
+    "y": 1729,
+    "w": 290,
+    "h": 109,
+    "text": "“If you’re in the military and you’re thinking about going back to school, you c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#why-military-learners-choose-snhu",
+    "x": 15,
+    "y": 1874,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "why military learners choose snhu"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#tuition-discounts",
+    "x": 35,
+    "y": 1978,
+    "w": 290,
+    "h": 34,
+    "level": 3,
+    "text": "tuition discounts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 35,
+    "y": 2019,
+    "w": 290,
+    "h": 82,
+    "text": "For active-duty personnel and their spouses, National Guard and Selected Reserve"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-footer > p.button-wrapper > a.button.primary",
+    "x": 35,
+    "y": 2112,
+    "w": 290,
+    "h": 45,
+    "text": "find ways to save",
+    "href": "/student-experience/military-student-experience/military-discounts-and-partnerships"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#up-to-90-transfer-credits",
+    "x": 35,
+    "y": 2210,
+    "w": 290,
+    "h": 34,
+    "level": 3,
+    "text": "up to 90 transfer credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 35,
+    "y": 2250,
+    "w": 290,
+    "h": 54,
+    "text": "For military education and training, as well as prior college coursework"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-footer > p.button-wrapper > a.button.primary",
+    "x": 35,
+    "y": 2316,
+    "w": 290,
+    "h": 45,
+    "text": "learn about credits",
+    "href": "/admission/transferring-credits/military-transfer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#dedicated-support-team",
+    "x": 35,
+    "y": 2414,
+    "w": 290,
+    "h": 34,
+    "level": 3,
+    "text": "1 dedicated support team"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 35,
+    "y": 2454,
+    "w": 290,
+    "h": 54,
+    "text": "Standing in your corner from day 1, to graduation and beyond"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-footer > p.button-wrapper > a.button.primary",
+    "x": 35,
+    "y": 2521,
+    "w": 290,
+    "h": 45,
+    "text": "find your resources",
+    "href": "/student-experience/military-student-experience/military-support"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video.block > picture > img",
+    "x": 35,
+    "y": 2638,
+    "w": 290,
+    "h": 163,
+    "text": "meet rob: balancing school, work and military service",
+    "file": "media_1ee5b31871909d7d9ea49e90ad72c03dea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h2#meet-rob-snhu-military-student",
+    "x": 35,
+    "y": 2813,
+    "w": 290,
+    "h": 72,
+    "level": 2,
+    "text": "meet rob: snhu military student"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 35,
+    "y": 2893,
+    "w": 290,
+    "h": 218,
+    "text": "As a member of the U.S. Army Reserve with big career goals, Rob knew he needed a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#get-started-today",
+    "x": 15,
+    "y": 3146,
+    "w": 330,
+    "h": 36,
+    "level": 2,
+    "text": "get started today"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 3198,
+    "w": 330,
+    "h": 82,
+    "text": "At SNHU, we’ve always got your back. Our committed support team is at the ready "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 3296,
+    "w": 290,
+    "h": 24,
+    "text": "Submit your application"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 3328,
+    "w": 290,
+    "h": 48,
+    "text": "Get credit for previous education and experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 3384,
+    "w": 290,
+    "h": 24,
+    "text": "Maximize your military benefits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 3416,
+    "w": 290,
+    "h": 24,
+    "text": "Discover your financial aid options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 3456,
+    "w": 330,
+    "h": 82,
+    "text": "Questions? Connect with an Admission Counselor today at 888.387.0861 or ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 15,
+    "y": 3512,
+    "w": 178,
+    "h": 22,
+    "text": "admissions@snhu.edu",
+    "href": "admissions@snhu.edu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-row-body > p.button-wrapper > a.button.accent",
+    "x": 15,
+    "y": 3554,
+    "w": 167,
+    "h": 45,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck.cards > div.deck-head > h2#explore-more-military-content",
+    "x": 15,
+    "y": 3631,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "explore more military content"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-media > picture > img",
+    "x": 35,
+    "y": 3741,
+    "w": 290,
+    "h": 290,
+    "text": "lisa rogers, a 2024 snhu graduate with her bachelor’s in ant",
+    "file": "media_10ceba3c18ef319e90f982bf6d7c90ac14"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#snhu-spotlight-lisa-rogers-ba-in-anthropology",
+    "x": 35,
+    "y": 4043,
+    "w": 290,
+    "h": 44,
+    "level": 3,
+    "text": "snhu spotlight: lisa rogers, ba in anthropology"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > h3#snhu-spotlight-lisa-rogers-ba-in-anthropology > a",
+    "x": 35,
+    "y": 4041,
+    "w": 290,
+    "h": 54,
+    "text": "snhu spotlight: lisa rogers, ba in anthropology",
+    "href": "/about-us/newsroom/social-sciences/snhu-spotlight-lisa-rogers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 35,
+    "y": 4096,
+    "w": 290,
+    "h": 218,
+    "text": "Lisa Rogers ‘24 didn’t have a typical college experience. She started her bachel"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-media > picture > img",
+    "x": 35,
+    "y": 4385,
+    "w": 290,
+    "h": 290,
+    "text": "a graphic with two silhouette profiles in white and red with",
+    "file": "media_16b7144209d5baef80407d0754abb7ecca"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#military-spouses-awarded-full-tuition-scholarships-to-snhu",
+    "x": 35,
+    "y": 4687,
+    "w": 290,
+    "h": 44,
+    "level": 3,
+    "text": "5 military spouses awarded full-tuition scholarships to snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > h3#military-spouses-awarded-full-tuition-scholarships-to-snhu > a",
+    "x": 35,
+    "y": 4685,
+    "w": 290,
+    "h": 54,
+    "text": "5 military spouses awarded full-tuition scholarships to snhu",
+    "href": "/about-us/newsroom/military/5-military-spouses-awarded-full-tuition-scholarships-to-snhu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 35,
+    "y": 4739,
+    "w": 290,
+    "h": 218,
+    "text": "Operation Homefront and Southern New Hampshire University awarded five military "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-media > picture > img",
+    "x": 35,
+    "y": 5029,
+    "w": 290,
+    "h": 290,
+    "text": "michael shimkus in front of a uso banner",
+    "file": "media_1ce235599c04531b8d28f5513c89ad00f2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#air-force-veteran-turns-snhu-degree-into-an-opportunity-to-still-serve",
+    "x": 35,
+    "y": 5331,
+    "w": 290,
+    "h": 72,
+    "level": 3,
+    "text": "air force veteran turns snhu degree into an opportunity to still serve"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > h3#air-force-veteran-turns-snhu-degree-into-an-opportunity-to-still-serve > a",
+    "x": 35,
+    "y": 5329,
+    "w": 290,
+    "h": 82,
+    "text": "air force veteran turns snhu degree into an opportunity to still serve",
+    "href": "/about-us/newsroom/military/air-force-veteran-turns-snhu-degree-into-an-opportunity-to-still-serve"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 35,
+    "y": 5410,
+    "w": 290,
+    "h": 218,
+    "text": "Charting a unique path from the Air Force to earning his degree, Michael Shimkus"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 5680,
+    "w": 330,
+    "h": 495,
+    "text": "military friendly school gold 2025-26 badge and military tim",
+    "file": "media_18b666ce68b91cf2b3dd93172198008aba"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-card.block > div.link-card-head > h2#military-student-experience",
+    "x": 35,
+    "y": 6215,
+    "w": 290,
+    "h": 72,
+    "level": 2,
+    "text": "military student experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 6314,
+    "w": 194,
+    "h": 22,
+    "text": "getting started at snhu",
+    "href": "/student-experience/military-student-experience/getting-started-at-snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 6349,
+    "w": 165,
+    "h": 22,
+    "text": "military accessibility",
+    "href": "/student-experience/military-student-experience/military-with-disabilities"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 6384,
+    "w": 269,
+    "h": 22,
+    "text": "military discounts & partnerships",
+    "href": "/student-experience/military-student-experience/military-discounts-and-partnerships"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 6420,
+    "w": 132,
+    "h": 22,
+    "text": "military spouses",
+    "href": "/student-experience/military-student-experience/military-spouse"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 6455,
+    "w": 131,
+    "h": 22,
+    "text": "military support",
+    "href": "/student-experience/military-student-experience/military-support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 35,
+    "y": 6490,
+    "w": 223,
+    "h": 22,
+    "text": "campus military experience",
+    "href": "/student-life/campus-based-learning-for-military-veterans"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry.block > div.inquiry-head > h2#request-information",
+    "x": 15,
+    "y": 6555,
+    "w": 330,
+    "h": 50,
+    "level": 2,
+    "text": "request information"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-country",
+    "x": 35,
+    "y": 6870,
+    "w": 290,
+    "h": 41,
+    "label": "select country",
+    "value": "select country",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-a-state",
+    "x": 35,
+    "y": 6931,
+    "w": 290,
+    "h": 41,
+    "label": "select a state",
+    "value": "select a state",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-a-location",
+    "x": 35,
+    "y": 6993,
+    "w": 290,
+    "h": 41,
+    "label": "select a location",
+    "value": "select a location",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-academic-level",
+    "x": 35,
+    "y": 7054,
+    "w": 290,
+    "h": 41,
+    "label": "select academic level",
+    "value": "select academic level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-an-area-of-study",
+    "x": 35,
+    "y": 7115,
+    "w": 290,
+    "h": 41,
+    "label": "select an area of study",
+    "value": "select an area of study",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-a-program",
+    "x": 35,
+    "y": 7176,
+    "w": 290,
+    "h": 41,
+    "label": "select a program",
+    "value": "select a program",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset > div#inquiry-have-you-served-in-the-u-s-military-or-are-you-a-military-dependent-legend > p",
+    "x": 35,
+    "y": 7237,
+    "w": 290,
+    "h": 54,
+    "text": "Have you served in the U.S. Military or are you a military dependent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > label",
+    "x": 131,
+    "y": 7300,
+    "w": 26,
+    "h": 27,
+    "text": "Yes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > div.inquiry-submit",
+    "x": 35,
+    "y": 7347,
+    "w": 290,
+    "h": 48,
+    "text": "submit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field.inquiry-note > p",
+    "x": 35,
+    "y": 7415,
+    "w": 290,
+    "h": 221,
+    "text": "By clicking “Submit”, I provide my elec. sig. and agree to receive marketing ema"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry-field.inquiry-note > p > a",
+    "x": 35,
+    "y": 7594,
+    "w": 241,
+    "h": 40,
+    "text": "sms terms and conditions apply",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder.block > div.finder-head > h2#find-your-program",
+    "x": 15,
+    "y": 7692,
+    "w": 330,
+    "h": 61,
+    "level": 2,
+    "text": "find your program"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-form > div.finder-field > select#finder-1-1",
+    "x": 35,
+    "y": 7775,
+    "w": 290,
+    "h": 41,
+    "label": "select degree level",
+    "value": "select a degree level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-form > div.finder-field > select#finder-1-2",
+    "x": 35,
+    "y": 7836,
+    "w": 290,
+    "h": 41,
+    "label": "select category",
+    "value": "all categories",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-field.finder-cta > p.button-wrapper > a.button.accent",
+    "x": 35,
+    "y": 7897,
+    "w": 290,
+    "h": 45,
+    "text": "find program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact.block > div.contact-head > h3#contact-us",
+    "x": 35,
+    "y": 7994,
+    "w": 127,
+    "h": 36,
+    "level": 3,
+    "text": "contact us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-body > address > p",
+    "x": 35,
+    "y": 8062,
+    "w": 290,
+    "h": 27,
+    "text": "Military Admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > p > a",
+    "x": 35,
+    "y": 8092,
+    "w": 100,
+    "h": 22,
+    "text": "888.387.0861",
+    "href": "888.387.0861"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > p > a",
+    "x": 35,
+    "y": 8119,
+    "w": 178,
+    "h": 22,
+    "text": "admissions@snhu.edu",
+    "href": "admissions@snhu.edu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 106,
+    "y": 8300,
+    "w": 147,
+    "h": 34,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 93,
+    "y": 8334,
+    "w": 174,
+    "h": 34,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 104,
+    "y": 8367,
+    "w": 153,
+    "h": 34,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 76,
+    "y": 8401,
+    "w": 207,
+    "h": 34,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 133,
+    "y": 8434,
+    "w": 95,
+    "h": 34,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 115,
+    "y": 8468,
+    "w": 130,
+    "h": 34,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 117,
+    "y": 8501,
+    "w": 125,
+    "h": 34,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 139,
+    "y": 8535,
+    "w": 81,
+    "h": 34,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 8601,
+    "w": 360,
+    "h": 27,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > strong",
+    "x": 34,
+    "y": 8631,
+    "w": 293,
+    "h": 22,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 8656,
+    "w": 360,
+    "h": 27,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 8683,
+    "w": 360,
+    "h": 27,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 125,
+    "y": 8742,
+    "w": 111,
+    "h": 34,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 77,
+    "y": 8776,
+    "w": 206,
+    "h": 34,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 133,
+    "y": 8809,
+    "w": 93,
+    "h": 34,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 113,
+    "y": 8843,
+    "w": 134,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 83,
+    "y": 8876,
+    "w": 194,
+    "h": 34,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 72,
+    "y": 8910,
+    "w": 217,
+    "h": 34,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 34,
+    "y": 8960,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 94,
+    "y": 8960,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 154,
+    "y": 8960,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 214,
+    "y": 8960,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 274,
+    "y": 8960,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 3,
+    "textNodes": 95,
+    "controls": 55,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "online college experience for military students earn a flexible degree from a school that understands your service.",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "proud military supporter since wwii",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "service members",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "military spouses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "veterans",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "what snhu students are saying",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "why military learners choose snhu",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "tuition discounts",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "up to 90 transfer credits",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "1 dedicated support team",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "meet rob: snhu military student",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "get started today",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "explore more military content",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "snhu spotlight: lisa rogers, ba in anthropology",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK"
+   ]
+  },
+  {
+   "index": 15,
+   "heading": "5 military spouses awarded full-tuition scholarships to snhu",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK"
+   ]
+  },
+  {
+   "index": 16,
+   "heading": "air force veteran turns snhu degree into an opportunity to still serve",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK"
+   ]
+  },
+  {
+   "index": 17,
+   "heading": "military student experience",
+   "variable": false,
+   "origin": {
+    "link": 6,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "request information",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT",
+    "CONTROL STATE"
+   ]
+  },
+  {
+   "index": 19,
+   "heading": "find your program",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "contact us",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "CONTROL STATE",
+   "msg": "select country: origin \"united states\" → served \"select country\" (band \"request information\")",
+   "band": 18,
+   "label": "select country",
+   "origin": "united states",
+   "eds": "select country"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"snhu spotlight: lisa rogers, ba in anthropology\" short in band \"snhu spotlight: lisa rogers, ba in anthropology\" but visible elsewhere on the served page",
+   "band": 14,
+   "n": 1,
+   "text": "snhu spotlight: lisa rogers, ba in anthropology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"5 military spouses awarded full-tuition scholarships to snhu\" short in band \"5 military spouses awarded full-tuition scholarships to snhu\" but visible elsewhere on the served page",
+   "band": 15,
+   "n": 1,
+   "text": "5 military spouses awarded full-tuition scholarships to snhu"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"air force veteran turns snhu degree into an opportunity to still serve\" short in band \"air force veteran turns snhu degree into an opportunity to still serve\" but visible elsewhere on the served page",
+   "band": 16,
+   "n": 1,
+   "text": "air force veteran turns snhu degree into an opportunity to still serve"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"request information\": 7 origin → 3 served visible",
+   "band": 18,
+   "origin": 7,
+   "eds": 3,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 3,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 1,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 119,
+    "y": 10,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 131,
+    "y": 23,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 184,
+    "y": 10,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 187,
+    "y": 23,
+    "w": 27,
+    "h": 17
+   },
+   {
+    "x": 245,
+    "y": 10,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 258,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 250,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 35,
+    "y": 263,
+    "w": 178,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 301,
+    "w": 280,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 340,
+    "w": 110,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 385,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 404,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 453,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 514,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 595,
+    "w": 287,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 631,
+    "w": 127,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 690,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 717,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 744,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 771,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 799,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 826,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 869,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 896,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 923,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 951,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1004,
+    "w": 186,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1051,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1079,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1106,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1133,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1186,
+    "w": 176,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1234,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1261,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1288,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1315,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1368,
+    "w": 95,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1416,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1443,
+    "w": 329,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1470,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1544,
+    "w": 123,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1577,
+    "w": 135,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1611,
+    "w": 69,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1658,
+    "w": 112,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1686,
+    "w": 41,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1729,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1756,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1783,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1810,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1867,
+    "w": 249,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 1903,
+    "w": 153,
+    "h": 45
+   },
+   {
+    "x": 88,
+    "y": 1992,
+    "w": 185,
+    "h": 41
+   },
+   {
+    "x": 49,
+    "y": 2039,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 39,
+    "y": 2066,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 2093,
+    "w": 59,
+    "h": 22
+   },
+   {
+    "x": 110,
+    "y": 2142,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 2244,
+    "w": 270,
+    "h": 41
+   },
+   {
+    "x": 39,
+    "y": 2291,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 61,
+    "y": 2319,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 102,
+    "y": 2367,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 43,
+    "y": 2469,
+    "w": 275,
+    "h": 41
+   },
+   {
+    "x": 38,
+    "y": 2517,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 93,
+    "y": 2544,
+    "w": 175,
+    "h": 22
+   },
+   {
+    "x": 101,
+    "y": 2592,
+    "w": 157,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2871,
+    "w": 286,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 2907,
+    "w": 91,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 2958,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2985,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3012,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3039,
+    "w": 254,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3067,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3094,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3121,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3157,
+    "w": 202,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 3216,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3243,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3270,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3313,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3345,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3369,
+    "w": 115,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3401,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 67,
+    "y": 3433,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3474,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3501,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3528,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 193,
+    "y": 3528,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3580,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3641,
+    "w": 249,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 3677,
+    "w": 89,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 4059,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4086,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4113,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4140,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4168,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4195,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4222,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4249,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4276,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4303,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4703,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4730,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4757,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4784,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4811,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4839,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4866,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4893,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4920,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4947,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5347,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5374,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5401,
+    "w": 44,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5428,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5455,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5482,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5510,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5537,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5564,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5591,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5618,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6226,
+    "w": 188,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 6262,
+    "w": 125,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 6330,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6365,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6400,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6435,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6470,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6506,
+    "w": 223,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6578,
+    "w": 237,
+    "h": 45
+   },
+   {
+    "x": 51,
+    "y": 6662,
+    "w": 81,
+    "h": 22
+   },
+   {
+    "x": 51,
+    "y": 6723,
+    "w": 79,
+    "h": 22
+   },
+   {
+    "x": 51,
+    "y": 6784,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 51,
+    "y": 6845,
+    "w": 41,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7268,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7295,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 59,
+    "y": 7330,
+    "w": 22,
+    "h": 22
+   },
+   {
+    "x": 121,
+    "y": 7330,
+    "w": 26,
+    "h": 22
+   },
+   {
+    "x": 144,
+    "y": 7386,
+    "w": 71,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 7446,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7468,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7490,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7511,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7533,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7555,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7577,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7598,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7620,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 175,
+    "y": 7620,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7642,
+    "w": 107,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 7642,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7711,
+    "w": 215,
+    "h": 45
+   },
+   {
+    "x": 126,
+    "y": 7920,
+    "w": 107,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 8003,
+    "w": 119,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 8074,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 8101,
+    "w": 100,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 8129,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 118,
+    "y": 8315,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 105,
+    "y": 8349,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 8382,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 8416,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8449,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 127,
+    "y": 8483,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 8516,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 8550,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 115,
+    "y": 8613,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 8641,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 8668,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8695,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 8757,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 8791,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8824,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 8858,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8892,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 84,
+    "y": 8925,
+    "w": 193,
+    "h": 22
+   }
+  ],
+  "eds": [
+   {
+    "x": 119,
+    "y": 10,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 131,
+    "y": 23,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 184,
+    "y": 10,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 187,
+    "y": 23,
+    "w": 27,
+    "h": 17
+   },
+   {
+    "x": 245,
+    "y": 10,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 258,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 250,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 35,
+    "y": 263,
+    "w": 178,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 301,
+    "w": 280,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 340,
+    "w": 110,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 380,
+    "w": 259,
+    "h": 30
+   },
+   {
+    "x": 35,
+    "y": 404,
+    "w": 218,
+    "h": 30
+   },
+   {
+    "x": 129,
+    "y": 458,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 519,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 601,
+    "w": 287,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 637,
+    "w": 127,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 696,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 723,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 750,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 777,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 804,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 831,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 875,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 902,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 929,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 956,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1009,
+    "w": 186,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1056,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1083,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1110,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1138,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1191,
+    "w": 176,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1237,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1265,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1292,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1319,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1372,
+    "w": 95,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1419,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1446,
+    "w": 329,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1473,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1546,
+    "w": 123,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1580,
+    "w": 135,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1613,
+    "w": 69,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1661,
+    "w": 112,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1688,
+    "w": 41,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1731,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1759,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1786,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1813,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1869,
+    "w": 249,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 1905,
+    "w": 153,
+    "h": 45
+   },
+   {
+    "x": 88,
+    "y": 1974,
+    "w": 185,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 2021,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2048,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2075,
+    "w": 59,
+    "h": 22
+   },
+   {
+    "x": 110,
+    "y": 2123,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 2206,
+    "w": 270,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 2252,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2279,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 102,
+    "y": 2327,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 43,
+    "y": 2410,
+    "w": 275,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 2456,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2483,
+    "w": 175,
+    "h": 22
+   },
+   {
+    "x": 101,
+    "y": 2532,
+    "w": 157,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2808,
+    "w": 286,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 2844,
+    "w": 91,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 2895,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2922,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2949,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2977,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3004,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3031,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3058,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3085,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3141,
+    "w": 202,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 3200,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3228,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3255,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 3297,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 3329,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 3353,
+    "w": 82,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 3385,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 3417,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3458,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3485,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3512,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 193,
+    "y": 3512,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3565,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3626,
+    "w": 249,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 3662,
+    "w": 89,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 4043,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4070,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4098,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4125,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4152,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4179,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4206,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4233,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4261,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4288,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4687,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4714,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4741,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4769,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4796,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4823,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4850,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4877,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4905,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4932,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5331,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5358,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5385,
+    "w": 44,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5412,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5440,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5467,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5494,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5521,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5548,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5576,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 5603,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6210,
+    "w": 188,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 6246,
+    "w": 125,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 6314,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6349,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6384,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6420,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6455,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6490,
+    "w": 223,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6564,
+    "w": 174,
+    "h": 32
+   },
+   {
+    "x": 35,
+    "y": 7239,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7267,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 64,
+    "y": 7302,
+    "w": 22,
+    "h": 22
+   },
+   {
+    "x": 131,
+    "y": 7302,
+    "w": 26,
+    "h": 22
+   },
+   {
+    "x": 144,
+    "y": 7357,
+    "w": 71,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 7417,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7439,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7461,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7483,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7505,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7527,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7549,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7572,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7594,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 178,
+    "y": 7594,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7616,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7616,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7699,
+    "w": 215,
+    "h": 45
+   },
+   {
+    "x": 126,
+    "y": 7908,
+    "w": 107,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7989,
+    "w": 127,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 8064,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 8092,
+    "w": 100,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 8119,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 118,
+    "y": 8305,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 105,
+    "y": 8339,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 8372,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 8406,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8439,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 127,
+    "y": 8473,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 8507,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 8540,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 115,
+    "y": 8603,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 8631,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 8658,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8685,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 8747,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 8781,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8815,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 8848,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8882,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 84,
+    "y": 8915,
+    "w": 193,
+    "h": 22
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 360px (chrome) — origin https://www.snhu.edu/ (docH 11746, 167 items, HTTP 200) vs served https://main--e6d01cfb--aemcoder.aem.page/ (docH 11746, 168 items, HTTP 200)
+origin side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-15T16:55:30.627Z) — no live navigation
+scope: main#main-content vs main#main-content (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 0/0 | 1/1 | - |
+| 1 | get your degree, your way | 2/2 | 0/0 | 1/1 | 1/1 | - |
+| 2 | career-focused | 0/0 | 0/0 | 2/2 | 1/1 | - |
+| 3 | affordable | 0/0 | 0/0 | 2/2 | 1/1 | - |
+| 4 | transfer-friendly | 0/0 | 0/0 | 2/2 | 1/1 | - |
+| 5 | pursue your dream job | 1/1 | 0/0 | 1/1 | 0/0 | - |
+| 6 | learn on your schedule | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 7 | online term starts | 1/1 | 0/0 | 2/2 | 0/0 | - |
+| 8 | campus term starts | 1/1 | 0/0 | 2/2 | 0/0 | - |
+| 9 | discover how snhu can help you spend les | 1/1 | 0/0 | 2/2 | 1/1 | - |
+| 10 | what snhu graduates are saying | 1/1 | 3/3 | 2/2 | 1/4 | EXTRA LINK, MISSING BUTTON, COUNT IMAGES, CONTROL MISSING |
+| 11 | programs for every passion | 1/1 | 0/0 | 1/1 | 2/2 | - |
+| 12 | business & mba | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 13 | technology | 2/2 | 0/0 | 0/0 | 2/2 | - |
+| 14 | social sciences | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 15 | nursing & healthcare | 2/2 | 0/0 | 0/0 | 0/0 | - |
+| 16 | recognized and respected for decades | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 17 | education you can count on | 1/1 | 0/0 | 1/1 | 2/2 | - |
+| 18 | supporting military since wwii | 1/1 | 0/0 | 1/1 | 2/2 | - |
+| 19 | faculty focused on your success | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 20 | dr. josh garrin | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 21 | dr. james winfield | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 22 | dr. jolivette wallace | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 23 | learning that fits your life | 0/0 | 0/0 | 0/0 | 1/1 | - |
+| 24 | online | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 25 | on campus | 1/1 | 0/0 | 1/1 | 0/0 | - |
+| 26 | frequently asked questions | 0/0 | 10/10 | 0/0 | 0/0 | - |
+| 27 | the latest snhu news | 0/0 | 0/0 | 1/1 | 1/1 | - |
+| 28 | 6 jobs in business management to conside | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 29 | what can you do with a master’s in organ | 1/1 | 0/0 | 1/1 | 1/1 | - |
+| 30 | mba vs. master’s in management: which is | 1/1 | 0/0 | 0/0 | 0/0 | - |
+| 31 | ready to get started? | 1/1 | 0/0 | 1/1 | 0/0 | - |
+| 32 | references | 0/0 | 1/1 | 0/0 | 0/0 | - |
+  🟠 MISSING BUTTON: ×3 "thumbnail of. click to access testimonial." in band "what snhu graduates are saying" (origin y 3862) not on the served page
+  🟡 EXTRA LINK: "keyon tuiteleleapaga '22 '24g, ba in human services & ms in psychology graduate." served in band "what snhu graduates are saying", no origin link or button
+  🟡 EXTRA LINK: "ali lamoureux '22, bs in healthcare administration student." served in band "what snhu graduates are saying", no origin link or button
+  🟡 EXTRA LINK: "fatma pease salem '19, ma in clinical mental health counseling student" served in band "what snhu graduates are saying", no origin link or button
+  🟡 COUNT IMAGES: band "what snhu graduates are saying": 1 origin → 4 served visible
+  🟡 CONTROL MISSING: ×3 thumbnail of. click to access testimonial. = "thumbnail of. click to access testimonial." (band "what snhu graduates are saying") has no served counterpart
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 3 hidden 0 / moved 0 extra 3 / count deltas 1
+Findings: 6 (0 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/index-360/content-presence-pub3.json

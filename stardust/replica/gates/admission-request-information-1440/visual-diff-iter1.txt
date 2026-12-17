@@ -1,0 +1,112 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/admission-request-information-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/admission-request-information-1440/live-snapshot.json (frozen 2026-12-15T20:59:03.884Z) — no live navigation; proto-full.png = stardust/replica/gates/admission-request-information-1440/baseline.png
+
+build red flags (advisory): 
+  • HEADING FACE: <h2> "Previous College Experience" is 30px OpenSans in build vs 30px Oswald in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 848,
+  "textLen": 6466,
+  "images": [
+   {
+    "src": "snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Get info about SNHU!",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Previous College Experience",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "row",
+    "width": 1140,
+    "left": 150
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 848,
+  "textLen": 6440,
+  "images": [
+   {
+    "src": "snhu-desktop-header-6283591f.svg",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header-e97fa58f.svg",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Get info about SNHU!",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Previous College Experience",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "form-page__layout",
+    "width": 1140,
+    "left": 150
+   }
+  ]
+ }
+}

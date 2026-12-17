@@ -1,0 +1,43 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-16T22:04:16.304Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/wide-2560/online-degrees-professional-development/live-snapshot.json",
+  "capturedAt": "2026-12-16T21:47:34.776Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 63,
+   "controls": 50,
+   "total": 0
+  },
+  "groups": [],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 0,
+   "within": 0,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 1,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": [
+   ".accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .p — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/index-360/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 9,
+    "chains": 4,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ]
+}

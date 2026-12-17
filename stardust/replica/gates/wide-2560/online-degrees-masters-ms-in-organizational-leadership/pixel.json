@@ -1,0 +1,324 @@
+{
+  "a": "stardust/replica/gates/wide-2560/online-degrees-masters-ms-in-organizational-leadership/origin.png",
+  "b": "stardust/replica/gates/wide-2560/online-degrees-masters-ms-in-organizational-leadership/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 11286,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 584454,
+  "pct": 2.11,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/online-degrees-masters-ms-in-organizational-leadership/diff.png",
+  "masks": [
+    {
+      "yA": 5152,
+      "h": 456,
+      "yB": 5152
+    }
+  ],
+  "maskedRows": 456,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 2.2
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 2.9
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2.4
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 2.6
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 15.3
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 7.5
+    },
+    {
+      "y0": 11000,
+      "y1": 11286,
+      "pct": 9.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.03,
+    "differingPixels": 285326,
+    "compared": {
+      "width": 2560,
+      "height": 10855,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6726,
+        "shift": -5,
+        "cumulative": -5
+      },
+      {
+        "y": 10506,
+        "shift": 25,
+        "cumulative": 20
+      },
+      {
+        "y": 11285,
+        "shift": -1,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 31,
+    "insertedRows": 25,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.7,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.4,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 14.1,
+        "unaligned": 15.3
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 4.9,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 11000,
+        "y1": 11286,
+        "pct": 0.3,
+        "unaligned": 9.6
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/online-degrees-masters-ms-in-organizational-leadership/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 113,
+    "totalShift": 31,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.27%)"
+}

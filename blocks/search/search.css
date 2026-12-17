@@ -1,0 +1,108 @@
+/* search block — measured on the source results page at 1440 (h1 + form + results) */
+.search .search-form {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 0 0 1rem;
+}
+
+.search .search-input {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 38.5rem;
+  height: 2.575rem;
+  padding: 0.375rem 2.25rem 0.375rem 1rem;
+  border: 1px solid #c3c6ca;
+  border-radius: 0;
+  background: #fff;
+  color: var(--text);
+  font: 400 1rem/1.7 var(--font-classic);
+}
+
+.search .search-submit {
+  flex: none;
+  padding: 0.75rem 2rem;
+  border: 1px solid var(--brightblue);
+  border-radius: 50rem;
+  background: var(--brightblue);
+  color: #fff;
+  font: 700 1rem/1.2 var(--font-classic);
+  cursor: pointer;
+}
+
+.search .search-submit:hover {
+  border-color: #184b77;
+  background: var(--brightblue-hover);
+}
+
+.search .search-heading {
+  margin: 0 0 0.5rem;
+  padding: 0.75rem 0;
+  color: var(--blue);
+  font: 500 1.2rem/1.2 var(--font-classic-head);
+}
+
+.search .search-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.search .search-item {
+  margin: 0.25rem 0 1.5rem;
+  padding: 0 0 0.75rem;
+  color: #4a4f62;
+}
+
+.search .search-item-head {
+  margin: 0 0 0.25rem;
+  padding: 0.5rem 0 0;
+  border-bottom: 3px solid #eceff1;
+}
+
+.search .search-item-title {
+  color: var(--brightblue);
+  font: 700 1.2rem/1.41 var(--font-classic);
+  text-decoration: none;
+}
+
+.search .search-item-title:hover {
+  text-decoration: underline;
+}
+
+.search .search-item-url {
+  display: block;
+  padding-right: 1rem;
+  color: #006621;
+  font: 700 0.875rem/1.7 var(--font-classic);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.search .search-item-snippet {
+  margin: 0.75rem 0;
+  padding-right: 1rem;
+  font: 400 0.875rem/1.5 var(--font-classic);
+}
+
+.search .search-more {
+  padding: 0.75rem 2rem;
+  border: 1px solid var(--brightblue);
+  border-radius: 50rem;
+  background: var(--brightblue);
+  color: #fff;
+  font: 700 1rem/1.2 var(--font-classic);
+  cursor: pointer;
+}
+
+.search .search-more:hover {
+  border-color: #184b77;
+  background: var(--brightblue-hover);
+}
+
+@media (width < 576px) {
+  .search .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

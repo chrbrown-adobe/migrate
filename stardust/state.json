@@ -1,0 +1,3914 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-16T11:27:04Z",
+    "track": "site-scope",
+    "stardustVersion": "0.10.0"
+  },
+  "site": {
+    "originUrl": "https://www.snhu.edu",
+    "deployUrl": null,
+    "extractedAt": "2026-12-15T16:53:44.431Z",
+    "pageCap": 100,
+    "totalDiscovered": 1615,
+    "crawled": 100,
+    "roster": "stardust/.labs/site-plan.pages (100 of 1615 sitemap-discovered)",
+    "fetchTechnique": "chrome",
+    "captureGaps": [],
+    "redirects": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-15T16:53:44.431Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://www.snhu.edu/",
+      "title": "Southern New Hampshire University Online",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:26.076Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T18:53:36Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "student-experience",
+      "url": "https://www.snhu.edu/student-experience",
+      "title": "Online Student Experience | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:22.839Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/student-experience.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "privacy-policy",
+      "url": "https://www.snhu.edu/privacy-policy",
+      "title": "Privacy Policy - Southern New Hampshire University | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:26.899Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/privacy-policy.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees",
+      "url": "https://www.snhu.edu/online-degrees",
+      "title": "Online Degree Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:32.123Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tuition-and-financial-aid",
+      "url": "https://www.snhu.edu/tuition-and-financial-aid",
+      "title": "Tuition & Financial Aid | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:41.134Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tuition-and-financial-aid.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us",
+      "url": "https://www.snhu.edu/about-us",
+      "title": "About Us | University Mission | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:41.137Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information",
+      "url": "https://www.snhu.edu/consumer-information",
+      "title": "Consumer Information: Policies, Outcomes & Graduation Rates | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:46.323Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission",
+      "url": "https://www.snhu.edu/admission",
+      "title": "Southern New Hampshire University Admission | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:46.325Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "program-finder",
+      "url": "https://www.snhu.edu/program-finder",
+      "title": "Program Finder | Degrees | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:55.122Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/program-finder.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-hazing-transparency-reports",
+      "url": "https://www.snhu.edu/consumer-information/hazing-transparency-reports",
+      "title": "Hazing Transparency Reports | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:19:52.069Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-hazing-transparency-reports.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-transferring-credits",
+      "url": "https://www.snhu.edu/admission/transferring-credits",
+      "title": "Transfer College Credits | Online at SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:00.418Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-transferring-credits.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-professional-development",
+      "url": "https://www.snhu.edu/online-degrees/professional-development",
+      "title": "Professional Development Courses | Online at SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:02.138Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-professional-development.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "student-experience-graduation",
+      "url": "https://www.snhu.edu/student-experience/graduation",
+      "title": "Graduation | Commencement | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:08.780Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/student-experience-graduation.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-associate",
+      "url": "https://www.snhu.edu/online-degrees/associate",
+      "title": "Online Associate Degree Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:13.184Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-associate.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "program-finder-minors",
+      "url": "https://www.snhu.edu/program-finder/minors",
+      "title": "Minors in College, List of Minors | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:17.019Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/program-finder-minors.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "student-experience-military-student-experience",
+      "url": "https://www.snhu.edu/student-experience/military-student-experience",
+      "title": "Online Military Student Experience | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:21.202Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/student-experience-military-student-experience.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-drug-and-alcohol-policy",
+      "url": "https://www.snhu.edu/consumer-information/drug-and-alcohol-policy",
+      "title": "Drug and Alcohol Policy | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:29.394Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-drug-and-alcohol-policy.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-cybersecurity",
+      "url": "https://www.snhu.edu/online-degrees/cybersecurity",
+      "title": "Cybersecurity Programs Online | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:31.161Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-cybersecurity.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-masters",
+      "url": "https://www.snhu.edu/online-degrees/masters",
+      "title": "Online Master's Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:37.623Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-masters.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "url": "https://www.snhu.edu/tuition-and-financial-aid/online",
+      "title": "How Much is Tuition? Online Tuition Costs | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:40.614Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tuition-and-financial-aid-online.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-accelerated-degree-programs",
+      "url": "https://www.snhu.edu/online-degrees/accelerated-degree-programs",
+      "title": "Accelerated Degree Programs: Fast-Track Master’s | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:44.577Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-accelerated-degree-programs.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-graphic-design",
+      "url": "https://www.snhu.edu/online-degrees/graphic-design",
+      "title": "Graphic Design School Online | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:45.742Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-graphic-design.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-technical-requirements",
+      "url": "https://www.snhu.edu/admission/technical-requirements",
+      "title": "Technical Requirements | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:48.587Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-technical-requirements.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-accreditations",
+      "url": "https://www.snhu.edu/about-us/accreditations",
+      "title": "Accredited Online University & Campus Programs | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:20:54.177Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-accreditations.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-newsroom",
+      "url": "https://www.snhu.edu/about-us/newsroom",
+      "title": "Newsroom | Southern New Hampshire University",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:09.181Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T11:27:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-newsroom.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-bachelors",
+      "url": "https://www.snhu.edu/online-degrees/bachelors",
+      "title": "Bachelor's Degrees Online | SNHU",
+      "type": "listing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:06.667Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T20:16:47Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-bachelors.json",
+      "prototypePath": "stardust/prototypes/online-degrees-bachelors-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-title-ix-sexual-misconduct",
+      "url": "https://www.snhu.edu/consumer-information/title-ix-sexual-misconduct",
+      "title": "Title IX - Sexual Misconduct | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:07.580Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-title-ix-sexual-misconduct.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+      "url": "https://www.snhu.edu/consumer-information/financial-aid-offer-terms-and-conditions",
+      "title": "Financial Aid Offer Terms and Conditions | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:12.703Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-financial-aid-offer-terms-and-conditions.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-state-authorizations",
+      "url": "https://www.snhu.edu/consumer-information/state-authorizations",
+      "title": "State Authorizations & Accreditations | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:19.448Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-state-authorizations.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-contact-us",
+      "url": "https://www.snhu.edu/about-us/contact-us",
+      "title": "Connect with Us | Contact | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:19.798Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-contact-us.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-social-impact",
+      "url": "https://www.snhu.edu/about-us/social-impact",
+      "title": "Community Impact, Engagement & Social Responsibility | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:22.256Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-social-impact.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-business",
+      "url": "https://www.snhu.edu/online-degrees/business",
+      "title": "Online Business Degree Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:28.233Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-business.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "privacy-policy-communication-preferences",
+      "url": "https://www.snhu.edu/privacy-policy/communication-preferences",
+      "title": "Communication Preferences | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:30.587Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/privacy-policy-communication-preferences.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-diversity-and-inclusion",
+      "url": "https://www.snhu.edu/about-us/diversity-and-inclusion",
+      "title": "The Office of Diversity & Inclusion | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:33.572Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-diversity-and-inclusion.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-social-sciences",
+      "url": "https://www.snhu.edu/online-degrees/social-sciences",
+      "title": "Social Sciences Degrees Online Majors | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:39.135Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-social-sciences.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-faqs",
+      "url": "https://www.snhu.edu/about-us/faqs",
+      "title": "Commonly Asked Questions: Costs, Reputation, Accreditation | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:47.456Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-faqs.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-computer-science",
+      "url": "https://www.snhu.edu/online-degrees/computer-science",
+      "title": "Computer Science Programs Online | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:48.514Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-computer-science.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes",
+      "url": "https://www.snhu.edu/online-degrees/classes",
+      "title": "Online Courses for College Credit | Individual Classes | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:48.540Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-ai-at-snhu",
+      "url": "https://www.snhu.edu/about-us/ai-at-snhu",
+      "title": "Artificial Intelligence at SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:21:51.187Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-ai-at-snhu.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-request-information",
+      "url": "https://www.snhu.edu/admission/request-information",
+      "title": "Request Information | Learn More | SNHU",
+      "type": "form",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:14.772Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T21:14:04Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-request-information.json",
+      "prototypePath": "stardust/prototypes/admission-request-information-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "student-experience-career",
+      "url": "https://www.snhu.edu/student-experience/career",
+      "title": "Career Services, Career-Focused Programs | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:16.547Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/student-experience-career.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-security-reports-jeanne-clery",
+      "url": "https://www.snhu.edu/consumer-information/security-reports-jeanne-clery",
+      "title": "Security Reports Jeanne Clery | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:15.312Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-security-reports-jeanne-clery.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-sexual-assault-victims-services",
+      "url": "https://www.snhu.edu/consumer-information/sexual-assault-victims-services",
+      "title": "Sexual Assault Victims Services | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:17.178Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-sexual-assault-victims-services.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+      "url": "https://www.snhu.edu/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement",
+      "title": "Non Discrimination, Equal Access & Equal Opportunity Statement | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:34.481Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-certificates",
+      "url": "https://www.snhu.edu/online-degrees/certificates",
+      "title": "Online Certificate Programs - Accredited & Affordable | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:37.985Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-certificates.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-stem",
+      "url": "https://www.snhu.edu/online-degrees/stem",
+      "title": "Online STEM Degree Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:34.024Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-stem.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-liberal-arts",
+      "url": "https://www.snhu.edu/online-degrees/liberal-arts",
+      "title": "Liberal Arts Degrees Online Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:37.970Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-liberal-arts.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-math-and-science",
+      "url": "https://www.snhu.edu/online-degrees/math-and-science",
+      "title": "Science Degrees & Math Majors Online | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:44.475Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-math-and-science.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-education",
+      "url": "https://www.snhu.edu/online-degrees/education",
+      "title": "Online Teaching Degree Programs | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:46.241Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-education.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-technology-engineering",
+      "url": "https://www.snhu.edu/online-degrees/technology-engineering",
+      "title": "Technology & Engineering Degrees Online | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:49.241Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-technology-engineering.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-accounting-and-finance",
+      "url": "https://www.snhu.edu/online-degrees/accounting-and-finance",
+      "title": "Accounting Programs & Finance Degrees | Online at SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:49.240Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-accounting-and-finance.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-psychology",
+      "url": "https://www.snhu.edu/online-degrees/psychology",
+      "title": "Psychology Degrees | Study Online at SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:54.318Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-psychology.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-criminal-justice",
+      "url": "https://www.snhu.edu/online-degrees/criminal-justice",
+      "title": "Criminal Justice Degrees | Online at SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:55.837Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-criminal-justice.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-health",
+      "url": "https://www.snhu.edu/online-degrees/health",
+      "title": "Online Healthcare Degrees | SNHU",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:01.072Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T02:35:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-health.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-sexual-offender-registry-information",
+      "url": "https://www.snhu.edu/consumer-information/sexual-offender-registry-information",
+      "title": "Sexual Offender Registry Information | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:22:59.079Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-sexual-offender-registry-information.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-campus-complaint-process",
+      "url": "https://www.snhu.edu/consumer-information/campus-complaint-process",
+      "title": "Campus Complaint Process | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:05.770Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-campus-complaint-process.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-online",
+      "url": "https://www.snhu.edu/admission/online",
+      "title": "Online Admission - Southern New Hampshire University | SNHU",
+      "type": "static",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:12.875Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T20:53:17Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-online.json",
+      "prototypePath": "stardust/prototypes/admission-online-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-cares-act",
+      "url": "https://www.snhu.edu/about-us/cares-act",
+      "title": "CARES Act Higher Education Emergency Relief Fund Statement | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:11.661Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-cares-act.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-academic-catalogs",
+      "url": "https://www.snhu.edu/admission/academic-catalogs",
+      "title": "Home",
+      "type": "unique",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:13.621Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T21:28:09Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-academic-catalogs.json",
+      "prototypePath": "stardust/prototypes/admission-academic-catalogs-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "url": "https://www.snhu.edu/about-us/faculty-at-snhu",
+      "title": "Faculty - Online and Campus | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:16.397Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-faculty-at-snhu.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-withdrawal-policy",
+      "url": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+      "title": "Withdrawal & Refund Policy - Southern New Hampshire University | SNHU",
+      "type": "article",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:24.442Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T20:32:37Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-withdrawal-policy.json",
+      "prototypePath": "stardust/prototypes/consumer-information-withdrawal-policy-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "consumer-information-state-distance-education-complaint-process",
+      "url": "https://www.snhu.edu/consumer-information/state-distance-education-complaint-process",
+      "title": "State Distance Education Complaint Process | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:24.627Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/consumer-information-state-distance-education-complaint-process.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-why-snhu",
+      "url": "https://www.snhu.edu/about-us/why-snhu",
+      "title": "Why Southern New Hampshire University | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:26.665Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-why-snhu.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "url": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college",
+      "title": "How to Pay for College | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:32.100Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/tuition-and-financial-aid-paying-for-college.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-accessibility",
+      "url": "https://www.snhu.edu/about-us/accessibility",
+      "title": "Disability & Accessibility Services | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:40.705Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-accessibility.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-apply-now",
+      "url": "https://www.snhu.edu/admission/apply-now",
+      "title": "Apply Now | Online Application | SNHU",
+      "type": "form",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:42.075Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T10:36:07Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-apply-now.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-partnerships",
+      "url": "https://www.snhu.edu/about-us/partnerships",
+      "title": "Southern New Hampshire University Partnerships | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:41.493Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T11:03:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-partnerships.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-university-store",
+      "url": "https://www.snhu.edu/about-us/university-store",
+      "title": "Southern New Hampshire University Store | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:42.318Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-university-store.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-media-library",
+      "url": "https://www.snhu.edu/about-us/media-library",
+      "title": "Southern New Hampshire University Media Library | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:54.768Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-media-library.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-academic-calendars",
+      "url": "https://www.snhu.edu/admission/academic-calendars",
+      "title": "Academic Calendars | SNHU",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:55.643Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T03:38:13Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-academic-calendars.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "url": "https://www.snhu.edu/about-us/leadership-and-history",
+      "title": "SNHU Leadership & History",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:00.423Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-leadership-and-history.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-masters-ms-in-organizational-leadership",
+      "url": "https://www.snhu.edu/online-degrees/masters/ms-in-organizational-leadership",
+      "title": "Online MS in Organizational Leadership & Management | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:23:59.298Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-masters-ms-in-organizational-leadership.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "student-experience-graduation-event-schedule",
+      "url": "https://www.snhu.edu/student-experience/graduation/event-schedule",
+      "title": "Event Schedule | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:06.900Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/student-experience-graduation-event-schedule.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+      "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+      "title": "Master's in Education | Online MEd | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:13.286Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-masters-med-in-curriculum-and-instruction.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-business-administration",
+      "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+      "title": "Online Business Administration Degree | SNHU",
+      "type": "program",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:17.850Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-15T19:30:52Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-bachelors-bs-in-business-administration.json",
+      "prototypePath": "stardust/prototypes/online-degrees-bachelors-bs-in-business-administration-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-health-science",
+      "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+      "title": "Health Science Degree Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:17.889Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-bachelors-bs-in-health-science.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "admission-transferring-credits-finish-your-degree",
+      "url": "https://www.snhu.edu/admission/transferring-credits/finish-your-degree",
+      "title": "Returning to College? Finish Your Degree Online | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:22.864Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/admission-transferring-credits-finish-your-degree.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us-social-impact-community-partnerships",
+      "url": "https://www.snhu.edu/about-us/social-impact/community-partnerships",
+      "title": "Community Partners | SNHU",
+      "type": "static",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:29.898Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T05:05:26Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us-social-impact-community-partnerships.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-the-heart-of-mathematics",
+      "url": "https://www.snhu.edu/online-degrees/classes/the-heart-of-mathematics",
+      "title": "Online Math Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:33.925Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:11:50Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-the-heart-of-mathematics.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-information-technology",
+      "url": "https://www.snhu.edu/online-degrees/classes/fundamentals-of-information-technology",
+      "title": "Online IT Classes | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:33.939Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-fundamentals-of-information-technology.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "url": "https://www.snhu.edu/online-degrees/classes/role-of-data-analysis-in-organizations",
+      "title": "Online Data Analytics Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:37.767Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-role-of-data-analysis-in-organizations.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-cyber-security-foundations",
+      "url": "https://www.snhu.edu/online-degrees/classes/cyber-security-foundations",
+      "title": "Cybersecurity Course Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:46.539Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-cyber-security-foundations.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-psychology",
+      "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-psychology",
+      "title": "Psychology Course Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:47.885Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-psychology.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-communication",
+      "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-communication",
+      "title": "Online Communication Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:54.247Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-communication.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-design",
+      "url": "https://www.snhu.edu/online-degrees/classes/fundamentals-of-design",
+      "title": "Graphic Design Courses Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:24:54.249Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-fundamentals-of-design.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-human-resource-functions",
+      "url": "https://www.snhu.edu/online-degrees/classes/human-resource-functions",
+      "title": "HR Courses Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:06.593Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-human-resource-functions.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-entrepreneurship",
+      "url": "https://www.snhu.edu/online-degrees/classes/entrepreneurship",
+      "title": "Entrepreneurship Course Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:09.000Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-entrepreneurship.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-digital-marketing",
+      "url": "https://www.snhu.edu/online-degrees/classes/digital-marketing",
+      "title": "Online Digital Marketing Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:15.983Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-digital-marketing.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-project-management",
+      "url": "https://www.snhu.edu/online-degrees/classes/project-management",
+      "title": "Project Management Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:15.984Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-project-management.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-creative-writing",
+      "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-creative-writing",
+      "title": "Online Creative Writing Course",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:20.656Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-creative-writing.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-medical-terminology",
+      "url": "https://www.snhu.edu/online-degrees/classes/medical-terminology",
+      "title": "Online Medical Terminology Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:22.043Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-medical-terminology.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-introductory-drawing",
+      "url": "https://www.snhu.edu/online-degrees/classes/introductory-drawing",
+      "title": "Introductory Drawing | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:31.756Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-introductory-drawing.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-scripting",
+      "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-scripting",
+      "title": "Online Computer Science Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:31.746Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-scripting.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-foundations-in-software-development",
+      "url": "https://www.snhu.edu/online-degrees/classes/foundations-in-software-development",
+      "title": "Online Computer Science Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:36.248Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-foundations-in-software-development.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-managing-and-leading-in-business",
+      "url": "https://www.snhu.edu/online-degrees/classes/managing-and-leading-in-business",
+      "title": "Online Business Management Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:37.562Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-managing-and-leading-in-business.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-financial-accounting",
+      "url": "https://www.snhu.edu/online-degrees/classes/financial-accounting",
+      "title": "Online Accounting Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:45.322Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-financial-accounting.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-energy-and-society",
+      "url": "https://www.snhu.edu/online-degrees/classes/energy-and-society",
+      "title": "Energy & Society Course Online | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:47.792Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-energy-and-society.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-applied-statistics",
+      "url": "https://www.snhu.edu/online-degrees/classes/applied-statistics",
+      "title": "Online Statistics Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:49.900Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-applied-statistics.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-healthcare-statistics",
+      "url": "https://www.snhu.edu/online-degrees/classes/healthcare-statistics",
+      "title": "RN to BSN Online Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:50.992Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-15T23:19:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-healthcare-statistics.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "online-degrees-classes-ai-training-course",
+      "url": "https://www.snhu.edu/online-degrees/classes/ai-training-course",
+      "title": "Online AI Course | SNHU",
+      "type": "program",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-15T16:25:58.006Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-16T11:05:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/online-degrees-classes-ai-training-course.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-16T11:27:04Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/student-experience",
+        "outputPath": "student-experience/index.html",
+        "slug": "student-experience",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/privacy-policy",
+        "outputPath": "privacy-policy/index.html",
+        "slug": "privacy-policy",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees",
+        "outputPath": "online-degrees/index.html",
+        "slug": "online-degrees",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/tuition-and-financial-aid",
+        "outputPath": "tuition-and-financial-aid/index.html",
+        "slug": "tuition-and-financial-aid",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us",
+        "outputPath": "about-us/index.html",
+        "slug": "about-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information",
+        "outputPath": "consumer-information/index.html",
+        "slug": "consumer-information",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission",
+        "outputPath": "admission/index.html",
+        "slug": "admission",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/program-finder",
+        "outputPath": "program-finder/index.html",
+        "slug": "program-finder",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/hazing-transparency-reports",
+        "outputPath": "consumer-information/hazing-transparency-reports/index.html",
+        "slug": "consumer-information-hazing-transparency-reports",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/transferring-credits",
+        "outputPath": "admission/transferring-credits/index.html",
+        "slug": "admission-transferring-credits",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/professional-development",
+        "outputPath": "online-degrees/professional-development/index.html",
+        "slug": "online-degrees-professional-development",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/student-experience/graduation",
+        "outputPath": "student-experience/graduation/index.html",
+        "slug": "student-experience-graduation",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/associate",
+        "outputPath": "online-degrees/associate/index.html",
+        "slug": "online-degrees-associate",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/program-finder/minors",
+        "outputPath": "program-finder/minors/index.html",
+        "slug": "program-finder-minors",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/student-experience/military-student-experience",
+        "outputPath": "student-experience/military-student-experience/index.html",
+        "slug": "student-experience-military-student-experience",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/drug-and-alcohol-policy",
+        "outputPath": "consumer-information/drug-and-alcohol-policy/index.html",
+        "slug": "consumer-information-drug-and-alcohol-policy",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/cybersecurity",
+        "outputPath": "online-degrees/cybersecurity/index.html",
+        "slug": "online-degrees-cybersecurity",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/masters",
+        "outputPath": "online-degrees/masters/index.html",
+        "slug": "online-degrees-masters",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/tuition-and-financial-aid/online",
+        "outputPath": "tuition-and-financial-aid/online/index.html",
+        "slug": "tuition-and-financial-aid-online",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/accelerated-degree-programs",
+        "outputPath": "online-degrees/accelerated-degree-programs/index.html",
+        "slug": "online-degrees-accelerated-degree-programs",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/graphic-design",
+        "outputPath": "online-degrees/graphic-design/index.html",
+        "slug": "online-degrees-graphic-design",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/technical-requirements",
+        "outputPath": "admission/technical-requirements/index.html",
+        "slug": "admission-technical-requirements",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/accreditations",
+        "outputPath": "about-us/accreditations/index.html",
+        "slug": "about-us-accreditations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/newsroom",
+        "outputPath": "about-us/newsroom/index.html",
+        "slug": "about-us-newsroom",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/bachelors",
+        "outputPath": "online-degrees/bachelors/index.html",
+        "slug": "online-degrees-bachelors",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/title-ix-sexual-misconduct",
+        "outputPath": "consumer-information/title-ix-sexual-misconduct/index.html",
+        "slug": "consumer-information-title-ix-sexual-misconduct",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/financial-aid-offer-terms-and-conditions",
+        "outputPath": "consumer-information/financial-aid-offer-terms-and-conditions/index.html",
+        "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/state-authorizations",
+        "outputPath": "consumer-information/state-authorizations/index.html",
+        "slug": "consumer-information-state-authorizations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/contact-us",
+        "outputPath": "about-us/contact-us/index.html",
+        "slug": "about-us-contact-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/social-impact",
+        "outputPath": "about-us/social-impact/index.html",
+        "slug": "about-us-social-impact",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/business",
+        "outputPath": "online-degrees/business/index.html",
+        "slug": "online-degrees-business",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/privacy-policy/communication-preferences",
+        "outputPath": "privacy-policy/communication-preferences/index.html",
+        "slug": "privacy-policy-communication-preferences",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/diversity-and-inclusion",
+        "outputPath": "about-us/diversity-and-inclusion/index.html",
+        "slug": "about-us-diversity-and-inclusion",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/social-sciences",
+        "outputPath": "online-degrees/social-sciences/index.html",
+        "slug": "online-degrees-social-sciences",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/faqs",
+        "outputPath": "about-us/faqs/index.html",
+        "slug": "about-us-faqs",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/computer-science",
+        "outputPath": "online-degrees/computer-science/index.html",
+        "slug": "online-degrees-computer-science",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes",
+        "outputPath": "online-degrees/classes/index.html",
+        "slug": "online-degrees-classes",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/ai-at-snhu",
+        "outputPath": "about-us/ai-at-snhu/index.html",
+        "slug": "about-us-ai-at-snhu",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/request-information",
+        "outputPath": "admission/request-information/index.html",
+        "slug": "admission-request-information",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/student-experience/career",
+        "outputPath": "student-experience/career/index.html",
+        "slug": "student-experience-career",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/security-reports-jeanne-clery",
+        "outputPath": "consumer-information/security-reports-jeanne-clery/index.html",
+        "slug": "consumer-information-security-reports-jeanne-clery",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/sexual-assault-victims-services",
+        "outputPath": "consumer-information/sexual-assault-victims-services/index.html",
+        "slug": "consumer-information-sexual-assault-victims-services",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement",
+        "outputPath": "consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement/index.html",
+        "slug": "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/certificates",
+        "outputPath": "online-degrees/certificates/index.html",
+        "slug": "online-degrees-certificates",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/stem",
+        "outputPath": "online-degrees/stem/index.html",
+        "slug": "online-degrees-stem",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/liberal-arts",
+        "outputPath": "online-degrees/liberal-arts/index.html",
+        "slug": "online-degrees-liberal-arts",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/math-and-science",
+        "outputPath": "online-degrees/math-and-science/index.html",
+        "slug": "online-degrees-math-and-science",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/education",
+        "outputPath": "online-degrees/education/index.html",
+        "slug": "online-degrees-education",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/technology-engineering",
+        "outputPath": "online-degrees/technology-engineering/index.html",
+        "slug": "online-degrees-technology-engineering",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/accounting-and-finance",
+        "outputPath": "online-degrees/accounting-and-finance/index.html",
+        "slug": "online-degrees-accounting-and-finance",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/psychology",
+        "outputPath": "online-degrees/psychology/index.html",
+        "slug": "online-degrees-psychology",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/criminal-justice",
+        "outputPath": "online-degrees/criminal-justice/index.html",
+        "slug": "online-degrees-criminal-justice",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/health",
+        "outputPath": "online-degrees/health/index.html",
+        "slug": "online-degrees-health",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/sexual-offender-registry-information",
+        "outputPath": "consumer-information/sexual-offender-registry-information/index.html",
+        "slug": "consumer-information-sexual-offender-registry-information",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/campus-complaint-process",
+        "outputPath": "consumer-information/campus-complaint-process/index.html",
+        "slug": "consumer-information-campus-complaint-process",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/online",
+        "outputPath": "admission/online/index.html",
+        "slug": "admission-online",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/cares-act",
+        "outputPath": "about-us/cares-act/index.html",
+        "slug": "about-us-cares-act",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/academic-catalogs",
+        "outputPath": "admission/academic-catalogs/index.html",
+        "slug": "admission-academic-catalogs",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/faculty-at-snhu",
+        "outputPath": "about-us/faculty-at-snhu/index.html",
+        "slug": "about-us-faculty-at-snhu",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/withdrawal-policy",
+        "outputPath": "consumer-information/withdrawal-policy/index.html",
+        "slug": "consumer-information-withdrawal-policy",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/consumer-information/state-distance-education-complaint-process",
+        "outputPath": "consumer-information/state-distance-education-complaint-process/index.html",
+        "slug": "consumer-information-state-distance-education-complaint-process",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/why-snhu",
+        "outputPath": "about-us/why-snhu/index.html",
+        "slug": "about-us-why-snhu",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/tuition-and-financial-aid/paying-for-college",
+        "outputPath": "tuition-and-financial-aid/paying-for-college/index.html",
+        "slug": "tuition-and-financial-aid-paying-for-college",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/accessibility",
+        "outputPath": "about-us/accessibility/index.html",
+        "slug": "about-us-accessibility",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/apply-now",
+        "outputPath": "admission/apply-now/index.html",
+        "slug": "admission-apply-now",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/partnerships",
+        "outputPath": "about-us/partnerships/index.html",
+        "slug": "about-us-partnerships",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/university-store",
+        "outputPath": "about-us/university-store/index.html",
+        "slug": "about-us-university-store",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/media-library",
+        "outputPath": "about-us/media-library/index.html",
+        "slug": "about-us-media-library",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/academic-calendars",
+        "outputPath": "admission/academic-calendars/index.html",
+        "slug": "admission-academic-calendars",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/leadership-and-history",
+        "outputPath": "about-us/leadership-and-history/index.html",
+        "slug": "about-us-leadership-and-history",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/masters/ms-in-organizational-leadership",
+        "outputPath": "online-degrees/masters/ms-in-organizational-leadership/index.html",
+        "slug": "online-degrees-masters-ms-in-organizational-leadership",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/student-experience/graduation/event-schedule",
+        "outputPath": "student-experience/graduation/event-schedule/index.html",
+        "slug": "student-experience-graduation-event-schedule",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/masters/med-in-curriculum-and-instruction",
+        "outputPath": "online-degrees/masters/med-in-curriculum-and-instruction/index.html",
+        "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/bachelors/bs-in-business-administration",
+        "outputPath": "online-degrees/bachelors/bs-in-business-administration/index.html",
+        "slug": "online-degrees-bachelors-bs-in-business-administration",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/bachelors/bs-in-health-science",
+        "outputPath": "online-degrees/bachelors/bs-in-health-science/index.html",
+        "slug": "online-degrees-bachelors-bs-in-health-science",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/admission/transferring-credits/finish-your-degree",
+        "outputPath": "admission/transferring-credits/finish-your-degree/index.html",
+        "slug": "admission-transferring-credits-finish-your-degree",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us/social-impact/community-partnerships",
+        "outputPath": "about-us/social-impact/community-partnerships/index.html",
+        "slug": "about-us-social-impact-community-partnerships",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/the-heart-of-mathematics",
+        "outputPath": "online-degrees/classes/the-heart-of-mathematics/index.html",
+        "slug": "online-degrees-classes-the-heart-of-mathematics",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/fundamentals-of-information-technology",
+        "outputPath": "online-degrees/classes/fundamentals-of-information-technology/index.html",
+        "slug": "online-degrees-classes-fundamentals-of-information-technology",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/role-of-data-analysis-in-organizations",
+        "outputPath": "online-degrees/classes/role-of-data-analysis-in-organizations/index.html",
+        "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/cyber-security-foundations",
+        "outputPath": "online-degrees/classes/cyber-security-foundations/index.html",
+        "slug": "online-degrees-classes-cyber-security-foundations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/introduction-to-psychology",
+        "outputPath": "online-degrees/classes/introduction-to-psychology/index.html",
+        "slug": "online-degrees-classes-introduction-to-psychology",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/introduction-to-communication",
+        "outputPath": "online-degrees/classes/introduction-to-communication/index.html",
+        "slug": "online-degrees-classes-introduction-to-communication",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/fundamentals-of-design",
+        "outputPath": "online-degrees/classes/fundamentals-of-design/index.html",
+        "slug": "online-degrees-classes-fundamentals-of-design",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/human-resource-functions",
+        "outputPath": "online-degrees/classes/human-resource-functions/index.html",
+        "slug": "online-degrees-classes-human-resource-functions",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/entrepreneurship",
+        "outputPath": "online-degrees/classes/entrepreneurship/index.html",
+        "slug": "online-degrees-classes-entrepreneurship",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/digital-marketing",
+        "outputPath": "online-degrees/classes/digital-marketing/index.html",
+        "slug": "online-degrees-classes-digital-marketing",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/project-management",
+        "outputPath": "online-degrees/classes/project-management/index.html",
+        "slug": "online-degrees-classes-project-management",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/introduction-to-creative-writing",
+        "outputPath": "online-degrees/classes/introduction-to-creative-writing/index.html",
+        "slug": "online-degrees-classes-introduction-to-creative-writing",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/medical-terminology",
+        "outputPath": "online-degrees/classes/medical-terminology/index.html",
+        "slug": "online-degrees-classes-medical-terminology",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/introductory-drawing",
+        "outputPath": "online-degrees/classes/introductory-drawing/index.html",
+        "slug": "online-degrees-classes-introductory-drawing",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/introduction-to-scripting",
+        "outputPath": "online-degrees/classes/introduction-to-scripting/index.html",
+        "slug": "online-degrees-classes-introduction-to-scripting",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/foundations-in-software-development",
+        "outputPath": "online-degrees/classes/foundations-in-software-development/index.html",
+        "slug": "online-degrees-classes-foundations-in-software-development",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/managing-and-leading-in-business",
+        "outputPath": "online-degrees/classes/managing-and-leading-in-business/index.html",
+        "slug": "online-degrees-classes-managing-and-leading-in-business",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/financial-accounting",
+        "outputPath": "online-degrees/classes/financial-accounting/index.html",
+        "slug": "online-degrees-classes-financial-accounting",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/energy-and-society",
+        "outputPath": "online-degrees/classes/energy-and-society/index.html",
+        "slug": "online-degrees-classes-energy-and-society",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/applied-statistics",
+        "outputPath": "online-degrees/classes/applied-statistics/index.html",
+        "slug": "online-degrees-classes-applied-statistics",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/healthcare-statistics",
+        "outputPath": "online-degrees/classes/healthcare-statistics/index.html",
+        "slug": "online-degrees-classes-healthcare-statistics",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/online-degrees/classes/ai-training-course",
+        "outputPath": "online-degrees/classes/ai-training-course/index.html",
+        "slug": "online-degrees-classes-ai-training-course",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 557,
+    "bundledAssets": [
+      "admission-academic-catalogs.css",
+      "admission-online.css",
+      "admission-request-information.css",
+      "article-siblings.css",
+      "article-siblings.js",
+      "canon.css",
+      "classic.css",
+      "consumer-information-withdrawal-policy.css",
+      "fonts/inter-latin.woff2",
+      "fonts/open-sans-v18-latin-700.woff2",
+      "fonts/open-sans-v18-latin-700italic.woff2",
+      "fonts/open-sans-v18-latin-italic.woff2",
+      "fonts/open-sans-v18-latin-regular.woff2",
+      "fonts/oswald-v36-latin-500.woff2",
+      "fonts/oswald-v36-latin-600.woff2",
+      "fonts/oswald-v36-latin-700.woff2",
+      "fonts/oswald-v36-latin-regular.woff2",
+      "form.js",
+      "index.css",
+      "listing-siblings.css",
+      "listing-siblings.js",
+      "listing.js",
+      "media/1-blue-a3b8da07.svg",
+      "media/2-blue-af329afc.svg",
+      "media/2024-military-spouse-appreciation-day-blog-f6841355.jpg",
+      "media/2025-fall-grad-blog-185b3a96.jpg",
+      "media/2025-grad-blog-a1994013.jpg",
+      "media/2025-great-colleges-to-work-for-badge-9cbfe2a4.jpg",
+      "media/2025-great-colleges-to-work-for-badge-square-8fe7b689.png",
+      "media/3-blue-b796db8c.svg",
+      "media/4-blue-a8022802.svg",
+      "media/593101_web_seo-optimizations_associates_masthead-edcecbbc.jpg",
+      "media/68-percent-1d508817.svg",
+      "media/aainliberalarts-avalon-juliana-99a35478.jpg",
+      "media/abet-logo-afa26591.jpg",
+      "media/about-us-banner-1a3cc1fa.jpg",
+      "media/acbsp-accreditation-logo-e0196d9b.jpg",
+      "media/acbsp-accreditation-transparent-logo-587eb4b3.png",
+      "media/acbsp-accreditation-transparent-logo-9f34c59e.png",
+      "media/acc-201-feature-744819f6.jpg",
+      "media/acc-201-financial-accounting-course-masthead-39b1d8ec.jpg",
+      "media/accelerated-degrees-banner-36143289.jpg",
+      "media/accounting-and-finance-student-9b276f3f.jpg",
+      "media/accounting-vertical-category-page-c3c7d78a.jpg",
+      "media/accredidation-about-us-teaser-f9077c3e.jpg",
+      "media/accreditation-masthead-e162d162.jpg",
+      "media/adam-waters-testimonial-aa0a8135.jpg",
+      "media/adanze-chukwuocha-8a3457b0.png",
+      "media/admission-banner-optimized-e756c773.jpg",
+      "media/adrian-henares-a1f7946f.png",
+      "media/ai-landing-page-masthead-69783621.jpg",
+      "media/ai-training-course-masthead-e7934581.jpg",
+      "media/ali-lamoureux-hp-testimonial-b8f2cfd8.jpg",
+      "media/ali-lamoureux-testimonial-146f44b4.png",
+      "media/alumni-about-us-teaser-6edc2737.jpg",
+      "media/andrew-cyr-3d45b4d1.jpg",
+      "media/andy-hernandez-342a702c.jpg",
+      "media/angela-charlton-2c27a9b5.png",
+      "media/angelina-kump-d927e2f7.jpg",
+      "media/annie-klupshas-testimonial-069d96be.jpg",
+      "media/anya-bender-0ef6ff53.png",
+      "media/arana-fireheart-0a108478.jpg",
+      "media/ashleigh-coker-37ad93cb.png",
+      "media/asincriminaljustice-cody-voye-cbb2dfa9.jpg",
+      "media/associate-stat-get-ahead-fa660e25.svg",
+      "media/associate-weekly-earnings-salary-ceadb1df.svg",
+      "media/bachelors-degree-job-security-2021-10840a76.jpg",
+      "media/bachelors-degree-programs-2021-306cf89b.jpg",
+      "media/bachelors-degree-salary-2021-cd914ca6.jpg",
+      "media/bachelors-grace-donahue-047efce6.jpg",
+      "media/bachelors-heidi-nolan-0615700f.jpg",
+      "media/bachelors-page-masthead-image-6cfc8409.png",
+      "media/baindigitalphotography-susana-ellis-bfae2c51.jpg",
+      "media/bambi-dixon-605ce108.jpg",
+      "media/barreiro-faculty-testimonials-f8ee08e0.jpeg",
+      "media/ben-locwin-72f9bd33.jpg",
+      "media/benita-hubbard-headshot-a1fa58fc.jpg",
+      "media/best-colleges-most-innovative-homepage-beef1398.png",
+      "media/best-cybersecurity-certifications-for-beginners-blog-d06c99ad.jpg",
+      "media/best-cybersecurity-certifications-for-beginners-homepage-58c0a483.jpg",
+      "media/best-for-vets-2024-b8cafbd2.png",
+      "media/bethanie-blog-df187989.png",
+      "media/black-history-month-blog-01f90d18.jpg",
+      "media/book-cap-wide-icon-e76bc5a3.png",
+      "media/book-degree-wide-icon-a0971a8a.png",
+      "media/brendan-carey-e88f48cf.png",
+      "media/bs-business-admin-masthead-599b6a3b.jpg",
+      "media/bs-data-analytics-featured-173c66ae.jpg",
+      "media/bs-health-sciences-feature-50ee102f.jpg",
+      "media/bs-health-sciences-masthead-2-01683cc7.jpg",
+      "media/bsbusinessadmin-jazmyn-kirksey-2435f6f0.jpg",
+      "media/bsenvironmentalscience-matt-malatt-d41624ac.jpg",
+      "media/bsgameprogramming-kyle-bernelle-364478aa.jpg",
+      "media/bus-210-featured-814fe97d.jpg",
+      "media/bus-210-masthead-08f8c5fc.jpg",
+      "media/business-category-masthead-b0751206.jpg",
+      "media/business-management-degree-homepage-new-987d0e5c.jpg",
+      "media/business-student-2023-bbf4290e.jpg",
+      "media/business-student-cee2a2d5.jpg",
+      "media/cacrep-logo-fd7fe431.png",
+      "media/caep-logo-d128640a.png",
+      "media/cahiim-accredited-logo-4797b47d.png",
+      "media/cahiim-accredited-logo-dc968ac4.png",
+      "media/call-sfs-icon-1dcda1de.svg",
+      "media/campus-experience-teaser-campus-admission-859cc7fa.jpg",
+      "media/campus-faculty-teaser-38cbb2fa.jpg",
+      "media/campus-graduate-admission-teaser-image-a4f1ec67.jpg",
+      "media/career-focused-icon-483cbeb4.png",
+      "media/career-landing-page-masthead-desktop-97b11815.jpg",
+      "media/careers-in-industrial-organizational-psychology-homepage-ce835b80.jpg",
+      "media/cares-act-communication-to-students-7f81e240.jpg",
+      "media/ccne-degrees-a6309bf9.png",
+      "media/ccne-optimized-logo-c3228783.jpg",
+      "media/ceph-logo-0bb95afa.png",
+      "media/certificate-wide-icon-7cf42bf7.png",
+      "media/charlotte-james-headshot-74e23476.jpg",
+      "media/chepp-40-million-blog-a4761957.jpg",
+      "media/chepp-military-fact-sheet-blog-1d6dd8cd.png",
+      "media/chepp-workforce-accessibility-blog-0bd111fb.png",
+      "media/christopher-mcginnis-87d4625e.jpg",
+      "media/clickable-card-image-1-41ccfb95.png",
+      "media/clickable-card-image-2-d9092e03.png",
+      "media/clickable-card-image-3-43e03be7.png",
+      "media/clickable-card-image-4-88175d0f.png",
+      "media/clock-icon-6b841521.png",
+      "media/clyrese-minor-ed459776.png",
+      "media/com-127-featured-51ec2a7d.jpg",
+      "media/com-127-masthead-f8bfe223.jpg",
+      "media/com-blog-main-image-f252728f.jpg",
+      "media/community-colleges-eb37063e.png",
+      "media/community-partner-locations-map-1a11aa1a.jpg",
+      "media/community-partners-masthead-099e6981.jpg",
+      "media/computer-science-category-page-masthead-4ddb6f05.jpg",
+      "media/computer-science-student-b4b6ff61.jpg",
+      "media/connect-with-us-about-us-teaser-511562f8.jpg",
+      "media/corey-d-1bc8286f.jpg",
+      "media/corey-marrone-brizak-bf84f57a.png",
+      "media/course-work-only-masthead-3cd5659e.jpg",
+      "media/courses-icon-fc126999.svg",
+      "media/covid-press-release-e539c1be.jpg",
+      "media/cpl-d38047b2.png",
+      "media/criminal-justice-category-masthead-1dbb1d95.jpg",
+      "media/criminal-justice-student-2023-0cf59ebf.jpg",
+      "media/criminal-justice-student-9266c037.jpg",
+      "media/cs-205-featured-07f0d5d3.jpg",
+      "media/cs-205-masthead-8303d32e.jpg",
+      "media/csr-organizations-icon-9d9902a8.png",
+      "media/csr-sustainability-icon-9c36fe71.png",
+      "media/csr-volunteering-icon-1284cb9c.png",
+      "media/cules-rose-round-ca891f9d.png",
+      "media/cwo-business-card-teaser-1a2ae762.jpg",
+      "media/cwo-game-art-graphic-design-card-teaser-20ad4d6e.jpg",
+      "media/cwo-healthcare-card-teaser-c4ce9efc.jpg",
+      "media/cwo-liberal-arts-card-teaser-5add275a.jpg",
+      "media/cwo-social-sciences-card-teaser-a53712da.jpg",
+      "media/cwo-stem-card-teaser-e917cf7c.jpg",
+      "media/cyb-200-featured-54763751.jpg",
+      "media/cyb-200-masthead-c20d2044.jpg",
+      "media/cybersecurity-category-page-masthead-7e5de7fa.jpg",
+      "media/cybersecurity-student-c6272d99.jpg",
+      "media/daniel-sylvester-body-37b8b6e3.jpg",
+      "media/daniel-tanguay-new-headshot-cf50f581.jpg",
+      "media/dat-205-masthead-5d0ff272.jpg",
+      "media/data-scientists-blog-c9f38550.jpg",
+      "media/data-scientists-homepage-9f580c8d.jpg",
+      "media/dave-humphreys-06152356.jpg",
+      "media/david-bynum-headshot-new-4e3e1476.jpg",
+      "media/deborah-gogliettino-0b4d7efd.jpeg",
+      "media/default-28761fb0.jpg",
+      "media/deg-homepage-masthead-4f3168f8.jpg",
+      "media/derald-wise-circle-496cfc7d.png",
+      "media/different-levels-of-nursing-homepage-640ef6c1.jpg",
+      "media/digital-marketing-masthead-cf0d0181.jpg",
+      "media/discover-the-value-card-219a7543.jpg",
+      "media/diversity-teaser-fabd4324.png",
+      "media/doris-araujo-232e3ecc.jpeg",
+      "media/dr-audrey-rogers-0abc83a6.jpeg",
+      "media/dr-barbara-lesniak-d5b9ff8a.jpg",
+      "media/dr-dennis-backherms-15a245c8.jpg",
+      "media/dr-enrique-barreiro-a8445771.jpeg",
+      "media/dr-julie-minnaugh-headshot-34c4c0d4.jpg",
+      "media/ed-brillant-60f6b19a.jpg",
+      "media/education-vertical-category-page-4b300a97.jpg",
+      "media/emily-bevens-e0179cad.jpeg",
+      "media/energy-and-society-feature-7cd70879.jpg",
+      "media/energy-and-society-masthead-c7ca4d3d.jpg",
+      "media/eng-226-feature-ff6585a7.jpg",
+      "media/eng-226-masthead-d8e7959d.jpg",
+      "media/enrique-barreiro-cec2a2ee.jpg",
+      "media/erika-patrick-body-2b3768b7.jpg",
+      "media/erin-deleski-28dafe6a.jpg",
+      "media/faculty-at-snhu-masthead-e93b30d1.jpg",
+      "media/faculty-image-kiki-berk-4a0e235b.png",
+      "media/faculty-image-lyndsay-goss-243fb3ed.png",
+      "media/faculty-image-lyndsay-goss-5d627f4b.png",
+      "media/faculty-image-matthew-dipirro-e0eb6735.png",
+      "media/faculty-image-max-callahan-45ffb594.png",
+      "media/faculty-image-michael-baker-4461dc50.png",
+      "media/facultyspotlight-jolivette-wallace-blog-5fd3377b.jpg",
+      "media/fall-2021-commencement-banner-00416742.jpg",
+      "media/fall-2023-commencement-masthead-b-ff70508e.jpg",
+      "media/fall-commencement-2026-blog-eb0d45a5.jpg",
+      "media/faq-about-us-teaser-55eedf03.jpg",
+      "media/fas-110-featured-9e3d199c.jpg",
+      "media/fas-110-masthead-6d01df9d.jpg",
+      "media/fatma-pease-salem-hp-testimonial-7bee54ff.jpg",
+      "media/fatma-salem-pease-26b636f1.png",
+      "media/federal-financial-aid-teaser-0cc12ee1.jpg",
+      "media/financial-aid-banner-optimized-706c40d6.jpeg",
+      "media/finish-your-degree-masthead-5a32f5e6.jpg",
+      "media/flow-chart-44b2bae9.svg",
+      "media/fullbright-scholar-teaser-image-01b62a76.jpg",
+      "media/georgina-bell-testimonial-image-c2094495.png",
+      "media/get-into-ai-blog-727d0386.jpg",
+      "media/global-days-blog-845cc515.jpeg",
+      "media/global-days-of-service-f63b3ad0.svg",
+      "media/global-summit-2026-homepage-dd95f579.jpg",
+      "media/gra-205-fundamentals-of-design-masthead-0e64449a.jpg",
+      "media/graduate-fast-icon-db332aa9.png",
+      "media/graphic-design-category-page-masthead-bc4f6fc2.jpg",
+      "media/graphic-storytelling-challenge-homepage-fa707ffc.jpg",
+      "media/great-colleges-blog-d96450b9.png",
+      "media/hassan-seales-5df3f9ec.png",
+      "media/hcm205-medical-terminology-featured-2ad608bf.jpg",
+      "media/hcm205-medical-terminology-masthead-39414166.jpg",
+      "media/health-student-2023-c4e2464d.jpg",
+      "media/health-student-8546a644.jpg",
+      "media/healthcare-category-masthead-4d97afc6.jpg",
+      "media/homepage-icons-affordable-f520dce0.png",
+      "media/homepage-icons-career-focused-47752219.png",
+      "media/homepage-icons-transfer-friendly-cc02b601.png",
+      "media/homepage-neasc-logo-9ccbdee7.png",
+      "media/homepagepicture-an-online-degree-at-your-own-pace-new-9568c914.jpeg",
+      "media/how-do-online-classes-work-2021-blog-7a8dcc8e.jpg",
+      "media/how-do-online-classes-work-homepage-19908564.jpg",
+      "media/how-does-financial-aid-work-homepage-e49b7c66.jpg",
+      "media/how-to-change-careers-blog-bb64d13e.jpg",
+      "media/how-to-pay-for-college-masthead-a1833596.jpg",
+      "media/howtogetascholarshipblog-2b6adb14.jpg",
+      "media/hrm-200-featured-56dfecc4.jpg",
+      "media/hrm-200-masthead-022b68f2.jpg",
+      "media/humanities-homepage-6553629b.jpg",
+      "media/ihp-340-featured-403a50e8.jpg",
+      "media/ihp-340-masthead-d3c0e187.jpg",
+      "media/image-navigation-community-college-58464af8.jpg",
+      "media/international-student-experience-teaser-image-23ba8af1.jpg",
+      "media/international-womens-day-blog-3a1b5757.jpg",
+      "media/is-masters-degree-worth-it-homepage-bd3d53d1.jpg",
+      "media/isanassociatedegreeworthitlindseyranstrombody-387df5dc.jpg",
+      "media/it-140-feature-b14bf0dc.jpg",
+      "media/it-140-masthead-2bac623a.jpg",
+      "media/it-200-featured-189b1192.jpg",
+      "media/it-200-masthead-1eabe40d.jpg",
+      "media/jacob-powers-8aaef74c.jpg",
+      "media/jaime-carter-f741c55f.png",
+      "media/james-brooks-0e6dfd60.jpg",
+      "media/james-stuart-098480f0.jpg",
+      "media/james-winfield-card-image-resize-7289ada3.jpg",
+      "media/jamie-carter-878b78c8.jpg",
+      "media/jason-greenwood-body-0d290f1a.jpg",
+      "media/jean-besson-210e1a00.jpg",
+      "media/jenna-palermo-d5399c8e.jpg",
+      "media/jennifer-batchelor-headshot-2026-0dafec82.jpg",
+      "media/jerron-trice-59b1c807.png",
+      "media/jesus-suarez-a1901bfa.jpg",
+      "media/jesus-suarez-bachelors-grad-6b9d1e0a.jpg",
+      "media/jesus-suarez-testimonial-075d3616.png",
+      "media/jobs-requiring-associate-degrees-9747b057.svg",
+      "media/jobs-with-bachelors-degree-blog-50a39096.jpg",
+      "media/jolene-stetz-testimonial-924d6541.png",
+      "media/jolivette-wallace-c1ed307a.png",
+      "media/jolivette-wallace-card-image-resize-058f7593.jpg",
+      "media/jonathan-oubenslimane-testimonial-image-fbd8651c.png",
+      "media/joseph-chinea-b85f7e2b.jpg",
+      "media/joseph-timmons-72f03e03.jpg",
+      "media/josh-garrin-blog-522b0f8a.jpg",
+      "media/joshua-garrin-e582aed1.jpg",
+      "media/juliana-z-b7706298.jpg",
+      "media/junghoon-yoon-f05c4fea.jpg",
+      "media/junghoon-yoon-headshot-faculty-1f6ee8e3.jpg",
+      "media/justin-smith-a810d538.png",
+      "media/kamisha-baseden-bab51039.jpg",
+      "media/karen-wilkinson-c35e5ddb.jpg",
+      "media/karen-wilkinson-homepage-53505b8f.jpg",
+      "media/katlyn-genovese-testimonial-headshot-d35b6f8d.jpg",
+      "media/kayla-stoll-cwo-53fdb61e.jpeg",
+      "media/kelly-pilotte-27edef14.jpg",
+      "media/kemar-reid-testimonial-ded558b5.png",
+      "media/keshay-randle-5329dc1a.jpg",
+      "media/keyon-tuiteleleapaga-hp-testimonial-9c107350.jpg",
+      "media/kimberly-blanchette-online-409904fa.jpg",
+      "media/kristi-dalby-146925c9.png",
+      "media/kristine-ducote1-d347b900.jpg",
+      "media/landmark-outreach-primary-a57345a8.png",
+      "media/lashaun-d-lewis-aa53502a.jpg",
+      "media/latisha-anguilar-testimonial-c60af651.png",
+      "media/laura-swedberg-82e5f027.jpg",
+      "media/law-enforcement-not-police-homepage-2bcf4afe.jpg",
+      "media/leadership-and-history-page-lisa-updated-masthead-4da02d32.jpg",
+      "media/leadership-at-snhu-2024-66636f01.jpg",
+      "media/leanne-skehan-b4631115.jpg",
+      "media/learn-ai-blog-70133680.jpg",
+      "media/liberal-arts-student-2023-11809ce1.jpg",
+      "media/liberal-arts-student-9f8a1307.jpg",
+      "media/liberal-arts-vertical-category-page-eb349d30.jpg",
+      "media/linda-ellington-db120d1c.jpg",
+      "media/lisa-kpotie-testimonial-ddf28b26.jpg",
+      "media/lisa-marsh-ryerson-teaser-b4c00784.jpg",
+      "media/lisa-rogers-blog-image-df6826d5.jpg",
+      "media/low-cost-icon-8bb0a66c.png",
+      "media/luis-zayas-e5eb61fa.png",
+      "media/lynda-jarrett-2c0680a1.jpeg",
+      "media/lynn-ward-testimonial-2cdc521c.jpg",
+      "media/madison-richards-c8cae30f.jpg",
+      "media/main-transfer-masthead-681e72ac.jpg",
+      "media/marissa-markelon-4a0de712.jpg",
+      "media/marjory-nolasco-ramirez-f2a7638a.jpg",
+      "media/masters-masthead-image-31af7968.png",
+      "media/masters-organizational-leadership-homepage-7b109fe9.jpg",
+      "media/mastersdegree-breonna-williamson-5c28f16e.jpg",
+      "media/mastersdegree-jan-martin-a8069a36.jpg",
+      "media/mastersdegree-melissa-tilton-c990ede6.jpg",
+      "media/mastersdegree-michael-ramella-d6443aab.jpg",
+      "media/mat-135-masthead-99f8e210.jpg",
+      "media/mat-240-featured-1a6cac95.jpg",
+      "media/mat-240-masthead-9413deff.jpg",
+      "media/math-science-vertical-category-page-6eb2fa13.jpg",
+      "media/maxresdefault-837c6b94.jpg",
+      "media/maxresdefault-O03iCa9IYes.jpg",
+      "media/mba-move-forward-a91134b8.jpg",
+      "media/mba-vs-ms-management-homepage-88cfa83d.jpg",
+      "media/med-curriculum--instruction-featured-75e5783d.jpg",
+      "media/med-curriculum-and-instruction-masthead-2-79dc6e77.jpg",
+      "media/melinda-rodriguez-9bc2cb6e.png",
+      "media/mellissa-honings-e2fd0c8d.jpg",
+      "media/meredith-ohara-blog-088881e8.jpg",
+      "media/michelle-littlejon-1aff6faa.jpg",
+      "media/military-credit-682af6ca.png",
+      "media/military-experience-masthead-5efe66cb.jpg",
+      "media/military-friendly-best-for-vets-lockup-20a7690d.jpg",
+      "media/military-friendly-school-badge-25-26-7f1f7cba.png",
+      "media/military-tuition-discounts-teaser-a0db69ce.jpg",
+      "media/minors-masthead-91dec763.jpg",
+      "media/mkt-225-featured-d436a689.jpg",
+      "media/monica-denofa-4a7f0621.jpg",
+      "media/ms-finance-featured-271da0fb.jpg",
+      "media/ms-organizational-leadership-and-management-featured-ee4b3714.jpg",
+      "media/ms-organizational-leadership-and-management-masthead-1c41b09f.jpg",
+      "media/msinhealthcareadministration-bambi-dixon-2ebc3061.jpg",
+      "media/msinmarketing-digitalmarketing-kathryn-gladis-a7f7e299.jpg",
+      "media/msinorganizationalleadership-willie-wingfield-5e021101.jpg",
+      "media/naeem-jaraysi-testimonial-9b88baab.png",
+      "media/neche-2c28762e.png",
+      "media/neche-8809f6ae.png",
+      "media/neche-card-2785217f.png",
+      "media/net-price-calculator-jennifer-wysocki-8b3702c1.png",
+      "media/net-price-calculator-teaser-e9f5f531.png",
+      "media/newsroom-about-us-cropped-960f3d2b.jpg",
+      "media/newsroom-homepage-banner-efb351b8.jpg",
+      "media/nhu-technology-classroom-media-kit-teaser-download-image-3f0e75bc.jpg",
+      "media/nick-dominello-a44794fb.jpg",
+      "media/nick-martucci-ee949d76.jpg",
+      "media/nursing-student-a2cc65b7.jpg",
+      "media/odi-masthead-94a34218.jpg",
+      "media/odi-support-for-learners-c61a0b00.jpg",
+      "media/ol-320-featured-871fcfc5.jpg",
+      "media/ol-320-masthead-49fa84ba.jpg",
+      "media/online-admission-full-width-masthead-a4fab566.png",
+      "media/online-clubs-85ab59e8.jpg",
+      "media/online-college-courses-blog-4248354d.jpg",
+      "media/online-college-courses-homepage-03bd4b68.jpg",
+      "media/online-community-blog-cb8ec4d6.jpg",
+      "media/online-degrees-banner-6b177ce1.jpg",
+      "media/online-finanical-aid-banner-optimized-33fad07a.jpg",
+      "media/online-honor-societies-seawirght-6a693dd7.jpg",
+      "media/online-regional-center-admission-teaser-image-0bfdccd6.jpg",
+      "media/online-stem-category-page-masthead-3287d14a.jpg",
+      "media/onlinecollegedegreecategorypage-karinne-colon-3004f6c2.jpg",
+      "media/onlinecollegedegreecategorypage-kierra-coxwell-f75caa9c.jpg",
+      "media/onlinecollegedegreecategorypage-mary-power-1699a5d7.jpg",
+      "media/onlinecollegedegreecategorypage-na-keevia-brown-f62ce13b.jpg",
+      "media/onlinecollegedegreecategorypage-suejaan-alicia-torres-33ad518d.png",
+      "media/paloma-rodriguez-headshot-testimonial-38251746.jpg",
+      "media/partnerships-section-navigation-high-schools-1e1ad5ed.jpg",
+      "media/partnerships-section-navigation-military-997eaa4d.jpg",
+      "media/paulitia-sheldon-faculty-64b7df69.jpg",
+      "media/pdoc-teaser-a2d4cbad.jpg",
+      "media/pedro-borges-c8decdcd.jpeg",
+      "media/phoenix-s-850948d7.jpg",
+      "media/piggy-bank-dec5545f.svg",
+      "media/pre-fall-commencement-brief-blog-b6964bed.jpg",
+      "media/professional-skills-full-width-masthead-67e8b899.jpg",
+      "media/program-partnerships-masthead-navigation-image-1020605e.jpg",
+      "media/psy-108-featured-3993d032.jpg",
+      "media/psy-108-masthead-bbe4004d.jpg",
+      "media/psychology-and-counseling-student-2023-5502f6e4.jpg",
+      "media/psychology-and-counseling-student-acd454e9.jpg",
+      "media/psychology-category-masthead-dbf0b082.jpg",
+      "media/qso-340-featured-206f6ed1.jpg",
+      "media/qso-340-project-management-masthead-433b0cbe.jpg",
+      "media/rakia-green-c9943575.jpg",
+      "media/rasheeda-davis-testimonial-ccb7bfd9.jpg",
+      "media/regina-dacruz-reis-b2fa5a85.png",
+      "media/remus-figueroa-orozco-a69e9749.jpg",
+      "media/rick-mcqueen-1dc02ded.jpg",
+      "media/robert-macausian-4e10fb23.jpg",
+      "media/ryan-carter-90396339.jpg",
+      "media/ryan-earheart-headshot-10ed14bd.jpg",
+      "media/samantha-sherwood-testimonial-44f78212.jpg",
+      "media/savannah-martinez-0ffccd36.jpeg",
+      "media/save-even-more-icon-bba692e7.png",
+      "media/sddefault-039ad007.jpg",
+      "media/sddefault-06d49c30.jpg",
+      "media/sddefault-22e5e0c0.jpg",
+      "media/sddefault-2d6419bf.jpg",
+      "media/sddefault-2dfe1edf.jpg",
+      "media/sddefault-30485210.jpg",
+      "media/sddefault-30959f68.jpg",
+      "media/sddefault-33b8db52.jpg",
+      "media/sddefault-35207ce7.jpg",
+      "media/sddefault-3c4f8681.jpg",
+      "media/sddefault-3f57ea01.jpg",
+      "media/sddefault-494acf87.jpg",
+      "media/sddefault-567b5909.jpg",
+      "media/sddefault-601e8b98.jpg",
+      "media/sddefault-60376711.jpg",
+      "media/sddefault-608b01bb.jpg",
+      "media/sddefault-6ac05d06.jpg",
+      "media/sddefault-78611d10.jpg",
+      "media/sddefault-7beaa3fc.jpg",
+      "media/sddefault-7f23d7a2.jpg",
+      "media/sddefault-88becd9d.jpg",
+      "media/sddefault-94a3b455.jpg",
+      "media/sddefault-99d215ef.jpg",
+      "media/sddefault-9c1de71f.jpg",
+      "media/sddefault-a38d7e84.jpg",
+      "media/sddefault-a4983510.jpg",
+      "media/sddefault-a51cf46d.jpg",
+      "media/sddefault-a82cead2.jpg",
+      "media/sddefault-a9614626.jpg",
+      "media/sddefault-adb6aa6f.jpg",
+      "media/sddefault-aeff7227.jpg",
+      "media/sddefault-bab6f23e.jpg",
+      "media/sddefault-c4798e95.jpg",
+      "media/sddefault-c7c1a830.jpg",
+      "media/sddefault-cabbe784.jpg",
+      "media/sddefault-cc519d0b.jpg",
+      "media/sddefault-ce78b2a9.jpg",
+      "media/sddefault-d49ef133.jpg",
+      "media/sddefault-e107a9d0.jpg",
+      "media/sddefault-e5986a1c.jpg",
+      "media/sddefault-e6cd1601.jpg",
+      "media/sddefault-ec8608bf.jpg",
+      "media/sddefault-eef62d18.jpg",
+      "media/sddefault-f597d1ac.jpg",
+      "media/sddefault-ff21a6e9.jpg",
+      "media/setting-goals-for-work-blog-a6594ba2.jpg",
+      "media/shawn-powers-cb7a39f1.jpg",
+      "media/sloan-kelly-7098a157.jpg",
+      "media/sloan-kelly-952e21ba.jpg",
+      "media/snhu-classroom-media-kit-teaser-download-image-0f3d5e38.jpg",
+      "media/snhu-community-impact-about-us-teaser-21890372.jpg",
+      "media/snhu-desktop-header-6283591f.svg",
+      "media/snhu-explains-icon-aa14fd6c.svg",
+      "media/snhu-explains-icon-e3f45b34.svg",
+      "media/snhu-history-teaser-9bd11e23.jpg",
+      "media/snhu-library-media-kit-teaser-download-image-11358af4.jpg",
+      "media/snhu-mobile-header-e97fa58f.svg",
+      "media/snhu-social-impact-masthead-1d0ee7be.jpg",
+      "media/snhu-students-media-kit-teaser-download-image-7d708be4.jpg",
+      "media/snhu-students-studying-media-kit-teaser-download-image-13ced16e.jpg",
+      "media/snhu-students-walking-media-kit-teaser-download-imagejpg-4ab5b61a.jpg",
+      "media/social-impact-card-f8a657a2.png",
+      "media/social-impact-page-back-to-school-drive-teaser-fef19cd4.jpg",
+      "media/social-impact-page-center-for-new-americans-teaser-45669a8c.jpg",
+      "media/social-impact-page-chandler-center-teaser-fbe04334.jpg",
+      "media/social-impact-page-community-college-partners-teaser-388c1e4b.jpg",
+      "media/social-impact-page-gem-teaser-4c134c9a.jpg",
+      "media/social-impact-page-global-days-of-service-teaser-1bb7801c.jpg",
+      "media/social-impact-page-odi-teaser-3fd4e6d1.jpg",
+      "media/social-impact-page-sustainability-teaser-5d4f69b2.jpg",
+      "media/social-science-student-2023-e23632d1.jpg",
+      "media/social-science-student-deac830f.jpg",
+      "media/social-sciences-banner-56066c7a.jpeg",
+      "media/sonja-moffett-891e1681.jpg",
+      "media/spring-2023-commencement-body10-1a715509.jpg",
+      "media/spring-2026-grad-blog-1155380a.jpg",
+      "media/star-rating-8-half-e0d0cb25.png",
+      "media/stella-bory-24-3b166e88.jpg",
+      "media/stem-student-c408eab5.jpg",
+      "media/steven-galante-0d9a3ed0.jpg",
+      "media/student-experience-faculty-led-program-ea92c840.jpg",
+      "media/student-experience-full-masthead-faa60602.jpg",
+      "media/student-experience-global-days-of-service-aedb2f89.jpg",
+      "media/student-experience-honor-societies-65f28132.jpg",
+      "media/student-experience-snhu-connect-93105666.jpg",
+      "media/student-in-snhu-attire-99f6d021.png",
+      "media/student-on-phone-783fad6c.png",
+      "media/student-standing-featured-0e18cc25.jpg",
+      "media/student-success-story-aaron-gill-8168ff23.png",
+      "media/student-success-story-fred-7bbeaebc.jpg",
+      "media/student-success-story-khafeeon-love-7188bb27.png",
+      "media/student-success-story-ricky-e2295a62.jpg",
+      "media/suejaan-alicia-torres-homepage-7d9e6554.jpg",
+      "media/susanna-ellis-96bacad0.jpg",
+      "media/tanya-sesma-a66c4f68.jpg",
+      "media/team-meeting-780c67dd.png",
+      "media/technology-engineering-category-page-mastheads-32f88ac0.jpg",
+      "media/technology-engineering-student-8c1c06b4.jpg",
+      "media/technology-student-3750c8db.jpg",
+      "media/tharinia-oyegun-testimonial-headshot-06483262.jpg",
+      "media/tiare-hazen-testimonial-headshot-ec2f7cbd.jpg",
+      "media/tim-craig-homepage-1c3a43dc.jpg",
+      "media/tim-hogg-0a1891e9.png",
+      "media/top-business-degrees-2021-blog-ce7e942e.jpg",
+      "media/transfer-credits-admission-teaser-image-ee9a6dce.jpg",
+      "media/two-students-working-on-a-computer-48ac7e3e.png",
+      "media/tyler-haycox-headshot-7a123244.jpg",
+      "media/tyler-kerby-testimonial-2dc715ff.jpg",
+      "media/types-of-associate--homepage-d9798f32.jpg",
+      "media/types-of-engineering-homepage-e3a3ac1c.jpg",
+      "media/typesofengineeringblog-eb07fe2b.jpg",
+      "media/typesofscholarshipsblog-c26cd62a.jpg",
+      "media/tyra-davey-1462c247.jpg",
+      "media/uc-gradcertificate-hr-marketing-holly-sagers-42583cdb.jpg",
+      "media/ulugbek-miniyarov-testimonial-6d7a05e5.png",
+      "media/undergraduate-tuition-comparison-chart-709c03f6.svg",
+      "media/university-campus-store-about-us-teaser-dcf5ef75.jpg",
+      "media/uso-michael-shimkus-article-blog-95c6dea4.jpg",
+      "media/video-thumbnail-affordable-d839ee26.jpg",
+      "media/video-thumbnail-jean-64aac666.png",
+      "media/what-are-soft-skills-blog-e86830d9.jpg",
+      "media/what-is-ai-blog-9f6cf2b2.jpg",
+      "media/what-is-med-degree-homepage-ba20e6d9.jpg",
+      "media/whatcareerisrightformeblog-2c8716aa.jpg",
+      "media/whatisastudentloanblog-d2d74277.jpg",
+      "media/why-snhu-affordability-teaser-d045fbe0.jpg",
+      "media/why-snhu-banner-desktop-v2-46ceb9cf.jpg",
+      "media/why-snhu-convenience-teaser-e336359b.jpg",
+      "media/why-snhu-credibility-teaser-b09d991c.jpg",
+      "media/why-snhu-easy-admissions-teaser-439730ec.jpg",
+      "media/why-snhu-focused-teaser-fc15f270.jpg",
+      "media/why-snhu-history-leadership-teaser-037df782.jpg",
+      "media/why-snhu-support-services-teaser-1b024b65.jpg",
+      "media/why-snhu-transfer-friendly-teaser-c57e3483.jpg",
+      "media/william-puksta-a010f5f0.jpg",
+      "media/would-recommend-snhu-stat-2025-f69ec2e3.svg",
+      "media/wreath-wide-icon-070a88fd.png",
+      "media/zuzana-buzzell-97fe9965.jpg",
+      "media/zuzanabuzzell-fa044619.jpg",
+      "online-degrees-bachelors-bs-in-business-administration.css",
+      "online-degrees-bachelors.css",
+      "program-siblings.css",
+      "program.js",
+      "site.js",
+      "static-siblings.css",
+      "static.js"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 31
+      },
+      {
+        "slug": "online-degrees-bachelors",
+        "file": "stardust/migrated/online-degrees/bachelors/index.html",
+        "assetsBundled": 58
+      },
+      {
+        "slug": "admission-request-information",
+        "file": "stardust/migrated/admission/request-information/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "admission-online",
+        "file": "stardust/migrated/admission/online/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "admission-academic-catalogs",
+        "file": "stardust/migrated/admission/academic-catalogs/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "consumer-information-withdrawal-policy",
+        "file": "stardust/migrated/consumer-information/withdrawal-policy/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "online-degrees-bachelors-bs-in-business-administration",
+        "file": "stardust/migrated/online-degrees/bachelors/bs-in-business-administration/index.html",
+        "assetsBundled": 28
+      },
+      {
+        "slug": "online-degrees-classes-the-heart-of-mathematics",
+        "file": "stardust/migrated/online-degrees/classes/the-heart-of-mathematics/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "online-degrees-masters-ms-in-organizational-leadership",
+        "file": "stardust/migrated/online-degrees/masters/ms-in-organizational-leadership/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+        "file": "stardust/migrated/online-degrees/masters/med-in-curriculum-and-instruction/index.html",
+        "assetsBundled": 21
+      },
+      {
+        "slug": "online-degrees-bachelors-bs-in-health-science",
+        "file": "stardust/migrated/online-degrees/bachelors/bs-in-health-science/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "online-degrees-classes-fundamentals-of-information-technology",
+        "file": "stardust/migrated/online-degrees/classes/fundamentals-of-information-technology/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+        "file": "stardust/migrated/online-degrees/classes/role-of-data-analysis-in-organizations/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-cyber-security-foundations",
+        "file": "stardust/migrated/online-degrees/classes/cyber-security-foundations/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-introduction-to-psychology",
+        "file": "stardust/migrated/online-degrees/classes/introduction-to-psychology/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "online-degrees-classes-introduction-to-communication",
+        "file": "stardust/migrated/online-degrees/classes/introduction-to-communication/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-classes-fundamentals-of-design",
+        "file": "stardust/migrated/online-degrees/classes/fundamentals-of-design/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-human-resource-functions",
+        "file": "stardust/migrated/online-degrees/classes/human-resource-functions/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-classes-entrepreneurship",
+        "file": "stardust/migrated/online-degrees/classes/entrepreneurship/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "online-degrees-classes-digital-marketing",
+        "file": "stardust/migrated/online-degrees/classes/digital-marketing/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-project-management",
+        "file": "stardust/migrated/online-degrees/classes/project-management/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-introduction-to-creative-writing",
+        "file": "stardust/migrated/online-degrees/classes/introduction-to-creative-writing/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-medical-terminology",
+        "file": "stardust/migrated/online-degrees/classes/medical-terminology/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-classes-introductory-drawing",
+        "file": "stardust/migrated/online-degrees/classes/introductory-drawing/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "online-degrees-classes-introduction-to-scripting",
+        "file": "stardust/migrated/online-degrees/classes/introduction-to-scripting/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "online-degrees-classes-foundations-in-software-development",
+        "file": "stardust/migrated/online-degrees/classes/foundations-in-software-development/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-classes-managing-and-leading-in-business",
+        "file": "stardust/migrated/online-degrees/classes/managing-and-leading-in-business/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-financial-accounting",
+        "file": "stardust/migrated/online-degrees/classes/financial-accounting/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-energy-and-society",
+        "file": "stardust/migrated/online-degrees/classes/energy-and-society/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "online-degrees-classes-applied-statistics",
+        "file": "stardust/migrated/online-degrees/classes/applied-statistics/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "online-degrees-classes-healthcare-statistics",
+        "file": "stardust/migrated/online-degrees/classes/healthcare-statistics/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees",
+        "file": "stardust/migrated/online-degrees/index.html",
+        "assetsBundled": 58
+      },
+      {
+        "slug": "online-degrees-accelerated-degree-programs",
+        "file": "stardust/migrated/online-degrees/accelerated-degree-programs/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "online-degrees-accounting-and-finance",
+        "file": "stardust/migrated/online-degrees/accounting-and-finance/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "online-degrees-associate",
+        "file": "stardust/migrated/online-degrees/associate/index.html",
+        "assetsBundled": 25
+      },
+      {
+        "slug": "online-degrees-business",
+        "file": "stardust/migrated/online-degrees/business/index.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "online-degrees-certificates",
+        "file": "stardust/migrated/online-degrees/certificates/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "online-degrees-classes",
+        "file": "stardust/migrated/online-degrees/classes/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-computer-science",
+        "file": "stardust/migrated/online-degrees/computer-science/index.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "online-degrees-criminal-justice",
+        "file": "stardust/migrated/online-degrees/criminal-justice/index.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "online-degrees-cybersecurity",
+        "file": "stardust/migrated/online-degrees/cybersecurity/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-education",
+        "file": "stardust/migrated/online-degrees/education/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "online-degrees-graphic-design",
+        "file": "stardust/migrated/online-degrees/graphic-design/index.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "online-degrees-health",
+        "file": "stardust/migrated/online-degrees/health/index.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "online-degrees-liberal-arts",
+        "file": "stardust/migrated/online-degrees/liberal-arts/index.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "online-degrees-masters",
+        "file": "stardust/migrated/online-degrees/masters/index.html",
+        "assetsBundled": 32
+      },
+      {
+        "slug": "online-degrees-math-and-science",
+        "file": "stardust/migrated/online-degrees/math-and-science/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "online-degrees-psychology",
+        "file": "stardust/migrated/online-degrees/psychology/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "online-degrees-social-sciences",
+        "file": "stardust/migrated/online-degrees/social-sciences/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "online-degrees-stem",
+        "file": "stardust/migrated/online-degrees/stem/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "online-degrees-technology-engineering",
+        "file": "stardust/migrated/online-degrees/technology-engineering/index.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "program-finder",
+        "file": "stardust/migrated/program-finder/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "program-finder-minors",
+        "file": "stardust/migrated/program-finder/minors/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "privacy-policy",
+        "file": "stardust/migrated/privacy-policy/index.html",
+        "assetsBundled": 19
+      },
+      {
+        "slug": "consumer-information",
+        "file": "stardust/migrated/consumer-information/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-hazing-transparency-reports",
+        "file": "stardust/migrated/consumer-information/hazing-transparency-reports/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-drug-and-alcohol-policy",
+        "file": "stardust/migrated/consumer-information/drug-and-alcohol-policy/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "admission-technical-requirements",
+        "file": "stardust/migrated/admission/technical-requirements/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-title-ix-sexual-misconduct",
+        "file": "stardust/migrated/consumer-information/title-ix-sexual-misconduct/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+        "file": "stardust/migrated/consumer-information/financial-aid-offer-terms-and-conditions/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-state-authorizations",
+        "file": "stardust/migrated/consumer-information/state-authorizations/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "about-us-contact-us",
+        "file": "stardust/migrated/about-us/contact-us/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "privacy-policy-communication-preferences",
+        "file": "stardust/migrated/privacy-policy/communication-preferences/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "about-us-faqs",
+        "file": "stardust/migrated/about-us/faqs/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-security-reports-jeanne-clery",
+        "file": "stardust/migrated/consumer-information/security-reports-jeanne-clery/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-sexual-assault-victims-services",
+        "file": "stardust/migrated/consumer-information/sexual-assault-victims-services/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+        "file": "stardust/migrated/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-sexual-offender-registry-information",
+        "file": "stardust/migrated/consumer-information/sexual-offender-registry-information/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "consumer-information-campus-complaint-process",
+        "file": "stardust/migrated/consumer-information/campus-complaint-process/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "about-us-cares-act",
+        "file": "stardust/migrated/about-us/cares-act/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "consumer-information-state-distance-education-complaint-process",
+        "file": "stardust/migrated/consumer-information/state-distance-education-complaint-process/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "about-us-accessibility",
+        "file": "stardust/migrated/about-us/accessibility/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "about-us-university-store",
+        "file": "stardust/migrated/about-us/university-store/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "about-us-media-library",
+        "file": "stardust/migrated/about-us/media-library/index.html",
+        "assetsBundled": 33
+      },
+      {
+        "slug": "admission-academic-calendars",
+        "file": "stardust/migrated/admission/academic-calendars/index.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "student-experience",
+        "file": "stardust/migrated/student-experience/index.html",
+        "assetsBundled": 33
+      },
+      {
+        "slug": "tuition-and-financial-aid",
+        "file": "stardust/migrated/tuition-and-financial-aid/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "about-us",
+        "file": "stardust/migrated/about-us/index.html",
+        "assetsBundled": 24
+      },
+      {
+        "slug": "admission",
+        "file": "stardust/migrated/admission/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "admission-transferring-credits",
+        "file": "stardust/migrated/admission/transferring-credits/index.html",
+        "assetsBundled": 30
+      },
+      {
+        "slug": "online-degrees-professional-development",
+        "file": "stardust/migrated/online-degrees/professional-development/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "student-experience-graduation",
+        "file": "stardust/migrated/student-experience/graduation/index.html",
+        "assetsBundled": 26
+      },
+      {
+        "slug": "student-experience-military-student-experience",
+        "file": "stardust/migrated/student-experience/military-student-experience/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "tuition-and-financial-aid-online",
+        "file": "stardust/migrated/tuition-and-financial-aid/online/index.html",
+        "assetsBundled": 21
+      },
+      {
+        "slug": "about-us-accreditations",
+        "file": "stardust/migrated/about-us/accreditations/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "about-us-social-impact",
+        "file": "stardust/migrated/about-us/social-impact/index.html",
+        "assetsBundled": 29
+      },
+      {
+        "slug": "about-us-diversity-and-inclusion",
+        "file": "stardust/migrated/about-us/diversity-and-inclusion/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "about-us-ai-at-snhu",
+        "file": "stardust/migrated/about-us/ai-at-snhu/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "student-experience-career",
+        "file": "stardust/migrated/student-experience/career/index.html",
+        "assetsBundled": 21
+      },
+      {
+        "slug": "about-us-faculty-at-snhu",
+        "file": "stardust/migrated/about-us/faculty-at-snhu/index.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "about-us-why-snhu",
+        "file": "stardust/migrated/about-us/why-snhu/index.html",
+        "assetsBundled": 23
+      },
+      {
+        "slug": "tuition-and-financial-aid-paying-for-college",
+        "file": "stardust/migrated/tuition-and-financial-aid/paying-for-college/index.html",
+        "assetsBundled": 26
+      },
+      {
+        "slug": "about-us-leadership-and-history",
+        "file": "stardust/migrated/about-us/leadership-and-history/index.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "student-experience-graduation-event-schedule",
+        "file": "stardust/migrated/student-experience/graduation/event-schedule/index.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "admission-transferring-credits-finish-your-degree",
+        "file": "stardust/migrated/admission/transferring-credits/finish-your-degree/index.html",
+        "assetsBundled": 28
+      },
+      {
+        "slug": "about-us-social-impact-community-partnerships",
+        "file": "stardust/migrated/about-us/social-impact/community-partnerships/index.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "admission-apply-now",
+        "file": "stardust/migrated/admission/apply-now/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "about-us-partnerships",
+        "file": "stardust/migrated/about-us/partnerships/index.html",
+        "assetsBundled": 24
+      },
+      {
+        "slug": "online-degrees-classes-ai-training-course",
+        "file": "stardust/migrated/online-degrees/classes/ai-training-course/index.html",
+        "assetsBundled": 24
+      },
+      {
+        "slug": "about-us-newsroom",
+        "file": "stardust/migrated/about-us/newsroom/index.html",
+        "assetsBundled": 26
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-16T11:27:04Z",
+      "rendered": [
+        "about-us-newsroom"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/admission/academic-calendars",
+  "width": 2560,
+  "vh": 900,
+  "height": 1040,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 8,
+    "chains": 4,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/admission-academic-calendars/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T19:50:25.264Z",
+    "contentHash": "sha256:9055df18db720290d7c8e1642ba9ecb5e42231ba77ecb2023399ee3cfff68dfe"
+  },
+  "at": "2026-12-16T19:50:28.502Z"
+}

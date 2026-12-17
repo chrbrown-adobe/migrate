@@ -1,0 +1,124 @@
+{
+  "live": "stardust/replica/motion/online-degrees-bachelors.json",
+  "build": "stardust/replica/motion/online-degrees-bachelors-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 15,
+    "parity": 10,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": ".accordion-item:first-child .accordion-trigger → .faq__item:first-child .faq__trigger",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .accordion-item:first-child .accordion-trigger → .faq__item:first-child .faq__trigger: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".accordion-item:nth-child(2) .accordion-trigger → .faq__item:nth-child(2) .faq__trigger",
+      "state": "parity",
+      "note": "self.background, self.transition; 100ms; paired by order",
+      "line": "motion hover .accordion-item:nth-child(2) .accordion-trigger → .faq__item:nth-child(2) .faq__trigger: parity (self.background, self.transition; 100ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".card--color-block .card-footer .btn-primary → .area__footer .btn-primary",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover .card--color-block .card-footer .btn-primary → .area__footer .btn-primary: parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".masthead .btn-cta → .hero-box .btn-cta",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover .masthead .btn-cta → .hero-box .btn-cta: parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".card-deck .card:not(.card-minimal):not(.card--color-block) h3 a → .story h3 a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .card-deck .card:not(.card-minimal):not(.card--color-block) h3 a → .story h3 a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".breadcrumb a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .breadcrumb a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "aside .btn-cta → .finder .btn-cta",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover aside .btn-cta → .finder .btn-cta: parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".card-deck-footer .btn → .deck__foot .btn",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover .card-deck-footer .btn → .deck__foot .btn: parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": ".contentCopy a → .copy a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .contentCopy a → .copy a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "9 event(s) on live, 9 on build, 150ms",
+      "line": "motion transition background-color: parity (9 event(s) on live, 9 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "8 event(s) on live, 8 on build, 150ms",
+      "line": "motion transition border-bottom-color: parity (8 event(s) on live, 8 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "8 event(s) on live, 8 on build, 150ms",
+      "line": "motion transition border-left-color: parity (8 event(s) on live, 8 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "8 event(s) on live, 8 on build, 150ms",
+      "line": "motion transition border-right-color: parity (8 event(s) on live, 8 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "8 event(s) on live, 8 on build, 150ms",
+      "line": "motion transition border-top-color: parity (8 event(s) on live, 8 on build, 150ms)"
+    }
+  ]
+}

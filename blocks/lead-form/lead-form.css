@@ -1,0 +1,373 @@
+/* Lead form (request-information) — lifted from stardust/prototypes/admission-request-information.css
+   (the source's .custom-select, .form-control, .form-group, .form-row, .custom-control*,
+   .valid-form-group, .btn.btn-block rules) */
+.lead-form .lead-form-form {
+  margin: 1rem 0;
+}
+
+.lead-form .lead-form-group {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.lead-form .lead-form-group p {
+  margin: 0;
+}
+
+.lead-form .lead-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -8px;
+  margin-left: -8px;
+}
+
+.lead-form .lead-form-col {
+  position: relative;
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding-right: 8px;
+  padding-left: 8px;
+}
+
+@media (width >= 576px) {
+  .lead-form .lead-form-col.col-sm-2 {
+    flex: 0 0 16.6667%;
+    max-width: 16.6667%;
+  }
+
+  .lead-form .lead-form-col.col-sm-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+
+@media (width >= 992px) {
+  .lead-form .lead-form-col.col-lg-2 {
+    flex: 0 0 16.6667%;
+    max-width: 16.6667%;
+  }
+
+  .lead-form .lead-form-col.col-lg-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .lead-form .lead-form-col.col-lg-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+/* controls (.custom-select / .form-control): 1.7em line + .75rem padding + 2px border */
+.lead-form .lead-form-select,
+.lead-form .lead-form-input {
+  display: block;
+  width: 100%;
+  height: calc(1.7em + 0.75rem + 2px);
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: rgb(0 0 0 / 55%);
+  background-color: #fff;
+  border: 1px solid #c3c6ca;
+  border-radius: 0.1875rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.lead-form .lead-form-input {
+  padding: 0.375rem 1rem;
+  background-clip: padding-box;
+}
+
+.lead-form .lead-form-select {
+  padding: 0.375rem 2rem 0.375rem 1rem;
+  vertical-align: middle;
+  background: #fff url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3e%3cpath fill='rgba(0, 0, 0, 0.55)' d='M2 0L0 2h4zm0 5L0 3h4z'/%3e%3c/svg%3e") no-repeat right 1rem center / 8px 10px;
+  appearance: none;
+}
+
+.lead-form .lead-form-select:disabled,
+.lead-form .lead-form-input:disabled {
+  color: #6c757d;
+  background-color: #e9ecef;
+}
+
+.lead-form .lead-form-select:focus,
+.lead-form .lead-form-input:focus {
+  border-color: #fdb913;
+  outline: 0;
+  box-shadow: 0 0 0 0.125rem rgb(253 185 19 / 25%);
+}
+
+.lead-form .lead-form-select:required:valid,
+.lead-form .lead-form-input:valid {
+  padding-right: calc(1.6em + 0.75rem);
+}
+
+/* valid check (.valid-form-group::after): green tick left of the select arrow */
+.lead-form .lead-form-group.is-valid::after {
+  content: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%2332cb00' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+  position: absolute;
+  top: 4px;
+  bottom: 0;
+  right: calc(1.5em + 0.1875rem + 1px);
+  width: calc(0.8em + 0.375rem);
+  line-height: calc(1.7em + 0.75rem + 2px);
+  pointer-events: none;
+}
+
+.lead-form .lead-form-col.is-valid::after {
+  right: calc(2em + 0.1875rem + 1px);
+}
+
+/* validation state (.invalidElement / .validElement, span.error.invalid-feedback) */
+.lead-form .lead-form-input.is-invalid,
+.lead-form .lead-form-select.is-invalid {
+  border-color: #cd2026;
+  box-shadow: 0 0 0 0.2rem rgb(205 32 38 / 25%);
+}
+
+.lead-form .lead-form-input.is-invalid:focus,
+.lead-form .lead-form-select.is-invalid:focus {
+  border-color: #fdb913;
+  box-shadow: 0 0 0 0.2rem rgb(253 185 19 / 25%);
+}
+
+.lead-form .lead-form-error {
+  display: inline;
+  color: #cd2026;
+}
+
+.lead-form .lead-form-error:empty {
+  display: none;
+}
+
+@media (width >= 992px) {
+  /* a select's message: its own line, .25rem down (the source's .select-group, d-lg-flex) */
+  .lead-form .lead-form-select ~ .lead-form-error:not(:empty) {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+  }
+}
+
+/* floating label (.form-control-placeholder): rests in the field, lifts on focus or once filled */
+.lead-form .lead-form-float {
+  position: absolute;
+  top: 0;
+  padding: 0.375rem 1rem;
+  white-space: nowrap;
+  cursor: text;
+  transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.lead-form .lead-form-input:focus + .lead-form-float,
+.lead-form .lead-form-input.is-filled + .lead-form-float,
+.lead-form .lead-form-input.is-invalid + .lead-form-float,
+.lead-form .lead-form-input.is-valid + .lead-form-float {
+  padding: 0 0.375rem;
+  font-size: 75%;
+  background-color: #fff;
+  border-radius: 0.1875rem;
+  transform: translate3d(0.625rem, -70%, 0);
+}
+
+/* radio / checkbox groups (fieldset + .custom-control) */
+.lead-form .lead-form-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.lead-form .lead-form-legend {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  white-space: normal;
+}
+
+.lead-form .lead-form-choices ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lead-form .lead-form-choices li {
+  position: relative;
+  display: block;
+  min-height: 1.7rem;
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.lead-form .lead-form-choices.inline ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.lead-form .lead-form-choices.inline li {
+  display: inline-flex;
+  margin-right: 1rem;
+}
+
+.lead-form .lead-form-check {
+  position: absolute;
+  left: 0;
+  z-index: -1;
+  opacity: 0;
+}
+
+.lead-form .lead-form-choices label {
+  position: relative;
+  margin-bottom: 0;
+  vertical-align: top;
+}
+
+.lead-form .lead-form-choices label::before,
+.lead-form .lead-form-choices label::after {
+  content: "";
+  position: absolute;
+  top: calc(0.7rem / 2);
+  left: -1.5rem;
+  display: block;
+  width: 1rem;
+  height: 1rem;
+}
+
+.lead-form .lead-form-choices label::before {
+  pointer-events: none;
+  background-color: #fff;
+  border: 1px solid #c3c6ca;
+  transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+}
+
+.lead-form .lead-form-choices label::after {
+  background: no-repeat 50% / 50% 50%;
+}
+
+.lead-form .lead-form-choices.radio label::before {
+  border-radius: 50%;
+}
+
+.lead-form .lead-form-choices.checkbox label::before {
+  border-radius: 0.1875rem;
+}
+
+.lead-form .lead-form-check:checked ~ label::before {
+  color: #0a3370;
+  border-color: #fdb913;
+  background-color: #fdb913;
+}
+
+.lead-form .lead-form-check:focus ~ label::before {
+  box-shadow: 0 0 0 0.125rem rgb(253 185 19 / 25%);
+}
+
+.lead-form .lead-form-check:focus:not(:checked) ~ label::before {
+  border-color: #fdb913;
+}
+
+.lead-form .lead-form-choices.radio .lead-form-check:checked ~ label::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%230A3370'/%3e%3c/svg%3e");
+}
+
+.lead-form .lead-form-choices.checkbox .lead-form-check:checked ~ label::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%230A3370' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e");
+}
+
+/* buttons (.btn.btn-cta.btn-block / .btn-primary): the authored label under a native button */
+.lead-form .lead-form-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0.75rem 2rem;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 50rem;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.lead-form .submit .lead-form-button {
+  font-size: 1.25rem;
+}
+
+.lead-form .lead-form-button.accent {
+  color: var(--blue);
+  background-color: var(--goldenyellow);
+  border-color: var(--goldenyellow);
+}
+
+.lead-form .lead-form-button.accent:hover {
+  background-color: var(--goldenyellow-hover);
+  border-color: var(--goldenyellow-hover);
+}
+
+.lead-form .lead-form-button.primary {
+  display: inline-block;
+  width: auto;
+  color: #fff;
+  background-color: var(--brightblue);
+  border-color: var(--brightblue);
+}
+
+.lead-form .lead-form-button:focus-within {
+  box-shadow: 0 0 0 0.2rem rgb(253 185 19 / 50%);
+}
+
+.lead-form .lead-form-button-control {
+  position: absolute;
+  inset: -1px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: inherit;
+  outline: 0;
+  cursor: pointer;
+}
+
+@media (width >= 576px) {
+  .lead-form .submit .lead-form-button {
+    width: 50%;
+  }
+}
+
+/* consent (small: 80 %, inline-block) and messages */
+.lead-form .lead-form-group.consent p {
+  display: inline-block;
+  font-size: 80%;
+  font-weight: 400;
+}
+
+.lead-form .lead-form-group.message p {
+  color: #cd2026;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lead-form .lead-form-select,
+  .lead-form .lead-form-input,
+  .lead-form .lead-form-float,
+  .lead-form .lead-form-choices label::before,
+  .lead-form .lead-form-button {
+    transition: none;
+  }
+}
+
+/* the sr-only configuration line (thank-you path): out of the flow, as the source's */
+.lead-form .lead-form-group.config {
+  position: absolute;
+  margin: 0;
+}

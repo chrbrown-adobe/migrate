@@ -1,0 +1,65 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "program",
+        "listing",
+        "article",
+        "static",
+        "form",
+        "unique"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-15T21:36:49Z",
+      "endedAt": "2026-12-15T21:37:30Z",
+      "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0 (archetypes); siblings render per template after its C-deliver archetype unit"
+    },
+    "render-program": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 24,
+      "startedAt": "2026-12-15T23:04:02Z",
+      "endedAt": "2026-12-15T23:25:15Z",
+      "verdict": "rendered 24, unchanged 0, refused 1, passthrough 0 (siblings of online-degrees-bachelors-bs-in-business-administration; 3 degree pages clone as-is, 21 course pages with variants grid icon-cards + grid center-text; content-diff @1440 0 red / 0 nothing-lost on 23, 1 red on bs-in-health-science = asset-path rename logged as contentDeviation; refused online-degrees-classes-ai-training-course: classic content+sidebar composition (col-9 + aside inquiry form, no masthead/inner-nav/vtabs/costs) — the article archetype composition, not program; re-type and render with that cluster)"
+    },
+    "render-listing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "pages": 22,
+      "startedAt": "2026-12-16T02:05:58.335Z",
+      "endedAt": "2026-12-16T02:54:40.100Z",
+      "verdict": "render-listing: rendered 22, unchanged 0, refused 2 (about-us-newsroom, online-degrees-professional-development: not the listing composition, re-type), content-diff 0 red; program-finder client-only per f-program-finder; design-debt 3 one-page deck variants + tool look"
+    },
+    "render-article": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "startedAt": "2026-12-16T03:27:53.717Z",
+      "pages": 22,
+      "endedAt": "2026-12-16T03:48:28.994Z",
+      "verdict": "render-article: rendered 22, unchanged 0, refused 2 (about-us-partnerships: full-width no sidebar → static; online-degrees-classes-ai-training-course: listing composition, not re-typed), content-diff @1440 22 × 0 red / 0 yellow; archetype prototype + encoder unchanged; open for cluster-article: table block, accordion nested tables, bordered 3-col deck + center, carousel video variant"
+    },
+    "render-static": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "startedAt": "2026-12-16T04:09:25.017Z",
+      "pages": 21,
+      "endedAt": "2026-12-16T07:05:11.981Z",
+      "verdict": "render-static: rendered 21, unchanged 0, refused 2 (about-us-newsroom, about-us-partnerships: unique compositions), content-diff 21 x 0 red / 0 yellow (1 layout deviation logged); online-degrees-professional-development rendered as static sibling (retype in sidecar, state.json type still listing); open for cluster-static: masthead cover, panels cols-2, text-card no-float, deck heading-icon + quotes gray, accordion nested table, ruled section foundation request, finish-your-degree finder placement"
+    }
+  }
+}

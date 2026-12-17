@@ -1,0 +1,4592 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T21:37:02.266Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-16T22:45:06.428Z",
+  "pages": [
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "title": "About Us | University Mission | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a37cdc17eb47381fd5c7e8ed8145f82fd742c5029eee3406f27db7bd96c86f05",
+        "currentStatePath": "stardust/current/pages/about-us.json",
+        "sourceUrl": "https://www.snhu.edu/about-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us",
+        "deployedAt": "2026-12-16T10:38:48.832Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.53,
+          "heightDelta": -37,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-accessibility",
+      "path": "/about-us/accessibility",
+      "title": "Disability & Accessibility Services | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:47f3c8da88045607e4dfe4d4b0f0dc666257a944f460cf02f0cec837d30d9839",
+        "currentStatePath": "stardust/current/pages/about-us-accessibility.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/accessibility"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/accessibility",
+        "deployedAt": "2026-12-16T09:38:22.875Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.75,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-accreditations",
+      "path": "/about-us/accreditations",
+      "title": "Accredited Online University & Campus Programs | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:56bec7d86944f8f3d7d845417caead3ba78283cf41e91b1084012c7cbd851a37",
+        "currentStatePath": "stardust/current/pages/about-us-accreditations.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/accreditations"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/accreditations",
+        "deployedAt": "2026-12-16T10:38:49.806Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.86,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-ai-at-snhu",
+      "path": "/about-us/ai-at-snhu",
+      "title": "Artificial Intelligence at SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3c255ad670c5ab54e319596d9fded8ebe69916bed2f6f893a065fd7d7c7b862b",
+        "currentStatePath": "stardust/current/pages/about-us-ai-at-snhu.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/ai-at-snhu"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/ai-at-snhu",
+        "deployedAt": "2026-12-16T10:38:50.231Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.67,
+          "heightDelta": 12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-cares-act",
+      "path": "/about-us/cares-act",
+      "title": "CARES Act Higher Education Emergency Relief Fund Statement | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5d9769c13a5d649d8bae142e40c2d5527f5d40d6d3eec022a89f40af3ba478a4",
+        "currentStatePath": "stardust/current/pages/about-us-cares-act.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/cares-act"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/cares-act",
+        "deployedAt": "2026-12-16T09:38:23.001Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-contact-us",
+      "path": "/about-us/contact-us",
+      "title": "Connect with Us | Contact | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:43e433cc77869f66b4b2444802d7c49ff05000fc30c682e560e5be5494a09f69",
+        "currentStatePath": "stardust/current/pages/about-us-contact-us.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/contact-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/contact-us",
+        "deployedAt": "2026-12-16T09:38:23.120Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.83,
+          "heightDelta": 53,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-diversity-and-inclusion",
+      "path": "/about-us/diversity-and-inclusion",
+      "title": "The Office of Diversity & Inclusion | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:be2d7434225b9f409f5db1571e62cc0e6a205581087206695ed9ceae16463614",
+        "currentStatePath": "stardust/current/pages/about-us-diversity-and-inclusion.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/diversity-and-inclusion"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/diversity-and-inclusion",
+        "deployedAt": "2026-12-16T10:38:50.109Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.73,
+          "heightDelta": 175,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "path": "/about-us/faculty-at-snhu",
+      "title": "Faculty - Online and Campus | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3d82be7eba794f82577134c1b8572cfb674faa72cef07c1783fa70e42df1add9",
+        "currentStatePath": "stardust/current/pages/about-us-faculty-at-snhu.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/faculty-at-snhu"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/faculty-at-snhu",
+        "deployedAt": "2026-12-16T10:38:50.458Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.96,
+          "heightDelta": -8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-faqs",
+      "path": "/about-us/faqs",
+      "title": "Commonly Asked Questions: Costs, Reputation, Accreditation | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:904fa6255b1793b9ed487669580e7e0356ff2f19e2f47bfb472d515bdf71b2bb",
+        "currentStatePath": "stardust/current/pages/about-us-faqs.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/faqs"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/faqs",
+        "deployedAt": "2026-12-16T09:38:23.246Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.8,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "path": "/about-us/leadership-and-history",
+      "title": "SNHU Leadership & History",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2e268422da6329b71ebc27d04207d1ad5d94546d81f3791e17af93544f10731a",
+        "currentStatePath": "stardust/current/pages/about-us-leadership-and-history.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/leadership-and-history"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/leadership-and-history",
+        "deployedAt": "2026-12-16T10:38:50.824Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.49,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-media-library",
+      "path": "/about-us/media-library",
+      "title": "Southern New Hampshire University Media Library | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f0a8919f4b8275de089c1abff11dbaa0b1cd1c9098e04a212d0dcb0e81238381",
+        "currentStatePath": "stardust/current/pages/about-us-media-library.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/media-library"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/media-library",
+        "deployedAt": "2026-12-16T17:53:39.078Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.29,
+          "heightDelta": 82,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-newsroom",
+      "path": "/about-us/newsroom",
+      "title": "Newsroom | Southern New Hampshire University",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cc03725cf3184f0ed6f7a321bf72fb73a477115e9c74e0971f65515e9e76abf6",
+        "currentStatePath": "stardust/current/pages/about-us-newsroom.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/newsroom"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/newsroom",
+        "deployedAt": "2026-12-16T11:40:52.665Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.59,
+          "heightDelta": 38,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): .accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .p — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-partnerships",
+      "path": "/about-us/partnerships",
+      "title": "Southern New Hampshire University Partnerships | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7180704b4dafcf21a95983a2d09dc2044df45d2e0ca2ff217f83d165248fe680",
+        "currentStatePath": "stardust/current/pages/about-us-partnerships.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/partnerships"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/partnerships",
+        "deployedAt": "2026-12-16T11:40:52.756Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.69,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-social-impact",
+      "path": "/about-us/social-impact",
+      "title": "Community Impact, Engagement & Social Responsibility | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7f4e07675ab25f5a93bad99619099f1593b04259f13668b59b7e6b5147b2a8fe",
+        "currentStatePath": "stardust/current/pages/about-us-social-impact.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/social-impact"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/social-impact",
+        "deployedAt": "2026-12-16T10:38:49.978Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.07,
+          "heightDelta": -13,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-social-impact-community-partnerships",
+      "path": "/about-us/social-impact/community-partnerships",
+      "title": "Community Partners | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:afa3604ce088a1b7a846633186c7b2700e42a62296e2ce22c4596f600e9c3031",
+        "currentStatePath": "stardust/current/pages/about-us-social-impact-community-partnerships.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/social-impact/community-partnerships"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/social-impact/community-partnerships",
+        "deployedAt": "2026-12-16T10:38:51.231Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.93,
+          "heightDelta": 288,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-university-store",
+      "path": "/about-us/university-store",
+      "title": "Southern New Hampshire University Store | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4ebbabdea9feb1cc55a1dcb04ae7dd278382b8e2e28424ee4272840842fbbd2e",
+        "currentStatePath": "stardust/current/pages/about-us-university-store.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/university-store"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/university-store",
+        "deployedAt": "2026-12-16T09:38:23.489Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.31,
+          "heightDelta": 27,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "about-us-why-snhu",
+      "path": "/about-us/why-snhu",
+      "title": "Why Southern New Hampshire University | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:240b083c4aefc0c97840b26346d0e8516133e460b94da8513da3fa9a53b950f3",
+        "currentStatePath": "stardust/current/pages/about-us-why-snhu.json",
+        "sourceUrl": "https://www.snhu.edu/about-us/why-snhu"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/why-snhu",
+        "deployedAt": "2026-12-16T10:38:50.578Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.75,
+          "heightDelta": -44,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission",
+      "path": "/admission",
+      "title": "Southern New Hampshire University Admission | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cf6edbec7269a3b3642c09b596cea3d83da91b98d73de67551307ad7e9172735",
+        "currentStatePath": "stardust/current/pages/admission.json",
+        "sourceUrl": "https://www.snhu.edu/admission"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission",
+        "deployedAt": "2026-12-16T10:38:48.947Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.9,
+          "heightDelta": 105,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-academic-calendars",
+      "path": "/admission/academic-calendars",
+      "title": "Academic Calendars | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:94b9ca7fd22a54583631c52711e9cf7e4d7ff74c9d47262725d3e8b2012fc675",
+        "currentStatePath": "stardust/current/pages/admission-academic-calendars.json",
+        "sourceUrl": "https://www.snhu.edu/admission/academic-calendars"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/admission/academic-calendars",
+        "deployedAt": "2026-12-16T09:38:23.618Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.44,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-academic-catalogs",
+      "path": "/admission/academic-catalogs",
+      "title": "Academic Catalog",
+      "templateId": "admission-academic-catalogs",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/admission/academic-catalogs/_meta.json",
+        "sourceHash": "sha256:b9bc4c62d8f89f7e17e55281bbd46bffc729725e99dfff6d0a5a9c73e3c18237",
+        "sourceUrl": "https://www.snhu.edu/admission/academic-catalogs",
+        "migratedTreeHtml": "stardust/migrated/admission/academic-catalogs/index.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/admission/academic-catalogs",
+        "deployedAt": "2026-12-16T10:29:49.042Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-apply-now",
+      "path": "/admission/apply-now",
+      "title": "Apply Now | Online Application | SNHU",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8e06dc6e8835f58252e1a555c6c3a82d391c319f06e1816e81588b18202086be",
+        "currentStatePath": "stardust/current/pages/admission-apply-now.json",
+        "sourceUrl": "https://www.snhu.edu/admission/apply-now"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/admission/apply-now",
+        "deployedAt": "2026-12-16T11:00:41.148Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 2 selector error(s): #vue-app .form-row input.form-control[autocomplete]=.lead-form .lead-form-input[ — no visible unit on the origin side (0 / 0 DOM matches); #vue-app .custom-select[required]=.lead-form .lead-form-select[required] — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-online",
+      "path": "/admission/online",
+      "title": "Online Admission - Southern New Hampshire University | SNHU",
+      "templateId": "admission-online",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/admission/online/_meta.json",
+        "sourceHash": "sha256:3cf60171efd0e0c463200032c53c1693415942b76ec8e2e1bac4f5ec5c790620",
+        "sourceUrl": "https://www.snhu.edu/admission/online",
+        "migratedTreeHtml": "stardust/migrated/admission/online/index.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission/online",
+        "deployedAt": "2026-12-16T03:57:30.655Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-request-information",
+      "path": "/admission/request-information",
+      "title": "Request Information | Learn More | SNHU",
+      "templateId": "admission-request-information",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/admission/request-information/_meta.json",
+        "sourceHash": "sha256:6f4a05cf0799514b7eb82d67d0c0959403ed0864b4548744dec667d8e5a392b3",
+        "sourceUrl": "https://www.snhu.edu/admission/request-information",
+        "migratedTreeHtml": "stardust/migrated/admission/request-information/index.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission/request-information",
+        "deployedAt": "2026-12-16T09:23:32.428Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.74,
+          "heightDelta": 20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-technical-requirements",
+      "path": "/admission/technical-requirements",
+      "title": "Technical Requirements | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:25d6e5b807d70ac0ff7249d6a96cdfd8ad933116bc32c31a9b3f3ba9f6f4c38e",
+        "currentStatePath": "stardust/current/pages/admission-technical-requirements.json",
+        "sourceUrl": "https://www.snhu.edu/admission/technical-requirements"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/admission/technical-requirements",
+        "deployedAt": "2026-12-16T09:38:23.742Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-transferring-credits",
+      "path": "/admission/transferring-credits",
+      "title": "Transfer College Credits | Online at SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8ec96d231dd9cc6c8be060accaab8e85fe4a61670de56920ccc7ff4d4fdcf1e6",
+        "currentStatePath": "stardust/current/pages/admission-transferring-credits.json",
+        "sourceUrl": "https://www.snhu.edu/admission/transferring-credits"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits",
+        "deployedAt": "2026-12-16T10:38:49.073Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.3,
+          "heightDelta": -73,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "admission-transferring-credits-finish-your-degree",
+      "path": "/admission/transferring-credits/finish-your-degree",
+      "title": "Returning to College? Finish Your Degree Online | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:af89560af9ce80bc08b7dfbb660c3539862155ad3a1d59f99f4377412d342955",
+        "currentStatePath": "stardust/current/pages/admission-transferring-credits-finish-your-degree.json",
+        "sourceUrl": "https://www.snhu.edu/admission/transferring-credits/finish-your-degree"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits/finish-your-degree",
+        "deployedAt": "2026-12-16T10:38:51.098Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.4,
+          "heightDelta": 139,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information",
+      "path": "/consumer-information",
+      "title": "Consumer Information: Policies, Outcomes & Graduation Rates | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c75b8d6a0706830e25395a33e9de19800b5b8bffce4cb3e947804389e49d5fcb",
+        "currentStatePath": "stardust/current/pages/consumer-information.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information",
+        "deployedAt": "2026-12-16T09:38:22.613Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-campus-complaint-process",
+      "path": "/consumer-information/campus-complaint-process",
+      "title": "Campus Complaint Process | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ff64243bccd72e5ef9d8154126c6bc5626a0b90b2ccce36359f36b951991c4d4",
+        "currentStatePath": "stardust/current/pages/consumer-information-campus-complaint-process.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/campus-complaint-process"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/campus-complaint-process",
+        "deployedAt": "2026-12-16T09:38:23.854Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.6,
+          "heightDelta": 18,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-drug-and-alcohol-policy",
+      "path": "/consumer-information/drug-and-alcohol-policy",
+      "title": "Drug and Alcohol Policy | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0583290cc3c237b24b9606b59fe07e2b92233e38fb41fd88b8830c74c873f0c0",
+        "currentStatePath": "stardust/current/pages/consumer-information-drug-and-alcohol-policy.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/drug-and-alcohol-policy"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/drug-and-alcohol-policy",
+        "deployedAt": "2026-12-16T09:38:23.972Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.99,
+          "heightDelta": 65,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+      "path": "/consumer-information/financial-aid-offer-terms-and-conditions",
+      "title": "Financial Aid Offer Terms and Conditions | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9037fa15c86514c3b47c750f0ca90825ee3e8e9afd0267ac3e5d28889d338218",
+        "currentStatePath": "stardust/current/pages/consumer-information-financial-aid-offer-terms-and-conditions.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/financial-aid-offer-terms-and-conditions"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/consumer-information/financial-aid-offer-terms-and-conditions",
+        "deployedAt": "2026-12-16T17:53:39.171Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.95,
+          "heightDelta": -31,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-hazing-transparency-reports",
+      "path": "/consumer-information/hazing-transparency-reports",
+      "title": "Hazing Transparency Reports | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1150da44d4bee66929455cc10ce59aae4d8bd8c15e63c20e4525e7a09762b0e4",
+        "currentStatePath": "stardust/current/pages/consumer-information-hazing-transparency-reports.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/hazing-transparency-reports"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/hazing-transparency-reports",
+        "deployedAt": "2026-12-16T09:38:24.223Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+      "path": "/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement",
+      "title": "Non Discrimination, Equal Access & Equal Opportunity Statement | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ebfe071dd9537b484a089f5ebad034a6e8428cebcc01d324784588e15e149510",
+        "currentStatePath": "stardust/current/pages/consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/non-discrimination-equal-access-and-equal-opportunity-statement",
+        "deployedAt": "2026-12-16T09:38:24.340Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-security-reports-jeanne-clery",
+      "path": "/consumer-information/security-reports-jeanne-clery",
+      "title": "Security Reports Jeanne Clery | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a98a269b6d131563e5967ae6b08dab22dffa2ccffaf701e74e9e52d42e6eeb79",
+        "currentStatePath": "stardust/current/pages/consumer-information-security-reports-jeanne-clery.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/security-reports-jeanne-clery"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/security-reports-jeanne-clery",
+        "deployedAt": "2026-12-16T09:38:24.470Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-sexual-assault-victims-services",
+      "path": "/consumer-information/sexual-assault-victims-services",
+      "title": "Sexual Assault Victims Services | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:48de175fe15cbf6db317994078dd3746f03726cfa431e44a5bef89657d824e08",
+        "currentStatePath": "stardust/current/pages/consumer-information-sexual-assault-victims-services.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/sexual-assault-victims-services"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/sexual-assault-victims-services",
+        "deployedAt": "2026-12-16T09:38:24.590Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-sexual-offender-registry-information",
+      "path": "/consumer-information/sexual-offender-registry-information",
+      "title": "Sexual Offender Registry Information | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:02acae58ce24db93bcfbcdf62d99d7167819eb145f1b1cee599a82015af0b8ac",
+        "currentStatePath": "stardust/current/pages/consumer-information-sexual-offender-registry-information.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/sexual-offender-registry-information"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/sexual-offender-registry-information",
+        "deployedAt": "2026-12-16T09:38:24.713Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-state-authorizations",
+      "path": "/consumer-information/state-authorizations",
+      "title": "State Authorizations & Accreditations | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:430f8100c2650b0376308410903fb87f3a7fdff3570f31e8012b75a4798db27e",
+        "currentStatePath": "stardust/current/pages/consumer-information-state-authorizations.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/state-authorizations"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/state-authorizations",
+        "deployedAt": "2026-12-16T09:38:24.836Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.25,
+          "heightDelta": -8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-state-distance-education-complaint-process",
+      "path": "/consumer-information/state-distance-education-complaint-process",
+      "title": "State Distance Education Complaint Process | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8d7ec61d7d9f45f417602f3ef57bb094694fb645db1e7f727ee753d55b14e877",
+        "currentStatePath": "stardust/current/pages/consumer-information-state-distance-education-complaint-process.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/state-distance-education-complaint-process"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/state-distance-education-complaint-process",
+        "deployedAt": "2026-12-16T09:38:24.956Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.9,
+          "heightDelta": 41,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-title-ix-sexual-misconduct",
+      "path": "/consumer-information/title-ix-sexual-misconduct",
+      "title": "Title IX - Sexual Misconduct | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:66882cc8c6e0fc139c62d1f96cf4263bb236e38036e55186bc223fd469241c48",
+        "currentStatePath": "stardust/current/pages/consumer-information-title-ix-sexual-misconduct.json",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/title-ix-sexual-misconduct"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/title-ix-sexual-misconduct",
+        "deployedAt": "2026-12-16T09:38:25.071Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "consumer-information-withdrawal-policy",
+      "path": "/consumer-information/withdrawal-policy",
+      "title": "Withdrawal &amp; Refund Policy - Southern New Hampshire University | SNHU",
+      "templateId": "consumer-information-withdrawal-policy",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/consumer-information/withdrawal-policy/_meta.json",
+        "sourceHash": "sha256:3f3763e9f36f6f6fb793946ef7105f63d7db3b4f496e0076d020010175fac0cb",
+        "sourceUrl": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+        "migratedTreeHtml": "stardust/migrated/consumer-information/withdrawal-policy/index.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/withdrawal-policy",
+        "deployedAt": "2026-12-16T03:21:03.471Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "fragments-article-about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+      "path": "/fragments/article/about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-about-us-cares-act-cares-act-higher-education-relief-fund-campus-re",
+        "metaJson": null,
+        "sourceHash": "sha256:d4e1dc99d939b6c2fa7d234d2635516426e911d253825e307cc60f92944c5bbb"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-about-us-cares-act-corona-virus-response-and-relief-supplemental-ap",
+      "path": "/fragments/article/about-us-cares-act-corona-virus-response-and-relief-supplemental-ap",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-about-us-cares-act-corona-virus-response-and-relief-supplemental-ap",
+        "metaJson": null,
+        "sourceHash": "sha256:4527c74c166c68b7d47bd5c6cb4d501be53a64235ad83fc9ec0656b95170d135"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-about-us-cares-act-the-higher-education-emergency-relief-fund-iii-h",
+      "path": "/fragments/article/about-us-cares-act-the-higher-education-emergency-relief-fund-iii-h",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-about-us-cares-act-the-higher-education-emergency-relief-fund-iii-h",
+        "metaJson": null,
+        "sourceHash": "sha256:59a82a5f66c1e6a128476247c03e36bbaffc538c9e047ecfb50deabbe0f520fa"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-aviation",
+      "path": "/fragments/article/admission-technical-requirements-aviation",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-aviation",
+        "metaJson": null,
+        "sourceHash": "sha256:6388644836b18cdb233f951ee0432c812a502b7517962ae15bf3760f409c4a2c"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-computer-science",
+      "path": "/fragments/article/admission-technical-requirements-computer-science",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-computer-science",
+        "metaJson": null,
+        "sourceHash": "sha256:c6eb01045f2954e92445ec8558acab8b918eeb3957424cf02fcde06a3557d015"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-computer-science-2",
+      "path": "/fragments/article/admission-technical-requirements-computer-science-2",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-computer-science-2",
+        "metaJson": null,
+        "sourceHash": "sha256:9a77e8146876f0647df2c85c5d20e3cb8279eb6312ed558837ceaa4fd3d44699"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-engineering-and-construction-management",
+      "path": "/fragments/article/admission-technical-requirements-engineering-and-construction-management",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-engineering-and-construction-management",
+        "metaJson": null,
+        "sourceHash": "sha256:52da340f477ae6f87edb0513c7a770824690f7f9977041104a652c62878b1e1c"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-game-design-and-development",
+      "path": "/fragments/article/admission-technical-requirements-game-design-and-development",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-game-design-and-development",
+        "metaJson": null,
+        "sourceHash": "sha256:13af2763a75d53ef503d8e718fcaf35e0685c36c8c0017b71e34fe1b3bfd9787"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-game-design-and-development-2",
+      "path": "/fragments/article/admission-technical-requirements-game-design-and-development-2",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-game-design-and-development-2",
+        "metaJson": null,
+        "sourceHash": "sha256:b6cb2375a943897003beaae7ca78fb254cc6358b918a140eee4099ae609a613d"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-graphic-design",
+      "path": "/fragments/article/admission-technical-requirements-graphic-design",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-graphic-design",
+        "metaJson": null,
+        "sourceHash": "sha256:3f14dc57d443a39e040ed9986ce9535dba1cb5061395376028134e3c007b89c6"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-article-admission-technical-requirements-information-technology",
+      "path": "/fragments/article/admission-technical-requirements-information-technology",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-article-admission-technical-requirements-information-technology",
+        "metaJson": null,
+        "sourceHash": "sha256:35f0121827c7a27e758d6a933ed2b29d8d01709e83cbbec8ddf5b19c35b9112d"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-static-about-us-ai-at-snhu-definitions",
+      "path": "/fragments/static/about-us-ai-at-snhu-definitions",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-static-about-us-ai-at-snhu-definitions",
+        "metaJson": null,
+        "sourceHash": "sha256:22baf1a374aebe60a82179b85c6792212c8ee761533a11f1d87a8086f0b03bda"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-static-about-us-ai-at-snhu-roles-and-responsibility",
+      "path": "/fragments/static/about-us-ai-at-snhu-roles-and-responsibility",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-static-about-us-ai-at-snhu-roles-and-responsibility",
+        "metaJson": null,
+        "sourceHash": "sha256:0919c856e10c490b1442ef8ecc023320d16d89fecf555402a87b00ed78f289c1"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-static-tuition-and-financial-aid-online-online-graduate-programs",
+      "path": "/fragments/static/tuition-and-financial-aid-online-online-graduate-programs",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-static-tuition-and-financial-aid-online-online-graduate-programs",
+        "metaJson": null,
+        "sourceHash": "sha256:427d1dc3efb8ae1bdc84b3fb386168c87998593b56102d716f2fea81da9aa29c"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "fragments-static-tuition-and-financial-aid-online-online-undergraduate-programs",
+      "path": "/fragments/static/tuition-and-financial-aid-online-online-undergraduate-programs",
+      "title": "Fragment",
+      "templateId": "fragment",
+      "source": {
+        "migratedHtml": "deploy:fragments-static-tuition-and-financial-aid-online-online-undergraduate-programs",
+        "metaJson": null,
+        "sourceHash": "sha256:7f5859a3b626c73e1bcc254df046df849637d7c8c4ce6ebaac2090840312c1e7"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Southern New Hampshire University Online",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:fba50324527bc928daa5eee48904f8570f056b65da972e19a307a7023b225772",
+        "sourceUrl": "https://www.snhu.edu/"
+      },
+      "blocks": [
+        "hero",
+        "cards",
+        "terms",
+        "testimonials",
+        "teasers",
+        "faculty",
+        "accordion",
+        "video"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/",
+        "deployedAt": "2026-12-15T21:37:02.140Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.99,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees",
+      "path": "/online-degrees",
+      "title": "Online Degree Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3eece6beefed69e3cdc3631fbd0234cc8d98d1b98438c64d5e870faf01398934",
+        "currentStatePath": "stardust/current/pages/online-degrees.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees",
+        "deployedAt": "2026-12-16T03:37:52.713Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.63,
+          "heightDelta": 108,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 3"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-accelerated-degree-programs",
+      "path": "/online-degrees/accelerated-degree-programs",
+      "title": "Accelerated Degree Programs: Fast-Track Master’s | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:71f0dd7659fb62d0643526e5c46e38ce9775b6ae4622d2fc7fce051d5d064f7b",
+        "currentStatePath": "stardust/current/pages/online-degrees-accelerated-degree-programs.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/accelerated-degree-programs"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/accelerated-degree-programs",
+        "deployedAt": "2026-12-16T03:37:52.796Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.85,
+          "heightDelta": -16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-accounting-and-finance",
+      "path": "/online-degrees/accounting-and-finance",
+      "title": "Accounting Programs & Finance Degrees | Online at SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dd81b0d2d693a682a5c460d1a8da2c2818780dfa2da4cab1406541c05095c5c6",
+        "currentStatePath": "stardust/current/pages/online-degrees-accounting-and-finance.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/accounting-and-finance"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/accounting-and-finance",
+        "deployedAt": "2026-12-16T03:37:52.888Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.26,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-associate",
+      "path": "/online-degrees/associate",
+      "title": "Online Associate Degree Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:67397b7e06f8fe5c3770dc9c5b5fc30db35f56de09869ba9f70167f5d4e09e75",
+        "currentStatePath": "stardust/current/pages/online-degrees-associate.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/associate"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/associate",
+        "deployedAt": "2026-12-16T03:37:52.998Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.81,
+          "heightDelta": 55,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 3 hidden 0 missing 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-bachelors",
+      "path": "/online-degrees/bachelors",
+      "title": "Bachelor's Degrees Online | SNHU",
+      "templateId": "online-degrees-bachelors",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/online-degrees/bachelors/_meta.json",
+        "sourceHash": "sha256:20755ec3a0789c906dc60a8aea31665876243ddbdf1714ef8b62069e5f6012b7",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/bachelors",
+        "migratedTreeHtml": "stardust/migrated/online-degrees/bachelors/index.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/bachelors",
+        "deployedAt": "2026-12-16T01:30:48.644Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.17,
+          "heightDelta": 71,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 4 hidden 0 missing 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-business-administration",
+      "path": "/online-degrees/bachelors/bs-in-business-administration",
+      "title": "Online Business Administration Degree | SNHU",
+      "templateId": "online-degrees-bachelors-bs-in-business-administration",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/online-degrees/bachelors/bs-in-business-administration/_meta.json",
+        "sourceHash": "sha256:c1f8c0c86dd4a274f18c38eff1616fd72f4ea39c6d83272d24813a56019c7179",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+        "migratedTreeHtml": "stardust/migrated/online-degrees/bachelors/bs-in-business-administration/index.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/bachelors/bs-in-business-administration",
+        "deployedAt": "2026-12-15T22:54:32.587Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.72,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-health-science",
+      "path": "/online-degrees/bachelors/bs-in-health-science",
+      "title": "Health Science Degree Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:565390f3cfac9517bb598475adbcbd9d16d47fb5f6593d7ab9e73366dce4bcd1",
+        "currentStatePath": "stardust/current/pages/online-degrees-bachelors-bs-in-health-science.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/bachelors/bs-in-health-science",
+        "deployedAt": "2026-12-15T23:38:17.587Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.55,
+          "heightDelta": -75,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-business",
+      "path": "/online-degrees/business",
+      "title": "Online Business Degree Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:71e3637b7b69aad1b61149484fec809f6337ff933b375c232f8999f3d668ac11",
+        "currentStatePath": "stardust/current/pages/online-degrees-business.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/business"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/business",
+        "deployedAt": "2026-12-16T03:37:53.098Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.78,
+          "heightDelta": 17,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-certificates",
+      "path": "/online-degrees/certificates",
+      "title": "Online Certificate Programs - Accredited & Affordable | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4a53f3e141d42e201755986af35c40c43121b0fd1907361b28dae275396c12af",
+        "currentStatePath": "stardust/current/pages/online-degrees-certificates.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/certificates"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/certificates",
+        "deployedAt": "2026-12-16T03:37:53.198Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.52,
+          "heightDelta": 4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes",
+      "path": "/online-degrees/classes",
+      "title": "Online Courses for College Credit | Individual Classes | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c9f382753e26d790c6dc525bb30b05f27cc482dfdd6065afc39e31d35dbc17d0",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes",
+        "deployedAt": "2026-12-16T03:37:53.322Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.49,
+          "heightDelta": 76,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 2,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-ai-training-course",
+      "path": "/online-degrees/classes/ai-training-course",
+      "title": "Online AI Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:020f519dbc55d00f6000599a7aab7c4cbabd6173a06e444c1c710431a1730e3d",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-ai-training-course.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/ai-training-course"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/online-degrees/classes/ai-training-course",
+        "deployedAt": "2026-12-16T11:40:52.832Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 18.76,
+          "heightDelta": 51,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 5,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): .related-articles .article-teaser=.teasers.news .teaser — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-applied-statistics",
+      "path": "/online-degrees/classes/applied-statistics",
+      "title": "Online Statistics Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6f57471ef4d4360c9c4444baa3cfc9577a85e3cc278b1efc5d68f51465436c8d",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-applied-statistics.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/applied-statistics"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/applied-statistics",
+        "deployedAt": "2026-12-15T23:38:20.706Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.52,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-cyber-security-foundations",
+      "path": "/online-degrees/classes/cyber-security-foundations",
+      "title": "Cybersecurity Course Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5323ab4db2ccced3f58a036cec6523f73fff3d8aacc3f464bec78be4dbd05108",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-cyber-security-foundations.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/cyber-security-foundations"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/cyber-security-foundations",
+        "deployedAt": "2026-12-15T23:38:18.213Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.3,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-digital-marketing",
+      "path": "/online-degrees/classes/digital-marketing",
+      "title": "Online Digital Marketing Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6720b48361377f182dceffb7606e325dc48124a98331d44957c106de267b77aa",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-digital-marketing.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/digital-marketing"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/digital-marketing",
+        "deployedAt": "2026-12-15T23:38:19.202Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.17,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [
+            "units off 1 hidden 0 missing 1"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-energy-and-society",
+      "path": "/online-degrees/classes/energy-and-society",
+      "title": "Energy & Society Course Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e28a6c852d08b533341ff72956300a37d2b14c7439b42ec1b238a17fae1d2f24",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-energy-and-society.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/energy-and-society"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/energy-and-society",
+        "deployedAt": "2026-12-15T23:38:20.535Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.77,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-entrepreneurship",
+      "path": "/online-degrees/classes/entrepreneurship",
+      "title": "Entrepreneurship Course Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1498b4f0147e266b5809587dcab7a8f479c72e7b8be58cffba86e488afbd20a8",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-entrepreneurship.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/entrepreneurship"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/entrepreneurship",
+        "deployedAt": "2026-12-15T23:38:19.025Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.23,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-financial-accounting",
+      "path": "/online-degrees/classes/financial-accounting",
+      "title": "Online Accounting Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:21f5d43f6f19f3522a1f3f5445db0e4522dc6b6618ddc4272970cf8b2ff0aad0",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-financial-accounting.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/financial-accounting"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/financial-accounting",
+        "deployedAt": "2026-12-15T23:38:20.382Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.95,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-foundations-in-software-development",
+      "path": "/online-degrees/classes/foundations-in-software-development",
+      "title": "Online Computer Science Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c2a788643ec716690faef134ff619a8f98323820874063ab2ea100e73359bdfa",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-foundations-in-software-development.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/foundations-in-software-development"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/foundations-in-software-development",
+        "deployedAt": "2026-12-15T23:38:20.113Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.8,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-design",
+      "path": "/online-degrees/classes/fundamentals-of-design",
+      "title": "Graphic Design Courses Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e46718da2b74b9f47b775c7d623680b2be14779d46766b4c57cf7229d826480c",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-fundamentals-of-design.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/fundamentals-of-design"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/fundamentals-of-design",
+        "deployedAt": "2026-12-15T23:38:18.703Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.69,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-information-technology",
+      "path": "/online-degrees/classes/fundamentals-of-information-technology",
+      "title": "Online IT Classes | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:56b0a1ed4ef9297b4656e3c1118963f8c88c8192ea290d9decca34b9243818ab",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-fundamentals-of-information-technology.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/fundamentals-of-information-technology"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/fundamentals-of-information-technology",
+        "deployedAt": "2026-12-15T23:38:17.885Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.34,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-healthcare-statistics",
+      "path": "/online-degrees/classes/healthcare-statistics",
+      "title": "RN to BSN Online Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cc1169633b605d5882db78a134819ea38a36ed7e1fa865b5091aeb373a899008",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-healthcare-statistics.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/healthcare-statistics"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/healthcare-statistics",
+        "deployedAt": "2026-12-15T23:38:20.871Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.89,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-human-resource-functions",
+      "path": "/online-degrees/classes/human-resource-functions",
+      "title": "HR Courses Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6df28fe2b5de7941252f435031badad0047085300a899d318e629dc96a656802",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-human-resource-functions.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/human-resource-functions"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/human-resource-functions",
+        "deployedAt": "2026-12-15T23:38:18.864Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.76,
+          "heightDelta": -15,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-communication",
+      "path": "/online-degrees/classes/introduction-to-communication",
+      "title": "Online Communication Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c158327df83892e4e653ebac8c5025a1113387439b66fae653b0f4ea0f76ee11",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-communication.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/introduction-to-communication"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-communication",
+        "deployedAt": "2026-12-15T23:38:18.550Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.57,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-creative-writing",
+      "path": "/online-degrees/classes/introduction-to-creative-writing",
+      "title": "Online Creative Writing Course",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:764d65adaaa8ce8ceff981d5c92df0656720654f8d4dc9266b9bd65ad75f7fb5",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-creative-writing.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/introduction-to-creative-writing"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-creative-writing",
+        "deployedAt": "2026-12-15T23:38:19.511Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.37,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-psychology",
+      "path": "/online-degrees/classes/introduction-to-psychology",
+      "title": "Psychology Course Online | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d63ad24b8a9f53d88ab50459a77d50902c714555555adac87e45c498fd645ec4",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-psychology.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/introduction-to-psychology"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-psychology",
+        "deployedAt": "2026-12-15T23:38:18.387Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.07,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-scripting",
+      "path": "/online-degrees/classes/introduction-to-scripting",
+      "title": "Online Computer Science Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e230b47e7dfdcd7af5c72ebd57d8e68433fff7b5273a35e8348a13950255d408",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-introduction-to-scripting.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/introduction-to-scripting"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-scripting",
+        "deployedAt": "2026-12-15T23:38:19.964Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.04,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-introductory-drawing",
+      "path": "/online-degrees/classes/introductory-drawing",
+      "title": "Introductory Drawing | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:914eb2caa039b4e73c071f0a2242c41fd385003029f15bd3b4669e8437e37d06",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-introductory-drawing.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/introductory-drawing"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introductory-drawing",
+        "deployedAt": "2026-12-15T23:38:19.785Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.97,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-managing-and-leading-in-business",
+      "path": "/online-degrees/classes/managing-and-leading-in-business",
+      "title": "Online Business Management Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8735aa9060d6c5959157964407d5a40636f4c992c019452220b00f0036774965",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-managing-and-leading-in-business.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/managing-and-leading-in-business"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/managing-and-leading-in-business",
+        "deployedAt": "2026-12-15T23:38:20.248Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.74,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-medical-terminology",
+      "path": "/online-degrees/classes/medical-terminology",
+      "title": "Online Medical Terminology Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ffb5d4fcaca6a9921c2df2e961ccb7ff6fed483871b6115101f92e490afbbf48",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-medical-terminology.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/medical-terminology"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/medical-terminology",
+        "deployedAt": "2026-12-15T23:38:19.652Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.86,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 34,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-project-management",
+      "path": "/online-degrees/classes/project-management",
+      "title": "Project Management Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4cc8c53088fcb234c762efe8745ae619739c9ff328a7773c12464f5ea4757eaa",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-project-management.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/project-management"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/project-management",
+        "deployedAt": "2026-12-15T23:38:19.356Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.02,
+          "heightDelta": 43,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "path": "/online-degrees/classes/role-of-data-analysis-in-organizations",
+      "title": "Online Data Analytics Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a8a7dd29981a7ddcac42065b148188e58f2db95e3114ae0f075e0b9a66287cbc",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-role-of-data-analysis-in-organizations.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/role-of-data-analysis-in-organizations"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/role-of-data-analysis-in-organizations",
+        "deployedAt": "2026-12-15T23:38:18.053Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.8,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-classes-the-heart-of-mathematics",
+      "path": "/online-degrees/classes/the-heart-of-mathematics",
+      "title": "Online Math Course | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a6729ce63acb54f623f0da72ca931090a30d3e23e4fc8478d98900ab1a1b3106",
+        "currentStatePath": "stardust/current/pages/online-degrees-classes-the-heart-of-mathematics.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/classes/the-heart-of-mathematics"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/the-heart-of-mathematics",
+        "deployedAt": "2026-12-15T23:38:17.717Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.58,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-computer-science",
+      "path": "/online-degrees/computer-science",
+      "title": "Computer Science Programs Online | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2204904a5ae9c03372b948cb9740583aec2fcf42db80720a9a20536b645dba97",
+        "currentStatePath": "stardust/current/pages/online-degrees-computer-science.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/computer-science"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/computer-science",
+        "deployedAt": "2026-12-16T03:37:53.452Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.61,
+          "heightDelta": -46,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-criminal-justice",
+      "path": "/online-degrees/criminal-justice",
+      "title": "Criminal Justice Degrees | Online at SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:890a35b8782e159efaa2b3de7b1e94d0a57b379b13c4d439fcdbb1bb948f5e67",
+        "currentStatePath": "stardust/current/pages/online-degrees-criminal-justice.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/criminal-justice"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/criminal-justice",
+        "deployedAt": "2026-12-16T03:37:53.563Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.62,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-cybersecurity",
+      "path": "/online-degrees/cybersecurity",
+      "title": "Cybersecurity Programs Online | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:81154c76117776381774a9b7832090f1eeb8e5871541777e0caca85194d2ff13",
+        "currentStatePath": "stardust/current/pages/online-degrees-cybersecurity.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/cybersecurity"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/cybersecurity",
+        "deployedAt": "2026-12-16T03:37:53.717Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.15,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-education",
+      "path": "/online-degrees/education",
+      "title": "Online Teaching Degree Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:90bb3d65e6ebeff44c464a51ed57b1a5b8b786cece14cfb5849bd255fb0377ce",
+        "currentStatePath": "stardust/current/pages/online-degrees-education.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/education"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/education",
+        "deployedAt": "2026-12-16T03:37:53.818Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.41,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-graphic-design",
+      "path": "/online-degrees/graphic-design",
+      "title": "Graphic Design School Online | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bf9007b2dcc3974eeaf5262fb7e261013c6d38cace10184caf44a1fb84ad0945",
+        "currentStatePath": "stardust/current/pages/online-degrees-graphic-design.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/graphic-design"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/graphic-design",
+        "deployedAt": "2026-12-16T03:37:53.939Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.01,
+          "heightDelta": 23,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-health",
+      "path": "/online-degrees/health",
+      "title": "Online Healthcare Degrees | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c98f073df4ba7005c654d5e4ad860ec4c87789461ee4751a0be5d3511592cd6c",
+        "currentStatePath": "stardust/current/pages/online-degrees-health.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/health"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/health",
+        "deployedAt": "2026-12-16T03:37:54.062Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.75,
+          "heightDelta": 24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-liberal-arts",
+      "path": "/online-degrees/liberal-arts",
+      "title": "Liberal Arts Degrees Online Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d82289214893dce93db229b53ed0db6284c12636f9f8ba4fa9c66420a571e653",
+        "currentStatePath": "stardust/current/pages/online-degrees-liberal-arts.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/liberal-arts"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/liberal-arts",
+        "deployedAt": "2026-12-16T03:37:54.189Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.33,
+          "heightDelta": 13,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-masters",
+      "path": "/online-degrees/masters",
+      "title": "Online Master's Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:04d5dd89249a3c0d1de1839f2fc20be38bbccbb054eabf90a6907581fabcbbcc",
+        "currentStatePath": "stardust/current/pages/online-degrees-masters.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/masters"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters",
+        "deployedAt": "2026-12-16T03:37:54.291Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.37,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+      "path": "/online-degrees/masters/med-in-curriculum-and-instruction",
+      "title": "Master's in Education | Online MEd | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:736e743ec3dae469ad7b9dd41a706dd017c7e20835e89c49f9a9cb0db59e25f9",
+        "currentStatePath": "stardust/current/pages/online-degrees-masters-med-in-curriculum-and-instruction.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters/med-in-curriculum-and-instruction",
+        "deployedAt": "2026-12-15T23:38:17.443Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.05,
+          "heightDelta": -118,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": [
+              ".related-articles=.teasers.news",
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0",
+            "units off 1 hidden 0 missing 3"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-masters-ms-in-organizational-leadership",
+      "path": "/online-degrees/masters/ms-in-organizational-leadership",
+      "title": "Online MS in Organizational Leadership & Management | SNHU",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4770476f05cb770670a0c0fc8a5b1c9bd86c240618baf246a6a79f03b4f2d383",
+        "currentStatePath": "stardust/current/pages/online-degrees-masters-ms-in-organizational-leadership.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/masters/ms-in-organizational-leadership"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters/ms-in-organizational-leadership",
+        "deployedAt": "2026-12-15T23:38:17.283Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.16,
+          "heightDelta": -92,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": [
+              "#innerNavbar=.inner-nav"
+            ]
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-math-and-science",
+      "path": "/online-degrees/math-and-science",
+      "title": "Science Degrees & Math Majors Online | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8767452f00335afcd758ae38b377b200bd404c679439701d8d37d23209034684",
+        "currentStatePath": "stardust/current/pages/online-degrees-math-and-science.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/math-and-science"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/math-and-science",
+        "deployedAt": "2026-12-16T03:37:54.396Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.84,
+          "heightDelta": 12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-professional-development",
+      "path": "/online-degrees/professional-development",
+      "title": "Professional Development Courses | Online at SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b7d029d3f9a06aceec017710f302ae30b65620cf16475f707146b4286aa40a1b",
+        "currentStatePath": "stardust/current/pages/online-degrees-professional-development.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/professional-development"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/professional-development",
+        "deployedAt": "2026-12-16T10:38:49.196Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.16,
+          "heightDelta": -26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): .accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .p — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-psychology",
+      "path": "/online-degrees/psychology",
+      "title": "Psychology Degrees | Study Online at SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8e3afbf9c534e7ffce71653f2b050bb0879811888f6fbc2110c455984b9096f9",
+        "currentStatePath": "stardust/current/pages/online-degrees-psychology.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/psychology"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/psychology",
+        "deployedAt": "2026-12-16T03:37:54.490Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.74,
+          "heightDelta": 19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-social-sciences",
+      "path": "/online-degrees/social-sciences",
+      "title": "Social Sciences Degrees Online Majors | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:518aea9c972c6aa2e33aac058e7cfed158a5feb0114bda514b2ea67111297e4c",
+        "currentStatePath": "stardust/current/pages/online-degrees-social-sciences.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/social-sciences"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/social-sciences",
+        "deployedAt": "2026-12-16T03:37:54.587Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.51,
+          "heightDelta": 12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-stem",
+      "path": "/online-degrees/stem",
+      "title": "Online STEM Degree Programs | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:29093e70946c392ffc667d9cb9f9a440a44697d21f3598cb7b5dfd3d3e3339ce",
+        "currentStatePath": "stardust/current/pages/online-degrees-stem.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/stem"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/stem",
+        "deployedAt": "2026-12-16T03:37:54.673Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.28,
+          "heightDelta": 35,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "online-degrees-technology-engineering",
+      "path": "/online-degrees/technology-engineering",
+      "title": "Technology & Engineering Degrees Online | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:834f59782a136430967e498978cb21b44360b995cc5ba1b0cf8500b1c2c07b24",
+        "currentStatePath": "stardust/current/pages/online-degrees-technology-engineering.json",
+        "sourceUrl": "https://www.snhu.edu/online-degrees/technology-engineering"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/technology-engineering",
+        "deployedAt": "2026-12-16T03:37:54.762Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.72,
+          "heightDelta": 32,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "privacy-policy",
+      "path": "/privacy-policy",
+      "title": "Privacy Policy - Southern New Hampshire University | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d1dc0c2ac50e1bf9dbbccf9799b6654d1d3c4ea56f7dc117e87722a857fdd6b2",
+        "currentStatePath": "stardust/current/pages/privacy-policy.json",
+        "sourceUrl": "https://www.snhu.edu/privacy-policy"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/privacy-policy",
+        "deployedAt": "2026-12-16T09:38:22.755Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.06,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "privacy-policy-communication-preferences",
+      "path": "/privacy-policy/communication-preferences",
+      "title": "Communication Preferences | SNHU",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d659c516b971aef457b991f59f984c53ebbf29d9c8cb6426484c4570ff4c989d",
+        "currentStatePath": "stardust/current/pages/privacy-policy-communication-preferences.json",
+        "sourceUrl": "https://www.snhu.edu/privacy-policy/communication-preferences"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.page/privacy-policy/communication-preferences",
+        "deployedAt": "2026-12-16T09:38:25.188Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "program-finder",
+      "path": "/program-finder",
+      "title": "Program Finder | Degrees | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:61caab6b1e00a6f7b9a403e6fb0aa2acc0a2f042d0bfaa70883887f724d5eb5a",
+        "currentStatePath": "stardust/current/pages/program-finder.json",
+        "sourceUrl": "https://www.snhu.edu/program-finder"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/program-finder",
+        "deployedAt": "2026-12-16T03:37:54.849Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.36,
+          "heightDelta": -30326,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 2,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 291,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 11.36% > 10%",
+            "Δh -30326px > 5% of 1503",
+            "units off 3 hidden 0 missing 0"
+          ],
+          "override": "PASS",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "program-finder-minors",
+      "path": "/program-finder/minors",
+      "title": "Minors in College, List of Minors | SNHU",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:72f368483d18816e62b79c2abcf0672debe352f79aee82b476096042d59b1b82",
+        "currentStatePath": "stardust/current/pages/program-finder-minors.json",
+        "sourceUrl": "https://www.snhu.edu/program-finder/minors"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/program-finder/minors",
+        "deployedAt": "2026-12-16T03:37:54.941Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.45,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "search",
+      "path": "/search",
+      "title": "Search",
+      "templateId": "search",
+      "source": {
+        "migratedHtml": "dynamics:search",
+        "metaJson": null,
+        "sourceHash": "sha256:43240b3767121a9aee969cf0e070b648bbec2b2faa42583d930319481c7b86eb"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": null,
+        "deployedAt": null,
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null
+      }
+    },
+    {
+      "slug": "student-experience",
+      "path": "/student-experience",
+      "title": "Online Student Experience | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b633fda43af6a4efb69ab6f30cdbf2d5cdb5a77997591e44b658f3dc68bf30d7",
+        "currentStatePath": "stardust/current/pages/student-experience.json",
+        "sourceUrl": "https://www.snhu.edu/student-experience"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience",
+        "deployedAt": "2026-12-16T10:38:48.521Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.73,
+          "heightDelta": -15,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "student-experience-career",
+      "path": "/student-experience/career",
+      "title": "Career Services, Career-Focused Programs | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1efa91da7ffa160e7614eee50180ba9f2a5676466f5f6f90af43111b08b86fab",
+        "currentStatePath": "stardust/current/pages/student-experience-career.json",
+        "sourceUrl": "https://www.snhu.edu/student-experience/career"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/career",
+        "deployedAt": "2026-12-16T10:38:50.344Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.68,
+          "heightDelta": -14,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "student-experience-graduation",
+      "path": "/student-experience/graduation",
+      "title": "Graduation | Commencement | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:75ca4e5302f528cd136714750c3bf8b7eb9468ad82c39260b128ca5f2f26d0e3",
+        "currentStatePath": "stardust/current/pages/student-experience-graduation.json",
+        "sourceUrl": "https://www.snhu.edu/student-experience/graduation"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/graduation",
+        "deployedAt": "2026-12-16T10:38:49.333Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 38.71,
+          "heightDelta": 361,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "student-experience-graduation-event-schedule",
+      "path": "/student-experience/graduation/event-schedule",
+      "title": "Event Schedule | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:466d74961bc07394f4cd88b2566962cf5356e8369de83b4b7c21982c0a6cbad8",
+        "currentStatePath": "stardust/current/pages/student-experience-graduation-event-schedule.json",
+        "sourceUrl": "https://www.snhu.edu/student-experience/graduation/event-schedule"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/graduation/event-schedule",
+        "deployedAt": "2026-12-16T10:38:50.967Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.37,
+          "heightDelta": 44,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "student-experience-military-student-experience",
+      "path": "/student-experience/military-student-experience",
+      "title": "Online Military Student Experience | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1d0a9b0a2fef51d8c18d575125d1924911da68978e47bbf280d67d8bcfc1b0b6",
+        "currentStatePath": "stardust/current/pages/student-experience-military-student-experience.json",
+        "sourceUrl": "https://www.snhu.edu/student-experience/military-student-experience"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/military-student-experience",
+        "deployedAt": "2026-12-16T10:38:49.486Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.94,
+          "heightDelta": 9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "tuition-and-financial-aid",
+      "path": "/tuition-and-financial-aid",
+      "title": "Tuition & Financial Aid | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7474c5f5dc79d7ab0fa1398d5c9bf68070a0770d908ced701e591d5acd8d8b10",
+        "currentStatePath": "stardust/current/pages/tuition-and-financial-aid.json",
+        "sourceUrl": "https://www.snhu.edu/tuition-and-financial-aid"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid",
+        "deployedAt": "2026-12-16T10:38:48.676Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.81,
+          "heightDelta": 51,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "path": "/tuition-and-financial-aid/online",
+      "title": "How Much is Tuition? Online Tuition Costs | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c83d13484bdc941c06d6cdd021b18c6b420d62d436f49e617b95236159bef2e8",
+        "currentStatePath": "stardust/current/pages/tuition-and-financial-aid-online.json",
+        "sourceUrl": "https://www.snhu.edu/tuition-and-financial-aid/online"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid/online",
+        "deployedAt": "2026-12-16T10:38:49.647Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.97,
+          "heightDelta": 91,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "path": "/tuition-and-financial-aid/paying-for-college",
+      "title": "How to Pay for College | SNHU",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3c9591423b50f5b75b592ca254b57a162a04b245e3d84a2a7e44de96324155a3",
+        "currentStatePath": "stardust/current/pages/tuition-and-financial-aid-paying-for-college.json",
+        "sourceUrl": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid/paying-for-college",
+        "deployedAt": "2026-12-16T10:38:50.695Z",
+        "verifiedAt": "2026-12-16T22:45:06.428Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.75,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-16T19:22:31.045Z"
+        }
+      }
+    }
+  ]
+}

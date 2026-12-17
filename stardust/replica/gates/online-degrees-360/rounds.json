@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T06-06-46-342Z",
+          "at": "2026-12-16T07:03:51.569Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T10-03-32-220Z",
+          "at": "2026-12-16T10:18:56.663Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T17-53-21-292Z",
+          "at": "2026-12-16T19:12:53.176Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units missing 3 = the source's YouTube iframes (cover-only video cards, logged deviation); off 0 hidden 0; pixel aligned 2.99 %, Δh 108 of 19028, content 0/0, clipped 0 (08:0xZ round after 3e55fe3)",
+          "at": "2026-12-16T08:39:26.449Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

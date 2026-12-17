@@ -1,0 +1,55 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "panels",
+  "title": "Panels",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "cols-3"
+    },
+    {
+      "name": "stat",
+      "class": "stat",
+      "description": "static transferring-credits: centered stat card — inline Oswald label over a 30px figure"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".panels-head",
+      "description": "optional heading above the deck"
+    },
+    {
+      "part": "grid",
+      "selector": ".panels-grid",
+      "description": "wrapping row of cells (3 per row from 992px with cols-3)"
+    },
+    {
+      "part": "panel",
+      "selector": ".panel",
+      "description": "gray centred text panel; .panel-step when it has an icon"
+    },
+    {
+      "part": "icon",
+      "selector": ".panel-icon",
+      "description": "a step icon, max 100px, centred"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": false
+    },
+    {
+      "name": "panel",
+      "type": "richtext",
+      "part": "panel",
+      "required": true,
+      "description": "one row per panel: optional icon paragraph, heading, body; a bold run alone in a paragraph is the display figure"
+    }
+  ]
+}

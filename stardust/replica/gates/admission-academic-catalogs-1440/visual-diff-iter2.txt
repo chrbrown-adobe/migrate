@@ -1,0 +1,135 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/admission-academic-catalogs-1440/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/admission-academic-catalogs-1440/live-snapshot.json (frozen 2026-12-15T21:21:10.696Z) — no live navigation; proto-full.png = stardust/replica/gates/admission-academic-catalogs-1440/baseline.png
+
+build red flags (advisory): 
+  • CONTENT GAP: source 2 headings / 3 content-boxes / main 1498px vs build 2 / 2 / 854px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1498,
+  "textLen": 647,
+  "images": [
+   {
+    "src": "snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Z",
+    "natural": "612x792",
+    "rendered": "804x1040",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Academic Catalog",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Academic Catalog",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "26px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "my-3",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "style__header___wMFci",
+    "width": 1094,
+    "left": 173
+   },
+   {
+    "sel": "style__body___4vbIC",
+    "width": 1094,
+    "left": 173
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 854,
+  "textLen": 643,
+  "images": [
+   {
+    "src": "snhu-desktop-header-6283591f.svg",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header-e97fa58f.svg",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Academic Catalog",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Academic Catalog",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "26px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "copy",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "style__header___wMFci",
+    "width": 1094,
+    "left": 173
+   }
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T14:29:12.587Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "online-degrees-classes-ai-training-course"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "online-degrees-classes-ai-training-course",
+      "path": "/online-degrees/classes/ai-training-course",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.76,
+      "textPct": 16.41,
+      "heightDelta": 51,
+      "originH": 9308,
+      "edsH": 9257,
+      "alignedPct": 5.52,
+      "alignedUsed": true,
+      "totalShift": 197,
+      "steps": [
+        {
+          "y": 382,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 603,
+          "shift": -8,
+          "cumulative": -7
+        },
+        {
+          "y": 635,
+          "shift": -8,
+          "cumulative": -15
+        },
+        {
+          "y": 667,
+          "shift": -8,
+          "cumulative": -23
+        },
+        {
+          "y": 699,
+          "shift": -8,
+          "cumulative": -31
+        },
+        {
+          "y": 731,
+          "shift": -8,
+          "cumulative": -39
+        },
+        {
+          "y": 773,
+          "shift": -8,
+          "cumulative": -47
+        },
+        {
+          "y": 4268,
+          "shift": -64,
+          "cumulative": -111
+        },
+        {
+          "y": 5612,
+          "shift": 19,
+          "cumulative": -92
+        },
+        {
+          "y": 6323,
+          "shift": 19,
+          "cumulative": -73
+        },
+        {
+          "y": 6991,
+          "shift": 18,
+          "cumulative": -55
+        },
+        {
+          "y": 7388,
+          "shift": -12,
+          "cumulative": -67
+        }
+      ],
+      "offsetBound": 93,
+      "offsetTolerance": 465,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .related-articles .article-teaser=.teasers.news .teaser — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 197px total, largest step 64px (strict bound 93px, tolerance 465px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 5,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "template-wide unit family with no instance on this page: news-teasers (templates home, program; .related-articles .article-teaser) — the course page has no related-articles rail; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0 on the other family; pixel and content pass on their own",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-classes-ai-training-course",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:29.7%",
+        "5000-5500:57.1%",
+        "5500-6000:30.8%",
+        "6000-6500:32.9%",
+        "6500-7000:52.3%",
+        "7000-7500:23.1%",
+        "8000-8500:19.9%",
+        "9000-9257:22.5%"
+      ],
+      "error": null
+    }
+  ]
+}

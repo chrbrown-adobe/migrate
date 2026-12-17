@@ -1,0 +1,300 @@
+{
+  "slug": "online-degrees-certificates",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "feature",
+    "programs",
+    "deck",
+    "accordion",
+    "finder",
+    "contact",
+    "video"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Online Certificate Programs - Accredited &amp; Affordable | SNHU",
+    "description": "Boost your resume with a fast, flexible online certificate program from SNHU. ",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Online Certificate Programs - Accredited &amp; Affordable | SNHU",
+    "description": "Boost your resume with a fast, flexible online certificate program from SNHU. ",
+    "url": "https://www.snhu.edu/online-degrees/certificates"
+  },
+  "migratedAt": "2026-12-16T02:47:07Z",
+  "designSha": "fba6f7b467c6",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9ca520ef8432",
+  "sourceProposedSha": "b4de33dec776",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors",
+  "archetypeSha": "4390a54f6af8",
+  "variants": [
+    "hero box subtitle"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/listing-1.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/listing/online-degrees-certificates.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 6",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-certificates.html via build-listing.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 6"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 23,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/student-experience/career",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/certificates/accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-advanced-counterterrorism-and-homeland-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/business-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/introduction-to-computer-programming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cybersecurity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-dyslexia-studies-and-language-based-learning-disabilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-forensic-accounting-and-fraud-examination",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-patient-quality-and-safety",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-leadership-of-nonprofit-organizations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/management-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/nursing-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-operations-and-supply-chain-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-six-sigma-black-belt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/certificates-vs-degrees",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/certificates/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/certificates/_meta.json",
+  "driverVersion": "1"
+}

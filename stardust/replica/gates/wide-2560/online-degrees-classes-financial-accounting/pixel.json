@@ -1,0 +1,251 @@
+{
+  "a": "stardust/replica/gates/wide-2560/online-degrees-classes-financial-accounting/origin.png",
+  "b": "stardust/replica/gates/wide-2560/online-degrees-classes-financial-accounting/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8366,
+    "mode": "overlap"
+  },
+  "heightDelta": -40,
+  "differingPixels": 745049,
+  "pct": 3.48,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/online-degrees-classes-financial-accounting/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 1.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 10.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 14.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8366,
+      "pct": 23.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.38,
+    "differingPixels": 297201,
+    "compared": {
+      "width": 2560,
+      "height": 8407,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4814,
+        "shift": 16,
+        "cumulative": 16
+      },
+      {
+        "y": 7695,
+        "shift": 25,
+        "cumulative": 41
+      },
+      {
+        "y": 8365,
+        "shift": -1,
+        "cumulative": 40
+      }
+    ],
+    "maxOffset": 41,
+    "totalShift": 42,
+    "insertedRows": 41,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.1,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.1,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 5.7,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 12.8,
+        "unaligned": 14.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8366,
+        "pct": 0.3,
+        "unaligned": 23.1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/online-degrees-classes-financial-accounting/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 84,
+    "totalShift": 42,
+    "pass": true
+  },
+  "reason": null
+}

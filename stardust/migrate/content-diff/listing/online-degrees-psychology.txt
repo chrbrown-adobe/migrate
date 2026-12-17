@@ -1,0 +1,25 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 190 text nodes — 7 headings, 0 eyebrows, 22 CTAs, 161 body; 5 img
+  build: 190 text nodes — 7 headings, 0 eyebrows, 22 CTAs, 161 body; 5 img
+  editable texts (outermost h*/p/ul/ol): source 64 / build 64
+  attributes (placeholder/aria-label/title): source 22 / build 22; icons: source 0 / build 0
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 26; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 5 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5
+  🟠 FONT FORK [main]: 135 matched line(s) render a DIFFERENT face: cta "Online Degrees": source OpenSans→sys vs build OpenSans (19%); body "Study Online": source OpenSans→sys vs build Oswald (-18%); body "Earn one of several psycholo": source OpenSans→sys vs build OpenSans (17%); cta "on campus": source OpenSans→sys vs build OpenSans (18%); body "develop critical-thinking an": source OpenSans→sys vs build OpenSans (17%); body "With our unique programs — f": source OpenSans→sys vs build OpenSans (16%); body "SNHU offers that allow you t": source OpenSans→sys vs build OpenSans (16%); body "affordable, flexible online ": source OpenSans→sys vs build OpenSans (17%) (+127 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 FONT FORK [header]: 65 matched line(s) render a DIFFERENT face: body "For All Online Programs": source OpenSans→sys vs build OpenSans (16%); body "On Campus, need or have Visa": source OpenSans→sys vs build OpenSans (17%); body "For All Campus Programs": source OpenSans→sys vs build OpenSans (17%); body "Menu": source OpenSans→sys vs build OpenSans (22%); body "|": source OpenSans→sys vs build OpenSans (160%); body "|": source OpenSans→sys vs build OpenSans (160%); body "|": source OpenSans→sys vs build OpenSans (160%); body "Search": source OpenSans→sys vs build OpenSans (20%) (+57 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 FONT FORK [footer]: 18 matched line(s) render a DIFFERENT face: cta "my.SNHU Login": source OpenSans→sys vs build OpenSans (18%); cta "Academic Catalogs": source OpenSans→sys vs build OpenSans (19%); cta "University Store": source OpenSans→sys vs build OpenSans (19%); cta "Admission Portal Login": source OpenSans→sys vs build OpenSans (17%); cta "Athletics": source OpenSans→sys vs build OpenSans (22%); cta "International": source OpenSans→sys vs build OpenSans (19%); cta "Employment": source OpenSans→sys vs build OpenSans (21%); cta "Library": source OpenSans→sys vs build OpenSans (11%) (+10 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

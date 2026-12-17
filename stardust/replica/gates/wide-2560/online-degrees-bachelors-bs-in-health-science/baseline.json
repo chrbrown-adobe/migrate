@@ -1,0 +1,83 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T20:33:34.858Z",
+  "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+  "width": 2560,
+  "vh": 900,
+  "height": 10706,
+  "settle": true,
+  "chunks": 12,
+  "fontsFailed": [
+    "Inter-fallback"
+  ],
+  "deadFaces": [
+    "inter-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 22,
+    "intervals": 7,
+    "chains": 15,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 10706,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    10706,
+    10706
+  ],
+  "noiseFloor": 0.28,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5032,
+      "h": 476,
+      "pct": 9.5
+    }
+  ],
+  "variableShare": 4.45,
+  "maskArg": "5032:476",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-16T20:34:39.662Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-16T20:33:26.084Z",
+    "contentHash": "sha256:dee195b283604a8fd3bcade4244be97f00ac09a2b47b46c3fd61dffb21045b79"
+  }
+}

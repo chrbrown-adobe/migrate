@@ -1,0 +1,141 @@
+/* tuition table (program template) */
+.costs .costs-table {
+  padding-bottom: 1rem;
+}
+
+.costs .costs-header {
+  height: 0;
+  overflow: hidden;
+}
+
+.costs p {
+  margin: 0;
+}
+
+.costs .costs-type {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 1rem 2.625rem 1rem 0;
+  border-bottom: 1px solid rgb(0 0 0 / 72%);
+  font: 400 1rem/1.7 var(--font);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.costs .costs-type::after {
+  content: '';
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-right: 2px solid rgb(0 0 0 / 72%);
+  border-bottom: 2px solid rgb(0 0 0 / 72%);
+  rotate: 45deg;
+}
+
+.costs .costs-type[aria-expanded='true'] {
+  border-bottom-color: transparent;
+  font-weight: 700;
+  color: var(--inkblue);
+}
+
+.costs .costs-type[aria-expanded='true']::after {
+  top: 1.4rem;
+  border-color: var(--inkblue);
+  rotate: 225deg;
+}
+
+.costs .costs-details {
+  display: none;
+}
+
+.costs .costs-type[aria-expanded='true'] + .costs-details {
+  display: block;
+}
+
+.costs .costs-cell {
+  display: flex;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgb(0 0 0 / 20%);
+}
+
+.costs .costs-cell:last-child {
+  border-bottom: 0;
+}
+
+.costs .costs-label {
+  flex: auto;
+}
+
+.costs .costs-note {
+  font-size: 80%;
+  line-height: 1.53;
+  color: var(--text-muted);
+}
+
+.costs .costs-note p {
+  margin-bottom: 1rem;
+}
+
+.costs .costs-note a:any-link {
+  font-size: inherit;
+}
+
+@media (width >= 992px) {
+  .costs .costs-header {
+    display: flex;
+    justify-content: space-around;
+    height: auto;
+    padding: 1rem 1rem 1rem calc(25% + 1rem);
+    overflow: visible;
+  }
+
+  .costs .costs-head {
+    width: 33%;
+    padding-left: 1.625rem;
+  }
+
+  .costs .costs-rows {
+    border-top: 1px solid rgb(0 0 0 / 72%);
+  }
+
+  .costs .costs-row {
+    display: flex;
+    padding: 1rem;
+    border-bottom: 1px solid rgb(0 0 0 / 72%);
+  }
+
+  .costs .costs-type,
+  .costs .costs-type[aria-expanded] {
+    flex: 0 0 25%;
+    padding: 0;
+    border: 0;
+    font-weight: 640;
+    line-height: 1.25;
+    color: var(--text);
+    cursor: default;
+  }
+
+  .costs .costs-type::after {
+    display: none;
+  }
+
+  .costs .costs-details,
+  .costs .costs-type[aria-expanded] + .costs-details {
+    display: flex;
+    align-items: center;
+  }
+
+  .costs .costs-cell {
+    flex: 0 0 127px;
+    padding: 0 0 0 1.625rem;
+    border: 0;
+  }
+
+  .costs .costs-label {
+    display: none;
+  }
+}

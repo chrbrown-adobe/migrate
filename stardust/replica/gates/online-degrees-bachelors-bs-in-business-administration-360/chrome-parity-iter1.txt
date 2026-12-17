@@ -1,0 +1,14 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration (live side from the live snapshot stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/live-snapshot.json, frozen 2026-12-15T19:22:27.662Z — no live navigation)
+  build: http://localhost:8792/online-degrees-bachelors-bs-in-business-administration-proposed.html
+
+■ header: ✓ parity — 4 paired of 4/4 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 360×57; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 360×57; selector body > header
+  advisory     REST STATE: 3 live / 3 build text(s) inside panels not shown at rest left out (live: off-canvas 3; build: off-canvas 3) — --strict-names counts them
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,19886 360×741; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,19886 360×741; selector body > footer
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

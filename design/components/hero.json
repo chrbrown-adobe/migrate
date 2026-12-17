@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero: the masthead image behind a rounded blue box holding the heading, the lede and the CTAs.",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "box",
+      "class": "box"
+    },
+    {
+      "name": "subtitle",
+      "class": "subtitle"
+    },
+    {
+      "name": "kicker",
+      "class": "kicker",
+      "description": "static finish-your-degree: the Page Headline small line above the title (authored as <em> then a break), body face 16px"
+    }
+  ]
+}

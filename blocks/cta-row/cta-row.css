@@ -1,0 +1,13 @@
+/* button row (classic template, static pages): lifted from stardust/prototypes/admission-online.css (.cta-row) */
+.cta-row .cta-row-body {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cta-row .cta-row-body > p {
+  margin: 0 10px 1rem 0;
+}
+
+.cta-row .cta-row-body > p:last-child {
+  margin-right: 0;
+}

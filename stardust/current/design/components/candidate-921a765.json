@@ -1,0 +1,20 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-921a765",
+  "title": "Candidate 921a765",
+  "properties": [
+    {
+      "name": "poster",
+      "type": "image"
+    },
+    {
+      "name": "video",
+      "type": "link",
+      "required": true
+    },
+    {
+      "name": "caption",
+      "type": "text"
+    }
+  ]
+}

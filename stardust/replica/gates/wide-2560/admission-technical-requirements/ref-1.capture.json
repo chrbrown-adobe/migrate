@@ -1,0 +1,41 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/admission/technical-requirements",
+  "width": 2560,
+  "vh": 900,
+  "height": 2484,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 7,
+    "chains": 5,
+    "delays": [
+      3000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/admission-technical-requirements/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T19:55:49.394Z",
+    "contentHash": "sha256:00a6dfa246c6d5bc934b5f9b8b03e2ff14dc991bbf8f00fd4f06c9be0c485481"
+  },
+  "at": "2026-12-16T19:55:53.593Z"
+}

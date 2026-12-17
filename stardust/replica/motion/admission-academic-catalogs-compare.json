@@ -1,0 +1,89 @@
+{
+  "live": "stardust/replica/motion/admission-academic-catalogs.json",
+  "build": "stardust/replica/motion/admission-academic-catalogs-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 10,
+    "parity": 4,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 6,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "[class*=style__navListItem___] button",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [class*=style__navListItem___] button: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".breadcrumb a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .breadcrumb a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".contentCopy a → .copy a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .contentCopy a → .copy a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=style__navListItem___] a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=style__navListItem___] a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=style__pageHeaderLink___]",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [class*=style__pageHeaderLink___]: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[class*=style__sidePrintButton___] button",
+      "state": "parity",
+      "note": "self.background; 150ms",
+      "line": "motion hover [class*=style__sidePrintButton___] button: parity (self.background; 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "1 event(s) on live, 1 on build, 200ms",
+      "line": "motion transition transform: parity (1 event(s) on live, 1 on build, 200ms)"
+    },
+    {
+      "cls": "class",
+      "name": "style__goToTopButtonShow___kf+NM",
+      "state": "parity",
+      "note": "added 2× on live, 2× on build",
+      "line": "motion class style__goToTopButtonShow___kf+NM: parity (added 2× on live, 2× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "style__rotate___QHh1A",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class style__rotate___QHh1A: parity (added 1× on live, 1× on build)"
+    }
+  ]
+}

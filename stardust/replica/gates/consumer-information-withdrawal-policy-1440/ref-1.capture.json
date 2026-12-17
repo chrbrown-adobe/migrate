@@ -1,0 +1,37 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+  "width": 1440,
+  "vh": 900,
+  "height": 7045,
+  "chunks": 8,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 16,
+    "intervals": 8,
+    "chains": 8,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/consumer-information-withdrawal-policy-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-15T20:26:56.667Z",
+    "contentHash": "sha256:ad15d7eb61bb1360343c6f7ae9f9d5611608df2a487a96465f5c03f97f33acc8"
+  },
+  "at": "2026-12-15T20:27:00.395Z"
+}

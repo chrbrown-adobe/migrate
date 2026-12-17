@@ -1,0 +1,111 @@
+{
+  "slug": "about-us-social-impact-community-partnerships",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "deck",
+    "feature",
+    "link-card"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Community Partners | SNHU",
+    "description": "Learn how SNHU's partnerships with community-based organizations can help you build workforce relevant skills and your degree.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Community Partners | SNHU",
+    "description": "Learn how SNHU's partnerships with community-based organizations can help you build workforce relevant skills and your degree.",
+    "url": "https://www.snhu.edu/about-us/social-impact/community-partnerships"
+  },
+  "migratedAt": "2026-12-16T05:11:10Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "3423fdf2063f",
+  "sourceProposedSha": "d6aaa6575dac",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box subtitle",
+    "deck cards cols-3",
+    "feature boxed",
+    "deck quotes gray",
+    "deck cards cols-2 minimal",
+    "deck cards cols-2"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/about-us-social-impact-community-partnerships.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-social-impact-community-partnerships.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 20,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact/center-for-new-americans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/social-impact/community-partnerships/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/social-impact/community-partnerships/_meta.json",
+  "driverVersion": "1"
+}

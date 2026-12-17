@@ -1,0 +1,313 @@
+{
+  "a": "stardust/replica/gates/all-360/online-degrees-social-sciences/origin.png",
+  "b": "stardust/replica/gates/all-360/online-degrees-social-sciences/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6058,
+    "mode": "overlap"
+  },
+  "heightDelta": 12,
+  "differingPixels": 120079,
+  "pct": 5.51,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/online-degrees-social-sciences/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.49,
+  "textBoxes": 125,
+  "textPixels": 470171,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6058,
+      "pct": 23
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.92,
+    "differingPixels": 20092,
+    "compared": {
+      "width": 360,
+      "height": 6071,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 482,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1064,
+        "shift": -4,
+        "cumulative": -3
+      },
+      {
+        "y": 3211,
+        "shift": -4,
+        "cumulative": -7
+      },
+      {
+        "y": 4154,
+        "shift": -4,
+        "cumulative": -11
+      },
+      {
+        "y": 6069,
+        "shift": -1,
+        "cumulative": -12
+      }
+    ],
+    "maxOffset": 12,
+    "totalShift": 14,
+    "insertedRows": 1,
+    "deletedRows": 13,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.1,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.8,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.8,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2,
+        "unaligned": 6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.6,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6070,
+        "pct": 1.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/online-degrees-social-sciences/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 61,
+    "totalShift": 14,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/social-sciences",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/social-sciences",
+      "source": "https://www.snhu.edu/online-degrees/social-sciences",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "cd23ac418108f82c",
+      "options": "bf5047b0a5c65691",
+      "reference": "10a3222f1f8b4786",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "e56a94a6dff337a0",
+      "instruments": "5014c7b0f991df80",
+      "page content": "397483747f49c579",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 184,
+          "controls": 96,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 96,
+          "controls": 83,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 7,
+          "within": 7,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T19:06:58.239Z"
+  }
+}

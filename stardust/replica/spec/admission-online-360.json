@@ -1,0 +1,411 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T17:33:02.606Z",
+  "url": "https://www.snhu.edu/admission/online",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.snhu.edu/admission/online",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 9252,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "OpenSans, OpenSansFallback",
+    "n": 64
+   },
+   {
+    "stack": "Oswald, OswaldFallback",
+    "n": 25
+   },
+   {
+    "stack": "OpenSans, OpenSansFallback, sans-serif",
+    "n": 18
+   }
+  ],
+  "loadedFaces": [
+   "OpenSans normal normal",
+   "OpenSans 700 normal",
+   "OpenSans normal italic",
+   "OpenSans 700 italic",
+   "Oswald 400 normal",
+   "Oswald 500 normal",
+   "Oswald 600 normal",
+   "Oswald 700 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/27.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 42,
+    "roles": {
+     "link": 28,
+     "p": 1,
+     "h2": 2,
+     "h3": 9,
+     "div": 1,
+     "b": 1
+    },
+    "sample": "online application"
+   },
+   {
+    "key": "16/27.2 400 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 28,
+    "roles": {
+     "span": 2,
+     "p": 21,
+     "field": 2,
+     "div": 3
+    },
+    "sample": "Undergrad Start Date: January 04"
+   },
+   {
+    "key": "30/36 500 Oswald",
+    "fontSize": 30,
+    "lineHeight": 36,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "h2": 10
+    },
+    "sample": "How to Apply in 2 (or 3) Easy Steps:"
+   },
+   {
+    "key": "28/33.6 500 Oswald",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "What SNHU Students Are Saying"
+   },
+   {
+    "key": "16/19.2 700 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Skip to main content"
+   },
+   {
+    "key": "26/31.2 500 Oswald",
+    "fontSize": 26,
+    "lineHeight": 31.2,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "1. Submit your online application."
+   },
+   {
+    "key": "26/26 500 Oswald",
+    "fontSize": 26,
+    "lineHeight": 26,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "Up to 45 credits"
+   },
+   {
+    "key": "22/26.4 500 Oswald",
+    "fontSize": 22,
+    "lineHeight": 26.4,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "1. Apply Online"
+   },
+   {
+    "key": "20/20 400 OpenSans",
+    "fontSize": 20,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "|"
+   },
+   {
+    "key": "12/13.2 700 OpenSans",
+    "fontSize": 12,
+    "lineHeight": 13.2,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Request Info"
+   },
+   {
+    "key": "16/24 400 OpenSans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "li": 2
+    },
+    "sample": "Undergraduate Admission: there is no GPA requirement."
+   },
+   {
+    "key": "32/38.4 500 Oswald",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "500",
+    "fontFamily": "Oswald",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Online Admission"
+   },
+   {
+    "key": "14/16 700 OpenSans",
+    "fontSize": 14,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Virtual Assistant"
+   },
+   {
+    "key": "14/23.8 400 OpenSans",
+    "fontSize": 14,
+    "lineHeight": 23.8,
+    "fontWeight": "400",
+    "fontFamily": "OpenSans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Admission"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgba(0, 0, 0, 0.55)",
+    "n": 44
+   },
+   {
+    "color": "rgb(32, 102, 162)",
+    "n": 29
+   },
+   {
+    "color": "rgb(10, 51, 112)",
+    "n": 27
+   },
+   {
+    "color": "rgb(0, 36, 78)",
+    "n": 6
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 2
+   },
+   {
+    "color": "rgb(245, 245, 245)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 15,
+    "n": 50
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":50,"background":"gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Skip to main content"},
+  {"i":1,"region":"main","y":50,"h":270,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.masthead.masthead-c","firstText":""},
+  {"i":2,"region":"main","y":320,"h":8105,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container","firstText":"Admission"},
+  {"i":3,"region":"footer","y":8526,"h":726,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"my.SNHU Login"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip to main content","x":2,"y":2,"w":64,"h":24,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"#main-content","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Southern New Hampshire University","x":15,"y":13,"w":90,"h":27,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,90],"src":"https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545","href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Request Info","x":106,"y":5,"w":63,"h":40,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"/admission/request-information","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Apply Now","x":168,"y":5,"w":54,"h":40,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"#ModalCardDeck","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"SNHU Campus","x":222,"y":5,"w":68,"h":40,"fontFamily":"OpenSans","fontSize":12,"lineHeight":13.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"https://campus.snhu.edu/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":14,"w":25,"h":3,"fontFamily":"OpenSans","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":22,"w":25,"h":3,"fontFamily":"OpenSans","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":30,"w":25,"h":3,"fontFamily":"OpenSans","fontSize":20,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Virtual Assistant","x":211,"y":819,"w":120,"h":49,"fontFamily":"OpenSans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 245)","lines":2,"scroll":"fixed 819"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"SNHU student working on his laptop","x":0,"y":50,"w":360,"h":270,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2000,500],"src":"https://www.snhu.edu/-/media/images/masthead-image/online-admission-full-width-masthead.png?h=500&iar=0&w=2000&hash=29199AD795765134A21193B08EFBA481"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Admission","x":15,"y":336,"w":68,"h":24,"fontFamily":"OpenSans","fontSize":14,"lineHeight":23.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Clock Icon","x":27,"y":388,"w":40,"h":40,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[288,292],"src":"https://www.snhu.edu/-/media/images/icons/clock-icon.png?h=292&w=288&sc_lang=en&hash=1C9EF5A138956E24A6FB9B87DC9F3D9C"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Undergrad Start Date: January 04","x":75,"y":381,"w":253,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Grad Start Date: March 01","x":75,"y":408,"w":253,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Online Admission","x":15,"y":457,"w":330,"h":38,"fontFamily":"Oswald","fontSize":32,"lineHeight":38.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The SNHU application couldn't be simpler. At Southern New Hampshire University,…","x":15,"y":511,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Apply Now","x":15,"y":663,"w":152,"h":45,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/admission/apply-now"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Request Info","x":177,"y":663,"w":167,"h":45,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/admission/request-information"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How to Apply in 2 (or 3) Easy Steps:","x":15,"y":740,"w":330,"h":72,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"h3","text":"","x":130,"y":850,"w":100,"h":100,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"1. Apply Online","x":117,"y":947,"w":125,"h":32,"fontFamily":"Oswald","fontSize":22,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"h3","text":"","x":130,"y":1057,"w":100,"h":100,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"2. Confirm Details","x":104,"y":1154,"w":153,"h":32,"fontFamily":"Oswald","fontSize":22,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"h3","text":"","x":130,"y":1263,"w":100,"h":100,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"3. Transfer Your Credits","x":79,"y":1360,"w":202,"h":32,"fontFamily":"Oswald","fontSize":22,"lineHeight":26.4,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"1. Submit your online application.","x":15,"y":1450,"w":330,"h":62,"fontFamily":"Oswald","fontSize":26,"lineHeight":31.2,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our online application only takes 5 minutes. Plus, you don't need to submit tes…","x":15,"y":1528,"w":330,"h":218,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":8},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"online application","x":48,"y":1530,"w":144,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/apply-now/application"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"888.327.SNHU","x":15,"y":1666,"w":110,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"tel:888.327.SNHU"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"admissions@snhu.edu","x":15,"y":1693,"w":178,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"mailto:admissions@snhu.edu"},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"2. Complete an attestation form.","x":15,"y":1762,"w":330,"h":31,"fontFamily":"Oswald","fontSize":26,"lineHeight":31.2,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"An attestation form confirms undergraduate students have graduated from high sc…","x":15,"y":1809,"w":330,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The form and its contents will be subject to SNHU’s verification process.","x":15,"y":2015,"w":330,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"3. Got college credits? Submit transcripts from any previous schools.","x":15,"y":2085,"w":330,"h":94,"fontFamily":"Oswald","fontSize":26,"lineHeight":31.2,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"SNHU isn't your first school? No problem. We can help request your transcripts …","x":15,"y":2195,"w":330,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"A small handful of SNHU programs have additional requirements that your admissi…","x":15,"y":2401,"w":330,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Talk to Student Finance","x":35,"y":2546,"w":290,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"icon representing cell phone and call center employee","x":118,"y":2598,"w":125,"h":125,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.snhu.edu/-/media/images/icons/svg/call-sfs-icon.svg?h=125&w=125&hash=48A9070DC3BE4F620E425B3B691A0EF1"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Financial aid is available for those who apply and qualify. Complete the Free A…","x":35,"y":2739,"w":290,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Free Application for Federal Student Aid (FAFSA)","x":35,"y":2768,"w":280,"h":76,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":3,"href":"https://studentaid.gov/h/apply-for-aid/fafsa"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"You can also chat with a student finance counselor about other ways to pay for …","x":35,"y":2891,"w":290,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"studentfinance@snhu.edu","x":35,"y":2975,"w":210,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"mailto:studentfinance@snhu.edu"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"93.4% of online students would recommend SNHU.","x":15,"y":3052,"w":330,"h":142,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,129],"src":"https://www.snhu.edu/-/media/images/teasers/would-recommend-snhu-stat-2025.svg?h=210&w=400&hash=09C4070E96C650F152568CDB65BA09E6"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"According to 2025 survey data with 8,718 respondents. It’s easy to see why: At …","x":15,"y":3205,"w":330,"h":218,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Choose Your Start Date","x":15,"y":3439,"w":330,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Acceptance decisions are made throughout the year for our 6 undergraduate terms…","x":15,"y":3491,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"academic calendar","x":15,"y":3574,"w":150,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/online/term-start-dates"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Review GPA Requirements","x":15,"y":3643,"w":330,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our mission is to make education accessible to everyone. We have inclusive GPA …","x":15,"y":3695,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Undergraduate Admission: there is no GPA requirement.","x":55,"y":3847,"w":290,"h":48,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Graduate Admission: a minimum undergraduate GPA of 2.75 is required for full ac…","x":55,"y":3903,"w":290,"h":192,"fontFamily":"OpenSans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Transfer to SNHU","x":15,"y":4111,"w":330,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"No matter where or when you started, SNHU can help you cross the finish line.","x":15,"y":4163,"w":330,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Picture of Corey Marrone Brizak","x":175,"y":4253,"w":150,"h":150,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://www.snhu.edu/-/media/images/profiles-295x295-round/corey-marrone-brizak.png?h=150&w=150&hash=EC9D9C9F817C309C4A130C315D02D84D"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"What SNHU Students Are Saying","x":35,"y":4253,"w":290,"h":101,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Corey Marrone Brizak '19","x":35,"y":4362,"w":290,"h":54,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"“SNHU admission contacted me… and quickly answered all my questions. This one p…","x":35,"y":4432,"w":290,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"The More You Transfer, The More You Save","x":15,"y":4620,"w":330,"h":67,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"For an associate degree:","x":35,"y":4726,"w":290,"h":34,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Up to 45 credits","x":35,"y":4767,"w":290,"h":32,"fontFamily":"Oswald","fontSize":26,"lineHeight":26,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"For a bachelor's degree:","x":35,"y":4872,"w":290,"h":34,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Up to 90 credits","x":35,"y":4913,"w":290,"h":32,"fontFamily":"Oswald","fontSize":26,"lineHeight":26,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"For a master's degree:","x":35,"y":5017,"w":290,"h":34,"fontFamily":"Oswald","fontSize":28,"lineHeight":33.6,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Up to 12 credits","x":35,"y":5059,"w":290,"h":32,"fontFamily":"Oswald","fontSize":26,"lineHeight":26,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Visit our Transferring Credits page for more on what makes SNHU a transfer-frie…","x":15,"y":5143,"w":330,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Transferring Credits","x":80,"y":5145,"w":160,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/transferring-credits"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"If you're coming from a community college, we might have a partnership that mak…","x":15,"y":5241,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Transfer Credits from Community College","x":15,"y":5324,"w":269,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/admission/transferring-credits/community-college-partnerships"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Have work or life experience you'd like to get college credit for? SNHU wants y…","x":15,"y":5393,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Credit for Prior Learning","x":113,"y":5503,"w":194,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/transferring-credits/work-life-experience"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Picture of James Stuart","x":70,"y":5545,"w":220,"h":220,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[220,220],"src":"https://www.snhu.edu/-/media/images/body-copy/james-stuart.jpg?h=220&w=220&hash=35BBC7A1818C65B609226680D1CC1805"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"\"The admission staff at SNHU really were supportive and acted as if they really…","x":15,"y":5781,"w":330,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"\"Because of their help, I was fortunate to have nearly 90 of my course hours ac…","x":15,"y":5987,"w":330,"h":109,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Applying as an International Student","x":15,"y":6112,"w":330,"h":72,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"As an international student, you'll apply with the same online application that…","x":15,"y":6200,"w":330,"h":136,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":5},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"online application","x":124,"y":6229,"w":144,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/apply-now/application"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"international student application","x":15,"y":6283,"w":314,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/admission/apply-now/international-application"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"If your native language is not English, you'll need to provide proof of English…","x":15,"y":6352,"w":330,"h":190,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"For the campus language proficiency requirements, visit our international admis…","x":15,"y":6558,"w":330,"h":82,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"international admission requirements","x":15,"y":6587,"w":280,"h":49,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"https://campus.snhu.edu/student-life/international/admission"},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h2","text":"Undergraduate Admission Requirements","x":15,"y":6656,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h2","text":"Graduate Admission Requirements","x":15,"y":6744,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Hear from real students why SNHU is the school for you.","x":15,"y":6864,"w":330,"h":72,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Why These College Graduates Chose SNHU, Picking the Right College","x":15,"y":6952,"w":330,"h":186,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,480],"src":"https://i.ytimg.com/vi/cJlf68vJcIM/sddefault.jpg"},
+  {"section":2,"region":"main","kind":"image","tag":"iframe","role":null,"text":"Why These College Graduates Chose SNHU, Picking the Right College","x":15,"y":6952,"w":330,"h":186,"fit":"fill","shape":{"pos":"50% 50%"},"src":"https://www.youtube.com/embed/cJlf68vJcIM?rel=0"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Frequently Asked Questions","x":15,"y":7171,"w":330,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(10, 51, 112)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"Can you apply for college online?","x":15,"y":7224,"w":330,"h":60,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"Do I ever need to travel to NH?","x":15,"y":7284,"w":330,"h":60,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"What states are SNHU Students from?","x":15,"y":7344,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"How long does it take to get accepted to SNHU online?","x":15,"y":7432,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"Is it hard to get into SNHU online?","x":15,"y":7519,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"How do I get into SNHU online?","x":15,"y":7606,"w":330,"h":60,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"Is an SNHU online degree respected?","x":15,"y":7667,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"Do employers recognize SNHU?","x":15,"y":7754,"w":330,"h":60,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h3","text":"Do online degrees say online on the diploma?","x":15,"y":7814,"w":330,"h":87,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Contact Us","x":35,"y":7945,"w":127,"h":36,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Online Admission","x":35,"y":8013,"w":290,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"888.327.SNHU","x":35,"y":8043,"w":110,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"tel:888.327.SNHU"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"admissions@snhu.edu","x":35,"y":8070,"w":178,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"mailto:admissions@snhu.edu"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Find Your Program","x":15,"y":8135,"w":330,"h":61,"fontFamily":"Oswald","fontSize":30,"lineHeight":36,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"Select a Degree Level","x":35,"y":8218,"w":290,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"All Categories","x":35,"y":8279,"w":290,"h":41,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Find Program","x":35,"y":8340,"w":290,"h":45,"fontFamily":"OpenSans","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/program-finder"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"my.SNHU Login","x":106,"y":8542,"w":147,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://my.snhu.edu/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Academic Catalogs","x":93,"y":8575,"w":174,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/academic-catalogs"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"University Store","x":104,"y":8609,"w":153,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/university-store"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Admission Portal Login","x":76,"y":8642,"w":207,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://admission.snhu.edu/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Athletics","x":133,"y":8676,"w":95,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhupenmen.com/landing/index"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"International","x":115,"y":8709,"w":130,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/international"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Employment","x":117,"y":8743,"w":125,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://jobs.snhu.edu"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Library","x":139,"y":8777,"w":81,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/library"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2026","x":0,"y":8843,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"b","role":null,"text":"Southern New Hampshire University","x":34,"y":8872,"w":293,"h":22,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"2500 North River Road","x":0,"y":8897,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Manchester, NH 03106","x":0,"y":8925,"w":360,"h":27,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":125,"y":8984,"w":111,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/contact-us"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":77,"y":9017,"w":206,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site Map","x":133,"y":9051,"w":93,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/sitemap"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":113,"y":9085,"w":134,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility at SNHU","x":83,"y":9118,"w":194,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accessibility"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"SMS Terms & Conditions","x":72,"y":9152,"w":217,"h":34,"fontFamily":"OpenSans","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy/sms-terms-and-conditions"}
+ ]
+}

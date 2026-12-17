@@ -1,0 +1,426 @@
+{
+  "slug": "online-degrees-technology-engineering",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "programs",
+    "copy",
+    "accordion",
+    "finder"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Technology &amp; Engineering Degrees Online | SNHU",
+    "description": "SNHU offers dozens of career-focused technology and engineering programs at all degree levels.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Technology &amp; Engineering Degrees Online | SNHU",
+    "description": "SNHU offers dozens of career-focused technology and engineering programs at all degree levels.",
+    "url": "https://www.snhu.edu/online-degrees/technology-engineering"
+  },
+  "migratedAt": "2026-12-16T02:40:46Z",
+  "designSha": "fba6f7b467c6",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "cd0e4ce69631",
+  "sourceProposedSha": "c06437c032c2",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors",
+  "archetypeSha": "4390a54f6af8",
+  "variants": [
+    "hero box subtitle",
+    "breadcrumb wide"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/listing-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/listing/online-degrees-technology-engineering.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-technology-engineering.html via build-listing.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 12,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-information-systems",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security/generative-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-engineering-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/introduction-to-computer-programming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cybersecurity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu/online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem/samantha-sherwood",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/picture-an-online-degree-at-your-own-pace",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/technology-engineering/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/technology-engineering/_meta.json",
+  "driverVersion": "1"
+}

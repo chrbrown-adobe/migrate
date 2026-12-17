@@ -1,0 +1,118 @@
+{
+  "slug": "about-us-accreditations",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "feature",
+    "text-card",
+    "accordion",
+    "deck",
+    "contact"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Accredited Online University &amp; Campus Programs | SNHU",
+    "description": "As a regionally accredited online university and campus college, SNHU's institutional and programmatic accreditations reflect quality academic standards.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Accredited Online University &amp; Campus Programs | SNHU",
+    "description": "As a regionally accredited online university and campus college, SNHU's institutional and programmatic accreditations reflect quality academic standards.",
+    "url": "https://www.snhu.edu/about-us/accreditations"
+  },
+  "migratedAt": "2026-12-16T05:11:10Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "425fe35b2ea7",
+  "sourceProposedSha": "60963807ad36",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box subtitle",
+    "feature card gray",
+    "deck cards cols-2"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/about-us-accreditations.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 8",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-accreditations.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 8"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 23,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations/acbsp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accreditations/caep",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accreditations/assessment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/accreditations/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/accreditations/_meta.json",
+  "driverVersion": "1"
+}

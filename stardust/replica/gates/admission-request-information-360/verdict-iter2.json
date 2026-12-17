@@ -1,0 +1,57 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/admission-request-information-360/diff-iter2.png",
+    "json": "stardust/replica/gates/admission-request-information-360/pixel-iter2.json",
+    "pct": 0,
+    "alignedPct": 0,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T20:59:14.566Z",
+    "primed": true,
+    "stable": false,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-request-information-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-request-information-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-request-information-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-request-information-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-request-information-360/units-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/admission-request-information-360/live-snapshot.json",
+    "capturedAt": "2026-12-15T20:59:08.988Z",
+    "contentHash": "sha256:4be37e58eaea99a7fc720e929d097432b852ec94f74ab50d04703854b4063648"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T21:12:40.467Z"
+}

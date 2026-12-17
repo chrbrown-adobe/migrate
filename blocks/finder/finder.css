@@ -1,0 +1,91 @@
+/* program finder (classic template sidebar): lifted from stardust/prototypes/classic.css (.finder) */
+.finder {
+  margin: 1rem 0;
+  background-color: #fff;
+}
+
+.finder .finder-head :is(h2, h3) {
+  margin: 0;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 12.5%);
+  background-color: var(--blue);
+  color: #fff;
+  font-size: 1.875rem;
+}
+
+.finder .finder-body {
+  padding: 12px 20px 20px;
+  box-shadow: inset 1px 0 0 0 rgb(0 0 0 / 7%), inset -1px -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.finder .finder-form {
+  padding-top: 10px;
+}
+
+.finder .finder-field {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.finder .finder-field.finder-cta {
+  margin-bottom: 4px;
+}
+
+.finder .finder-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.finder .finder-select {
+  display: inline-block;
+  width: 100%;
+  height: calc(1.7em + 0.75rem + 2px);
+  padding: 6px 32px 6px 16px;
+  border: 1px solid #c3c6ca;
+  border-radius: 3px;
+  background: #fff url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3e%3cpath fill='rgba(0, 0, 0, 0.55)' d='M2 0L0 2h4zm0 5L0 3h4z'/%3e%3c/svg%3e") no-repeat right 1rem center / 8px 10px;
+  font: 400 1rem/1.7 var(--font);
+  color: var(--text);
+  vertical-align: middle;
+  appearance: none;
+}
+
+.finder .finder-cta a.button {
+  display: block;
+  width: 100%;
+}
+
+@media (width >= 992px) {
+  .finder .finder-head :is(h2, h3) {
+    padding: 10px 20px;
+    font-size: 1.375rem;
+  }
+}
+
+/* variant `panel` (static siblings: the finder as the second gray color-block card of a
+   card-group-gray row, beside `panels (finder)`): a gray card, the title a plain heading */
+.finder.panel {
+  margin: 1rem 0;
+  padding: 20px;
+  background-color: var(--gray);
+}
+
+.finder.panel .finder-head :is(h2, h3) {
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  margin-bottom: 0.5rem;
+  color: var(--heading);
+  font-size: 1.875rem;
+}
+
+.finder.panel .finder-body {
+  padding: 0;
+  box-shadow: none;
+}

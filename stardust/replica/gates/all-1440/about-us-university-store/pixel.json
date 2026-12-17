@@ -1,0 +1,211 @@
+{
+  "a": "stardust/replica/gates/all-1440/about-us-university-store/origin.png",
+  "b": "stardust/replica/gates/all-1440/about-us-university-store/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1999,
+    "mode": "overlap"
+  },
+  "heightDelta": -21,
+  "differingPixels": 63716,
+  "pct": 2.21,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/about-us-university-store/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.36,
+  "textBoxes": 90,
+  "textPixels": 717016,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.7
+    },
+    {
+      "y0": 1500,
+      "y1": 1999,
+      "pct": 6.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.45,
+    "differingPixels": 42125,
+    "compared": {
+      "width": 1440,
+      "height": 2020,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1316,
+        "shift": 4,
+        "cumulative": 4
+      },
+      {
+        "y": 1367,
+        "shift": 2,
+        "cumulative": 6
+      },
+      {
+        "y": 1452,
+        "shift": 6,
+        "cumulative": 12
+      },
+      {
+        "y": 1479,
+        "shift": 5,
+        "cumulative": 17
+      },
+      {
+        "y": 1569,
+        "shift": 4,
+        "cumulative": 21
+      }
+    ],
+    "maxOffset": 21,
+    "totalShift": 21,
+    "insertedRows": 21,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1500,
+        "y1": 1999,
+        "pct": 1.6,
+        "unaligned": 6.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/about-us-university-store/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 20,
+    "totalShift": 21,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 21px total — +4px at y=1316, +2px at y=1367, +6px at y=1452, +5px at y=1479, +4px at y=1569 (bound 20px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.page/about-us/university-store",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.page/about-us/university-store",
+      "source": "https://www.snhu.edu/about-us/university-store",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7d4307e16c41e02c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "03e5356c7ac1e60a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b3b1d1421ead8019",
+      "instruments": "5014c7b0f991df80",
+      "page content": "922be209471129c5",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block link-card": "e7d4c274f4f7550c"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 70,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 70,
+          "controls": 48,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T15:59:44.511Z"
+  }
+}

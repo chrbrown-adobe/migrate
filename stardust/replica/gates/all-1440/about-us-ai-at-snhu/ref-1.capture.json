@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/ai-at-snhu",
+  "width": 1440,
+  "vh": 900,
+  "height": 5587,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 15,
+    "intervals": 7,
+    "chains": 8,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-1440/about-us-ai-at-snhu/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T15:53:22.133Z",
+    "contentHash": "sha256:3a7f5a06672b5496b007f309bad6e5f9f0bf163fdd7858c80d9d250086863638"
+  },
+  "at": "2026-12-16T15:53:26.151Z"
+}

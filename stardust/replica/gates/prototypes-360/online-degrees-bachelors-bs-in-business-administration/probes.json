@@ -1,0 +1,62 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-15T21:35:27.306Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/live-snapshot.json",
+  "capturedAt": "2026-12-15T19:22:27.662Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 31,
+   "textNodes": 634,
+   "controls": 176,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "nav#innerNavbar",
+    "path": "div.container > ul.inner-nav__list > li > a.inner-nav__link",
+    "text": "how to apply",
+    "cutMin": 98,
+    "cutMax": 98
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "nav#innerNavbar",
+    "path": "div.container > ul.inner-nav__list > li > a.inner-nav__link",
+    "text": "how to apply",
+    "cutMin": 82,
+    "cutMax": 82
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 26,
+   "within": 24,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

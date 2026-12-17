@@ -1,0 +1,13 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.snhu.edu/admission/request-information (live side from the live snapshot stardust/replica/gates/admission-request-information-360/live-snapshot.json, frozen 2026-12-15T20:59:08.988Z — no live navigation)
+  build: http://localhost:8791/admission-request-information-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 360×50; selector body > header
+  region build: header.site-header.site-header--minimal — outermost <header>, box 0,0 360×50; selector body > header
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,1433 360×726; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,1433 360×726; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

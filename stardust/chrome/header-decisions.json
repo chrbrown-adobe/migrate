@@ -1,0 +1,9 @@
+{
+  "decisions": [
+    {
+      "finding": "panel-visual@1440 Virtual Assistant [key]",
+      "class": "owner",
+      "reason": "Third-party Salesforce/botframework chat (stardust/dynamic-features.md row 10 t-virtual-assistant, decision A2, needs-business-decision): the open panel's conversation is served by the bot, which the prototype does not load (interim: launcher + empty shell). Only the site owner can enable the bot on the new host."
+    }
+  ]
+}

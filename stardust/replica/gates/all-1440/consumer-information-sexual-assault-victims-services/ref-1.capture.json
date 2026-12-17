@@ -1,0 +1,39 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/consumer-information/sexual-assault-victims-services",
+  "width": 1440,
+  "vh": 900,
+  "height": 1064,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 7,
+    "chains": 5,
+    "delays": [
+      3000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-1440/consumer-information-sexual-assault-victims-services/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T16:04:15.163Z",
+    "contentHash": "sha256:599d766f4d2d10d8175f4b15687470c7c67b41a1ab0794265c9da06fe907ba92"
+  },
+  "at": "2026-12-16T16:04:19.102Z"
+}

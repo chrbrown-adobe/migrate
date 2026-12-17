@@ -1,0 +1,27 @@
+origin: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-15T16:50:15.058Z) — no live navigation
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+unit-geometry @ 1440px, tol 4px — https://www.snhu.edu/ vs https://main--e6d01cfb--aemcoder.aem.page/
+unit 1 of home-value-cards (required) .card-deck-body .card-minimal=.values .value: origin 165,835 350×265 vs served 165,835 350×265 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "icon of hands shaking and a briefcas" | 0,0 350×152 | 0,0 350×152 | 0 | 0 | 0 | 0 | ✓ |
+| heading "career-focused" | 0,164 350×39 | 0,164 350×39 | 0 | 0 | 0 | 0 | ✓ |
+| text "gain real-world experience to help y" | 0,211 350×54 | 0,211 350×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of home-value-cards (required) .card-deck-body .card-minimal=.values .value: origin 545,835 350×265 vs served 545,835 350×265 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "icon of a thumbs up and money" | 0,0 350×152 | 0,0 350×152 | 0 | 0 | 0 | 0 | ✓ |
+| heading "affordable" | 0,164 350×39 | 0,164 350×39 | 0 | 0 | 0 | 0 | ✓ |
+| text "enjoy some of the most affordable tu" | 0,211 350×54 | 0,211 350×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of home-value-cards (required) .card-deck-body .card-minimal=.values .value: origin 925,835 350×265 vs served 925,835 350×265 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "icon of two arrows pointed in opposi" | 0,0 350×152 | 0,0 350×152 | 0 | 0 | 0 | 0 | ✓ |
+| heading "transfer-friendly" | 0,164 350×39 | 0,164 350×39 | 0 | 0 | 0 | 0 | ✓ |
+| text "save time and money by transferring " | 0,211 350×54 | 0,211 350×54 | 0 | 0 | 0 | 0 | ✓ |
+.article-grid .article-teaser=.programs__grid .teaser: no visible unit on the served side (4 / 0 DOM matches)
+.row.py-3=.faculty__list .person: no visible unit on the served side (3 / 0 DOM matches)
+.related-articles .article-teaser=.news__grid .teaser: no visible unit on the served side (3 / 0 DOM matches)
+.accordion-trigger=.accordion__trigger: no visible unit on the served side (11 / 0 DOM matches)
+Units: 3 compared; elements within 9, off 0, hidden 0, missing 0; 4 selector error(s) → FAIL
+json → stardust/replica/gates/index-1440/units-pub3.json

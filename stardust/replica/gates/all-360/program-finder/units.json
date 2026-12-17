@@ -1,0 +1,256 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T19:09:08.667Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/program-finder",
+  "at": "2026-12-16T09:15:33.510Z",
+  "docH": 1503
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/program-finder",
+  "at": "2026-12-16T19:09:08.576Z",
+  "docH": 31829
+ },
+ "results": [
+  {
+   "sel": ".accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .program-finder .program-finder-trigger)",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item.location-item > h2.accordion-heading > button#programFinderLocationBtn"
+     },
+     "eds": {
+      "path": "form.program-finder-form > div.program-finder-group > div.program-finder-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:location",
+       "role": "text",
+       "text": "location",
+       "edsText": "location",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 6,
+        "w": 290,
+        "h": 27,
+        "sel": "h2#location",
+        "role": "heading"
+       },
+       "dx": 20,
+       "dy": 6,
+       "dw": 34,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 52,
+       "y": 218,
+       "w": 256,
+       "h": 35
+      },
+      "eds": {
+       "x": 15,
+       "y": 276,
+       "w": 330,
+       "h": 40
+      },
+      "dx": -37,
+      "dy": 58,
+      "dw": 74,
+      "dh": 5
+     },
+     "summary": {
+      "elements": 1,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > button#programFinderDegreeLevelBtn"
+     },
+     "eds": {
+      "path": "form.program-finder-form > div.program-finder-group > div.program-finder-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:degree level",
+       "role": "text",
+       "text": "degree level",
+       "edsText": "degree level",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 7,
+        "w": 240,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 6,
+        "w": 290,
+        "h": 27,
+        "sel": "h2#degree-level",
+        "role": "heading"
+       },
+       "dx": 3,
+       "dy": -1,
+       "dw": 50,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 324,
+       "w": 290,
+       "h": 41
+      },
+      "eds": {
+       "x": 15,
+       "y": 435,
+       "w": 330,
+       "h": 40
+      },
+      "dx": -20,
+      "dy": 111,
+      "dw": 40,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 1,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > button#programFinderCategoriesBtn"
+     },
+     "eds": {
+      "path": "form.program-finder-form > div.program-finder-group > div.program-finder-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:categories",
+       "role": "text",
+       "text": "categories",
+       "edsText": "categories",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 7,
+        "w": 240,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 6,
+        "w": 290,
+        "h": 27,
+        "sel": "h2#categories",
+        "role": "heading"
+       },
+       "dx": 3,
+       "dy": -1,
+       "dw": 50,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 381,
+       "w": 290,
+       "h": 41
+      },
+      "eds": {
+       "x": 15,
+       "y": 675,
+       "w": 330,
+       "h": 40
+      },
+      "dx": -20,
+      "dy": 294,
+      "dw": 40,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 1,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 0,
+  "off": 3,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 3
+ }
+}

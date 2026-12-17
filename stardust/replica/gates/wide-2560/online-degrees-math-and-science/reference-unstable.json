@@ -1,0 +1,73 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-16T21:44:14.533Z",
+  "url": "https://www.snhu.edu/online-degrees/math-and-science",
+  "width": 2560,
+  "vh": 900,
+  "height": 4112,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 7,
+    "chains": 7,
+    "delays": [
+      3000,
+      4999.9000000059605,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4112,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4112,
+    4112
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (OswaldFallback vs none)",
+  "frozenAt": "2026-12-16T21:44:51.517Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

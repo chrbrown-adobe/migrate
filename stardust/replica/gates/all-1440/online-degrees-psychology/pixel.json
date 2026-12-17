@@ -1,0 +1,261 @@
+{
+  "a": "stardust/replica/gates/all-1440/online-degrees-psychology/origin.png",
+  "b": "stardust/replica/gates/all-1440/online-degrees-psychology/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4211,
+    "mode": "overlap"
+  },
+  "heightDelta": 20,
+  "differingPixels": 251424,
+  "pct": 4.15,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/online-degrees-psychology/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.5,
+  "textBoxes": 112,
+  "textPixels": 675188,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4211,
+      "pct": 12.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.85,
+    "differingPixels": 51567,
+    "compared": {
+      "width": 1440,
+      "height": 4231,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1002,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 1562,
+        "shift": -4,
+        "cumulative": -8
+      },
+      {
+        "y": 2307,
+        "shift": -12,
+        "cumulative": -20
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 20,
+    "insertedRows": 0,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.3,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4231,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/online-degrees-psychology/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 20,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/psychology",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/psychology",
+      "source": "https://www.snhu.edu/online-degrees/psychology",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "faf4544d4b2361ae",
+      "options": "8a9d0203c520c6bb",
+      "reference": "75c40c52fcb538dd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "aa7773fc0c47850a",
+      "instruments": "5014c7b0f991df80",
+      "page content": "8d3faac349f65a36",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block copy": "cd87e314ca9ec8c8",
+      "block deck": "0ea7693c4ae15ceb",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 192,
+          "controls": 66,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 89,
+          "controls": 58,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 10,
+          "within": 16,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T16:37:55.589Z"
+  }
+}

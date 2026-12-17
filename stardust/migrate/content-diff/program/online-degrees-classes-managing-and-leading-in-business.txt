@@ -1,0 +1,26 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 197 text nodes — 13 headings, 0 eyebrows, 29 CTAs, 155 body; 9 img
+  build: 197 text nodes — 16 headings, 0 eyebrows, 29 CTAs, 152 body; 9 img
+  editable texts (outermost h*/p/ul/ol): source 85 / build 88
+  attributes (placeholder/aria-label/title): source 5 / build 6; icons: source 11 / build 9
+  accepted (invisible, nothing lost): 3 ROLE UPGRADE body → heading — "Career-focused curriculum", "College that fits your life", "Tuition & Fees"
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 26; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 5 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 5
+  🟡 EXTRA ARIA-LABEL [main]: build <nav> aria-label="On this page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [main]: source empty icon box (60×60) at "bus-210 prepares students to meet modern" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (60×60) at "i tried different colleges before, and n" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

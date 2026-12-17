@@ -1,0 +1,174 @@
+{
+  "a": "stardust/replica/gates/all-1440/online-degrees-classes-ai-training-course/origin.png",
+  "b": "stardust/replica/gates/all-1440/online-degrees-classes-ai-training-course/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4644,
+    "mode": "overlap"
+  },
+  "heightDelta": 15,
+  "differingPixels": 403339,
+  "pct": 6.03,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/online-degrees-classes-ai-training-course/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 14.71,
+  "textBoxes": 193,
+  "textPixels": 1073509,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 19
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.9
+    },
+    {
+      "y0": 4500,
+      "y1": 4644,
+      "pct": 13.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.12,
+    "differingPixels": 209971,
+    "compared": {
+      "width": 1440,
+      "height": 4678,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 733,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 2788,
+        "shift": -10,
+        "cumulative": -34
+      },
+      {
+        "y": 3834,
+        "shift": 19,
+        "cumulative": -15
+      }
+    ],
+    "maxOffset": 34,
+    "totalShift": 53,
+    "insertedRows": 19,
+    "deletedRows": 34,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.7,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.2,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.7,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8.1,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.9,
+        "unaligned": 19
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 4500,
+        "y1": 4659,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/online-degrees-classes-ai-training-course/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 53,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 53px total — −24px at y=733, −10px at y=2788, +19px at y=3834 (bound 47px)"
+}

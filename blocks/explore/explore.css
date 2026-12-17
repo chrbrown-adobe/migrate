@@ -1,0 +1,212 @@
+/* explore (about-us/newsroom "Explore More"): measured on the live page at 1440 / 360 — a blue
+   title bar over the category list (3/12), the lead story (4/12) and the other stories (5/12) */
+.explore {
+  margin: 1rem 0;
+}
+
+.explore .explore-head {
+  padding: 12px 20px;
+  background-color: var(--blue);
+}
+
+.explore .explore-head :is(h2, h3) {
+  margin: 0;
+  color: #fff;
+  font-size: 1.875rem;
+  line-height: 36px;
+}
+
+.explore .explore-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.explore .explore-categories {
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.explore .explore-categories ul {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  white-space: nowrap;
+}
+
+/* a category: the source's outline pill; the active one filled */
+.explore .explore-categories li {
+  flex: none;
+  padding: 12px 32px;
+  border: 2px solid var(--brightblue);
+  border-radius: 50rem;
+  color: var(--brightblue);
+  font-weight: 700;
+  line-height: 19.2px;
+  text-align: center;
+}
+
+.explore .explore-categories li.is-active {
+  background-color: var(--brightblue);
+  color: #fff;
+}
+
+.explore .explore-categories li strong {
+  font-weight: inherit;
+}
+
+.explore .explore-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.explore .explore-card-media {
+  padding-bottom: 12px;
+}
+
+.explore .explore-card-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.explore .explore-card-body :is(h2, h3) {
+  margin: 0 0 8px;
+}
+
+.explore .explore-card-body :is(h2, h3) > a:any-link {
+  display: block;
+  margin: -2px 0 -8px;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 27.2px;
+}
+
+/* byline lines (author, date, category link) then the text */
+.explore .explore-card-text p {
+  margin: 0;
+}
+
+.explore .explore-card-text p:not(:last-child) {
+  font-size: 0.8rem;
+  line-height: 21.76px;
+}
+
+.explore .explore-card-text p:nth-last-child(2) {
+  margin-bottom: 16px;
+}
+
+.explore .explore-card-text p:not(:last-child):has(> a) {
+  font-weight: 700;
+}
+
+.explore .explore-foot {
+  padding: 20px;
+}
+
+.explore .explore-foot .button-wrapper {
+  margin: 0 0 16px;
+}
+
+.explore .explore-foot a.button {
+  display: block;
+  width: 100%;
+}
+
+@media (width >= 992px) {
+  .explore .explore-body {
+    flex-direction: row;
+  }
+
+  .explore .explore-categories {
+    flex: 0 0 25%;
+    max-width: 25%;
+    overflow: visible;
+  }
+
+  .explore .explore-categories ul {
+    display: block;
+    white-space: normal;
+  }
+
+  .explore .explore-categories li {
+    margin-bottom: 16px;
+  }
+
+  .explore .explore-first {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .explore .explore-rest {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+  }
+
+  .explore .explore-rest > :is(.explore-card, .explore-foot) {
+    box-shadow: inset 1px 0 0 0 rgb(0 0 0 / 7%);
+  }
+
+  /* the other stories: media 5/12 beside the body, as the source's horizontal cards */
+  .explore .explore-rest .explore-card {
+    flex-direction: row;
+  }
+
+  .explore .explore-rest .explore-card-media {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+    padding: 20px 12px 20px 20px;
+  }
+
+  .explore .explore-rest .explore-card-body {
+    flex: 1 1 0;
+    padding: 20px 20px 20px 12px;
+  }
+}
+
+/* page composition overrides scoped to the page carrying this block (foundation requests,
+   refused-pages): the source's cover-sm masthead is 20vh, 30vh from 768px; a sidebar section styled
+   `aside, wide` makes the 8/12 + 4/12 row; the sidebar's outline and accent CTAs are block buttons */
+.masthead.cover.small {
+  min-height: 20vh;
+}
+
+body.classic main .classic-aside .section.wide .button-wrapper {
+  margin: 16px 0;
+}
+
+body.classic main .classic-aside .section.wide a.button {
+  display: block;
+  width: 100%;
+}
+
+body.classic main .classic-aside .section.wide a.button.secondary {
+  border: 2px solid var(--brightblue);
+  color: var(--brightblue);
+}
+
+body.classic main .classic-aside .section.wide a.button.secondary:hover {
+  background-color: var(--brightblue);
+  color: #fff;
+}
+
+@media (width >= 768px) {
+  .masthead.cover.small {
+    min-height: 30vh;
+  }
+}
+
+@media (width >= 992px) {
+  body.classic main > .classic-layout:has(> .classic-aside > .section.wide) > .classic-content {
+    flex: 0 0 66.6667%;
+    max-width: 66.6667%;
+  }
+
+  body.classic main > .classic-layout:has(> .classic-aside > .section.wide) > .classic-aside {
+    flex: 0 0 33.3333%;
+    max-width: 33.3333%;
+  }
+}

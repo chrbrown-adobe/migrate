@@ -1,0 +1,19 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.snhu.edu/ (live side from the live snapshot stardust/replica/gates/index-1440/live-snapshot.json, frozen 2026-12-15T16:50:15.058Z — no live navigation)
+  build: https://main--e6d01cfb--aemcoder.aem.page/
+
+■ header: 4 delta(s) — 8 paired of 8/8 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 1440×148; selector body > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×148; selector body > header
+  PAIR         "Academic Programs"  Δx -2px (211→209)
+  PAIR         "Admission"  Δx -2px (526→524)
+  PAIR         "Tuition & Financial Aid"  Δx -3px (759→756)
+  PAIR         "About SNHU"  Δx -3px (1074→1071)
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: zero-size clip 1) — --strict-names counts them
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,7775 1440×317; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,7775 1440×317; selector body > footer
+
+✗ 4 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

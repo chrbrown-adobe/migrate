@@ -1,0 +1,465 @@
+{
+  "a": "stardust/replica/gates/all-1440/online-degrees-bachelors-bs-in-health-science/origin.png",
+  "b": "stardust/replica/gates/all-1440/online-degrees-bachelors-bs-in-health-science/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 10623,
+    "mode": "overlap"
+  },
+  "heightDelta": 83,
+  "differingPixels": 1021233,
+  "pct": 6.68,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/online-degrees-bachelors-bs-in-health-science/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.58,
+  "textBoxes": 345,
+  "textPixels": 2056788,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 7.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 4.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 6.7
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 10
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 5.8
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 5.2
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 41.9
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 19.9
+    },
+    {
+      "y0": 10500,
+      "y1": 10623,
+      "pct": 53.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.21,
+    "differingPixels": 186917,
+    "compared": {
+      "width": 1440,
+      "height": 10717,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4296,
+        "shift": -17,
+        "cumulative": -17
+      },
+      {
+        "y": 6659,
+        "shift": -5,
+        "cumulative": -22
+      },
+      {
+        "y": 8182,
+        "shift": 10,
+        "cumulative": -12
+      },
+      {
+        "y": 9444,
+        "shift": -71,
+        "cumulative": -83
+      },
+      {
+        "y": 9881,
+        "shift": 1,
+        "cumulative": -82
+      },
+      {
+        "y": 10638,
+        "shift": -1,
+        "cumulative": -83
+      }
+    ],
+    "maxOffset": 83,
+    "totalShift": 105,
+    "insertedRows": 11,
+    "deletedRows": 94,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.4,
+        "unaligned": 4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.3,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.5,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 2.4,
+        "unaligned": 10
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 11.5,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 3.3,
+        "unaligned": 41.9
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 1.1,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 10500,
+        "y1": 10706,
+        "pct": 1.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/online-degrees-bachelors-bs-in-health-science/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 107,
+    "totalShift": 105,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/bachelors/bs-in-health-science",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/bachelors/bs-in-health-science",
+      "source": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "d2cc1e6cfe793f08",
+      "options": "8a9d0203c520c6bb",
+      "reference": "4c1e7de820e714b2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6def8257b4996f99",
+      "instruments": "5014c7b0f991df80",
+      "page content": "bc570ae47613d635",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block calculator": "65d01e71b255bf67",
+      "block carousel": "a3eae2b1261d1d12",
+      "block costs": "64e345b76182db36",
+      "block grid": "3333536889b90f25",
+      "block inner-nav": "76e6ddb0660caedb",
+      "block masthead": "aed56c94e55f82ac",
+      "block page-title": "cb4eb93ed3e74f8f",
+      "block stats": "eecc2123f26bf0b2",
+      "block teasers": "0bc05318ac1c5a73",
+      "block testimonials": "aad02dff5965554a",
+      "block vtabs": "258d12adeeeecd64"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 5,
+          "missingButtons": 3,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 3,
+          "findings": 11,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 10,
+          "textNodes": 336,
+          "controls": 102,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-track",
+            "path": "div.carousel-card > div.carousel-body > p > strong",
+            "text": "explore scholarships",
+            "cutMin": 143,
+            "cutMax": 143
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-track",
+            "path": "div.carousel-slide > div.carousel-card > div.carousel-body > p",
+            "text": "getting free money for college – from snhu or an outside org",
+            "cutMin": 140,
+            "cutMax": 140
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-track",
+            "path": "div.carousel-card > div.carousel-footer > p.button-wrapper > a.button.secondary",
+            "text": "earn free money",
+            "cutMin": 148,
+            "cutMax": 148
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.carousel-track",
+            "path": "div.carousel-card > div.carousel-footer > p.button-wrapper > a.button.secondary",
+            "text": "earn free money",
+            "cutMin": 87,
+            "cutMax": 87
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 10,
+          "textNodes": 330,
+          "controls": 96,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 24,
+          "within": 32,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T16:13:34.317Z"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "slug": "online-degrees-classes-entrepreneurship",
+  "type": "program",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors-bs-in-business-administration",
+  "modules": [
+    "page-title",
+    "masthead",
+    "inner-nav",
+    "grid",
+    "vtabs",
+    "accordion",
+    "costs",
+    "teasers",
+    "video"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "page-title",
+    "masthead",
+    "inner-nav",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "06d03e311d39",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Entrepreneurship Course Online | SNHU",
+    "description": "Learn the principles and practices of running a business with SNHU's online entrepreneurship course.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Entrepreneurship Course Online | SNHU",
+    "description": "Learn the principles and practices of running a business with SNHU's online entrepreneurship course.",
+    "url": "https://www.snhu.edu/online-degrees/classes/entrepreneurship"
+  },
+  "migratedAt": "2026-12-16T00:00:11Z",
+  "designSha": "095a661c22b5",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "5c501cd5f704",
+  "sourceProposedSha": "99960c5accb1",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors-bs-in-business-administration",
+  "archetypeSha": "59d9cd7877c7",
+  "variants": [
+    "grid icon-cards",
+    "grid center-text"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/program-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/program/online-degrees-classes-entrepreneurship.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 3",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-classes-entrepreneurship.html via build-program.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 3"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/program-finder",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/program-finder",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/associate",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/masters",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/certificates",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/classes",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/accounting-and-finance",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/business",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/criminal-justice",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/education",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/graphic-design",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/liberal-arts",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/math-and-science",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/psychology",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/social-sciences",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/technology-engineering",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/program-finder",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/classes",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/online/term-start-dates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/leadership-and-history/history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom/business/different-types-of-entrepreneurship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/business/how-to-start-your-own-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/business/what-degree-do-you-need-to-be-a-business-owner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/business/what-to-do-with-a-business-management-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/business/advantages-online-masters-organizational-leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/business/mba-vs-masters-in-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/classes/entrepreneurship/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/classes/entrepreneurship/_meta.json",
+  "driverVersion": "1"
+}

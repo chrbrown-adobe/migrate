@@ -1,0 +1,49 @@
+
+Content diff @ 1440px (profile "generic", roots: #main-content, header, footer)
+source side: the live snapshot stardust/replica/gates/index-1440/live-snapshot.json (frozen 2026-12-15T16:50:15.058Z) — no live navigation
+root "#main-content"
+  source: 137 text nodes — 20 headings, 0 eyebrows, 32 CTAs, 85 body; 28 img
+  build: 137 text nodes — 22 headings, 0 eyebrows, 32 CTAs, 83 body; 28 img
+  editable texts (outermost h*/p/ul/ol): source 78 / build 88
+  attributes (placeholder/aria-label/title): source 15 / build 7; icons: source 13 / build 10
+  accepted (invisible, nothing lost): 3 SAME IMAGE — "keyon-tuiteleleapaga-hp-testimonial.jpg ↔ keyon-tuiteleleapaga-hp-testimonial-9c107350.jpg", "ali-lamoureux-hp-testimonial.jpg ↔ ali-lamoureux-hp-testimonial-b8f2cfd8.jpg", "fatma-pease-salem-hp-testimonial.jpg ↔ fatma-pease-salem-hp-testimonial-7bee54ff.jpg"
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 83 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 17 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 17; icons: source 5 / build 2
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 27 (6 structural 🔴)
+Tiers: looks-same 🔴 6 · nothing-lost 🟡 2 · accepted 🟢 3 (owner 0, auto 3) · advisory 19
+  🔴 ROLE SWAP [#main-content]: "Online term starts" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [#main-content]: "Campus term starts" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING PLACEHOLDER [header]: source <input> placeholder="Search" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "search snhu" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 17 17 / 1 shape(s) (0×0) at "close snhu virtual assistant chat bot" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source css icon bg:%23clip0_756_7148 (19×24) at "virtual assistant" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING TITLE [#main-content]: source <a> title="View All Programs" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="Apply now" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="Apply now" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="See More Ways to Save" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <iframe> title="Affordable College Tuition | SNHU Online" has no build <iframe> with that title (build <iframe> titles: "Learn anywhere. | SNHU Commercial :60 (1", "Affordable College Tuition", "The SNHU Online Experience"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="Explore All Areas of Study" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="Learn Online" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="Learn On Campus" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#main-content]: source <a> title="Request Info" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [#main-content]: build <iframe> title="Affordable College Tuition" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [#main-content]: source empty icon box (60×60) at "if i was back at the beginning, i’d choo" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "after i graduated, i started a new job. " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "at snhu, having the support that i had r" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [header]: source body "SNHU Virtual Assistant"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING TITLE [header]: source <a> title="Southern New Hampshire University" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Continue to the Online Application" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Continue to the International Application" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Continue to the Campus Admission page" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <input> title="Search" has no build <input> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [header]: source <span> aria-label="Close SNHU Virtual Assistant Chat Bot" has no build <span> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [header]: source <div> aria-label="SNHU Virtual Assistant Chat Bot" has no build <div> with that aria-label (build <div> aria-labels: "Apply Now"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

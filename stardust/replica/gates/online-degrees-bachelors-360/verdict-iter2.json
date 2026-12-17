@@ -1,0 +1,57 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/online-degrees-bachelors-360/diff-iter2.png",
+    "json": "stardust/replica/gates/online-degrees-bachelors-360/pixel-iter2.json",
+    "pct": 1.27,
+    "alignedPct": 1.27,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T19:51:08.122Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-360/units-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/online-degrees-bachelors-360/live-snapshot.json",
+    "capturedAt": "2026-12-15T19:51:04.018Z",
+    "contentHash": "sha256:e7b93c72031655b45ab580c2804042c3728df33ce1d965cd144f838a356bf637"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T20:00:41.116Z"
+}

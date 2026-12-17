@@ -1,0 +1,78 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-15T19:55:47.382Z",
+  "url": "https://www.snhu.edu/online-degrees/bachelors",
+  "width": 1440,
+  "vh": 900,
+  "height": 13692,
+  "settle": true,
+  "chunks": 16,
+  "fontsFailed": [
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 8,
+    "chains": 6,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 13692,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    13692,
+    13692
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": false,
+  "reason": "the captures' dead font faces differ (OswaldFallback vs none)",
+  "frozenAt": "2026-12-15T19:56:46.388Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-15T19:55:42.621Z",
+    "contentHash": "sha256:876feb201dae294c06322dac15ea9549eab67fdc03c540b4d3c2f54cc7abe200"
+  }
+}

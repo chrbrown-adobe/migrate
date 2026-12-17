@@ -1,0 +1,55 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (4000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 1440px (chrome) — origin https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration (docH 12334, 318 items, HTTP 200) vs served https://main--e6d01cfb--aemcoder.aem.page/online-degrees/bachelors/bs-in-business-administration (docH 12328, 347 items, HTTP 200)
+origin side: the live snapshot stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live-snapshot.json (frozen 2026-12-15T19:17:01.033Z) — no live navigation
+scope: main#main-content vs main#main-content (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 2/2 | 0/0 | 0/0 | 0/0 | - |
+| 1 | online business administration degree ba | 8/8 | 0/0 | 7/7 | 1/1 | - |
+| 2 | program overview why get a business degr | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 3 | skills you’ll learn: | 0/0 | 0/0 | 6/6 | 0/6 | COUNT IMAGES |
+| 4 | courses & curriculum online business cla | 0/0 | 0/0 | 4/4 | 1/1 | - |
+| 5 | online business degree concentrations | 0/0 | 16/16 | 1/1 | 0/0 | - |
+| 6 | online business degree courses | 1/1 | 10/10 | 2/5 | 0/0 | - |
+| 7 | apply for free in minutes | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 8 | next term starts: january 4, 2027 | 1/1 | 0/0 | 3/3 | 0/0 | - |
+| 9 | online student experience what’s it like | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 10 | what to expect: | 0/0 | 0/0 | 3/3 | 0/3 | COUNT IMAGES |
+| 11 | dedicated instructors | 2/2 | 0/0 | 10/14 | 1/1 | COUNT TEXT |
+| 12 | admission applying to snhu is fast and f | 0/0 | 0/0 | 3/3 | 1/1 | - |
+| 13 | all it takes is 3 simple steps | 2/2 | 3/3 | 1/1 | 0/0 | - |
+| 14 | accreditations | 2/2 | 0/0 | 2/2 | 2/2 | - |
+| 15 | tuition cost & savings college can be mo | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 16 | transfer credits and lower your cost by: | 0/0 | 0/0 | 5/5 | 0/0 | CONTROL MISSING |
+| 17 | online undergraduate tuition | 1/1 | 0/2 | 15/13 | 0/0 | EXTRA LINK |
+| 18 | ways to save on online tuition | 3/3 (+1) | 1/1 | 6/6 | 0/0 | - |
+| 19 | career outlook what can i do with an onl | 0/0 | 0/0 | 7/7 | 2/2 | - |
+| 20 | occupations | 1/1 | 5/5 | 3/3 | 0/0 | - |
+| 21 | what snhu students are saying | 1/1 | 5/5 | 2/2 | 1/6 | EXTRA LINK, MISSING BUTTON, COUNT IMAGES, CONTROL MISSING |
+| 22 | frequently asked questions get answers a | 0/0 | 8/8 | 2/2 | 0/0 | - |
+| 23 | related programs | 5/5 | 0/0 | 0/0 | 0/0 | - |
+| 24 | related articles | 0/0 | 0/0 | 3/3 | 3/3 | - |
+| 25 | 6 jobs in business management to conside | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 26 | what can you do with a master’s in organ | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 27 | mba vs. master’s in management: which is | 3/3 | 0/0 | 0/0 | 0/0 | - |
+| 28 | sources & citations | 0/0 | 0/0 | 15/15 | 0/0 | - |
+  🟠 MISSING BUTTON: ×4 "thumbnail of. click to access testimonial." in band "what snhu students are saying" (origin y 9440) not on the served page
+  🟠 MISSING BUTTON: "thumbnail of business administration (bs). click to access testimonial." in band "what snhu students are saying" (origin y 9620) not on the served page
+  🟡 COUNT IMAGES: band "skills you’ll learn:": 0 origin → 6 served visible
+  🟡 COUNT IMAGES: band "what to expect:": 0 origin → 3 served visible
+  🟡 COUNT TEXT: band "dedicated instructors": 10 origin → 14 served visible
+  🟡 CONTROL MISSING: 30 credits = "30 credits" (band "transfer credits and lower your cost by:") has no served counterpart
+  🟡 EXTRA LINK: "online undergraduate degrees and certificates" served in band "online undergraduate tuition", no origin link or button
+  🟡 EXTRA LINK: "online undergraduate active duty military" served in band "online undergraduate tuition", no origin link or button
+  🟡 EXTRA LINK: "jonathan oubenslimane, who earned his bachelor's in business administration from" served in band "what snhu students are saying", no origin link or button
+  🟡 EXTRA LINK: "pedro borges, who earned his bachelor's in business administration from snhu, we" served in band "what snhu students are saying", no origin link or button
+  🟡 EXTRA LINK: "kelly pilotte ’25, who earned her online bachelor's in business administration w" served in band "what snhu students are saying", no origin link or button
+  🟡 EXTRA LINK: "jerron trice, who earned his bachelor's in business administration from snhu in " served in band "what snhu students are saying", no origin link or button
+  🟡 EXTRA LINK: "gigi bell, who earned her online bachelor's in business administration from snhu" served in band "what snhu students are saying", no origin link or button
+  🟡 COUNT IMAGES: band "what snhu students are saying": 1 origin → 6 served visible
+  🟡 CONTROL MISSING: ×4 thumbnail of. click to access testimonial. = "thumbnail of. click to access testimonial." (band "what snhu students are saying") has no served counterpart
+  🟡 CONTROL MISSING: thumbnail of business administration (bs). click to access testimonial. = "thumbnail of business administration (bs). click to access t" (band "what snhu students are saying") has no served counterpart
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 5 hidden 0 / moved 0 extra 7 / count deltas 4
+Findings: 16 (0 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/content-presence-pub2.json

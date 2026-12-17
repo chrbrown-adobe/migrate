@@ -1,0 +1,2537 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T16:35:25.247Z",
+  "tol": 4,
+  "n": 10,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+  "at": "2026-12-16T00:26:29.100Z",
+  "docH": 11912
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters/med-in-curriculum-and-instruction",
+  "at": "2026-12-16T16:35:25.167Z",
+  "docH": 11931
+ },
+ "results": [
+  {
+   "sel": ".related-articles .article-teaser=.teasers.news .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:an instructor showing students how to be",
+       "role": "image",
+       "text": "an instructor showing students how to become a teacher.",
+       "edsText": "an educator earning her med and helping a student.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:education | 11min read",
+       "role": "text",
+       "text": "education | 11min read",
+       "edsText": "education | 10min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:how to become a teacher",
+       "role": "heading",
+       "text": "how to become a teacher",
+       "edsText": "what is an med degree?",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 25,
+        "sel": "h2#what-is-an-med-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.teaser-title-link.text-inkblue",
+       "text": "how to become a teacher",
+       "boxed": false,
+       "x": 16,
+       "y": 237,
+       "w": 247,
+       "h": 24,
+       "absY": 11049,
+       "hidden": false,
+       "fs": 20,
+       "lh": 25,
+       "fw": "640",
+       "color": "rgb(0, 36, 78)",
+       "bg": null,
+       "position": "static",
+       "key": "link:how to become a teacher"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "what is an med degree?",
+       "boxed": false,
+       "x": 16,
+       "y": 237,
+       "w": 232,
+       "h": 24,
+       "absY": 11044,
+       "hidden": false,
+       "fs": 20,
+       "lh": 25,
+       "fw": "640",
+       "color": "rgb(0, 36, 78)",
+       "bg": null,
+       "position": "static",
+       "key": "link:what is an med degree?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 10812,
+       "w": 350,
+       "h": 278
+      },
+      "eds": {
+       "x": 165,
+       "y": 10807,
+       "w": 350,
+       "h": 303
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 25
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:an educator earning her med and helping ",
+       "role": "image",
+       "text": "an educator earning her med and helping a student.",
+       "edsText": "a man wearing glasses and a blue shirt studying for his asso",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:education | 10min read",
+       "role": "text",
+       "text": "education | 10min read",
+       "edsText": "education | 8min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:what is an med degree?",
+       "role": "heading",
+       "text": "what is an med degree?",
+       "edsText": "types of associate degrees",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 25,
+        "sel": "h2#types-of-associate-degrees",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.teaser-title-link.text-inkblue",
+       "text": "what is an med degree?",
+       "boxed": false,
+       "x": 16,
+       "y": 237,
+       "w": 232,
+       "h": 24,
+       "absY": 11049,
+       "hidden": false,
+       "fs": 20,
+       "lh": 25,
+       "fw": "640",
+       "color": "rgb(0, 36, 78)",
+       "bg": null,
+       "position": "static",
+       "key": "link:what is an med degree?"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "types of associate degrees",
+       "boxed": false,
+       "x": 16,
+       "y": 237,
+       "w": 266,
+       "h": 24,
+       "absY": 11044,
+       "hidden": false,
+       "fs": 20,
+       "lh": 25,
+       "fw": "640",
+       "color": "rgb(0, 36, 78)",
+       "bg": null,
+       "position": "static",
+       "key": "link:types of associate degrees"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 10812,
+       "w": 350,
+       "h": 278
+      },
+      "eds": {
+       "x": 545,
+       "y": 10807,
+       "w": 350,
+       "h": 303
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 25
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.teasers.news > div.teasers-grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:a man wearing glasses and a blue shirt s",
+       "role": "image",
+       "text": "a man wearing glasses and a blue shirt studying for his asso",
+       "edsText": "an online student learning how financial aid works as she ho",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser-arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:education | 8min read",
+       "role": "text",
+       "text": "education | 8min read",
+       "edsText": "education | 7min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:types of associate degrees",
+       "role": "heading",
+       "text": "types of associate degrees",
+       "edsText": "how does financial aid work? a comprehensive breakdown",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50,
+        "sel": "h2#how-does-financial-aid-work-a-comprehensive-breakdown",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 25,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.teaser-title-link.text-inkblue",
+       "text": "types of associate degrees",
+       "boxed": false,
+       "x": 16,
+       "y": 237,
+       "w": 266,
+       "h": 24,
+       "absY": 11049,
+       "hidden": false,
+       "fs": 20,
+       "lh": 25,
+       "fw": "640",
+       "color": "rgb(0, 36, 78)",
+       "bg": null,
+       "position": "static",
+       "key": "link:types of associate degrees"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "how does financial aid work? a comprehensive breakdown",
+       "boxed": false,
+       "x": 16,
+       "y": 237,
+       "w": 309,
+       "h": 49,
+       "absY": 11044,
+       "hidden": false,
+       "fs": 20,
+       "lh": 25,
+       "fw": "640",
+       "color": "rgb(0, 36, 78)",
+       "bg": null,
+       "position": "static",
+       "key": "link:how does financial aid work? a comprehen"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 10812,
+       "w": 350,
+       "h": 278
+      },
+      "eds": {
+       "x": 925,
+       "y": 10807,
+       "w": 350,
+       "h": 303
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 25
+     },
+     "summary": {
+      "elements": 6,
+      "within": 4,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 1,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-trigger=.accordion .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 24,
+   "edsMatches": 24,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#fec65074594b4571877470adc58449ea > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-1-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "dyslexia & language-based learning disabilities",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 1052,
+       "h": 27,
+       "absY": 2300,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:dyslexia & language-based learning disab"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 2284,
+       "w": 1110,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 2284,
+       "w": 1110,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#fec65074594b4571877470adc58449ea > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-1-1-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "educational leadership",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 1052,
+       "h": 27,
+       "absY": 2360,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:educational leadership"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 2344,
+       "w": 1110,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 2344,
+       "w": 1110,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#fec65074594b4571877470adc58449ea > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-1-2-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "online teaching",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 1052,
+       "h": 27,
+       "absY": 2420,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:online teaching"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 2404,
+       "w": 1110,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 2404,
+       "w": 1110,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#fec65074594b4571877470adc58449ea > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-1-3-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "reading",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 1052,
+       "h": 27,
+       "absY": 2480,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:reading"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 2464,
+       "w": 1110,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 2464,
+       "w": 1110,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#fec65074594b4571877470adc58449ea > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-1-4-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "special education",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 1052,
+       "h": 27,
+       "absY": 2541,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:special education"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 2525,
+       "w": 1110,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 2525,
+       "w": 1110,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#fec65074594b4571877470adc58449ea > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-1-5-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "technology",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 1052,
+       "h": 27,
+       "absY": 2601,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:technology"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 2585,
+       "w": 1110,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 2585,
+       "w": 1110,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#3ebfcc7f796044c88f6f78d53661ecca > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-2-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "step 1: complete the online application – it only takes minu",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 767,
+       "h": 27,
+       "absY": 6405,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:step 1: complete the online application "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 450,
+       "y": 6389,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 450,
+       "y": 6389,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div#3ebfcc7f796044c88f6f78d53661ecca > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-2-1-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "step 2: submit additional forms.",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 767,
+       "h": 27,
+       "absY": 6465,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:step 2: submit additional forms."
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 450,
+       "y": 6449,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 450,
+       "y": 6449,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div#3ebfcc7f796044c88f6f78d53661ecca > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-2-2-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "step 3: make your decision.",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 767,
+       "h": 27,
+       "absY": 6525,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:step 3: make your decision."
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 450,
+       "y": 6509,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 450,
+       "y": 6509,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div#34801d74f76a482292fb9c11519d5f8f > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.accordion.program > div.accordion-items > div#accordion-3-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "elementary schools",
+       "boxed": false,
+       "x": 16,
+       "y": 16,
+       "w": 672,
+       "h": 27,
+       "absY": 8877,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:elementary schools"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 8866,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 8861,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -5,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".card-deck-body .card=.grid .grid-expect-item",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid-col.grid-col-6 > div.grid-expect > div.grid-expect-item"
+     },
+     "rows": [
+      {
+       "key": "heading:10-week terms",
+       "role": "heading",
+       "text": "10-week terms",
+       "edsText": "10-week terms",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 125
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 125,
+        "sel": "h4#expect-week-terms10-week-terms",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 30,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 735,
+       "y": 4499,
+       "w": 160,
+       "h": 158
+      },
+      "eds": {
+       "x": 735,
+       "y": 4499,
+       "w": 160,
+       "h": 158
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid-col.grid-col-6 > div.grid-expect > div.grid-expect-item"
+     },
+     "rows": [
+      {
+       "key": "heading:learn around your schedule",
+       "role": "heading",
+       "text": "learn around your schedule",
+       "edsText": "learn around your schedule",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 150
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 150,
+        "sel": "h4#expect-learn-around-your-schedulelearn-around-your-schedule",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 30,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 4499,
+       "w": 160,
+       "h": 158
+      },
+      "eds": {
+       "x": 925,
+       "y": 4499,
+       "w": 160,
+       "h": 158
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.grid-col.grid-col-6 > div.grid-expect > div.grid-expect-item"
+     },
+     "rows": [
+      {
+       "key": "heading:24/7 online support",
+       "role": "heading",
+       "text": "24/7 online support",
+       "edsText": "24/7 online support",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 150
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 150,
+        "sel": "h4#expect-online-support247-online-support",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 30,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1115,
+       "y": 4499,
+       "w": 160,
+       "h": 158
+      },
+      "eds": {
+       "x": 1115,
+       "y": 4499,
+       "w": 160,
+       "h": 158
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".course-accordion-item [data-toggle-trigger]=.vtabs .vtabs-course-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 515",
+       "role": "text",
+       "text": "edu 515",
+       "edsText": "edu 515",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "the educator as leader",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 179,
+       "h": 27,
+       "absY": 3302,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:the educator as leader"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3286,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3286,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 530",
+       "role": "text",
+       "text": "edu 530",
+       "edsText": "edu 530",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "evidence-based research for education",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 302,
+       "h": 27,
+       "absY": 3362,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:evidence-based research for education"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3346,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3346,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 545",
+       "role": "text",
+       "text": "edu 545",
+       "edsText": "edu 545",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "leadership in teaching and learning",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 277,
+       "h": 27,
+       "absY": 3422,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:leadership in teaching and learning"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3406,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3406,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 570",
+       "role": "text",
+       "text": "edu 570",
+       "edsText": "edu 570",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "curriculum design 1: foundations in curriculum design",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 412,
+       "h": 27,
+       "absY": 3482,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:curriculum design 1: foundations in curr"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3466,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3466,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 615",
+       "role": "text",
+       "text": "edu 615",
+       "edsText": "edu 615",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "curriculum design 2: differentiated instruction",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 347,
+       "h": 27,
+       "absY": 3543,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:curriculum design 2: differentiated inst"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3527,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3527,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 645",
+       "role": "text",
+       "text": "edu 645",
+       "edsText": "edu 645",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "curriculum design 3: assessment for student learning",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 412,
+       "h": 27,
+       "absY": 3603,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:curriculum design 3: assessment for stud"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3587,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3587,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 655",
+       "role": "text",
+       "text": "edu 655",
+       "edsText": "edu 655",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "curriculum design 4: emerging theory and design",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 381,
+       "h": 27,
+       "absY": 3663,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:curriculum design 4: emerging theory and"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3647,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3647,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 683",
+       "role": "text",
+       "text": "edu 683",
+       "edsText": "edu 683",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "seminar in curriculum and instruction",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 283,
+       "h": 27,
+       "absY": 3723,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:seminar in curriculum and instruction"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3707,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3707,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div#4d902ef66f5a4671844b201ed920c93e > div.course-accordion-item > div.accordion-chevron--small.d-flex"
+     },
+     "eds": {
+      "path": "div.vtabs-courses > div.vtabs-course > div.vtabs-course-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:edu 690",
+       "role": "text",
+       "text": "edu 690",
+       "edsText": "edu 690",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27
+       },
+       "eds": {
+        "x": 16,
+        "y": 16,
+        "w": 127,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "capstone in curriculum and instruction",
+       "boxed": false,
+       "x": 143,
+       "y": 16,
+       "w": 293,
+       "h": 27,
+       "absY": 3783,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgba(0, 0, 0, 0.72)",
+       "bg": null,
+       "position": "static",
+       "key": "text:capstone in curriculum and instruction"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 480,
+       "y": 3767,
+       "w": 765,
+       "h": 60
+      },
+      "eds": {
+       "x": 480,
+       "y": 3767,
+       "w": 765,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 25,
+  "within": 29,
+  "off": 1,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 0,
+  "requiredOff": 4
+ }
+}

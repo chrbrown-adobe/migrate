@@ -1,0 +1,793 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:30:31.331Z",
+  "tol": 4,
+  "n": 10,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/classes/ai-training-course",
+  "at": "2026-12-16T11:19:59.091Z",
+  "docH": 9308
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/online-degrees/classes/ai-training-course",
+  "at": "2026-12-16T18:30:31.241Z",
+  "docH": 9257
+ },
+ "results": [
+  {
+   "sel": ".related-articles .article-teaser=.teasers.news .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".accordion-trigger=.accordion .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#f34545bcb80341adbff157409e2bb29e-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:admission requirements",
+       "role": "text",
+       "text": "admission requirements",
+       "edsText": "admission requirements",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h2#admission-requirements",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "admission requirements",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 200,
+       "h": 22,
+       "absY": 1904,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:admission requirements"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1933,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 1886,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -47,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#62000146a0c6496ebe44d2018b305e84-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:minimum hardware requirements",
+       "role": "text",
+       "text": "minimum hardware requirements",
+       "edsText": "minimum hardware requirements",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h2#minimum-hardware-requirements",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-0-t",
+       "text": "minimum hardware requirements",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 161,
+       "h": 49,
+       "absY": 3885,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:minimum hardware requirements"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3883,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 3867,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -16,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#e9df6df9e8db4d50b15bf7503ef2cd33-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:which is the best online course for arti",
+       "role": "text",
+       "text": "which is the best online course for artificial intelligence?",
+       "edsText": "which is the best online course for artificial intelligence?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#which-is-the-best-online-course-for-artificial-intelligence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-0-t",
+       "text": "which is the best online course for artificial intelligence?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 248,
+       "h": 49,
+       "absY": 4647,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:which is the best online course for arti"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4740,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 4629,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#e9df6df9e8db4d50b15bf7503ef2cd33-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can i learn ai in 3 months?",
+       "role": "text",
+       "text": "can i learn ai in 3 months?",
+       "edsText": "can i learn ai in 3 months?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#can-i-learn-ai-in-3-months",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-1-t",
+       "text": "can i learn ai in 3 months?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 212,
+       "h": 22,
+       "absY": 4734,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can i learn ai in 3 months?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4828,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 4716,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -112,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#e9df6df9e8db4d50b15bf7503ef2cd33-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is it worth doing an ai course?",
+       "role": "text",
+       "text": "is it worth doing an ai course?",
+       "edsText": "is it worth doing an ai course?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#is-it-worth-doing-an-ai-course",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-2-t",
+       "text": "is it worth doing an ai course?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 240,
+       "h": 22,
+       "absY": 4795,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is it worth doing an ai course?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4888,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 4777,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#e9df6df9e8db4d50b15bf7503ef2cd33-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:does ai require coding?",
+       "role": "text",
+       "text": "does ai require coding?",
+       "edsText": "does ai require coding?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#does-ai-require-coding",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-3-t",
+       "text": "does ai require coding?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 187,
+       "h": 22,
+       "absY": 4855,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:does ai require coding?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4948,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 4837,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#e9df6df9e8db4d50b15bf7503ef2cd33-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how do i get into ai?",
+       "role": "text",
+       "text": "how do i get into ai?",
+       "edsText": "how do i get into ai?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#how-do-i-get-into-ai",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-4-t",
+       "text": "how do i get into ai?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 164,
+       "h": 22,
+       "absY": 4915,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how do i get into ai?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 5008,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 4897,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#e9df6df9e8db4d50b15bf7503ef2cd33-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what are some careers in ai?",
+       "role": "text",
+       "text": "what are some careers in ai?",
+       "edsText": "what are some careers in ai?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#what-are-some-careers-in-ai",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-5-t",
+       "text": "what are some careers in ai?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 231,
+       "h": 22,
+       "absY": 4975,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what are some careers in ai?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 5068,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 4957,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -111,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

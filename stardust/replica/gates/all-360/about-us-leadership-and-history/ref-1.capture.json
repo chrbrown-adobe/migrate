@@ -1,0 +1,42 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/leadership-and-history",
+  "width": 360,
+  "vh": 900,
+  "height": 2722,
+  "chunks": 4,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 8,
+    "chains": 5,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-360/about-us-leadership-and-history/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T18:00:15.817Z",
+    "contentHash": "sha256:b7b58d40a88d6b229cb0f14c132d4e3063a45554df693e772814efe6ccf655f5"
+  },
+  "at": "2026-12-16T18:00:18.696Z"
+}

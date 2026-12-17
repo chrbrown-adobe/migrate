@@ -1,0 +1,383 @@
+{
+  "a": "stardust/replica/gates/all-360/student-experience-career/origin.png",
+  "b": "stardust/replica/gates/all-360/student-experience-career/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9223,
+    "mode": "overlap"
+  },
+  "heightDelta": -14,
+  "differingPixels": 487375,
+  "pct": 14.68,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/student-experience-career/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.31,
+  "textBoxes": 256,
+  "textPixels": 1068669,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 15.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 42.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 16.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 33
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 28.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 20.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 16
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 21.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 21.8
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 5.1
+    },
+    {
+      "y0": 9000,
+      "y1": 9223,
+      "pct": 12.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.3,
+    "differingPixels": 178234,
+    "compared": {
+      "width": 360,
+      "height": 9336,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3742,
+        "shift": 64,
+        "cumulative": 64
+      },
+      {
+        "y": 3961,
+        "shift": -27,
+        "cumulative": 37
+      },
+      {
+        "y": 4307,
+        "shift": -1,
+        "cumulative": 36
+      },
+      {
+        "y": 5120,
+        "shift": -42,
+        "cumulative": -6
+      },
+      {
+        "y": 5379,
+        "shift": -28,
+        "cumulative": -34
+      },
+      {
+        "y": 5494,
+        "shift": 1,
+        "cumulative": -33
+      },
+      {
+        "y": 8330,
+        "shift": 48,
+        "cumulative": 15
+      },
+      {
+        "y": 9132,
+        "shift": -1,
+        "cumulative": 14
+      }
+    ],
+    "maxOffset": 64,
+    "totalShift": 212,
+    "insertedRows": 113,
+    "deletedRows": 99,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 15.1,
+        "unaligned": 15.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 9.5,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 9.9,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 20.2,
+        "unaligned": 42.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.4,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 15.3,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.6,
+        "unaligned": 33
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.4,
+        "unaligned": 28.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.3,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.8,
+        "unaligned": 16
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.4,
+        "unaligned": 21.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 12.4,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.4,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 9000,
+        "y1": 9223,
+        "pct": 0.6,
+        "unaligned": 12.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/student-experience-career/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 92,
+    "totalShift": 212,
+    "pass": false
+  },
+  "reason": "offsets: 8 step(s), 212px total — +64px at y=3742, −27px at y=3961, −1px at y=4307, −42px at y=5120, −28px at y=5379, +1px at y=5494, … 2 more (bound 92px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/career",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/career",
+      "source": "https://www.snhu.edu/student-experience/career",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "bcaf102a21445f12",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6c204e8cdc466f14",
+      "instruments": "5014c7b0f991df80",
+      "page content": "033ea92e5cffc473",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block contact": "d0ed3e6323fb3d30",
+      "block deck": "0ea7693c4ae15ceb",
+      "block feature": "a193f909943c7871",
+      "block finder": "e3e5059b5b94de21",
+      "block link-card": "e7d4c274f4f7550c",
+      "block masthead": "aed56c94e55f82ac"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 137,
+          "controls": 53,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 135,
+          "controls": 53,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-16T19:10:14.267Z"
+  }
+}

@@ -1,0 +1,29 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 11 text nodes — 4 headings, 0 eyebrows, 3 CTAs, 4 body; 0 img
+  build: 11 text nodes — 5 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 8 / build 8
+  attributes (placeholder/aria-label/title): source 3 / build 0; icons: source 0 / build 0
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 26; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 9 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 8
+  🔴 ROLE SWAP [main]: "Apply Now" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🟠 FONT FORK [main]: 3 matched line(s) render a DIFFERENT face: body "For All Online Programs": source OpenSans→sys vs build OpenSans (16%); body "On Campus, need or have Visa": source OpenSans→sys vs build OpenSans (17%); body "For All Campus Programs": source OpenSans→sys vs build OpenSans (17%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 FONT FORK [header]: 68 matched line(s) render a DIFFERENT face: body "For All Online Programs": source OpenSans→sys vs build OpenSans (16%); body "On Campus, need or have Visa": source OpenSans→sys vs build OpenSans (17%); body "For All Campus Programs": source OpenSans→sys vs build OpenSans (17%); body "Menu": source OpenSans→sys vs build OpenSans (22%); body "|": source OpenSans→sys vs build OpenSans (160%); body "|": source OpenSans→sys vs build OpenSans (160%); body "|": source OpenSans→sys vs build OpenSans (160%); body "Search": source OpenSans→sys vs build OpenSans (20%) (+60 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟠 FONT FORK [footer]: 18 matched line(s) render a DIFFERENT face: cta "my.SNHU Login": source OpenSans→sys vs build OpenSans (18%); cta "Academic Catalogs": source OpenSans→sys vs build OpenSans (19%); cta "University Store": source OpenSans→sys vs build OpenSans (19%); cta "Admission Portal Login": source OpenSans→sys vs build OpenSans (17%); cta "Athletics": source OpenSans→sys vs build OpenSans (22%); cta "International": source OpenSans→sys vs build OpenSans (19%); cta "Employment": source OpenSans→sys vs build OpenSans (21%); cta "Library": source OpenSans→sys vs build OpenSans (11%) (+10 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING TITLE [main]: source <a> title="Continue to the Online Application" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Continue to the International Application" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Continue to the Campus Admission page" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

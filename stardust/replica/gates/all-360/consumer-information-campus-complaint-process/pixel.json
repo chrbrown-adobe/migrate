@@ -1,0 +1,269 @@
+{
+  "a": "stardust/replica/gates/all-360/consumer-information-campus-complaint-process/origin.png",
+  "b": "stardust/replica/gates/all-360/consumer-information-campus-complaint-process/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3057,
+    "mode": "overlap"
+  },
+  "heightDelta": 18,
+  "differingPixels": 83619,
+  "pct": 7.6,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/consumer-information-campus-complaint-process/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 12.92,
+  "textBoxes": 104,
+  "textPixels": 438121,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3057,
+      "pct": 34.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.19,
+    "differingPixels": 24300,
+    "compared": {
+      "width": 360,
+      "height": 3077,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 868,
+        "shift": -6,
+        "cumulative": -6
+      },
+      {
+        "y": 1159,
+        "shift": -3,
+        "cumulative": -9
+      },
+      {
+        "y": 1187,
+        "shift": -3,
+        "cumulative": -12
+      },
+      {
+        "y": 1214,
+        "shift": -3,
+        "cumulative": -15
+      },
+      {
+        "y": 1259,
+        "shift": -2,
+        "cumulative": -17
+      },
+      {
+        "y": 1316,
+        "shift": -1,
+        "cumulative": -18
+      },
+      {
+        "y": 1372,
+        "shift": 1,
+        "cumulative": -17
+      },
+      {
+        "y": 1452,
+        "shift": -1,
+        "cumulative": -18
+      },
+      {
+        "y": 1539,
+        "shift": 1,
+        "cumulative": -17
+      },
+      {
+        "y": 2699,
+        "shift": -1,
+        "cumulative": -18
+      }
+    ],
+    "maxOffset": 18,
+    "totalShift": 22,
+    "insertedRows": 2,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.2,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.1,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 11
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.9,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.9,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3075,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/consumer-information-campus-complaint-process/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 31,
+    "totalShift": 22,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/campus-complaint-process",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/campus-complaint-process",
+      "source": "https://www.snhu.edu/consumer-information/campus-complaint-process",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7d4307e16c41e02c",
+      "options": "bf5047b0a5c65691",
+      "reference": "6af824b416e70c15",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0c289896a94bd303",
+      "instruments": "5014c7b0f991df80",
+      "page content": "45386d968ec92a84",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block link-card": "e7d4c274f4f7550c"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 58,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 58,
+          "controls": 43,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T18:15:59.629Z"
+  }
+}

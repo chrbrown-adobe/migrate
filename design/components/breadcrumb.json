@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "breadcrumb",
+  "title": "Breadcrumb",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "trail",
+      "selector": "nav ol",
+      "description": "the ordered trail"
+    },
+    {
+      "part": "crumb",
+      "selector": "li",
+      "repeats": true,
+      "description": "one parent link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "crumbs",
+      "type": "list",
+      "part": "crumb",
+      "description": "one link per row or list item, outermost first",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

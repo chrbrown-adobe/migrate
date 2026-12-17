@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-15T19:54:13.493Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-15T20:00:41.177Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-15T20:11:27.446Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3 met every pass-bar item (pixel 1.26%, |dh| 1px, content-diff 0 red / 0 nothing-lost, visual-diff none, Clipped 0, units 32 compared 0 off, overflow ok, chrome bands header 0.12% / footer 1.19%); gate.sh exit 2 came only from chrome-parity ICON (live logo sits ~0.7px lower: source .navbar-brand box model). Fixed after the cap (tpl-classic .brand margin/padding/line-height lifted) and verified build-side with no live hit: chrome-parity vs live-snapshot.json exit 0, pixel-compare vs baseline.png 0.00% (build-postcap.png / diff-postcap.png), source-spec compare exit 0.",
+          "at": "2026-12-15T20:15:58.185Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T01-44-03-355Z",
+          "at": "2026-12-16T01:47:06.452Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T01-53-28-275Z",
+          "at": "2026-12-16T01:56:27.716Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T01-59-30-253Z",
+          "at": "2026-12-16T02:02:31.001Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T17-53-21-292Z",
+          "at": "2026-12-16T19:12:53.177Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

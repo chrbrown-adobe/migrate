@@ -1,0 +1,103 @@
+/* transfer-credit calculator (program template) */
+
+/* stylelint-disable no-descending-specificity */
+.calculator {
+  max-width: 383px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.calculator .calculator-title h3 {
+  font-size: var(--fs-h2);
+  font-weight: 400;
+  line-height: 1.25;
+  color: #0b589f;
+}
+
+.calculator .calculator-amount {
+  padding-bottom: 1.25rem;
+  font-size: var(--fs-h1);
+  font-weight: 640;
+  line-height: 1.25;
+  color: #0b589f;
+}
+
+.calculator .calculator-amount p {
+  margin: 0;
+}
+
+.calculator .calculator-steps {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  max-width: 350px;
+  height: 0.5rem;
+  margin: 1rem auto 3.5rem;
+  padding: 0;
+  border: 0;
+  background-color: #c3c6ca;
+}
+
+.calculator .calculator-steps > div {
+  position: relative;
+  width: 1rem;
+}
+
+.calculator .calculator-steps > div:first-of-type {
+  margin-left: -1px;
+}
+
+.calculator .calculator-steps input {
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  border: 2px solid #c3c6ca;
+  border-radius: 50%;
+  background-color: var(--paleblue);
+  font: inherit;
+  appearance: none;
+  cursor: pointer;
+}
+
+.calculator .calculator-steps input:hover {
+  border-color: var(--brightblue);
+  background-color: #fff;
+}
+
+.calculator .calculator-steps input:checked {
+  top: -6px;
+  width: 20px;
+  height: 20px;
+  border: 0.625rem solid var(--brightblue);
+}
+
+.calculator .calculator-steps label {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-size: 80%;
+  line-height: 1.53;
+  color: var(--text-muted);
+}
+
+.calculator .calculator-steps label p {
+  margin: 0;
+}
+
+.calculator .calculator-note {
+  padding: 1rem 1rem 0;
+  font-size: 80%;
+  line-height: 1.53;
+  color: var(--text-muted);
+  text-align: left;
+}
+
+.calculator .calculator-note p {
+  margin-bottom: 1rem;
+}
+
+main > .section:not(.ink) .calculator strong {
+  color: var(--text-strong);
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "accordion",
+  "title": "Accordion",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "classic",
+      "class": "classic"
+    },
+    {
+      "name": "faq",
+      "class": "faq"
+    },
+    {
+      "name": "program",
+      "class": "program"
+    },
+    {
+      "name": "references",
+      "class": "references"
+    },
+    {
+      "name": "open",
+      "class": "open",
+      "description": "static ai-at-snhu: the source serves the first item expanded"
+    }
+  ]
+}

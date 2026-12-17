@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T11-36-56-629Z",
+          "at": "2026-12-16T12:01:23.422Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T12-53-02-110Z",
+          "at": "2026-12-16T12:58:45.907Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T13-15-45-723Z",
+          "at": "2026-12-16T13:20:10.686Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T13-25-39-559Z",
+          "at": "2026-12-16T13:27:03.426Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T14-29-31-619Z",
+          "at": "2026-12-16T14:43:00.046Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T14-45-44-423Z",
+          "at": "2026-12-16T14:57:14.711Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T15-44-15-708Z",
+          "at": "2026-12-16T15:45:15.943Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T15-51-12-770Z",
+          "at": "2026-12-16T16:02:10.058Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "instrument defect: unit-family pairing (evidence units-family-defect.json in this gate dir); rounds 2-3 failed on the static-deck-panels selector, round 4 was the first with a correct family",
+          "at": "2026-12-16T13:25:35.982Z",
+          "counted": 3
+        },
+        {
+          "decision": "accept-residual",
+          "reason": "units off 7 at the round cap (extended round 5): bleed-card titles 28/34 vs source 22/26 and the stat labels' box (p vs inline span.h6, dx -7..-12, dw +14..25); pixel aligned within bar, Δh -92 (1.7 %), content 0/0, clip 0; both deltas addressed in 19f9063 (bleed h3 22/26 from 992px, inline stat label) — unmeasured at 1440 because the cap is spent",
+          "at": "2026-12-16T13:27:50.960Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

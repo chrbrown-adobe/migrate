@@ -1,0 +1,848 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T19:21:52.079Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.live",
+    "edsHostOverride": null,
+    "only": [
+      "about-us-ai-at-snhu",
+      "about-us-faculty-at-snhu",
+      "about-us-leadership-and-history",
+      "about-us-social-impact",
+      "online-degrees-computer-science",
+      "online-degrees-math-and-science",
+      "online-degrees-stem"
+    ]
+  },
+  "totals": {
+    "pages": 7,
+    "pass": 7,
+    "pixelOnlyPass": 7,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 3,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 5,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 7
+  },
+  "rows": [
+    {
+      "slug": "about-us-ai-at-snhu",
+      "path": "/about-us/ai-at-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.67,
+      "textPct": 8.95,
+      "heightDelta": 12,
+      "originH": 11155,
+      "edsH": 11143,
+      "alignedPct": 0.41,
+      "alignedUsed": true,
+      "totalShift": 20,
+      "steps": [
+        {
+          "y": 427,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 6904,
+          "shift": -16,
+          "cumulative": -15
+        },
+        {
+          "y": 10199,
+          "shift": 2,
+          "cumulative": -13
+        },
+        {
+          "y": 11066,
+          "shift": 1,
+          "cumulative": -12
+        }
+      ],
+      "offsetBound": 112,
+      "offsetTolerance": 557,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "8000-8500:39.2%",
+        "8500-9000:23.2%",
+        "11000-11143:15.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "path": "/about-us/faculty-at-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.96,
+      "textPct": 9.63,
+      "heightDelta": -8,
+      "originH": 4289,
+      "edsH": 4297,
+      "alignedPct": 0.73,
+      "alignedUsed": true,
+      "totalShift": 10,
+      "steps": [
+        {
+          "y": 1300,
+          "shift": 8,
+          "cumulative": 8
+        },
+        {
+          "y": 2384,
+          "shift": 1,
+          "cumulative": 9
+        },
+        {
+          "y": 2537,
+          "shift": -1,
+          "cumulative": 8
+        }
+      ],
+      "offsetBound": 43,
+      "offsetTolerance": 214,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OswaldFallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:20.5%",
+        "2000-2500:18.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "path": "/about-us/leadership-and-history",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.49,
+      "textPct": 1.95,
+      "heightDelta": 0,
+      "originH": 2722,
+      "edsH": 2722,
+      "alignedPct": 0.42,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 1443,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1496,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 27,
+      "offsetTolerance": 136,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OswaldFallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "about-us-social-impact",
+      "path": "/about-us/social-impact",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.07,
+      "textPct": 14.15,
+      "heightDelta": -13,
+      "originH": 10424,
+      "edsH": 10437,
+      "alignedPct": 1.73,
+      "alignedUsed": true,
+      "totalShift": 33,
+      "steps": [
+        {
+          "y": 1959,
+          "shift": 11,
+          "cumulative": 11
+        },
+        {
+          "y": 1999,
+          "shift": -1,
+          "cumulative": 10
+        },
+        {
+          "y": 2380,
+          "shift": -1,
+          "cumulative": 9
+        },
+        {
+          "y": 2697,
+          "shift": -1,
+          "cumulative": 8
+        },
+        {
+          "y": 3540,
+          "shift": -1,
+          "cumulative": 7
+        },
+        {
+          "y": 4246,
+          "shift": -1,
+          "cumulative": 6
+        },
+        {
+          "y": 4509,
+          "shift": -1,
+          "cumulative": 5
+        },
+        {
+          "y": 5310,
+          "shift": -1,
+          "cumulative": 4
+        },
+        {
+          "y": 5916,
+          "shift": -1,
+          "cumulative": 3
+        },
+        {
+          "y": 6233,
+          "shift": -1,
+          "cumulative": 2
+        },
+        {
+          "y": 8328,
+          "shift": -1,
+          "cumulative": 1
+        },
+        {
+          "y": 8691,
+          "shift": 1,
+          "cumulative": 2
+        }
+      ],
+      "offsetBound": 104,
+      "offsetTolerance": 521,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:19.4%",
+        "2500-3000:19.2%",
+        "3000-3500:17.2%",
+        "4000-4500:15.9%",
+        "4500-5000:19.2%",
+        "5000-5500:18.4%",
+        "5500-6000:19.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-computer-science",
+      "path": "/online-degrees/computer-science",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.61,
+      "textPct": 13.42,
+      "heightDelta": -46,
+      "originH": 6464,
+      "edsH": 6510,
+      "alignedPct": 2.73,
+      "alignedUsed": true,
+      "totalShift": 106,
+      "steps": [
+        {
+          "y": 876,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1135,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 1775,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 2035,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 2294,
+          "shift": -4,
+          "cumulative": -12
+        },
+        {
+          "y": 2833,
+          "shift": 73,
+          "cumulative": 61
+        },
+        {
+          "y": 3006,
+          "shift": 1,
+          "cumulative": 62
+        },
+        {
+          "y": 3854,
+          "shift": -16,
+          "cumulative": 46
+        },
+        {
+          "y": 4063,
+          "shift": -1,
+          "cumulative": 45
+        },
+        {
+          "y": 4213,
+          "shift": 1,
+          "cumulative": 46
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 323,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 106px total, largest step 73px (strict bound 65px, tolerance 323px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 5,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:24.1%",
+        "3500-4000:23%",
+        "4000-4500:16.6%",
+        "4500-5000:16.1%",
+        "5000-5500:19.1%",
+        "5500-6000:16.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-math-and-science",
+      "path": "/online-degrees/math-and-science",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.84,
+      "textPct": 15.81,
+      "heightDelta": 12,
+      "originH": 5243,
+      "edsH": 5231,
+      "alignedPct": 0.7,
+      "alignedUsed": true,
+      "totalShift": 14,
+      "steps": [
+        {
+          "y": 427,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1297,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 2761,
+          "shift": -4,
+          "cumulative": -7
+        },
+        {
+          "y": 3322,
+          "shift": -4,
+          "cumulative": -11
+        },
+        {
+          "y": 5242,
+          "shift": -1,
+          "cumulative": -12
+        }
+      ],
+      "offsetBound": 52,
+      "offsetTolerance": 262,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-stem",
+      "path": "/online-degrees/stem",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.28,
+      "textPct": 15.53,
+      "heightDelta": 35,
+      "originH": 7686,
+      "edsH": 7651,
+      "alignedPct": 1.34,
+      "alignedUsed": true,
+      "totalShift": 35,
+      "steps": [
+        {
+          "y": 1308,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 3012,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 4169,
+          "shift": -4,
+          "cumulative": -12
+        },
+        {
+          "y": 4489,
+          "shift": -4,
+          "cumulative": -16
+        },
+        {
+          "y": 6763,
+          "shift": -18,
+          "cumulative": -34
+        },
+        {
+          "y": 7685,
+          "shift": -1,
+          "cumulative": -35
+        }
+      ],
+      "offsetBound": 77,
+      "offsetTolerance": 384,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:23.4%",
+        "7500-7651:23.6%"
+      ],
+      "error": null
+    }
+  ]
+}

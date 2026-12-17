@@ -1,0 +1,616 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:07:03.733Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/about-us/faqs",
+  "at": "2026-12-16T10:34:06.186Z",
+  "docH": 3936
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/about-us/faqs",
+  "at": "2026-12-16T18:07:03.645Z",
+  "docH": 3904
+ },
+ "results": [
+  {
+   "sel": ".related-links .link-list > li=.link-card .link-card-body li",
+   "family": null,
+   "required": true,
+   "originMatches": 10,
+   "edsMatches": 10,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:accreditations",
+       "role": "link",
+       "text": "accreditations",
+       "edsText": "accreditations",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 116,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 116,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2726,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2694,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:leadership & history",
+       "role": "link",
+       "text": "leadership & history",
+       "edsText": "leadership & history",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 167,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 167,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2761,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2729,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:you belong here",
+       "role": "link",
+       "text": "you belong here",
+       "edsText": "you belong here",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 132,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 132,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2797,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2765,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:why snhu",
+       "role": "link",
+       "text": "why snhu",
+       "edsText": "why snhu",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 85,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 85,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2832,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2800,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:contact us",
+       "role": "link",
+       "text": "contact us",
+       "edsText": "contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 87,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 87,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2867,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2835,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:social impact",
+       "role": "link",
+       "text": "social impact",
+       "edsText": "social impact",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 107,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 107,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2902,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2870,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:newsroom",
+       "role": "link",
+       "text": "newsroom",
+       "edsText": "newsroom",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 87,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 87,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2937,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2905,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:alumni & giving",
+       "role": "link",
+       "text": "alumni & giving",
+       "edsText": "alumni & giving",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 128,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 128,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2973,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2941,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

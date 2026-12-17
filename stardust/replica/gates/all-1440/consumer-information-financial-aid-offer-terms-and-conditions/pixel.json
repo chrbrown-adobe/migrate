@@ -1,0 +1,536 @@
+{
+  "a": "stardust/replica/gates/all-1440/consumer-information-financial-aid-offer-terms-and-conditions/origin.png",
+  "b": "stardust/replica/gates/all-1440/consumer-information-financial-aid-offer-terms-and-conditions/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 16497,
+    "mode": "overlap"
+  },
+  "heightDelta": -5,
+  "differingPixels": 627336,
+  "pct": 2.64,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/consumer-information-financial-aid-offer-terms-and-conditions/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 9.41,
+  "textBoxes": 573,
+  "textPixels": 6245975,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 5
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 4.1
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 3.1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 2.2
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 3.2
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 3.9
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 4.2
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 2.7
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0.4
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 2.6
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 3.5
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 4
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 4
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 5.1
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 4.2
+    },
+    {
+      "y0": 15500,
+      "y1": 16000,
+      "pct": 4.6
+    },
+    {
+      "y0": 16000,
+      "y1": 16497,
+      "pct": 3.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.26,
+    "differingPixels": 62092,
+    "compared": {
+      "width": 1440,
+      "height": 16506,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4885,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 4971,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 5051,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 5478,
+        "shift": 7,
+        "cumulative": 5
+      },
+      {
+        "y": 13151,
+        "shift": -1,
+        "cumulative": 4
+      },
+      {
+        "y": 13253,
+        "shift": 1,
+        "cumulative": 5
+      }
+    ],
+    "maxOffset": 5,
+    "totalShift": 13,
+    "insertedRows": 9,
+    "deletedRows": 4,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.1,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.2,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.4,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.2,
+        "unaligned": 5
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 4
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.4,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.1,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.1,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.3,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0.2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.3,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.2,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0.4,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0.2,
+        "unaligned": 4
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 0.3,
+        "unaligned": 4
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0.3,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 0,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 15500,
+        "y1": 16000,
+        "pct": 0.4,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 16000,
+        "y1": 16497,
+        "pct": 0,
+        "unaligned": 3.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/consumer-information-financial-aid-offer-terms-and-conditions/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 165,
+    "totalShift": 13,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/consumer-information/financial-aid-offer-terms-and-conditions",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/consumer-information/financial-aid-offer-terms-and-conditions",
+      "source": "https://www.snhu.edu/consumer-information/financial-aid-offer-terms-and-conditions",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7d4307e16c41e02c",
+      "options": "265604962c73fc4a",
+      "reference": "74234e98afe7498f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0308ea141eef1fc9",
+      "instruments": "5014c7b0f991df80",
+      "page content": "060a2e605329baf4",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block link-card": "e7d4c274f4f7550c",
+      "block table": "0738ef052ee5599b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 317,
+          "controls": 58,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 317,
+          "controls": 54,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T18:09:37.947Z"
+  }
+}

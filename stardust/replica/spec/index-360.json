@@ -1,0 +1,431 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-15T16:21:25.294Z",
+  "url": "https://www.snhu.edu/",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.snhu.edu/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 11746,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Inter, Inter-fallback, sans-serif",
+    "n": 110
+   }
+  ],
+  "loadedFaces": [
+   "Inter 100 900 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/27.2 400 Inter",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 33,
+    "roles": {
+     "p": 16,
+     "div": 6,
+     "button": 11
+    },
+    "sample": "Gain real-world experience to help yourself stand out to future employers"
+   },
+   {
+    "key": "16/27.2 700 Inter",
+    "fontSize": 16,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 22,
+    "roles": {
+     "link": 20,
+     "strong": 1,
+     "b": 1
+    },
+    "sample": "Keyon Tuiteleleapaga"
+   },
+   {
+    "key": "25/31.25 640 Inter",
+    "fontSize": 25,
+    "lineHeight": 31.25,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "h2": 4,
+     "h3": 9
+    },
+    "sample": "Career-focused"
+   },
+   {
+    "key": "31.25/39.06 640 Inter",
+    "fontSize": 31.25,
+    "lineHeight": 39.06,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "h2": 11
+    },
+    "sample": "Pursue your dream job"
+   },
+   {
+    "key": "16/19.2 640 Inter",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 11
+    },
+    "sample": "Skip to main content"
+   },
+   {
+    "key": "20/25 640 Inter",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "div": 1,
+     "h2": 7
+    },
+    "sample": "If I was back at the beginning, I’d choose SNHU all over again."
+   },
+   {
+    "key": "29.06/29.06 400 Inter",
+    "fontSize": 29.06,
+    "lineHeight": 29.06,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 3
+    },
+    "sample": "|"
+   },
+   {
+    "key": "12.8/19.58 400 Inter",
+    "fontSize": 12.8,
+    "lineHeight": 19.58,
+    "fontWeight": "400",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "small": 3
+    },
+    "sample": "Business | 8min Read"
+   },
+   {
+    "key": "12/13.2 640 Inter",
+    "fontSize": 12,
+    "lineHeight": 13.2,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Request Info"
+   },
+   {
+    "key": "39.06/48.83 640 Inter",
+    "fontSize": 39.06,
+    "lineHeight": 48.83,
+    "fontWeight": "640",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Get your degree, your way"
+   },
+   {
+    "key": "20/25 500 Inter",
+    "fontSize": 20,
+    "lineHeight": 25,
+    "fontWeight": "500",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "As an on-campus and online university, we offer the flexibility you need to suc…"
+   },
+   {
+    "key": "14/16 700 Inter",
+    "fontSize": 14,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "Inter",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Virtual Assistant"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 36, 78)",
+    "n": 34
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.72)",
+    "n": 28
+   },
+   {
+    "color": "rgb(32, 102, 162)",
+    "n": 19
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 10
+   },
+   {
+    "color": "rgb(230, 241, 250)",
+    "n": 6
+   },
+   {
+    "color": "rgb(10, 51, 112)",
+    "n": 3
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.55)",
+    "n": 3
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.9)",
+    "n": 3
+   },
+   {
+    "color": "rgb(253, 185, 19)",
+    "n": 2
+   },
+   {
+    "color": "rgb(209, 215, 223)",
+    "n": 1
+   },
+   {
+    "color": "rgb(245, 245, 245)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 15,
+    "n": 55
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":57,"background":"gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"header","firstText":"Skip to main content"},
+  {"i":1,"region":"main","y":57,"h":651,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.masthead-hero","firstText":"Get your degree, your way"},
+  {"i":2,"region":"main","y":708,"h":950,"background":"none","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4","firstText":"Career-focused"},
+  {"i":3,"region":"main","y":1657,"h":612,"background":"none","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4","firstText":"Pursue your dream job"},
+  {"i":4,"region":"main","y":2269,"h":685,"background":"rgb(0, 36, 78)","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4.bg-inkblue","firstText":"Learn on your schedule"},
+  {"i":5,"region":"main","y":2954,"h":788,"background":"none","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4","firstText":"Discover how SNHU can help you spend less"},
+  {"i":6,"region":"main","y":3742,"h":624,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4.bg-gray","firstText":"What SNHU graduates are saying"},
+  {"i":7,"region":"main","y":4366,"h":792,"background":"none","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4","firstText":"Programs for every passion"},
+  {"i":8,"region":"main","y":5157,"h":1195,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4.bg-gray","firstText":"Recognized and respected for decades"},
+  {"i":9,"region":"main","y":6352,"h":1177,"background":"none","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4","firstText":"Faculty focused on your success"},
+  {"i":10,"region":"main","y":7530,"h":1066,"background":"rgb(0, 36, 78)","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4.bg-inkblue","firstText":"Learning that fits your life"},
+  {"i":11,"region":"main","y":8596,"h":1928,"background":"none","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4","firstText":"Frequently asked questions"},
+  {"i":12,"region":"main","y":10523,"h":275,"background":"rgb(0, 36, 78)","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4.bg-inkblue","firstText":"Ready to get started?"},
+  {"i":13,"region":"main","y":10798,"h":207,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":42,"selectorHint":"div.pb-spacing-4.bg-gray","firstText":"References"},
+  {"i":14,"region":"footer","y":11005,"h":741,"background":"rgb(239, 239, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"my.SNHU Login"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip to main content","x":2,"y":2,"w":64,"h":24,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"#main-content","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Southern New Hampshire University","x":15,"y":17,"w":90,"h":27,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,90],"src":"https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545","href":"/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Request Info","x":106,"y":8,"w":62,"h":40,"fontFamily":"Inter","fontSize":12,"lineHeight":13.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"/admission/request-information","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Apply Now","x":167,"y":8,"w":54,"h":40,"fontFamily":"Inter","fontSize":12,"lineHeight":13.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"#ModalCardDeck","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"SNHU Campus","x":221,"y":8,"w":69,"h":40,"fontFamily":"Inter","fontSize":12,"lineHeight":13.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2,"href":"https://campus.snhu.edu/","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":21,"w":25,"h":3,"fontFamily":"Inter","fontSize":29.06,"lineHeight":29.06,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":29,"w":25,"h":3,"fontFamily":"Inter","fontSize":29.06,"lineHeight":29.06,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":"button","text":"|","x":314,"y":37,"w":25,"h":3,"fontFamily":"Inter","fontSize":29.06,"lineHeight":29.06,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Virtual Assistant","x":211,"y":819,"w":120,"h":49,"fontFamily":"Inter","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(245, 245, 245)","lines":2,"scroll":"fixed 819"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"A Collage of SNHU students","x":0,"y":57,"w":360,"h":270,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[2350,1000],"src":"https://www.snhu.edu/-/media/images/testing/deg-homepage-masthead.jpg?h=1000&iar=0&w=2350&hash=C14FE276FC378086269F853AEC2461D1"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Get your degree, your way","x":26,"y":303,"w":308,"h":98,"fontFamily":"Inter","fontSize":39.06,"lineHeight":48.83,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"As an on-campus and online university, we offer the flexibility you need to suc…","x":26,"y":417,"w":308,"h":75,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(209, 215, 223)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Find a Program","x":26,"y":524,"w":308,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/program-finder"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Request Info","x":26,"y":585,"w":308,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/admission/request-information"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Icon of hands shaking and a briefcase","x":15,"y":766,"w":330,"h":143,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1250,542],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/homepage-icons-career-focused.png?h=542&w=1250&hash=6831EA09ACA0E8C90DF5B0AC338CA506"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Career-focused","x":15,"y":921,"w":330,"h":39,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Gain real-world experience to help yourself stand out to future employers","x":15,"y":968,"w":330,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Icon of a thumbs up and money","x":15,"y":1054,"w":330,"h":143,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1250,542],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/homepage-icons-affordable.png?h=542&w=1250&hash=10B9DDA042EC03941A512A1CA82AC56D"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Affordable","x":15,"y":1209,"w":330,"h":39,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Enjoy some of the most affordable tuition rates in the nation","x":15,"y":1256,"w":330,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"Icon of two arrows pointed in opposite directions","x":15,"y":1343,"w":330,"h":143,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1250,542],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/homepage-icons-transfer-friendly.png?h=542&w=1250&hash=5F65663FDD68D53D07911A6811C9609C"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Transfer-friendly","x":15,"y":1498,"w":330,"h":39,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Save time and money by transferring up to 90 academic, military or experiential…","x":15,"y":1545,"w":330,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Learn anywhere. | SNHU Commercial :60 (12/30/24)","x":15,"y":1699,"w":330,"h":186,"fit":"cover","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/video-thumbnail-jean"},
+  {"section":3,"region":"main","kind":"image","tag":"iframe","role":null,"text":"Learn anywhere. | SNHU Commercial :60 (12/30/24)","x":15,"y":1699,"w":330,"h":186,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"src":"https://www.youtube.com/embed/jUTfclVc0J0?rel=0&enablejsapi=1&origin=https%3A%2F%2Fwww.snhu.edu"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Pursue your dream job","x":15,"y":1917,"w":330,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Our programs are constantly updated to match the demands of today's workforce, …","x":15,"y":1964,"w":330,"h":190,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":7},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"View All Programs","x":15,"y":2166,"w":207,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/program-finder"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Learn on your schedule","x":15,"y":2311,"w":330,"h":78,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"With no set class times and multiple term starts per year, SNHU makes it easy t…","x":15,"y":2405,"w":330,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Online term starts","x":15,"y":2562,"w":330,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(253, 185, 19)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Undergraduate: January 4, 2027 Graduate: March 1, 2027","x":15,"y":2601,"w":330,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(230, 241, 250)","lines":2},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Apply now","x":15,"y":2668,"w":330,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"/admission/apply-now/application"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Campus term starts","x":15,"y":2745,"w":330,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(253, 185, 19)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Undergraduate and graduate: January 4, 2027","x":15,"y":2784,"w":330,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(230, 241, 250)","lines":2},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Apply now","x":15,"y":2851,"w":330,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"https://campus.snhu.edu/admission"},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Discover how SNHU can help you spend less","x":15,"y":3012,"w":330,"h":117,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Affordability is at the heart of what we do. For example, earning a bachelor’s …","x":15,"y":3137,"w":330,"h":163,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":6},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Plus, you could save even more by transferring up to 90 credits – something 68%…","x":15,"y":3316,"w":330,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"See More Ways to Save","x":15,"y":3437,"w":246,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/tuition-and-financial-aid/online"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":null,"text":"Affordable College Tuition","x":15,"y":3514,"w":330,"h":186,"fit":"cover","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"natural":[1000,532],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/video-thumbnail-affordable"},
+  {"section":5,"region":"main","kind":"image","tag":"iframe","role":null,"text":"Affordable College Tuition | SNHU Online","x":15,"y":3514,"w":330,"h":186,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"src":"https://www.youtube.com/embed/8Nq8tlQW4DA?rel=0&enablejsapi=1&origin=https%3A%2F%2Fwww.snhu.edu"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What SNHU graduates are saying","x":15,"y":3784,"w":330,"h":63,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"button","text":"Keyon Tuiteleleapaga '22 '24G, BA in Human Services & MS in Psychology graduate.","x":15,"y":3862,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[1200,800],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/keyon-tuiteleleapaga-hp-testimonial.jpg?h=800&w=1200&hash=AFFFAFC35DEC0061A9DB6E35F4BECC07"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"button","text":"Ali Lamoureux '22, BS in Healthcare Administration student.","x":79,"y":3862,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[1200,800],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/ali-lamoureux-hp-testimonial.jpg?h=800&w=1200&hash=77DFE4B7F329678B4833BBE5667915C4"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"button","text":"Fatma Pease Salem '19, MA in Clinical Mental Health Counseling student","x":144,"y":3862,"w":44,"h":44,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[1200,800],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/fatma-pease-salem-hp-testimonial.jpg?h=800&w=1200&hash=00E70DF35F1A4EFCA884733E96C193FD"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"Keyon Tuiteleleapaga '22 '24G, BA in Human Services & MS in Psychology graduate.","x":15,"y":3932,"w":330,"h":248,"fit":"cover","shape":{"pos":"50% 50%","r":"8px"},"natural":[1200,800],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/keyon-tuiteleleapaga-hp-testimonial.jpg?h=800&w=1200&hash=AFFFAFC35DEC0061A9DB6E35F4BECC07"},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":null,"text":"If I was back at the beginning, I’d choose SNHU all over again.","x":15,"y":4206,"w":330,"h":91,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Keyon Tuiteleleapaga","x":31,"y":4300,"w":167,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1,"href":"/about-us/newsroom/social-sciences/snhu-spotlight-keyon-tuiteleleapaga"},
+  {"section":6,"region":"main","kind":"text","tag":"strong","role":null,"text":"'22 '24G","x":198,"y":4300,"w":71,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.9)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Programs for every passion","x":15,"y":4424,"w":330,"h":78,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"From aeronautical engineering to sociology and beyond, SNHU helps students turn…","x":15,"y":4510,"w":330,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":4},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore All Areas of Study","x":15,"y":4631,"w":266,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/program-finder"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"h2","text":"Business & MBA","x":31,"y":4838,"w":104,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2,"href":"/online-degrees/business"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Jean Besson, 2014 graduate of the online bachelor's in business administration …","x":15,"y":4708,"w":157,"h":130,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[328,246],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/clickable-card-image-1.png?h=246&w=328&hash=8D13DB98BB15882F02AAFEA872766284"},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":148,"y":4716,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[157,196]}},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"h2","text":"Technology","x":204,"y":4838,"w":111,"h":24,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1,"href":"/online-degrees/technology-engineering"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Two workers wearing hard hats and high visibility vests looking at a constructi…","x":188,"y":4708,"w":157,"h":130,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[388,291],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/clickable-card-image-2.png?h=291&w=388&hash=B3F11E7DA408E8A4733C2B150AD8BCE2"},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":321,"y":4716,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[157,196]}},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"h2","text":"Social Sciences","x":31,"y":5049,"w":87,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2,"href":"/online-degrees/social-sciences"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"An SNHU student holding a pen while looking at a laptop at home.","x":15,"y":4920,"w":157,"h":130,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[404,303],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/clickable-card-image-3.png?h=303&w=404&hash=1F8CF055F1C63A7F323A317536175088"},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":148,"y":4928,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[157,196]}},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"h2","text":"Nursing & Healthcare","x":204,"y":5049,"w":104,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2,"href":"/online-degrees/health"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":null,"text":"Kristina Libby, 2017 graduate of SNHU’s BS in nursing program, smiling while we…","x":188,"y":4920,"w":157,"h":130,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[328,246],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/clickable-card-image-4.png?h=246&w=328&hash=FC668DA368DC5A95E84757490E9D3ABE"},
+  {"section":7,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":321,"y":4928,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[157,196]}},
+  {"section":8,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Recognized and respected for decades","x":15,"y":5199,"w":330,"h":78,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":2},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Education you can count on","x":32,"y":5352,"w":296,"h":63,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"SNHU is accredited by the institutional accreditor the New England Commission o…","x":32,"y":5430,"w":296,"h":190,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":7},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Discover why accreditation matters","x":32,"y":5639,"w":275,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accreditations"},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"NECHE Logo","x":32,"y":5680,"w":133,"h":133,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://www.snhu.edu/-/media/images/logos/accreditation/neche.png"},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"Best Colleges - Most Innovative 2026 badge from U.S. News & World Report","x":195,"y":5680,"w":133,"h":127,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,381],"src":"https://www.snhu.edu/-/media/images/logos/accreditation/best-colleges-most-innovative-homepage.png"},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Supporting military since WWII","x":32,"y":5861,"w":296,"h":63,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"We offer tuition discounts to active duty and their spouses, National Guard and…","x":32,"y":5939,"w":296,"h":163,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":6},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"See how we can serve you","x":32,"y":6121,"w":205,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/student-experience/military-student-experience"},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"Military Times 2024 'Best for Vets: Colleges' logo.","x":32,"y":6161,"w":133,"h":133,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,300],"src":"https://www.snhu.edu/-/media/images/logos/military-logos/best-for-vets-2024.png"},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"Military Friendly School '25-26 Gold Badge","x":195,"y":6161,"w":133,"h":133,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[600,600],"src":"https://www.snhu.edu/-/media/images/logos/military-logos/military-friendly-school-badge-25-26.png"},
+  {"section":9,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Faculty focused on your success","x":15,"y":6394,"w":330,"h":78,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Our educators have years of experience behind them – and now they're focused on…","x":15,"y":6489,"w":330,"h":245,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":9},
+  {"section":9,"region":"main","kind":"image","tag":"img","role":null,"text":"Dr. Josh Garrin","x":15,"y":6781,"w":120,"h":120,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[440,440],"src":"https://www.snhu.edu/-/media/images/blog-image/josh-garrin-blog.jpg?h=440&w=440&hash=BE5F0BC993F00832DC44197FCE5087C4"},
+  {"section":9,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Dr. Josh Garrin","x":165,"y":6781,"w":180,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Associate Dean of Psychology","x":165,"y":6828,"w":180,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"Read Dr. Garrin's Q&A","x":165,"y":6902,"w":169,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/newsroom/social-sciences/academic-spotlight-josh-garrin"},
+  {"section":9,"region":"main","kind":"image","tag":"img","role":null,"text":"Dr. James Winfield, Associate Dean of Academic Strategy Management","x":15,"y":6974,"w":120,"h":120,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[160,160],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/james-winfield-card-image-resize.jpg?h=160&w=160&hash=CB20995F0F5EE38060226ACE5B829452"},
+  {"section":9,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Dr. James Winfield","x":165,"y":6974,"w":180,"h":63,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Associate Dean of Academic Strategy Management","x":165,"y":7053,"w":180,"h":82,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":3},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"Read Dr. Winfield’s Q&A","x":165,"y":7153,"w":146,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/about-us/newsroom/education/academic-spotlight-james-winfield"},
+  {"section":9,"region":"main","kind":"image","tag":"img","role":null,"text":"Dr. Jolivette Wallace, Associate Dean of Business","x":15,"y":7252,"w":120,"h":120,"fit":"fill","shape":{"pos":"50% 50%","r":"8px"},"natural":[160,160],"src":"https://www.snhu.edu/-/media/images/body-copy/homepage-images/jolivette-wallace-card-image-resize.jpg?h=160&w=160&hash=7C78B63417D54251985715ABB49D431F"},
+  {"section":9,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Dr. Jolivette Wallace","x":165,"y":7252,"w":180,"h":63,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"Associate Dean of Business","x":165,"y":7331,"w":180,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":9,"region":"main","kind":"control","tag":"a","role":"link","text":"Read Dr. Wallace's Q&A","x":165,"y":7404,"w":144,"h":47,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(32, 102, 162)","lines":2,"href":"/about-us/newsroom/business/snhu-spotlight-jolivette-wallace"},
+  {"section":10,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Learning that fits your life","x":15,"y":7588,"w":330,"h":78,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":10,"region":"main","kind":"image","tag":"img","role":null,"text":"The SNHU Online Experience","x":15,"y":7684,"w":330,"h":186,"fit":"cover","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"natural":[640,480],"src":"https://i.ytimg.com/vi/jii1zTIHMcc/sddefault.jpg"},
+  {"section":10,"region":"main","kind":"image","tag":"iframe","role":null,"text":"The SNHU Online Experience","x":15,"y":7684,"w":330,"h":186,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"src":"https://www.youtube.com/embed/jii1zTIHMcc?rel=0&enablejsapi=1&origin=https%3A%2F%2Fwww.snhu.edu"},
+  {"section":10,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Online","x":15,"y":7882,"w":330,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"No set class times, 24/7 coursework access, on-demand tutoring and tech support…","x":15,"y":7929,"w":330,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":4},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn Online","x":15,"y":8050,"w":164,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"/online-degrees"},
+  {"section":10,"region":"main","kind":"image","tag":"img","role":null,"text":"At SNHU, you’re one of us","x":15,"y":8127,"w":330,"h":186,"fit":"cover","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"natural":[640,480],"src":"https://i.ytimg.com/vi/Np-NrjaOOfo/sddefault.jpg"},
+  {"section":10,"region":"main","kind":"image","tag":"iframe","role":null,"text":"At SNHU, you’re one of us","x":15,"y":8127,"w":330,"h":186,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,186]},"src":"https://www.youtube.com/embed/Np-NrjaOOfo?rel=0&enablejsapi=1&origin=https%3A%2F%2Fwww.snhu.edu"},
+  {"section":10,"region":"main","kind":"text","tag":"h2","role":"h2","text":"On Campus","x":15,"y":8325,"w":330,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"div","role":null,"text":"Our 300-acre campus offers 70+ academic programs, state-of-the-art living and l…","x":15,"y":8372,"w":330,"h":109,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(230, 241, 250)","lines":4},
+  {"section":10,"region":"main","kind":"control","tag":"a","role":"link","text":"Learn On Campus","x":15,"y":8492,"w":204,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1,"href":"https://campus.snhu.edu/programs"},
+  {"section":11,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Frequently asked questions","x":15,"y":8638,"w":330,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 36, 78)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Are online universities legitimate?","x":15,"y":8685,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Is it more affordable to attend college online?","x":15,"y":8745,"w":330,"h":87,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"How much is an online degree?","x":15,"y":8832,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Are online college classes worth it?","x":15,"y":8893,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"Do employers take online degrees seriously?","x":15,"y":8953,"w":330,"h":87,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"How fast can I get a degree online?","x":15,"y":9040,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"How long is a college semester/term?","x":15,"y":9100,"w":330,"h":87,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"What's the easiest online degree to get?","x":15,"y":9188,"w":330,"h":87,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":2},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"What does nonprofit mean?","x":15,"y":9275,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"div","role":"button","text":"What’s the best online university?","x":15,"y":9335,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":11,"region":"main","kind":"text","tag":"h2","role":"h2","text":"The latest SNHU news","x":15,"y":9453,"w":330,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":11,"region":"main","kind":"control","tag":"a","role":"h2","text":"6 Jobs in Business Management to Consider","x":31,"y":9734,"w":240,"h":49,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":2,"href":"/about-us/newsroom/business/what-to-do-with-a-business-management-degree"},
+  {"section":11,"region":"main","kind":"text","tag":"small","role":null,"text":"Business | 8min Read","x":15,"y":9706,"w":330,"h":28,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":11,"region":"main","kind":"image","tag":"img","role":null,"text":"A blue SNHU folder and a pad of paper with a to-do list nearly complete","x":15,"y":9508,"w":330,"h":198,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/homepage-newsroom-teasers/business-management-degree-homepage-new.jpg?h=248&w=440&hash=262B880A179D3B0D83E3E79B782260C5"},
+  {"section":11,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":321,"y":9516,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,292]}},
+  {"section":11,"region":"main","kind":"control","tag":"a","role":"h2","text":"What Can You Do With a Master’s in Organizational Leadership?","x":31,"y":10042,"w":247,"h":74,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":3,"href":"/about-us/newsroom/business/advantages-online-masters-organizational-leadership"},
+  {"section":11,"region":"main","kind":"text","tag":"small","role":null,"text":"Business | 8min Read","x":15,"y":10014,"w":330,"h":28,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":11,"region":"main","kind":"image","tag":"img","role":null,"text":"Business professionals discussing the advantages of an online master's in organ…","x":15,"y":9816,"w":330,"h":198,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/homepage-newsroom-teasers/masters-organizational-leadership-homepage.jpg?h=248&w=440&hash=A1DD13E94001381EA6D331F4697DC273"},
+  {"section":11,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":321,"y":9824,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,317]}},
+  {"section":11,"region":"main","kind":"control","tag":"a","role":"h2","text":"MBA vs. Master’s in Management: Which is Right for You?","x":31,"y":10374,"w":273,"h":74,"fontFamily":"Inter","fontSize":20,"lineHeight":25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":3,"href":"/about-us/newsroom/business/mba-vs-masters-in-management"},
+  {"section":11,"region":"main","kind":"text","tag":"small","role":null,"text":"Business | 4min Read","x":15,"y":10347,"w":330,"h":28,"fontFamily":"Inter","fontSize":12.8,"lineHeight":19.58,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.55)","lines":1},
+  {"section":11,"region":"main","kind":"image","tag":"img","role":null,"text":"Two people seated at a table during a business meeting, having a discussion, wi…","x":15,"y":10149,"w":330,"h":198,"fit":"fill","shape":{"pos":"50% 50%","r":"5px 5px 0px 0px"},"natural":[440,248],"src":"https://www.snhu.edu/-/media/images/homepage-newsroom-teasers/mba-vs-ms-management-homepage.jpg?h=248&w=440&hash=AE016ACD512436F45B64ED3911CC211D"},
+  {"section":11,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":321,"y":10157,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"6px","by":[330,317]}},
+  {"section":12,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Ready to get started?","x":15,"y":10581,"w":330,"h":39,"fontFamily":"Inter","fontSize":31.25,"lineHeight":39.06,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":12,"region":"main","kind":"text","tag":"p","role":null,"text":"Our admission counselors are here to help you every step of the way.","x":15,"y":10628,"w":330,"h":54,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(230, 241, 250)","lines":2},
+  {"section":12,"region":"main","kind":"control","tag":"a","role":"link","text":"Request Info","x":98,"y":10695,"w":163,"h":45,"fontFamily":"Inter","fontSize":16,"lineHeight":19.2,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(10, 51, 112)","lines":1,"href":"/admission/request-information"},
+  {"section":13,"region":"main","kind":"text","tag":"h3","role":"h3","text":"References","x":15,"y":10840,"w":330,"h":31,"fontFamily":"Inter","fontSize":25,"lineHeight":31.25,"fontWeight":"640","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 36, 78)","lines":1},
+  {"section":13,"region":"main","kind":"control","tag":"div","role":"button","text":"Sources & citations","x":15,"y":10887,"w":330,"h":60,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"my.SNHU Login","x":107,"y":11021,"w":145,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://my.snhu.edu/"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Academic Catalogs","x":93,"y":11055,"w":175,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/admission/academic-catalogs"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"University Store","x":105,"y":11088,"w":149,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/university-store"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Admission Portal Login","x":79,"y":11122,"w":203,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://admission.snhu.edu/"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Athletics","x":133,"y":11155,"w":93,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://www.snhupenmen.com/landing/index"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"International","x":119,"y":11189,"w":123,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/international"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Employment","x":119,"y":11223,"w":121,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://jobs.snhu.edu"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Library","x":140,"y":11256,"w":79,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"https://campus.snhu.edu/student-life/library"},
+  {"section":14,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2026","x":0,"y":11323,"w":360,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":14,"region":"footer","kind":"text","tag":"b","role":null,"text":"Southern New Hampshire University","x":39,"y":11353,"w":282,"h":20,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.9)","lines":1},
+  {"section":14,"region":"footer","kind":"text","tag":"div","role":null,"text":"2500 North River Road","x":0,"y":11377,"w":360,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":14,"region":"footer","kind":"text","tag":"div","role":null,"text":"Manchester, NH 03106","x":0,"y":11404,"w":360,"h":27,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgba(0, 0, 0, 0.72)","lines":1},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact Us","x":125,"y":11463,"w":110,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/contact-us"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer Information","x":81,"y":11497,"w":199,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/consumer-information"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Site Map","x":134,"y":11531,"w":92,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/sitemap"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":113,"y":11564,"w":133,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility at SNHU","x":83,"y":11598,"w":193,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/about-us/accessibility"},
+  {"section":14,"region":"footer","kind":"control","tag":"a","role":"link","text":"SMS Terms & Conditions","x":72,"y":11631,"w":215,"h":34,"fontFamily":"Inter","fontSize":16,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(32, 102, 162)","lines":1,"href":"/privacy-policy/sms-terms-and-conditions"},
+  {"section":14,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":27,"y":11695,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.facebook.com/snhu"},
+  {"section":14,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":96,"y":11695,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.linkedin.com/school/snhu"},
+  {"section":14,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":165,"y":11695,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.youtube.com/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"},
+  {"section":14,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":235,"y":11695,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.instagram.com/snhu"},
+  {"section":14,"region":"footer","kind":"image","tag":"span","role":"link","text":"","x":304,"y":11695,"w":29,"h":29,"bg":true,"fit":"contain","src":"","href":"https://www.tiktok.com/@snhu"}
+ ]
+}

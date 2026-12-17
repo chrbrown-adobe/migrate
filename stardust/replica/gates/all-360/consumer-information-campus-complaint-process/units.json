@@ -1,0 +1,616 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:15:57.913Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/consumer-information/campus-complaint-process",
+  "at": "2026-12-16T10:49:25.620Z",
+  "docH": 3075
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/campus-complaint-process",
+  "at": "2026-12-16T18:15:57.817Z",
+  "docH": 3057
+ },
+ "results": [
+  {
+   "sel": ".related-links .link-list > li=.link-card .link-card-body li",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:financial aid offer terms and conditions",
+       "role": "link",
+       "text": "financial aid offer terms and conditions",
+       "edsText": "financial aid offer terms and conditions",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 236,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 236,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 1854,
+       "w": 290,
+       "h": 62
+      },
+      "eds": {
+       "x": 35,
+       "y": 1837,
+       "w": 290,
+       "h": 62
+      },
+      "dx": 0,
+      "dy": -17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:security reports jeanne clery",
+       "role": "link",
+       "text": "security reports jeanne clery",
+       "edsText": "security reports jeanne clery",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 236,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 236,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 1916,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 1899,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:state authorizations",
+       "role": "link",
+       "text": "state authorizations",
+       "edsText": "state authorizations",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 165,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 165,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 1951,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 1934,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:state distance education complaint proce",
+       "role": "link",
+       "text": "state distance education complaint process",
+       "edsText": "state distance education complaint process",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 286,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 286,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 1987,
+       "w": 290,
+       "h": 62
+      },
+      "eds": {
+       "x": 35,
+       "y": 1969,
+       "w": 290,
+       "h": 62
+      },
+      "dx": 0,
+      "dy": -18,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:title ix - sexual misconduct",
+       "role": "link",
+       "text": "title ix - sexual misconduct",
+       "edsText": "title ix - sexual misconduct",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 218,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 218,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2049,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2032,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:drug & alcohol policy",
+       "role": "link",
+       "text": "drug & alcohol policy",
+       "edsText": "drug & alcohol policy",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 170,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 170,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2084,
+       "w": 290,
+       "h": 35
+      },
+      "eds": {
+       "x": 35,
+       "y": 2067,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:non discrimination, equal access & equal",
+       "role": "link",
+       "text": "non discrimination, equal access & equal opportunity stateme",
+       "edsText": "non discrimination, equal access & equal opportunity stateme",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 282,
+        "h": 49
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 282,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2119,
+       "w": 290,
+       "h": 62
+      },
+      "eds": {
+       "x": 35,
+       "y": 2102,
+       "w": 290,
+       "h": 62
+      },
+      "dx": 0,
+      "dy": -17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "nav > ul.mb-spacing-0.list-unstyled > li"
+     },
+     "eds": {
+      "path": "nav.link-card-body > ul > li"
+     },
+     "rows": [
+      {
+       "key": "link:withdrawal & refunds policies",
+       "role": "link",
+       "text": "withdrawal & refunds policies",
+       "edsText": "withdrawal & refunds policies",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 2,
+        "w": 243,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 2,
+        "w": 243,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 35,
+       "y": 2182,
+       "w": 290,
+       "h": 27
+      },
+      "eds": {
+       "x": 35,
+       "y": 2164,
+       "w": 290,
+       "h": 35
+      },
+      "dx": 0,
+      "dy": -18,
+      "dw": 0,
+      "dh": 8
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,828 @@
+/* card decks (classic template): lifted from stardust/prototypes/classic.css (.deck) and
+   online-degrees-bachelors.css (.area, .tile, .profile, .story, .quotes) */
+.deck .deck-head {
+  display: flex;
+  padding: 1rem 0 0;
+}
+
+.deck .deck-head h2 {
+  margin: 0 0 0.15rem;
+}
+
+.deck .deck-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.deck .deck-cell {
+  display: flex;
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.deck .deck-card {
+  flex: 1 0 auto;
+  max-width: 100%;
+  margin: 1rem 0;
+}
+
+.deck .deck-foot {
+  padding: 0 0 1rem;
+}
+
+.deck .deck-card-media img {
+  display: block;
+  width: 100%;
+}
+
+.deck .deck-card-text p:last-child {
+  margin-bottom: 0;
+}
+
+.deck .deck-card-footer a.button {
+  margin: 0;
+}
+
+@media (width >= 576px) {
+  .deck:not(.quotes) {
+    margin: 0 -15px;
+  }
+
+  .deck:not(.quotes) .deck-head {
+    padding: 1rem 15px 0;
+  }
+
+  .deck:not(.quotes) .deck-card {
+    max-width: calc(100% - 30px);
+    margin: 1rem 15px;
+  }
+
+  .deck .deck-foot {
+    padding: 0 15px 1rem;
+  }
+}
+
+@media (width >= 992px) {
+  .deck.areas .deck-cell {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
+
+  .deck:is(.tiles, .stories) .deck-cell {
+    flex-basis: 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .deck.logos .deck-cell {
+    flex-basis: 25%;
+    max-width: 25%;
+  }
+}
+
+/* image tiles and logos */
+.deck:is(.tiles, .logos) .deck-card {
+  padding-bottom: 12px;
+}
+
+/* areas of study */
+.deck.areas .deck-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gray);
+}
+
+.deck.areas .deck-card-title h3 {
+  margin: 0;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 12.5%);
+  background-color: var(--blue);
+  color: #fff;
+  font-size: 1.75rem;
+  overflow-wrap: break-word;
+}
+
+.deck.areas .deck-card-media {
+  padding: 20px 20px 12px;
+}
+
+.deck.areas .deck-card-body {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  padding: 0 20px 20px;
+}
+
+.deck.areas .deck-card-text :is(ul, ol) {
+  margin: 0 0 1rem;
+  padding-left: 40px;
+}
+
+.deck.areas .deck-card-footer {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.deck.areas .deck-card-footer a.button {
+  display: block;
+  width: 100%;
+}
+
+/* faculty profiles */
+.deck.profiles .deck-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gray);
+}
+
+.deck.profiles .deck-card-media {
+  padding: 20px 20px 12px;
+}
+
+.deck.profiles .deck-card-body {
+  padding: 0 20px 20px;
+}
+
+.deck.profiles .deck-card-body h3 {
+  margin-bottom: 0.5rem;
+}
+
+.deck.profiles .deck-card-text p {
+  margin: 0;
+}
+
+.deck.profiles .deck-card-footer {
+  padding-top: 12px;
+}
+
+@media (width >= 992px) {
+  .deck.profiles .deck-card {
+    flex-direction: row;
+  }
+
+  .deck.profiles .deck-card-media {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+    padding: 20px 12px 20px 20px;
+  }
+
+  .deck.profiles .deck-card-body {
+    flex: 1 1 0;
+    padding: 20px 20px 20px 12px;
+  }
+}
+
+/* related stories: a white card holding an outlined frame */
+.deck.stories .deck-card {
+  display: flex;
+  background-color: #fff;
+}
+
+.deck.stories .deck-card-frame {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  max-width: 100%;
+  box-shadow: inset 1px 1px 0 0 rgb(0 0 0 / 7%), inset -1px -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.deck.stories .deck-card-media {
+  padding: 20px 20px 12px;
+}
+
+.deck.stories .deck-card-body {
+  flex: 1 0 auto;
+  padding: 0 20px 20px;
+}
+
+/* the source title box starts 2px above the content box (measured at 1440 and 360) */
+.deck.stories .deck-card-body h3 {
+  margin: -2px 0 0;
+}
+
+.deck.stories .deck-card-body h3 a:any-link {
+  display: block;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.deck.stories .deck-card-text p {
+  margin: 0 0 1rem;
+}
+
+.deck.stories .deck-card-text p:last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 992px) {
+  .deck.stories .deck-card-body h3 {
+    font-size: 1.375rem;
+  }
+}
+
+/* student quotes: one gray band under a gray title bar */
+.deck.quotes {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem 0;
+}
+
+.deck.quotes .deck-head {
+  padding: 12px 20px;
+  background-color: var(--gray);
+  box-shadow: inset 0 -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.deck.quotes .deck-head h2 {
+  margin: 0;
+}
+
+.deck.quotes .deck-grid {
+  flex-flow: column nowrap;
+  background-color: var(--gray);
+}
+
+.deck.quotes .deck-cell {
+  flex: 1 0 0%;
+  max-width: 100%;
+  padding: 20px;
+}
+
+.deck.quotes .deck-cell + .deck-cell {
+  box-shadow: inset 0 1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.deck.quotes .deck-card {
+  flex: 1 1 auto;
+  margin: 0;
+}
+
+.deck.quotes .deck-card-media {
+  padding-bottom: 12px;
+}
+
+@media (width >= 576px) {
+  .deck.quotes .deck-grid {
+    flex-direction: row;
+  }
+
+  .deck.quotes .deck-cell + .deck-cell {
+    box-shadow: inset 1px 0 0 0 rgb(0 0 0 / 7%);
+  }
+}
+
+.deck.quotes .deck-card-text img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* listing siblings: generic card decks — one, two or three across, gray or minimal cards
+   (stardust/prototypes/listing-siblings.css .deck--cards) */
+.deck.cards .deck-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+}
+
+.deck.cards.gray .deck-card {
+  background-color: var(--gray);
+}
+
+.deck.cards .deck-card-media {
+  padding: 20px 20px 12px;
+}
+
+.deck.cards.minimal .deck-card-media {
+  padding: 0 0 12px;
+  text-align: center;
+}
+
+/* minimal cards: the media at its own width, centered (a video cover fills the card) */
+.deck.cards.minimal .deck-card-media img {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+}
+
+/* video cards: the `video` variant also matches the video block's `.video` rules (a 16:9
+   overflow-hidden box, absolute cover and links) when that block is on the page — reset here */
+.deck.cards.video {
+  position: static;
+  overflow: visible;
+  border-radius: 0;
+  aspect-ratio: auto;
+}
+
+.deck.cards.video :where(a) {
+  position: static;
+  inset: auto;
+  z-index: auto;
+  font-size: inherit;
+}
+
+/* video cards: the cover keeps the player's 16:9 frame */
+.deck.cards.video .deck-card-media img {
+  position: static;
+  inset: auto;
+  z-index: auto;
+  height: auto;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.deck.cards .deck-card-body {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  padding: 0 20px 20px;
+}
+
+.deck.cards.minimal .deck-card-body {
+  padding: 0;
+}
+
+.deck.cards .deck-card-body h3 {
+  margin-bottom: 7px;
+}
+
+.deck.cards.gray .deck-card-body h3 {
+  text-align: center;
+}
+
+/* a video card's title: the source's 22px/26px in the three-across row (lg); stacked, the
+   base h3 (measured 28px/34px at 360) */
+@media (width >= 992px) {
+  .deck.cards.video .deck-card-body h3 {
+    font-size: 1.375rem;
+    line-height: 26px;
+  }
+}
+
+.deck.cards .deck-card-text :is(ul, ol) {
+  margin: 0 0 1rem;
+  padding-left: 40px;
+}
+
+.deck.cards .deck-card-footer {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.deck.cards .deck-card-footer a.button,
+.deck.cards.gray .deck-card-body a.button {
+  display: block;
+  width: 100%;
+}
+
+@media (width >= 992px) {
+  .deck.cards.cols-2 .deck-cell {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
+
+  .deck.cards.cols-3 .deck-cell {
+    flex-basis: 33.3333%;
+    max-width: 33.3333%;
+  }
+
+  .deck.cards.cols-4 .deck-cell {
+    flex-basis: 25%;
+    max-width: 25%;
+  }
+}
+
+/* listing siblings: the sidebar's one-slide testimonial — a round portrait beside the name and
+   program, the quote in italics under both (measured on the source at 1440) */
+.deck.quotes.aside .deck-head {
+  padding: 0;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.deck.quotes.aside .deck-grid {
+  background-color: transparent;
+}
+
+.deck.quotes.aside .deck-cell {
+  padding: 0;
+}
+
+.deck.quotes.aside .deck-card {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  column-gap: 11px;
+  align-items: center;
+}
+
+.deck.quotes.aside :is(.deck-card-body, .deck-card-text) {
+  display: contents;
+}
+
+.deck.quotes.aside .deck-card-media {
+  padding: 0;
+}
+
+.deck.quotes.aside .deck-card-media img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.deck.quotes.aside .deck-card-text p {
+  margin: 0;
+}
+
+.deck.quotes.aside .deck-card-text p + p {
+  grid-column: 1 / -1;
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* listing siblings: quotes whose portrait sits in the copy (white or gray cards) */
+.deck.quotes.inline .deck-grid {
+  background-color: transparent;
+}
+
+.deck.quotes.inline .deck-cell {
+  background-color: #fff;
+}
+
+.deck.quotes.inline.gray .deck-grid,
+.deck.quotes.inline.gray .deck-cell {
+  background-color: var(--gray);
+}
+
+@media (width >= 576px) {
+  .deck.quotes.cols-1 .deck-grid {
+    flex-direction: column;
+  }
+
+  .deck.quotes.cols-1 .deck-cell + .deck-cell {
+    box-shadow: inset 0 1px 0 0 rgb(0 0 0 / 7%);
+  }
+}
+
+/* card heading icons (listing siblings: :icon-*: in a card title); such a title is the source's
+   .display-5 line: Oswald 22px/26px, centered (measured at 1440) */
+.deck.cards .deck-card-body h3:has(.icon) {
+  font-size: 1.375rem;
+  line-height: 26px;
+  text-align: center;
+}
+
+.deck.cards .deck-card-body h3 .icon {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.deck.cards .deck-card-body h3 .icon img {
+  width: 100%;
+  height: 100%;
+}
+
+/* a linked card title in a minimal deck reads as a bold body link (measured 16px/27px) */
+.deck.cards.minimal .deck-card-body h3:has(a) {
+  margin-top: -2px;
+  line-height: 27px;
+}
+
+.deck.cards.minimal .deck-card-body h3 a:any-link {
+  display: block;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 27px;
+}
+
+/* one-column minimal cards: the media at its own width beside the body from 992px */
+@media (width >= 992px) {
+  .deck.cards.cols-1.minimal .deck-card {
+    flex-direction: row;
+  }
+
+  .deck.cards.cols-1.minimal .deck-card-media {
+    flex: 0 0 auto;
+    max-width: 344px;
+    padding: 0;
+  }
+
+  .deck.cards.cols-1.minimal .deck-card-body {
+    flex: 1 1 0;
+    padding-left: 20px;
+  }
+}
+
+/* inline quotes: the portrait paragraph is centered, or floats to the variant's side */
+.deck.quotes.inline .deck-card-text p:has(> picture, > img) {
+  text-align: center;
+}
+
+.deck.quotes.inline .deck-card-text::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+/* the source's float margin: style="margin-left: 10px; margin-bottom: 10px" (measured 360: the
+   320px portrait at x 30 in a 330px copy) */
+.deck.quotes.inline.right .deck-card-text p:has(> picture, > img) {
+  float: right;
+  margin: 0 0 10px 10px;
+}
+
+.deck.quotes.inline.left .deck-card-text p:has(> picture, > img) {
+  float: left;
+  margin: 0 20px 10px 0;
+}
+
+/* minimal cards whose copy the source centers (.text-center / text-align: center) */
+.deck.cards.minimal.center .deck-card-body {
+  text-align: center;
+}
+
+/* inline quotes: the source's portrait is a fixed 320px (width="320"), and its flex column grows
+   to it on narrow screens — the copy keeps that width (measured 320 at 360; 330 with the float's
+   10px margin) */
+.deck.quotes.inline .deck-card-text {
+  min-width: 320px;
+}
+
+.deck.quotes.inline:is(.left, .right) .deck-card-text {
+  min-width: 330px;
+}
+
+/* one-column gray text cards (no media): the source pads the card top 20px and its CTA keeps
+   its own width (measured: heading y 20, button 158–342px wide at 360 and 1440) */
+.deck.cards.cols-1.gray .deck-card-body:first-child {
+  padding-top: 20px;
+}
+
+.deck.cards.cols-1.gray .deck-card-footer a.button,
+.deck.cards.cols-1.gray .deck-card-body a.button {
+  display: inline-block;
+  width: auto;
+}
+
+/* static siblings: an icon-only card heading (the source's h2.has-svg holding the icon and an empty
+   display line) — the icon centred at 100px above the card title */
+.deck.cards .deck-card-body h2:has(.icon) {
+  text-align: center;
+}
+
+.deck.cards .deck-card-body h2 .icon {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.deck.cards .deck-card-body h2 .icon img {
+  width: 100%;
+  height: 100%;
+}
+
+/* refused pages (about-us/partnerships, variant `linked`): media-first minimal cards titled by a
+   link only — the source's card-content heading link is a bold 16px/27.2px body link (display
+   block, margin -2px 0 -8px inside a heading with 8px under it), measured at 1440 / 360 */
+.deck.cards.linked .deck-card-media {
+  order: -1;
+}
+
+.deck.cards.linked .deck-card :is(h2, h3),
+body.classic main > .section:has(.deck.linked) .default-content-wrapper :is(h2, h3):has(> a) {
+  margin: 0 0 8px;
+}
+
+.deck.cards.linked .deck-card :is(h2, h3) > a:any-link,
+body.classic main > .section:has(.deck.linked) .default-content-wrapper :is(h2, h3) > a {
+  display: block;
+  margin: -2px 0 -8px;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 27.2px;
+}
+
+/* foundation request (cluster-form): a classic page with no aside keeps its default content in
+   the section container */
+body.classic main > .section:has(> .deck-wrapper > .deck.linked) > .default-content-wrapper {
+  margin-inline: auto;
+}
+
+/* `deck (stories, byline)` (static siblings' related articles): the source's .byline under the
+   title — date and category at 0.8rem / 21.76px, the excerpt 16px below (measured at 360: title
+   to date 8px), as the newsroom's `news` byline without its bold author line */
+.deck.stories.byline .deck-card .deck-card-body h3 {
+  margin: -2px 0 8px;
+}
+
+.deck.stories.byline.byline .deck-card .deck-card-text p {
+  margin: 0;
+}
+
+.deck.stories.byline .deck-card .deck-card-text p:not(:last-child) {
+  font-size: 0.8rem;
+  line-height: 21.76px;
+}
+
+.deck.stories.byline .deck-card .deck-card-text p:nth-last-child(2) {
+  margin-bottom: 16px;
+}
+
+/* refused pages (about-us/newsroom, variants `lead news`): the first story spans the row with its
+   media 5/12 beside the body from 992px; news cards carry byline lines (author, date, category
+   link) in 12.8px under the linked title, the text last — measured at 1440 / 360 */
+.deck.stories.news .deck-card .deck-card-body h3 {
+  margin: -2px 0 8px;
+}
+
+.deck.stories.news.news .deck-card .deck-card-text p {
+  margin: 0;
+}
+
+.deck.stories.news .deck-card .deck-card-text p:not(:last-child) {
+  font-size: 0.8rem;
+  line-height: 21.76px;
+}
+
+.deck.stories.news .deck-card .deck-card-text p:nth-last-child(2) {
+  margin-bottom: 16px;
+}
+
+.deck.stories.news .deck-card .deck-card-text p:not(:last-child):has(> a) {
+  font-weight: 700;
+}
+
+@media (width >= 992px) {
+  .deck.stories.lead .deck-cell:first-child {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .deck.stories.lead .deck-cell:first-child .deck-card {
+    margin-bottom: 0;
+  }
+
+  .deck.stories.lead .deck-cell:first-child .deck-card-frame {
+    flex-direction: row;
+  }
+
+  .deck.stories.lead .deck-cell:first-child .deck-card-media {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+    padding: 20px 12px 20px 20px;
+  }
+
+  .deck.stories.lead .deck-cell:first-child .deck-card-body {
+    flex: 1 1 0;
+    padding: 20px 20px 20px 12px;
+  }
+}
+
+/* refused pages (about-us/newsroom, variant `band`): the source's gray card group — a gray title
+   bar with a rule under it over a gray row of flush cards (four across from 992px) */
+.deck.cards.band {
+  margin: 1rem 0;
+}
+
+.deck.cards.band .deck-head {
+  padding: 12px 20px;
+  background-color: var(--gray);
+  box-shadow: inset 0 -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.deck.cards.band .deck-head h2 {
+  margin: 0;
+}
+
+.deck.cards.band.gray > .deck-grid {
+  background-color: var(--gray);
+}
+
+.deck.cards.band .deck-card {
+  max-width: 100%;
+  margin: 0;
+  padding: 20px;
+}
+
+.deck.cards.band .deck-card .deck-card-media {
+  padding: 0 0 12px;
+}
+
+.deck.cards.band.band .deck-card .deck-card-body {
+  padding: 0;
+}
+
+@media (width >= 992px) {
+  .deck.cards.band.cols-4 .deck-cell {
+    flex-basis: 25%;
+    max-width: 25%;
+  }
+}
+
+/* static siblings: a card opened by a heading holding only a 100px raster icon (the source's
+   centred h3 > img width="100"), its title and text centred below it */
+.deck.cards .deck-card-body:has(> h3:first-child > picture) > * {
+  text-align: center;
+}
+
+.deck.cards .deck-card-body h3:first-child > picture img {
+  width: 100px;
+  height: 100px;
+}
+
+/* band cards: the title sits in the flex body (no margin collapse) — the source's collapsed
+   result: the heading box is the link's, 2px above the body top, the text right under it */
+.deck.cards.band.linked .deck-card :is(h2, h3) {
+  margin: -2px 0 0;
+}
+
+.deck.cards.band.linked .deck-card :is(h2, h3) > a:any-link {
+  margin: 0;
+}
+
+/* variant `link-titles` (static siblings): every card titled by a link alone — the source's
+   .card-content heading link is a bold 16px body link (www screen.min.css: display block,
+   margin -.125rem 0 -.5rem, line-height 1.7) under a heading with .5rem below it */
+.deck.cards.link-titles .deck-card-body :is(h2, h3, h4):has(> a) {
+  margin: 0 0 0.5rem;
+}
+
+.deck.cards.link-titles .deck-card .deck-card-body :is(h2, h3, h4) > a:any-link {
+  display: block;
+  margin: -0.125rem 0 -0.5rem;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+/* static siblings: a four-across minimal card's title — the source's col-lg-3 card heading is
+   1.375rem from 992px (www screen.min.css .col-lg-3.col-12 .card .card-content h3) */
+@media (width >= 992px) {
+  .deck.cards.cols-4.minimal .deck-card-body h3 {
+    font-size: 1.375rem;
+  }
+}
+
+/* `deck (quotes, plain)` (static siblings): the source card group's minimal header — the title
+   on white above the gray cards, no title bar */
+.deck.quotes.plain .deck-head {
+  padding: 0 0 0.75rem;
+  background: none;
+  box-shadow: none;
+}
+
+/* `deck (cards, bleed)` (static siblings): the source's .card-full-bleed — the card image edge to
+   edge, the body under it (measured at 1440: image 255×145 at x 0, title at y 157) */
+.deck.cards.bleed .deck-card .deck-card-media {
+  padding: 0 0 12px;
+}
+
+.deck.cards.bleed .deck-card .deck-card-media img {
+  width: 100%;
+}
+
+/* the bleed card title: 22px/26px three across (lg), as the video card's */
+@media (width >= 992px) {
+  .deck.cards.bleed .deck-card .deck-card-body h3 {
+    font-size: 1.375rem;
+    line-height: 26px;
+  }
+}
+
+/* static siblings (about-us/accreditations): the source's Decorative Icon Card titled by an h4 —
+   an outlined white card, the 100px icon centred over a 22px/26px title, the copy centred
+   (www .card.control, .card-text > .text-center; measured at 360: icon at +20px, title line
+   26px, 7px under it, card padding 20px) */
+.deck.cards .deck-card:has(.deck-card-body h4 .icon) {
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 7%);
+  text-align: center;
+}
+
+.deck.cards .deck-card:has(.deck-card-body h4 .icon) .deck-card-body {
+  padding-top: 20px;
+}
+
+.deck.cards .deck-card-body h4:has(.icon) {
+  margin: 0 0 7px;
+  font-size: 1.375rem;
+  line-height: 26px;
+}
+
+.deck.cards .deck-card-body h4 .icon {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.deck.cards .deck-card .deck-card-body h4 .icon img {
+  width: 100%;
+  height: 100%;
+}
+

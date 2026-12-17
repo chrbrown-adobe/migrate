@@ -1,0 +1,224 @@
+/* feature card and media cards (classic template): lifted from stardust/prototypes/classic.css and
+   online-degrees-bachelors.css (.feature, .media-card--bleed, .media-card--boxed) */
+.feature {
+  margin: 1rem 0;
+}
+
+.feature .feature-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.feature .feature-media {
+  padding-bottom: 12px;
+}
+
+.feature .feature-media img {
+  display: block;
+  width: 100%;
+}
+
+.feature .feature-body h2 {
+  margin-bottom: 0.5rem;
+}
+
+.feature .feature-body h3 {
+  margin-bottom: 0.5rem;
+}
+
+/* an h4 title (listing siblings): the source's 26px/31px Oswald; the classic foundation sets no h4
+   size (foundation request filed) */
+.feature .feature-body h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.625rem;
+  line-height: 31px;
+}
+
+.feature .feature-body :is(ul, ol) {
+  margin: 0 0 1rem;
+  padding-left: 40px;
+}
+
+.feature .feature-body p:last-child {
+  margin-bottom: 0;
+}
+
+.feature .feature-media .video {
+  border-radius: 0;
+}
+
+/* bleed: the card under its own title */
+.feature.bleed {
+  display: flow-root;
+}
+
+.feature.bleed .feature-head h2 {
+  margin-bottom: 2rem;
+}
+
+.feature.bleed .feature-card {
+  margin: 0 0 1rem;
+}
+
+.feature.bleed .feature-body {
+  padding: 12px 20px 20px;
+}
+
+/* boxed: an outlined white card */
+.feature.boxed .feature-card {
+  background-color: #fff;
+  box-shadow: inset 1px 1px 0 0 rgb(0 0 0 / 7%), inset -1px -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.feature.boxed .feature-media {
+  padding: 20px 20px 12px;
+}
+
+.feature.boxed .feature-body {
+  padding: 0 20px 20px;
+}
+
+@media (width >= 992px) {
+  .feature .feature-card {
+    flex-direction: row;
+  }
+
+  .feature .feature-media {
+    flex: 0 0 41.6667%;
+    max-width: 41.6667%;
+    padding-bottom: 0;
+  }
+
+  .feature .feature-body {
+    flex: 1 1 0;
+    padding-left: 20px;
+  }
+
+  .feature.bleed .feature-body {
+    padding: 0 0 0 20px;
+  }
+
+  .feature.boxed .feature-media {
+    padding: 20px 12px 20px 20px;
+  }
+
+  .feature.boxed .feature-body {
+    padding: 20px 20px 20px 12px;
+  }
+}
+
+/* card (listing siblings): a boxed white card, or a gray one without the outline
+   (stardust/prototypes/listing-siblings.css .feature--card) */
+.feature.card .feature-card {
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: inset 1px 1px 0 0 rgb(0 0 0 / 7%), inset -1px -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.feature.card.gray .feature-card {
+  background-color: var(--gray);
+  box-shadow: none;
+}
+
+.feature.card .feature-body::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+/* card with a portrait floated in its copy (source img style="float:right" width="150") */
+.feature.card:is(.left, .right) .feature-body p:has(> picture:only-child, > img:only-child) {
+  float: right;
+  width: 150px;
+  margin: 0;
+}
+
+.feature.card.left .feature-body p:has(> picture:only-child, > img:only-child) {
+  float: left;
+}
+
+.feature.card:is(.left, .right) .feature-body p:has(> picture:only-child, > img:only-child) img {
+  display: block;
+  width: 150px;
+  height: auto;
+}
+
+/* boxed minimal: the source's borderless .card-minimal — no outline; stacked, no inset */
+.feature.boxed.minimal .feature-card {
+  box-shadow: none;
+}
+
+.feature.boxed.minimal .feature-media {
+  padding: 0 0 12px;
+}
+
+.feature.boxed.minimal .feature-body {
+  padding: 0;
+}
+
+@media (width >= 992px) {
+  .feature.boxed.minimal .feature-media {
+    padding: 20px 12px 20px 20px;
+  }
+
+  .feature.boxed.minimal .feature-body {
+    padding: 20px 20px 20px 12px;
+  }
+}
+
+/* a linked card title (static siblings; www screen.min.css .card-content h2 a): a bold 16px body
+   link, not the heading face */
+.feature:not(.boxed) .feature-body h2 > a:any-link {
+  display: block;
+  margin: -0.125rem 0 -0.5rem;
+  font-family: var(--font-classic);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--brightblue);
+}
+
+/* refused pages (about-us/newsroom): `boxed gray` — the boxed card's geometry on gray without the
+   outline; `linked` — a title that is one link, drawn as the source's bold 16px/27.2px body link;
+   `header` — a blue title bar over the boxed card (measured at 1440 / 360) */
+.feature.boxed.gray .feature-card {
+  background-color: var(--gray);
+  box-shadow: none;
+}
+
+.feature.linked .feature-body :is(h2, h3) {
+  margin: 0 0 8px;
+}
+
+.feature.linked .feature-body :is(h2, h3) > a:any-link {
+  display: block;
+  margin: -2px 0 -8px;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 27.2px;
+}
+
+.feature.boxed.header .feature-head {
+  padding: 12px 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 12.5%);
+  background-color: var(--blue);
+}
+
+.feature.boxed.header .feature-head h2 {
+  margin: 0;
+  color: #fff;
+}
+
+/* `feature (card, teaser)` (static: about-us/why-snhu): the source teaser card's media is its
+   5/12 column less 15px, the copy 24px from it (measured at 1440: image 312px, copy at +336px) */
+@media (width >= 992px) {
+  .feature.card.teaser .feature-media {
+    flex: 0 0 calc(41.6667% - 15px);
+    max-width: calc(41.6667% - 15px);
+  }
+
+  .feature.card.teaser .feature-body {
+    padding-left: 24px;
+  }
+}

@@ -1,0 +1,349 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T19:12:15.034Z",
+  "tol": 4,
+  "n": 6,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/tuition-and-financial-aid/paying-for-college",
+  "at": "2026-12-16T15:19:57.843Z",
+  "docH": 12632
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid/paying-for-college",
+  "at": "2026-12-16T19:12:14.914Z",
+  "docH": 12633
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .col-lg-4 > .card--color-block=:is(.panels.cols-3 .panel, .deck.cards.cols-3.gray .deck-card)",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "heading:step 1: choose an affordable school, lik",
+       "role": "heading",
+       "text": "step 1: choose an affordable school, like snhu.",
+       "edsText": "step 1: choose an affordable school, like snhu.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 101
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 101,
+        "sel": "h3#step-1-choose-an-affordable-school-like-snhu",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:with a low tuition rate and minimal fees",
+       "role": "text",
+       "text": "with a low tuition rate and minimal fees and extra expenses.",
+       "edsText": "with a low tuition rate and minimal fees and extra expenses.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 129,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 129,
+        "w": 290,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 986,
+       "w": 330,
+       "h": 203
+      },
+      "eds": {
+       "x": 15,
+       "y": 978,
+       "w": 330,
+       "h": 203
+      },
+      "dx": 0,
+      "dy": -8,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "heading:step 2: take advantage of ways to lower ",
+       "role": "heading",
+       "text": "step 2: take advantage of ways to lower your actual cost.",
+       "edsText": "step 2: take advantage of ways to lower your actual cost.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 101
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 101,
+        "sel": "h3#step-2-take-advantage-of-ways-to-lower-your-actual-cost",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:by transferring college credits, using e",
+       "role": "text",
+       "text": "by transferring college credits, using employer tuition assi",
+       "edsText": "by transferring college credits, using employer tuition assi",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 129,
+        "w": 290,
+        "h": 109
+       },
+       "eds": {
+        "x": 20,
+        "y": 129,
+        "w": 290,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1222,
+       "w": 330,
+       "h": 258
+      },
+      "eds": {
+       "x": 15,
+       "y": 1213,
+       "w": 330,
+       "h": 258
+      },
+      "dx": 0,
+      "dy": -9,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "heading:step 3: create a plan with us.",
+       "role": "heading",
+       "text": "step 3: create a plan with us.",
+       "edsText": "step 3: create a plan with us.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 67
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 290,
+        "h": 67,
+        "sel": "h3#step-3-create-a-plan-with-us",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:we’ll explore a combination of grants, s",
+       "role": "text",
+       "text": "we’ll explore a combination of grants, scholarships, your ow",
+       "edsText": "we’ll explore a combination of grants, scholarships, your ow",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 95,
+        "w": 290,
+        "h": 82
+       },
+       "eds": {
+        "x": 20,
+        "y": 95,
+        "w": 290,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 1511,
+       "w": 330,
+       "h": 197
+      },
+      "eds": {
+       "x": 15,
+       "y": 1503,
+       "w": 330,
+       "h": 197
+      },
+      "dx": 0,
+      "dy": -8,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 6,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

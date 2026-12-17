@@ -1,0 +1,31 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-360/online-degrees-masters/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 20,
+    "intervals": 7,
+    "chains": 13,
+    "delays": [
+      3000,
+      4999.800000011921,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ]
+}

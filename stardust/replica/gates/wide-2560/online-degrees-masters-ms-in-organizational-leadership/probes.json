@@ -1,0 +1,122 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-16T22:02:18.918Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/wide-2560/online-degrees-masters-ms-in-organizational-leadership/live-snapshot.json",
+  "capturedAt": "2026-12-16T21:44:22.965Z"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 12,
+   "offPage": 2,
+   "textNodes": 350,
+   "controls": 108,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-card > div.carousel-body > p > strong",
+    "text": "earn credit for exams and certificates",
+    "cutMin": 0,
+    "cutMax": 20
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-card > div.carousel-body > p",
+    "text": "bring in credits from popular options like clep, sophia lear",
+    "cutMin": 0,
+    "cutMax": 74
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-card > div.carousel-footer > p.button-wrapper > a.button.secondary",
+    "text": "get credit for your work",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-card > div.carousel-footer > p.button-wrapper > a.button.secondary",
+    "text": "get credit for your work",
+    "cutMin": 0,
+    "cutMax": 47
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-card > div.carousel-body > p > strong",
+    "text": "explore scholarships",
+    "cutMin": 143,
+    "cutMax": 143
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-slide > div.carousel-card > div.carousel-body > p",
+    "text": "getting free money for college – from snhu or an outside org",
+    "cutMin": 140,
+    "cutMax": 140
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-card > div.carousel-footer > p.button-wrapper > a.button.secondary",
+    "text": "earn free money",
+    "cutMin": 148,
+    "cutMax": 148
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-track",
+    "path": "div.carousel-card > div.carousel-footer > p.button-wrapper > a.button.secondary",
+    "text": "earn free money",
+    "cutMin": 87,
+    "cutMax": 87
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 22,
+   "within": 26,
+   "off": 1,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 0,
+   "requiredOff": 4
+  },
+  "required": true,
+  "errors": []
+ }
+}

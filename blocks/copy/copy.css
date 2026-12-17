@@ -1,0 +1,89 @@
+/* copy with floated portraits (classic template): lifted from stardust/prototypes/classic.css */
+.copy {
+  margin: 1rem 0;
+}
+
+.copy .copy-body::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.copy :is(h2, h3) {
+  margin: 0 0 1rem;
+}
+
+.copy :is(ul, ol) {
+  margin: 0 0 1rem;
+  padding-left: 40px;
+}
+
+.copy li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+.copy p img {
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+/* a paragraph holding only a portrait takes no room of its own */
+.copy p:has(> picture:only-child, > img:only-child):not(:has(a, strong, em)) {
+  margin: 0;
+}
+
+@media (width >= 768px) {
+  .copy.left p img {
+    float: left;
+    margin: 4px 20px 20px 4px;
+  }
+
+  .copy.right p img {
+    float: right;
+    margin: 4px 4px 20px 20px;
+  }
+}
+
+/* inside the gray copy box (section style gray) the box carries the spacing */
+main .section.gray > .copy-wrapper > .copy {
+  margin: 0;
+}
+
+/* `copy (gap)` (static: diversity-and-inclusion): the source's floated image keeps 50px from the
+   copy (style="margin-left: 50px") */
+@media (width >= 768px) {
+  .copy.right.gap p img {
+    margin-left: 50px;
+  }
+
+  .copy.left.gap p img {
+    margin-right: 50px;
+  }
+}
+
+/* check-mark lists (ul.circle--check on the source): an item opening with the check icon, as
+   the program template's (www .circle--check: 52px indent, 18px circle at -28px) */
+.copy ul:has(.icon-check) {
+  padding-left: 3.25rem;
+  list-style: none;
+}
+
+.copy ul:has(.icon-check) li {
+  position: relative;
+}
+
+.copy li .icon-check {
+  position: absolute;
+  top: 0.281rem;
+  left: -1.75rem;
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.copy li .icon-check img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

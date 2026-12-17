@@ -1,0 +1,25 @@
+
+Content diff @ 360px (profile "generic", roots: #main-content, header, footer)
+source side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-15T16:55:30.627Z) — no live navigation
+root "#main-content"
+  source: 137 text nodes — 20 headings, 0 eyebrows, 32 CTAs, 85 body; 28 img
+  build: 137 text nodes — 20 headings, 0 eyebrows, 32 CTAs, 85 body; 28 img
+  editable texts (outermost h*/p/ul/ol): source 78 / build 88
+  attributes (placeholder/aria-label/title): source 15 / build 15; icons: source 13 / build 10
+  accepted (invisible, nothing lost): 3 SAME IMAGE — "keyon-tuiteleleapaga-hp-testimonial.jpg ↔ keyon-tuiteleleapaga-hp-testimonial-9c107350.jpg", "ali-lamoureux-hp-testimonial.jpg ↔ ali-lamoureux-hp-testimonial-b8f2cfd8.jpg", "fatma-pease-salem-hp-testimonial.jpg ↔ fatma-pease-salem-hp-testimonial-7bee54ff.jpg"
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 25; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 3 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 3
+  🟡 MISSING ICON [#main-content]: source empty icon box (48×48) at "if i was back at the beginning, i’d choo" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "after i graduated, i started a new job. " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "at snhu, having the support that i had r" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.

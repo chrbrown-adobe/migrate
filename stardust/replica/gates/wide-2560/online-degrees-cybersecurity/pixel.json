@@ -1,0 +1,268 @@
+{
+  "a": "stardust/replica/gates/wide-2560/online-degrees-cybersecurity/origin.png",
+  "b": "stardust/replica/gates/wide-2560/online-degrees-cybersecurity/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5485,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 277344,
+  "pct": 1.98,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/online-degrees-cybersecurity/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5485,
+      "pct": 0.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.55,
+    "differingPixels": 218912,
+    "compared": {
+      "width": 2560,
+      "height": 5513,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1300,
+        "shift": 13,
+        "cumulative": 13
+      },
+      {
+        "y": 1801,
+        "shift": 14,
+        "cumulative": 27
+      },
+      {
+        "y": 2441,
+        "shift": -4,
+        "cumulative": 23
+      },
+      {
+        "y": 2738,
+        "shift": -4,
+        "cumulative": 19
+      },
+      {
+        "y": 2961,
+        "shift": -4,
+        "cumulative": 15
+      },
+      {
+        "y": 3077,
+        "shift": -4,
+        "cumulative": 11
+      },
+      {
+        "y": 3366,
+        "shift": -12,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 27,
+    "totalShift": 55,
+    "insertedRows": 27,
+    "deletedRows": 28,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.5,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.2,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.6,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5486,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/online-degrees-cybersecurity/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 55,
+    "totalShift": 55,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/cybersecurity",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/cybersecurity",
+      "source": "https://www.snhu.edu/online-degrees/cybersecurity",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "cd23ac418108f82c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "db11770b23221866",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c0e23e9b291104d7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "262a7bfc77009836",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block copy": "cd87e314ca9ec8c8",
+      "block deck": "0ea7693c4ae15ceb",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 146,
+          "controls": 62,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T21:30:17.648Z"
+  }
+}

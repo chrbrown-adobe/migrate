@@ -1,0 +1,129 @@
+{
+  "slug": "about-us-ai-at-snhu",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "accordion",
+    "table",
+    "deck",
+    "contact"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Artificial Intelligence at SNHU",
+    "description": "Learn more about what SNHU is doing to take a thoughtful, strategic approach to integrating AI across the university.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Artificial Intelligence at SNHU",
+    "description": "Learn more about what SNHU is doing to take a thoughtful, strategic approach to integrating AI across the university.",
+    "url": "https://www.snhu.edu/about-us/ai-at-snhu"
+  },
+  "migratedAt": "2026-12-16T05:05:27Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "bf46fdb816af",
+  "sourceProposedSha": "5706a4b9e5a1",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box subtitle",
+    "copy right",
+    "deck stories"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/about-us-ai-at-snhu.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-ai-at-snhu.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 20,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom/stem/what-is-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem/how-to-learn-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem/how-to-get-into-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/ai-at-snhu/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/ai-at-snhu/_meta.json",
+  "driverVersion": "1"
+}

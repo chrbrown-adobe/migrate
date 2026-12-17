@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-a743939",
+  "title": "Candidate a743939",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "items",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "item-icon",
+      "type": "image"
+    },
+    {
+      "name": "item-title",
+      "type": "text"
+    },
+    {
+      "name": "item-body",
+      "type": "richtext"
+    }
+  ]
+}

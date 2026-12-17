@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/consumer-information/state-authorizations",
+  "width": 2560,
+  "vh": 900,
+  "height": 4657,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 14,
+    "intervals": 7,
+    "chains": 7,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/consumer-information-state-authorizations/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T20:18:21.268Z",
+    "contentHash": "sha256:8622e1ba3fe04ac74eafa853f35db3ae881007c13a513ce64d4333e3a33e9adb"
+  },
+  "at": "2026-12-16T20:18:24.961Z"
+}

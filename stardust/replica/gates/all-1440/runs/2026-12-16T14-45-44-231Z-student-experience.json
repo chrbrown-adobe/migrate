@@ -1,0 +1,2097 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T14:45:44.229Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "student-experience",
+      "tuition-and-financial-aid",
+      "about-us",
+      "admission",
+      "admission-transferring-credits",
+      "online-degrees-professional-development",
+      "student-experience-graduation",
+      "student-experience-military-student-experience",
+      "tuition-and-financial-aid-online",
+      "about-us-accreditations",
+      "about-us-social-impact",
+      "about-us-diversity-and-inclusion",
+      "about-us-ai-at-snhu",
+      "student-experience-career",
+      "about-us-faculty-at-snhu",
+      "about-us-why-snhu",
+      "tuition-and-financial-aid-paying-for-college",
+      "about-us-leadership-and-history",
+      "student-experience-graduation-event-schedule",
+      "admission-transferring-credits-finish-your-degree",
+      "about-us-social-impact-community-partnerships"
+    ]
+  },
+  "totals": {
+    "pages": 21,
+    "pass": 17,
+    "pixelOnlyPass": 18,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 3,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 11,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 9,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 4,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 11,
+    "referenceUnstable": 3,
+    "passWithOverrides": 18
+  },
+  "rows": [
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "template": "static",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-1440/about-us/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-1440/about-us/reference-unstable.json)"
+    },
+    {
+      "slug": "about-us-accreditations",
+      "path": "/about-us/accreditations",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.43,
+      "textPct": 10.03,
+      "heightDelta": -12,
+      "originH": 3963,
+      "edsH": 3975,
+      "alignedPct": 1.02,
+      "alignedUsed": true,
+      "totalShift": 14,
+      "steps": [
+        {
+          "y": 1965,
+          "shift": 13,
+          "cumulative": 13
+        },
+        {
+          "y": 2445,
+          "shift": -1,
+          "cumulative": 12
+        }
+      ],
+      "offsetBound": 40,
+      "offsetTolerance": 198,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-accreditations",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "about-us-ai-at-snhu",
+      "path": "/about-us/ai-at-snhu",
+      "template": "static",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (none vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/about-us-ai-at-snhu/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (none vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/about-us-ai-at-snhu/reference-unstable.json)"
+    },
+    {
+      "slug": "about-us-diversity-and-inclusion",
+      "path": "/about-us/diversity-and-inclusion",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.27,
+      "textPct": 10.54,
+      "heightDelta": 50,
+      "originH": 4861,
+      "edsH": 4811,
+      "alignedPct": 1.4,
+      "alignedUsed": true,
+      "totalShift": 50,
+      "steps": [
+        {
+          "y": 2116,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 2195,
+          "shift": -7,
+          "cumulative": -19
+        },
+        {
+          "y": 2653,
+          "shift": -16,
+          "cumulative": -35
+        },
+        {
+          "y": 3623,
+          "shift": -15,
+          "cumulative": -50
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 243,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 50px total, largest step 16px (strict bound 49px, tolerance 243px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-diversity-and-inclusion",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:20.6%",
+        "4500-4811:17.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "path": "/about-us/faculty-at-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.21,
+      "textPct": 1.14,
+      "heightDelta": 0,
+      "originH": 2132,
+      "edsH": 2132,
+      "alignedPct": 0.21,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-faculty-at-snhu",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "path": "/about-us/leadership-and-history",
+      "template": "static",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (none vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/about-us-leadership-and-history/reference-unstable.json)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (none vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/about-us-leadership-and-history/reference-unstable.json)"
+    },
+    {
+      "slug": "about-us-social-impact",
+      "path": "/about-us/social-impact",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.68,
+      "textPct": 18.21,
+      "heightDelta": 126,
+      "originH": 4905,
+      "edsH": 4779,
+      "alignedPct": 3.75,
+      "alignedUsed": true,
+      "totalShift": 130,
+      "steps": [
+        {
+          "y": 1054,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 1139,
+          "shift": -1,
+          "cumulative": -25
+        },
+        {
+          "y": 1595,
+          "shift": -9,
+          "cumulative": -34
+        },
+        {
+          "y": 1803,
+          "shift": 1,
+          "cumulative": -33
+        },
+        {
+          "y": 2135,
+          "shift": -43,
+          "cumulative": -76
+        },
+        {
+          "y": 2799,
+          "shift": -42,
+          "cumulative": -118
+        },
+        {
+          "y": 3385,
+          "shift": -9,
+          "cumulative": -127
+        },
+        {
+          "y": 4855,
+          "shift": 1,
+          "cumulative": -126
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 245,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 130px total, largest step 43px (strict bound 49px, tolerance 245px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-social-impact",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:17.6%",
+        "2500-3000:28.4%",
+        "3000-3500:36.7%",
+        "3500-4000:29.5%",
+        "4500-4779:19.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-social-impact-community-partnerships",
+      "path": "/about-us/social-impact/community-partnerships",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.47,
+      "textPct": 15.01,
+      "heightDelta": 188,
+      "originH": 4864,
+      "edsH": 4676,
+      "alignedPct": 4.69,
+      "alignedUsed": true,
+      "totalShift": 188,
+      "steps": [
+        {
+          "y": 959,
+          "shift": -15,
+          "cumulative": -15
+        },
+        {
+          "y": 3049,
+          "shift": -102,
+          "cumulative": -117
+        },
+        {
+          "y": 3406,
+          "shift": -1,
+          "cumulative": -118
+        },
+        {
+          "y": 3932,
+          "shift": -12,
+          "cumulative": -130
+        },
+        {
+          "y": 3977,
+          "shift": -3,
+          "cumulative": -133
+        },
+        {
+          "y": 4004,
+          "shift": -3,
+          "cumulative": -136
+        },
+        {
+          "y": 4031,
+          "shift": -3,
+          "cumulative": -139
+        },
+        {
+          "y": 4058,
+          "shift": -3,
+          "cumulative": -142
+        },
+        {
+          "y": 4210,
+          "shift": -46,
+          "cumulative": -188
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 243,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 188px total, largest step 102px (strict bound 49px, tolerance 243px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-social-impact-community-partnerships",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-4676:29.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-why-snhu",
+      "path": "/about-us/why-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.26,
+      "textPct": 6.66,
+      "heightDelta": -40,
+      "originH": 3468,
+      "edsH": 3508,
+      "alignedPct": 3.08,
+      "alignedUsed": true,
+      "totalShift": 40,
+      "steps": [
+        {
+          "y": 3018,
+          "shift": 40,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 35,
+      "offsetTolerance": 173,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 40px total, largest step 40px (strict bound 35px, tolerance 173px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-why-snhu",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "admission",
+      "path": "/admission",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.92,
+      "textPct": 14.34,
+      "heightDelta": -68,
+      "originH": 3033,
+      "edsH": 3101,
+      "alignedPct": 8.61,
+      "alignedUsed": true,
+      "totalShift": 72,
+      "steps": [
+        {
+          "y": 1094,
+          "shift": 14,
+          "cumulative": 14
+        },
+        {
+          "y": 1760,
+          "shift": 27,
+          "cumulative": 41
+        },
+        {
+          "y": 2277,
+          "shift": 19,
+          "cumulative": 60
+        },
+        {
+          "y": 2480,
+          "shift": 10,
+          "cumulative": 70
+        },
+        {
+          "y": 3031,
+          "shift": -2,
+          "cumulative": 68
+        }
+      ],
+      "offsetBound": 30,
+      "offsetTolerance": 151,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 72px total, largest step 27px (strict bound 30px, tolerance 151px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/admission",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.9%",
+        "2000-2500:19.5%",
+        "3000-3033:88.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "admission-transferring-credits",
+      "path": "/admission/transferring-credits",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.19,
+      "textPct": 17.63,
+      "heightDelta": -92,
+      "originH": 4969,
+      "edsH": 5061,
+      "alignedPct": 2.81,
+      "alignedUsed": true,
+      "totalShift": 94,
+      "steps": [
+        {
+          "y": 1473,
+          "shift": 28,
+          "cumulative": 28
+        },
+        {
+          "y": 1710,
+          "shift": 40,
+          "cumulative": 68
+        },
+        {
+          "y": 2032,
+          "shift": 25,
+          "cumulative": 93
+        },
+        {
+          "y": 4968,
+          "shift": -1,
+          "cumulative": 92
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 248,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 94px total, largest step 40px (strict bound 50px, tolerance 248px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 29,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "accepted residual at the round cap (rounds 2-3 lost to the static-deck-panels unit-family selector defect, one extended round): units off 7 — the three full-bleed card titles render 28px/34px against the source 22px/26px (dh +8..41) and the three stat labels measure as a block paragraph against the source inline span.h6 (dx -7..-12, dw +14..25, dy 3); fixes shipped in 19f9063 (bleed h3 22/26 ≥992px, stat label inline) but not re-measured at 1440 (cap). Pixel aligned within the bar, Δh -92 of 5.5k (1.7 %), content MISSING 0 / HIDDEN 0, clipped 0",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/admission-transferring-credits",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:20.3%",
+        "2500-3000:30.3%",
+        "3000-3500:34.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "admission-transferring-credits-finish-your-degree",
+      "path": "/admission/transferring-credits/finish-your-degree",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.71,
+      "textPct": 13.77,
+      "heightDelta": 27,
+      "originH": 3732,
+      "edsH": 3705,
+      "alignedPct": 2.55,
+      "alignedUsed": true,
+      "totalShift": 47,
+      "steps": [
+        {
+          "y": 733,
+          "shift": -36,
+          "cumulative": -36
+        },
+        {
+          "y": 1775,
+          "shift": 1,
+          "cumulative": -35
+        },
+        {
+          "y": 2172,
+          "shift": 8,
+          "cumulative": -27
+        },
+        {
+          "y": 2470,
+          "shift": 1,
+          "cumulative": -26
+        },
+        {
+          "y": 3680,
+          "shift": -1,
+          "cumulative": -27
+        }
+      ],
+      "offsetBound": 37,
+      "offsetTolerance": 186,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 47px total, largest step 36px (strict bound 37px, tolerance 186px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/admission-transferring-credits-finish-your-degree",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.4%",
+        "3500-3705:15.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-professional-development",
+      "path": "/online-degrees/professional-development",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.77,
+      "textPct": 10.7,
+      "heightDelta": -7,
+      "originH": 2415,
+      "edsH": 2422,
+      "alignedPct": 1.7,
+      "alignedUsed": true,
+      "totalShift": 7,
+      "steps": [
+        {
+          "y": 984,
+          "shift": 7,
+          "cumulative": 7
+        }
+      ],
+      "offsetBound": 24,
+      "offsetTolerance": 120,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .p — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "template-wide unit family with no instance on this page: listing-faq-rows (template `listing`, the page type in state.json) — /online-degrees/professional-development (static-template sibling, cluster-static) has no accordion; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "student-experience",
+      "path": "/student-experience",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.4,
+      "textPct": 14.62,
+      "heightDelta": -19,
+      "originH": 6181,
+      "edsH": 6200,
+      "alignedPct": 2.71,
+      "alignedUsed": true,
+      "totalShift": 19,
+      "steps": [
+        {
+          "y": 2070,
+          "shift": 19,
+          "cumulative": 19
+        }
+      ],
+      "offsetBound": 62,
+      "offsetTolerance": 309,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:15.1%",
+        "4500-5000:22.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-career",
+      "path": "/student-experience/career",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.83,
+      "textPct": 10.36,
+      "heightDelta": 2,
+      "originH": 5857,
+      "edsH": 5855,
+      "alignedPct": 4.15,
+      "alignedUsed": true,
+      "totalShift": 192,
+      "steps": [
+        {
+          "y": 2948,
+          "shift": 95,
+          "cumulative": 95
+        },
+        {
+          "y": 3424,
+          "shift": -27,
+          "cumulative": 68
+        },
+        {
+          "y": 4088,
+          "shift": -43,
+          "cumulative": 25
+        },
+        {
+          "y": 4612,
+          "shift": -27,
+          "cumulative": -2
+        }
+      ],
+      "offsetBound": 59,
+      "offsetTolerance": 292,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 192px total, largest step 95px (strict bound 59px, tolerance 292px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-career",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:39.7%",
+        "4000-4500:17.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-graduation",
+      "path": "/student-experience/graduation",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.96,
+      "textPct": 19.2,
+      "heightDelta": 172,
+      "originH": 5555,
+      "edsH": 5383,
+      "alignedPct": 5.77,
+      "alignedUsed": true,
+      "totalShift": 174,
+      "steps": [
+        {
+          "y": 1075,
+          "shift": -6,
+          "cumulative": -6
+        },
+        {
+          "y": 1170,
+          "shift": -2,
+          "cumulative": -8
+        },
+        {
+          "y": 1195,
+          "shift": -3,
+          "cumulative": -11
+        },
+        {
+          "y": 1222,
+          "shift": -3,
+          "cumulative": -14
+        },
+        {
+          "y": 1287,
+          "shift": -5,
+          "cumulative": -19
+        },
+        {
+          "y": 2262,
+          "shift": -33,
+          "cumulative": -52
+        },
+        {
+          "y": 2584,
+          "shift": -30,
+          "cumulative": -82
+        },
+        {
+          "y": 2832,
+          "shift": -33,
+          "cumulative": -115
+        },
+        {
+          "y": 3126,
+          "shift": -29,
+          "cumulative": -144
+        },
+        {
+          "y": 3728,
+          "shift": -28,
+          "cumulative": -172
+        },
+        {
+          "y": 4000,
+          "shift": -1,
+          "cumulative": -173
+        },
+        {
+          "y": 5253,
+          "shift": 1,
+          "cumulative": -172
+        }
+      ],
+      "offsetBound": 56,
+      "offsetTolerance": 277,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 174px total, largest step 33px (strict bound 56px, tolerance 277px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-graduation",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:21.2%",
+        "2500-3000:26.1%",
+        "3000-3500:18.1%",
+        "4000-4500:33.1%",
+        "5000-5383:15.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-graduation-event-schedule",
+      "path": "/student-experience/graduation/event-schedule",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.61,
+      "textPct": 12.48,
+      "heightDelta": 24,
+      "originH": 2383,
+      "edsH": 2359,
+      "alignedPct": 1.82,
+      "alignedUsed": true,
+      "totalShift": 24,
+      "steps": [
+        {
+          "y": 973,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 1494,
+          "shift": -12,
+          "cumulative": -24
+        }
+      ],
+      "offsetBound": 24,
+      "offsetTolerance": 119,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-graduation-event-schedule",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "student-experience-military-student-experience",
+      "path": "/student-experience/military-student-experience",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.49,
+      "textPct": 16.87,
+      "heightDelta": -26,
+      "originH": 3271,
+      "edsH": 3297,
+      "alignedPct": 6.58,
+      "alignedUsed": true,
+      "totalShift": 26,
+      "steps": [
+        {
+          "y": 1731,
+          "shift": 26,
+          "cumulative": 26
+        }
+      ],
+      "offsetBound": 33,
+      "offsetTolerance": 163,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 26,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-military-student-experience",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:20.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid",
+      "path": "/tuition-and-financial-aid",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.07,
+      "textPct": 14.02,
+      "heightDelta": 13,
+      "originH": 2705,
+      "edsH": 2692,
+      "alignedPct": 2.22,
+      "alignedUsed": true,
+      "totalShift": 29,
+      "steps": [
+        {
+          "y": 664,
+          "shift": -20,
+          "cumulative": -20
+        },
+        {
+          "y": 930,
+          "shift": 8,
+          "cumulative": -12
+        },
+        {
+          "y": 2704,
+          "shift": -1,
+          "cumulative": -13
+        }
+      ],
+      "offsetBound": 27,
+      "offsetTolerance": 135,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 29px total, largest step 20px (strict bound 27px, tolerance 135px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/tuition-and-financial-aid",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "path": "/tuition-and-financial-aid/online",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.71,
+      "textPct": 13.23,
+      "heightDelta": 36,
+      "originH": 3887,
+      "edsH": 3851,
+      "alignedPct": 2.81,
+      "alignedUsed": true,
+      "totalShift": 66,
+      "steps": [
+        {
+          "y": 923,
+          "shift": -50,
+          "cumulative": -50
+        },
+        {
+          "y": 1526,
+          "shift": 7,
+          "cumulative": -43
+        },
+        {
+          "y": 3292,
+          "shift": 8,
+          "cumulative": -35
+        },
+        {
+          "y": 3886,
+          "shift": -1,
+          "cumulative": -36
+        }
+      ],
+      "offsetBound": 39,
+      "offsetTolerance": 194,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 66px total, largest step 50px (strict bound 39px, tolerance 194px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/tuition-and-financial-aid-online",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "path": "/tuition-and-financial-aid/paying-for-college",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.57,
+      "textPct": 1.37,
+      "heightDelta": 1,
+      "originH": 6441,
+      "edsH": 6440,
+      "alignedPct": 0.57,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/tuition-and-financial-aid-paying-for-college",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

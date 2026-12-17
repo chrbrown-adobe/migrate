@@ -1,0 +1,381 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T21:13:11.977Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.snhu.edu/admission/request-information",
+      "http://localhost:8791/admission-request-information-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/first-page/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.snhu.edu/admission/request-information",
+    "http://localhost:8791/admission-request-information-proposed.html"
+  ],
+  "probeNote": "from stardust/first-page/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-content",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "#main-content > div.container",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "content",
+        "px": 855,
+        "via": "fixed",
+        "selector": "#main-content > div.container > div.row > div.col-12.col-lg-9",
+        "tier": 3,
+        "share": 1,
+        "section": 0,
+        "w1": 855,
+        "maxWidth": "75%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "form > div > div.form-row > div.form-group.col-lg-6",
+        "tier": 10,
+        "share": 0.14,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 413,
+        "via": "fixed",
+        "selector": "form > div > div.form-group > button.btn.btn-lg",
+        "tier": 10,
+        "share": 0.05,
+        "section": 0,
+        "w1": 413,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 806,
+        "via": "fixed",
+        "selector": "div > div.form-group > small > a",
+        "tier": 11,
+        "share": 0.05,
+        "section": 0,
+        "w1": 806,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.container > div.row > div.col-12.col-lg-9",
+        "px": 806,
+        "capSelector": "div > div.form-group > small > a"
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.container > div.row > aside.col-12.col-lg-3",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 855,
+    "contentFrom": "content",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 74
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-content",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "#main-content > div.container",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "content",
+        "px": 855,
+        "via": "fixed",
+        "selector": "#main-content > div.container > div.form-page__layout > div.form-page__content",
+        "tier": 3,
+        "share": 1,
+        "section": 0,
+        "w1": 855,
+        "maxWidth": "75%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--field",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 421,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__row > div.lead-form__group.lead-form__group--choices",
+        "tier": 6,
+        "share": 0.14,
+        "section": 0,
+        "w1": 421,
+        "maxWidth": "50%"
+      },
+      {
+        "kind": "module",
+        "px": 413,
+        "via": "fixed",
+        "selector": "div.form-page__content > form.lead-form > div.lead-form__group.lead-form__group--submit > button.btn.btn-cta",
+        "tier": 6,
+        "share": 0.05,
+        "section": 0,
+        "w1": 413,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 806,
+        "via": "fixed",
+        "selector": "div.lead-form__group.lead-form__group--consent > p.lead-form__consent > small > a",
+        "tier": 8,
+        "share": 0.05,
+        "section": 0,
+        "w1": 806,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.container > div.form-page__layout > div.form-page__content",
+        "px": 806,
+        "capSelector": "div.lead-form__group.lead-form__group--consent > p.lead-form__consent > small > a"
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.container > div.form-page__layout > aside.form-page__aside",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 855,
+    "contentFrom": "content",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 60
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 855px = build 855px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 1140px (#main-content > div.container) encloses the 855px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "806px = 806px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/admission-request-information-2560/cap-iter.json"
+}

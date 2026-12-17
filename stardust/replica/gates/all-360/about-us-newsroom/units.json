@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:07:35.163Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/about-us/newsroom",
+  "at": "2026-12-16T11:52:13.665Z",
+  "docH": 10455
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/about-us/newsroom",
+  "at": "2026-12-16T18:07:35.055Z",
+  "docH": 10417
+ },
+ "results": [
+  {
+   "sel": ".accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .program-finder .program-finder-trigger)",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

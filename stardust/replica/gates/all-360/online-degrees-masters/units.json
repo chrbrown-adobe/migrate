@@ -1,0 +1,784 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T19:04:05.969Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/masters",
+  "at": "2026-12-16T10:12:35.159Z",
+  "docH": 19767
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters",
+  "at": "2026-12-16T19:04:05.841Z",
+  "docH": 19751
+ },
+ "results": [
+  {
+   "sel": ".accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .program-finder .program-finder-trigger)",
+   "family": null,
+   "required": true,
+   "originMatches": 17,
+   "edsMatches": 17,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what is a master's degree?",
+       "role": "text",
+       "text": "what is a master's degree?",
+       "edsText": "what is a master's degree?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#what-is-a-masters-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "what is a master's degree?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 213,
+       "h": 22,
+       "absY": 16785,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is a master's degree?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 16767,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 16767,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what are the different types of graduate",
+       "role": "text",
+       "text": "what are the different types of graduate degrees?",
+       "edsText": "what are the different types of graduate degrees?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-are-the-different-types-of-graduate-degrees",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "what are the different types of graduate degrees?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 247,
+       "h": 49,
+       "absY": 16846,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what are the different types of graduate"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 16827,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 16828,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what is an ma degree?",
+       "role": "text",
+       "text": "what is an ma degree?",
+       "edsText": "what is an ma degree?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#what-is-an-ma-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-2-t",
+       "text": "what is an ma degree?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 181,
+       "h": 22,
+       "absY": 16933,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is an ma degree?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 16915,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 16915,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what is an ms degree?",
+       "role": "text",
+       "text": "what is an ms degree?",
+       "edsText": "what is an ms degree?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#what-is-an-ms-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-3-t",
+       "text": "what is an ms degree?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 179,
+       "h": 22,
+       "absY": 16993,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is an ms degree?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 16975,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 16975,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can i earn a master's degree online?",
+       "role": "text",
+       "text": "can i earn a master's degree online?",
+       "edsText": "can i earn a master's degree online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#can-i-earn-a-masters-degree-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-4-t",
+       "text": "can i earn a master's degree online?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 227,
+       "h": 49,
+       "absY": 17053,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can i earn a master's degree online?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17035,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 17035,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:are online master's degrees worth it?",
+       "role": "text",
+       "text": "are online master's degrees worth it?",
+       "edsText": "are online master's degrees worth it?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#are-online-masters-degrees-worth-it",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-5-t",
+       "text": "are online master's degrees worth it?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 222,
+       "h": 49,
+       "absY": 17141,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:are online master's degrees worth it?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17122,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 17123,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-6"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do i need a gre for an online master's?",
+       "role": "text",
+       "text": "do i need a gre for an online master's?",
+       "edsText": "do i need a gre for an online master's?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#do-i-need-a-gre-for-an-online-masters",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-6-t",
+       "text": "do i need a gre for an online master's?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 230,
+       "h": 49,
+       "absY": 17228,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do i need a gre for an online master's?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17210,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 17210,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#f94fc8c1a81f4a1b9c278abacab6ebb5-7"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what are the best master's degrees to ge",
+       "role": "text",
+       "text": "what are the best master's degrees to get?",
+       "edsText": "what are the best master's degrees to get?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-are-the-best-masters-degrees-to-get",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-7-t",
+       "text": "what are the best master's degrees to get?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 216,
+       "h": 49,
+       "absY": 17315,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what are the best master's degrees to ge"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 17297,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 17297,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

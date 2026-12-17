@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "text-card",
+  "title": "Text card",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "left"
+    },
+    {
+      "name": "right"
+    },
+    {
+      "name": "box",
+      "class": "box",
+      "description": "static: the source bordered Card without a portrait (h2 + copy + inline buttons); sidebar h2 at 1.375rem from 992px"
+    },
+    {
+      "name": "small",
+      "class": "small",
+      "description": "static: the source 125px portrait (SNHU Explains icon, stat badge) instead of the 150px default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "body",
+      "selector": ".text-card-body",
+      "description": "flow-root body holding the floated portrait, heading and quote"
+    },
+    {
+      "part": "portrait",
+      "selector": ".text-card-portrait",
+      "description": "the portrait paragraph, floated right (left with the variant)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "body",
+      "required": true,
+      "description": "portrait paragraph, heading, quote paragraphs"
+    }
+  ]
+}

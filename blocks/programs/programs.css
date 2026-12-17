@@ -1,0 +1,67 @@
+/* program list (classic listing): lifted from stardust/prototypes/listing-siblings.css (.programs) */
+.programs {
+  margin: 1rem 0;
+}
+
+.programs .programs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.programs .programs-caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.programs th {
+  padding: 1rem 20px;
+  background-color: var(--blue);
+  color: #fff;
+  text-align: left;
+}
+
+.programs th p {
+  margin: 0;
+}
+
+.programs td {
+  padding: 1rem 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 7%);
+}
+
+.programs td p {
+  margin: 0;
+}
+
+.programs .programs-odd {
+  background-color: rgb(239 239 239 / 35%);
+}
+
+.programs .programs-name a {
+  font-weight: 700;
+}
+
+.programs .programs-concs td {
+  padding: 0;
+  border-bottom: 0;
+}
+
+.programs .programs-concs ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.programs .programs-concs li {
+  padding: 1rem 20px 1rem 40px;
+  border-bottom: 1px solid rgb(0 0 0 / 7%);
+}
+
+/* a concentration reads as a regular-weight link (measured: 400, the program's 700) */
+.programs .programs-concs a:any-link {
+  font-weight: 400;
+}

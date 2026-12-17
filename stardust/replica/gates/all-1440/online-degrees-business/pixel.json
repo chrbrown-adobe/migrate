@@ -1,0 +1,414 @@
+{
+  "a": "stardust/replica/gates/all-1440/online-degrees-business/origin.png",
+  "b": "stardust/replica/gates/all-1440/online-degrees-business/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 10614,
+    "mode": "overlap"
+  },
+  "heightDelta": 17,
+  "differingPixels": 414129,
+  "pct": 2.71,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/online-degrees-business/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.11,
+  "textBoxes": 231,
+  "textPixels": 1348337,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 1.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 6.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 4.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 5.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 7.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 7.4
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2.5
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 2.8
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 1.9
+    },
+    {
+      "y0": 10500,
+      "y1": 10614,
+      "pct": 17.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.32,
+    "differingPixels": 49252,
+    "compared": {
+      "width": 1440,
+      "height": 10631,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1349,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 4257,
+        "shift": -4,
+        "cumulative": -8
+      },
+      {
+        "y": 6623,
+        "shift": -4,
+        "cumulative": -12
+      },
+      {
+        "y": 7003,
+        "shift": -4,
+        "cumulative": -16
+      },
+      {
+        "y": 10630,
+        "shift": -1,
+        "cumulative": -17
+      }
+    ],
+    "maxOffset": 17,
+    "totalShift": 17,
+    "insertedRows": 0,
+    "deletedRows": 17,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.2,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.6,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.8,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 10500,
+        "y1": 10631,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/online-degrees-business/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 106,
+    "totalShift": 17,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/business",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/business",
+      "source": "https://www.snhu.edu/online-degrees/business",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "faf4544d4b2361ae",
+      "options": "8a9d0203c520c6bb",
+      "reference": "ef53945f0c6a63a5",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d7078fe0e76c1427",
+      "instruments": "5014c7b0f991df80",
+      "page content": "8b9408c145908222",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block copy": "cd87e314ca9ec8c8",
+      "block deck": "0ea7693c4ae15ceb",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 321,
+          "controls": 185,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 201,
+          "controls": 161,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 10,
+          "within": 16,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T16:14:03.736Z"
+  }
+}

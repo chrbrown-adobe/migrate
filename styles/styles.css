@@ -1,83 +1,38 @@
 /*
- * Copyright 2020 Adobe. All rights reserved.
- * This file is licensed to you under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License. You may obtain a copy
- * of the License at http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software distributed under
- * the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR REPRESENTATIONS
- * OF ANY KIND, either express or implied. See the License for the specific language
- * governing permissions and limitations under the License.
+ * SNHU replica foundation. Values lifted from the gated prototype (stardust/prototypes/canon.css),
+ * itself measured on www.snhu.edu. Tokens come from styles/tokens.css (generated from design/tokens).
  */
 
 :root {
-  /* colors */
-  --background-color: white;
-  --light-color: #f8f8f8;
-  --dark-color: #505050;
-  --text-color: #131313;
-  --link-color: #3b63fb;
-  --link-hover-color: #1d3ecf;
-
-  /* fonts */
-  --body-font-family: roboto, roboto-fallback, sans-serif;
-  --heading-font-family: roboto-condensed, roboto-condensed-fallback, sans-serif;
-
-  /* body sizes */
-  --body-font-size-m: 22px;
-  --body-font-size-s: 19px;
-  --body-font-size-xs: 17px;
-
-  /* heading sizes */
-  --heading-font-size-xxl: 55px;
-  --heading-font-size-xl: 44px;
-  --heading-font-size-l: 34px;
-  --heading-font-size-m: 27px;
-  --heading-font-size-s: 24px;
-  --heading-font-size-xs: 22px;
-
-  /* nav height */
-  --nav-height: 64px;
+  /* the header's measured height: one row on phones, utility row + navigation bar on desktop */
+  --nav-height: 56.5938px;
 }
 
-/* fallback fonts */
-@font-face {
-  font-family: roboto-condensed-fallback;
-  size-adjust: 88.82%;
-  src: local('Arial');
-}
-
-@font-face {
-  font-family: roboto-fallback;
-  size-adjust: 99.529%;
-  src: local('Arial');
-}
-
-@media (width >= 900px) {
+@media (width >= 992px) {
   :root {
-    /* body sizes */
-    --body-font-size-m: 18px;
-    --body-font-size-s: 16px;
-    --body-font-size-xs: 14px;
-
-    /* heading sizes */
-    --heading-font-size-xxl: 45px;
-    --heading-font-size-xl: 36px;
-    --heading-font-size-l: 28px;
-    --heading-font-size-m: 22px;
-    --heading-font-size-s: 20px;
-    --heading-font-size-xs: 18px;
+    --nav-height: 147.578px;
   }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  text-size-adjust: 100%;
 }
 
 body {
   display: none;
   margin: 0;
-  background-color: var(--background-color);
-  color: var(--text-color);
-  font-family: var(--body-font-family);
-  font-size: var(--body-font-size-m);
-  line-height: 1.6;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--text);
+  background: #fff;
 }
 
 body.appear {
@@ -86,6 +41,7 @@ body.appear {
 
 header {
   height: var(--nav-height);
+  background: linear-gradient(180deg, var(--gentlegrey) 0, #fff 100%);
 }
 
 header .header,
@@ -101,49 +57,54 @@ footer .footer[data-block-status="loaded"] {
 h1,
 h2,
 h3,
-h4,
-h5,
-h6 {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
-  font-family: var(--heading-font-family);
-  font-weight: 600;
+h4 {
+  margin: 0 0 1rem;
+  font-family: var(--font);
+  font-weight: 640;
   line-height: 1.25;
-  scroll-margin: 40px;
+  color: var(--inkblue);
 }
 
-h1 { font-size: var(--heading-font-size-xxl); }
-h2 { font-size: var(--heading-font-size-xl); }
-h3 { font-size: var(--heading-font-size-l); }
-h4 { font-size: var(--heading-font-size-m); }
-h5 { font-size: var(--heading-font-size-s); }
-h6 { font-size: var(--heading-font-size-xs); }
+h1 {
+  font-size: var(--fs-h1);
+}
+
+h2 {
+  font-size: var(--fs-h2);
+}
+
+h3 {
+  font-size: var(--fs-h3);
+}
 
 p,
-dl,
-ol,
 ul,
-pre,
-blockquote {
-  margin-top: 0.8em;
-  margin-bottom: 0.25em;
+ol {
+  margin: 0 0 1rem;
 }
 
-code,
-pre {
-  font-size: var(--body-font-size-s);
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  border-style: none;
 }
 
-pre {
-  padding: 16px;
-  border-radius: 8px;
-  background-color: var(--light-color);
-  overflow-x: auto;
-  white-space: pre;
+/* the pipeline wraps every image in <picture>; the prototype's layout addresses the <img> itself */
+picture {
+  display: contents;
 }
 
-main > div {
-  margin: 40px 16px;
+picture > source {
+  display: none;
+}
+
+sup {
+  position: relative;
+  top: -0.5em;
+  font-size: 75%;
+  line-height: 0;
+  vertical-align: baseline;
 }
 
 input,
@@ -153,173 +114,477 @@ button {
   font: inherit;
 }
 
-/* links */
 a:any-link {
-  color: var(--link-color);
-  text-decoration: none;
-  overflow-wrap: break-word;
+  color: var(--brightblue);
+  font-weight: 700;
+  text-decoration: underline solid 2px;
+  text-underline-offset: 1px;
 }
 
 a:hover {
-  color: var(--link-hover-color);
-  text-decoration: underline;
+  color: var(--brightblue);
 }
 
-/* buttons */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* buttons: strong = primary (blue), em = secondary (outline on dark), strong + em = accent (gold) */
 p.button-wrapper {
-  margin: 12px 0;
+  margin: 0;
 }
 
 a.button:any-link,
 button.button {
-  box-sizing: border-box;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: inline-block;
   max-width: 100%;
   margin: 0;
-  border: 2px solid transparent;
-  border-radius: 2.4em;
-  padding: 0.5em 1.2em;
-  font: inherit;
-  font-weight: 500;
-  line-height: 1.25;
+  padding: 0.75rem 2rem;
+  border: 1px solid transparent;
+  border-radius: 50rem;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 640;
+  line-height: 1.2;
+  text-align: center;
   text-decoration: none;
+  vertical-align: middle;
   cursor: pointer;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
 
-a.button[aria-disabled="true"],
-button.button:disabled {
-  cursor: not-allowed;
-  pointer-events: none;
+a.button.primary {
+  border-color: var(--brightblue);
+  background-color: var(--brightblue);
+  color: #fff;
 }
 
-a.button.primary,
-button.button.primary {
-  border-color: var(--text-color);
-  background-color: var(--text-color);
-  color: var(--background-color);
+a.button.primary:hover {
+  border-color: #184b77;
+  background-color: var(--brightblue-hover);
+  color: #fff;
 }
 
-a.button.primary:hover,
-a.button.primary:focus-visible,
-button.button.primary:hover,
-button.button.primary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--dark-color);
-  color: var(--light-color);
+a.button.accent {
+  border-color: var(--goldenyellow);
+  background-color: var(--goldenyellow);
+  color: var(--blue);
 }
 
-a.button.primary[aria-disabled="true"],
-a.button.primary[aria-disabled="true"]:hover,
-a.button.primary[aria-disabled="true"]:focus-visible,
-button.button.primary:disabled,
-button.button.primary:disabled:hover,
-button.button.primary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
+a.button.accent:hover {
+  border-color: var(--goldenyellow-hover);
+  background-color: var(--goldenyellow-hover);
+  color: var(--blue);
 }
 
-a.button.secondary,
-button.button.secondary {
-  border-color: var(--text-color);
-  background-color: transparent;
-  color: var(--text-color);
+a.button.secondary {
+  border: 2px solid #fff;
+  color: #fff;
 }
 
-a.button.secondary:hover,
-a.button.secondary:focus-visible,
-button.button.secondary:hover,
-button.button.secondary:focus-visible {
-  border-color: var(--dark-color);
-  background-color: var(--light-color);
-  color: var(--dark-color);
+a.button.secondary:hover {
+  background-color: #fff;
+  color: var(--hero-blue);
 }
 
-a.button.secondary[aria-disabled="true"],
-a.button.secondary[aria-disabled="true"]:hover,
-a.button.secondary[aria-disabled="true"]:focus-visible,
-button.button.secondary:disabled,
-button.button.secondary:disabled:hover,
-button.button.secondary:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-/* high-impact call-to-action */
-a.button.accent,
-button.button.accent {
-  border-color: var(--link-color);
-  background-color: var(--link-color);
-  color: var(--background-color);
-}
-
-a.button.accent:hover,
-a.button.accent:focus-visible,
-button.button.accent:hover,
-button.button.accent:focus-visible {
-  border-color: var(--link-hover-color);
-  background-color: var(--link-hover-color);
-}
-
-a.button.accent[aria-disabled="true"],
-a.button.accent[aria-disabled="true"]:hover,
-a.button.accent[aria-disabled="true"]:focus-visible,
-button.button.accent:disabled,
-button.button.accent:disabled:hover,
-button.button.accent:disabled:focus-visible {
-  background-color: var(--light-color);
-  border-color: var(--light-color);
-  color: var(--dark-color);
-}
-
-main img {
-  max-width: 100%;
-  width: auto;
-  height: auto;
-}
-
-.icon {
-  display: inline-block;
-  height: 24px;
-  width: 24px;
-}
-
-.icon img {
-  height: 100%;
-  width: 100%;
-}
-
-/* sections */
-main > .section {
-  margin: 40px 0;
-}
-
-main > .section > div {
-  max-width: 1200px;
-  margin: auto;
-  padding: 0 24px;
-}
-
-main > .section:first-of-type {
-  margin-top: 0;
-}
-
-@media (width >= 900px) {
-  main > .section > div {
-    padding: 0 32px;
+@media (prefers-reduced-motion: reduce) {
+  a.button:any-link {
+    transition: none;
   }
 }
 
-/* section metadata */
-main .section.light,
-main .section.highlight {
-  background-color: var(--light-color);
+/* sections: the prototype's section + container rhythm */
+main > .section {
+  padding: 0 0 var(--space-4);
+}
+
+main > .section > div {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+main > .section > div:first-child {
+  padding-top: var(--space-4);
+}
+
+@media (width >= 992px) {
+  main > .section > div {
+    max-width: var(--container);
+  }
+}
+
+main .section:empty {
+  display: none;
+}
+
+/* section styles for default-content sections and block grounds (closed set) */
+main > .section.ink,
+main > .section.learning,
+main > .section.cta-band {
+  background-color: var(--inkblue);
+  color: var(--paleblue);
+}
+
+main > .section.ink h2,
+main > .section.ink h3,
+main > .section.learning h2,
+main > .section.cta-band h2 {
+  color: #fff;
+}
+
+main > .section.ink a.button.accent,
+main > .section.learning a.button.accent {
+  color: var(--inkblue);
+}
+
+main > .section.gray {
+  background-color: var(--gray);
+}
+
+/* "Ready to get started?": a centred prose band */
+main > .section.cta-band .default-content-wrapper {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+@media (width >= 992px) {
+  main > .section.cta-band .default-content-wrapper {
+    max-width: 730px;
+  }
+}
+
+main > .section.cta-band h2 {
+  margin-bottom: 0.5rem;
+}
+
+main > .section.cta-band p {
   margin: 0;
-  padding: 40px 0;
+}
+
+main > .section.cta-band a.button {
+  margin-top: 12px;
+}
+
+/* a default-content section title, as on the source's accreditation band */
+main > .section.gray .default-content-wrapper h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+@media (width >= 992px) {
+  main > .section.gray .default-content-wrapper h2 {
+    max-width: 730px;
+    margin: 0 auto 1rem;
+  }
+}
+
+/* stylelint-disable no-descending-specificity */
+
+/* media + text split: a video block beside default content, half and half on desktop */
+main > .section.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: var(--space-4) var(--gutter);
+}
+
+main > .section.split > div {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+main > .section.split > div:first-child {
+  padding-top: 0;
+}
+
+main > .section.split > .default-content-wrapper {
+  margin: 1rem 0;
+  padding-top: 1rem;
+}
+
+/* text first: the media follows it */
+main > .section.split > .default-content-wrapper:first-child {
+  padding-top: 0;
+}
+
+main > .section.split > .default-content-wrapper + .video-wrapper {
+  padding-top: 1rem;
+}
+
+main > .section.split .default-content-wrapper h2 {
+  margin-bottom: 0.5rem;
+}
+
+main > .section.split .default-content-wrapper p:has(+ .button-wrapper) {
+  margin-bottom: 0;
+}
+
+main > .section.split a.button {
+  margin-top: 12px;
+}
+
+@media (width >= 992px) {
+  main > .section.split {
+    grid-template-columns: repeat(2, minmax(0, 540px));
+    column-gap: 30px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  main > .section.split > .default-content-wrapper,
+  main > .section.split > .default-content-wrapper:first-child {
+    margin: 1rem 0;
+    padding-top: 0;
+  }
+
+  main > .section.split > .default-content-wrapper + .video-wrapper {
+    padding-top: 0;
+  }
+}
+
+/* learning that fits your life: a title over two video items, on the ink ground */
+main > .section.learning {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: var(--space-4) var(--gutter);
+}
+
+main > .section.learning > div {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+main > .section.learning > div:first-child {
+  padding-top: 0;
+}
+
+main > .section.learning > .default-content-wrapper:first-child h2 {
+  width: fit-content;
+  margin: 1rem 0 2.39px;
+}
+
+main > .section.learning > .video-wrapper {
+  margin: 1rem 0 12px;
+}
+
+main > .section.learning > .video-wrapper + .default-content-wrapper {
+  margin-bottom: 1rem;
+}
+
+main > .section.learning > .video-wrapper + .default-content-wrapper h2 {
+  margin-bottom: 0.5rem;
+}
+
+main > .section.learning > .video-wrapper + .default-content-wrapper p {
+  margin: 0;
+}
+
+main > .section.learning a.button {
+  margin-top: 12px;
+}
+
+@media (width >= 992px) {
+  main > .section.learning {
+    grid-template-columns: repeat(2, minmax(0, 540px));
+    column-gap: 30px;
+    justify-content: center;
+  }
+
+  main > .section.learning > .default-content-wrapper:first-child {
+    grid-column: 1 / -1;
+  }
+
+  main > .section.learning > .video-wrapper {
+    grid-row: 2;
+  }
+
+  main > .section.learning > .video-wrapper + .default-content-wrapper {
+    grid-row: 3;
+  }
+}
+
+/* ---------------------------------------------------------------------------------------------
+ * The "classic" SNHU template (OpenSans + Oswald, text rgb(0 0 0 / 55%)): page metadata
+ * `template: classic` → body.classic (aem.js decorateTemplateAndTheme). Lifted from the gated
+ * shared layer stardust/prototypes/classic.css. Sections sit in the source's container; a
+ * section styled `aside` makes the 9/12 + 3/12 content + sidebar row (built by scripts.js).
+ * ------------------------------------------------------------------------------------------- */
+body.classic {
+  --font: var(--font-classic);
+  --font-head: var(--font-classic-head);
+  --text: var(--text-muted);
+  --heading: var(--blue);
+  --nav-height: 50.375px;
+
+  color: var(--text);
+}
+
+@media (width >= 992px) {
+  body.classic {
+    --nav-height: 148.578px;
+  }
+
+  /* the minimal header (page metadata `nav: /nav-minimal`): brand + utility row only */
+  body.classic.header-minimal {
+    --nav-height: 96.3906px;
+  }
+}
+
+:where(body.classic) :is(h1, h2, h3, h4) {
+  font-family: var(--font-head);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--heading);
+}
+
+:where(body.classic) h1 {
+  font-size: 2rem;
+}
+
+:where(body.classic) h2 {
+  font-size: 1.875rem;
+}
+
+:where(body.classic) h3 {
+  font-size: 1.75rem;
+}
+
+/* the source's :where(.tpl-classic) h4 (foundation request archetype-static / cluster-listing, applied at C-final) */
+body.classic main .default-content-wrapper h4 {
+  font-size: 1.625rem;
+}
+
+:where(body.classic) ul {
+  list-style-type: square;
+}
+
+body.classic a.button:any-link {
+  font-weight: 700;
+}
+
+/* sections: the source's container (no home band rhythm) */
+body.classic main > .section {
+  padding: 0;
+}
+
+body.classic main > .section > div:first-child {
+  padding-top: 0;
+}
+
+/* content + sidebar row: main column 9/12, aside 3/12 from 992px, stacked below */
+body.classic main > .classic-layout {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0 auto;
+}
+
+body.classic main > .classic-layout > * {
+  flex: 0 0 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0 var(--gutter);
+}
+
+@media (width >= 992px) {
+  body.classic main > .classic-layout {
+    max-width: var(--container);
+  }
+
+  body.classic main > .classic-layout > .classic-content {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+
+  body.classic main > .classic-layout > .classic-aside {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+
+/* default content: the source's copy module */
+body.classic main .default-content-wrapper {
+  margin: 1rem 0;
+}
+
+body.classic main .default-content-wrapper::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+body.classic main .default-content-wrapper :is(h2, h3) {
+  margin: 0 0 1rem;
+}
+
+body.classic main .default-content-wrapper :is(ul, ol) {
+  margin: 0 0 1rem;
+  padding-left: 40px;
+}
+
+body.classic main .default-content-wrapper li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+/* section style `gray` inside the row: the gray copy box */
+body.classic main > .classic-layout .section.gray {
+  margin: 1rem 0;
+  padding: 20px;
+  background-color: var(--gray);
+}
+
+body.classic main > .classic-layout .section.gray > .default-content-wrapper {
+  margin: 0;
+}
+
+/* Experience Workspace edit mode: repaint CTAs from their authored marks */
+.prosemirror-editor p > :is(strong, em) > a:any-link,
+.prosemirror-editor p > a:any-link:has(> :is(strong, em):only-child) {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  border-radius: 50rem;
+  font-weight: 640;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.prosemirror-editor p > a:any-link > :is(strong, em) {
+  font-weight: inherit;
+  font-style: inherit;
+}
+
+.prosemirror-editor p > strong > a:any-link,
+.prosemirror-editor p > a:any-link:has(> strong:only-child) {
+  background-color: var(--brightblue);
+  color: #fff;
+}
+
+.prosemirror-editor p > em > a:any-link,
+.prosemirror-editor p > a:any-link:has(> em:only-child) {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+a .prosemirror-editor a:any-link {
+  color: inherit;
+  text-decoration: none;
 }

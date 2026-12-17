@@ -1,0 +1,124 @@
+{
+  "live": "stardust/replica/motion/admission-request-information.json",
+  "build": "stardust/replica/motion/admission-request-information-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 3,
+  "counts": {
+    "behaviors": 15,
+    "parity": 7,
+    "missing": 3,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 4,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "input[name=\"inqAppRdoMilitary\"][value=\"Yes\"] + label",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget input[name=\"inqAppRdoMilitary\"][value=\"Yes\"] + label: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "#vue-app button[type=submit] → .lead-form__submit",
+      "state": "parity",
+      "note": "self.background; 150ms; paired by order",
+      "line": "motion hover #vue-app button[type=submit] → .lead-form__submit: parity (self.background; 150ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "#vue-app small a → .lead-form__consent a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover #vue-app small a → .lead-form__consent a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "header .utility a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover header .utility a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 150ms",
+      "line": "motion transition background-color: parity (4 event(s) on live, 4 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 150ms",
+      "line": "motion transition border-bottom-color: parity (5 event(s) on live, 5 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 150ms",
+      "line": "motion transition border-left-color: parity (5 event(s) on live, 5 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 150ms",
+      "line": "motion transition border-right-color: parity (5 event(s) on live, 5 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "5 event(s) on live, 5 on build, 150ms",
+      "line": "motion transition border-top-color: parity (5 event(s) on live, 5 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition box-shadow: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "class",
+      "name": "invalid-feedback",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class invalid-feedback: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "invalidElement",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class invalidElement: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "validElement",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class validElement: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-invalid",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-invalid: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

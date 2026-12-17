@@ -1,0 +1,958 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:54:45.454Z",
+  "tol": 4,
+  "n": 8,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/health",
+  "at": "2026-12-16T07:55:26.548Z",
+  "docH": 8552
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/health",
+  "at": "2026-12-16T18:54:45.371Z",
+  "docH": 8528
+ },
+ "results": [
+  {
+   "sel": ".card-group-gray .card-group-body .card=.deck.quotes:not(.aside) .deck-cell",
+   "family": null,
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-group-body.row > div.col-12.col-lg-12 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck.quotes > div.deck-grid > div.deck-cell"
+     },
+     "rows": [
+      {
+       "key": "text:snhu was an amazing program. it was full",
+       "role": "text",
+       "text": "snhu was an amazing program. it was full of (help) and suppo",
+       "edsText": "snhu was an amazing program. it was full of (help) and suppo",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 330,
+        "h": 386
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 330,
+        "h": 386,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:rakia green, who earned his master's in ",
+       "role": "image",
+       "text": "rakia green, who earned his master's in healthcare administr",
+       "edsText": "rakia green, who earned his master's in healthcare administr",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 20,
+        "w": 320,
+        "h": 240
+       },
+       "eds": {
+        "x": 30,
+        "y": 20,
+        "w": 320,
+        "h": 240,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:– '23g, ms in healthcare administration",
+       "role": "text",
+       "text": "– '23g, ms in healthcare administration",
+       "edsText": "– '23g, ms in healthcare administration",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 422,
+        "w": 330,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 422,
+        "w": 330,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:rakia green",
+       "role": "link",
+       "text": "rakia green",
+       "edsText": "rakia green",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 424,
+        "w": 97,
+        "h": 22
+       },
+       "eds": {
+        "x": 32,
+        "y": 424,
+        "w": 97,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 5923,
+       "w": 330,
+       "h": 496
+      },
+      "eds": {
+       "x": 15,
+       "y": 5899,
+       "w": 330,
+       "h": 496
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .program-finder .program-finder-trigger)",
+   "family": null,
+   "required": true,
+   "originMatches": 10,
+   "edsMatches": 10,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:which healthcare degrees can you get onl",
+       "role": "text",
+       "text": "which healthcare degrees can you get online?",
+       "edsText": "which healthcare degrees can you get online?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#which-healthcare-degrees-can-you-get-online",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "which healthcare degrees can you get online?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 240,
+       "h": 49,
+       "absY": 6482,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:which healthcare degrees can you get onl"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6488,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6464,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what's the fastest healthcare degree?",
+       "role": "text",
+       "text": "what's the fastest healthcare degree?",
+       "edsText": "what's the fastest healthcare degree?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#whats-the-fastest-healthcare-degree",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "what's the fastest healthcare degree?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 236,
+       "h": 49,
+       "absY": 6570,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what's the fastest healthcare degree?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6575,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6552,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -23,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:i want to work in healthcare, but don't ",
+       "role": "text",
+       "text": "i want to work in healthcare, but don't know what job is bes",
+       "edsText": "i want to work in healthcare, but don't know what job is bes",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 82
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 82,
+        "sel": "h3#i-want-to-work-in-healthcare-but-dont-know-what-job-is-best-how-do-i-figure-that-out",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-2-t",
+       "text": "i want to work in healthcare, but don't know what job is bes",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 264,
+       "h": 76,
+       "absY": 6657,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:i want to work in healthcare, but don't "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6663,
+       "w": 330,
+       "h": 115
+      },
+      "eds": {
+       "x": 15,
+       "y": 6639,
+       "w": 330,
+       "h": 115
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is healthcare a good field to work in?",
+       "role": "text",
+       "text": "is healthcare a good field to work in?",
+       "edsText": "is healthcare a good field to work in?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#is-healthcare-a-good-field-to-work-in",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-3-t",
+       "text": "is healthcare a good field to work in?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 222,
+       "h": 49,
+       "absY": 6772,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is healthcare a good field to work in?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6777,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6754,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -23,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what are good jobs in healthcare?",
+       "role": "text",
+       "text": "what are good jobs in healthcare?",
+       "edsText": "what are good jobs in healthcare?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-are-good-jobs-in-healthcare",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-4-t",
+       "text": "what are good jobs in healthcare?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 173,
+       "h": 49,
+       "absY": 6859,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what are good jobs in healthcare?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6865,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6841,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what's the future of healthcare?",
+       "role": "text",
+       "text": "what's the future of healthcare?",
+       "edsText": "what's the future of healthcare?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#whats-the-future-of-healthcare",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-5-t",
+       "text": "what's the future of healthcare?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 260,
+       "h": 22,
+       "absY": 6946,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what's the future of healthcare?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6952,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 6928,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-6"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what are the best healthcare degrees?",
+       "role": "text",
+       "text": "what are the best healthcare degrees?",
+       "edsText": "what are the best healthcare degrees?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-are-the-best-healthcare-degrees",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-6-t",
+       "text": "what are the best healthcare degrees?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 234,
+       "h": 49,
+       "absY": 7007,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what are the best healthcare degrees?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7012,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6989,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -23,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#b8c49fa57b784ed980698b9608d6e323-7"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what is the best online school for healt",
+       "role": "text",
+       "text": "what is the best online school for healthcare administration",
+       "edsText": "what is the best online school for healthcare administration",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-is-the-best-online-school-for-healthcare-administration",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-7-t",
+       "text": "what is the best online school for healthcare administration",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 246,
+       "h": 49,
+       "absY": 7094,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is the best online school for healt"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7100,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7076,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

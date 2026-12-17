@@ -1,0 +1,2838 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-15T21:29:37.582Z",
+  "tol": 4,
+  "n": 10,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/",
+  "at": "2026-12-15T16:50:15.058Z",
+  "docH": 8093
+ },
+ "eds": {
+  "url": "http://localhost:8791/index-proposed.html",
+  "at": "2026-12-15T21:29:37.472Z",
+  "docH": 8093
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .card-minimal=.values .value",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.container > div.values > div.value"
+     },
+     "rows": [
+      {
+       "key": "image:icon of hands shaking and a briefcase",
+       "role": "image",
+       "text": "icon of hands shaking and a briefcase",
+       "edsText": "icon of hands shaking and a briefcase",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:career-focused",
+       "role": "heading",
+       "text": "career-focused",
+       "edsText": "career-focused",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "16/20/640"
+       }
+      },
+      {
+       "key": "text:gain real-world experience to help yours",
+       "role": "text",
+       "text": "gain real-world experience to help yourself stand out to fut",
+       "edsText": "gain real-world experience to help yourself stand out to fut",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "eds": {
+       "x": 165,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.container > div.values > div.value"
+     },
+     "rows": [
+      {
+       "key": "image:icon of a thumbs up and money",
+       "role": "image",
+       "text": "icon of a thumbs up and money",
+       "edsText": "icon of a thumbs up and money",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:affordable",
+       "role": "heading",
+       "text": "affordable",
+       "edsText": "affordable",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "16/20/640"
+       }
+      },
+      {
+       "key": "text:enjoy some of the most affordable tuitio",
+       "role": "text",
+       "text": "enjoy some of the most affordable tuition rates in the natio",
+       "edsText": "enjoy some of the most affordable tuition rates in the natio",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "eds": {
+       "x": 545,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.container > div.values > div.value"
+     },
+     "rows": [
+      {
+       "key": "image:icon of two arrows pointed in opposite d",
+       "role": "image",
+       "text": "icon of two arrows pointed in opposite directions",
+       "edsText": "icon of two arrows pointed in opposite directions",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 152,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:transfer-friendly",
+       "role": "heading",
+       "text": "transfer-friendly",
+       "edsText": "transfer-friendly",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39
+       },
+       "eds": {
+        "x": 0,
+        "y": 164,
+        "w": 350,
+        "h": 39,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/20/640",
+        "eds": "16/20/640"
+       }
+      },
+      {
+       "key": "text:save time and money by transferring up t",
+       "role": "text",
+       "text": "save time and money by transferring up to 90 academic, milit",
+       "edsText": "save time and money by transferring up to 90 academic, milit",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 0,
+        "y": 211,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "eds": {
+       "x": 925,
+       "y": 835,
+       "w": 350,
+       "h": 265
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".article-grid .article-teaser=.programs__grid .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.col-12.col-lg-6 > div.article-grid > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.programs > div.programs__grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:jean besson, 2014 graduate of the online",
+       "role": "image",
+       "text": "jean besson, 2014 graduate of the online bachelor's in busin",
+       "edsText": "jean besson, 2014 graduate of the online bachelor's in busin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:business & mba",
+       "role": "heading",
+       "text": "business & mba",
+       "edsText": "business & mba",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:business & mba",
+       "role": "link",
+       "text": "business & mba",
+       "edsText": "business & mba",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 205,
+        "w": 155,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 205,
+        "w": 155,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 735,
+       "y": 3076,
+       "w": 257,
+       "h": 246
+      },
+      "eds": {
+       "x": 735,
+       "y": 3076,
+       "w": 257,
+       "h": 246
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.col-12.col-lg-6 > div.article-grid > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.programs > div.programs__grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:two workers wearing hard hats and high v",
+       "role": "image",
+       "text": "two workers wearing hard hats and high visibility vests look",
+       "edsText": "two workers wearing hard hats and high visibility vests look",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:technology",
+       "role": "heading",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:technology",
+       "role": "link",
+       "text": "technology",
+       "edsText": "technology",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 205,
+        "w": 111,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 205,
+        "w": 111,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1018,
+       "y": 3076,
+       "w": 257,
+       "h": 246
+      },
+      "eds": {
+       "x": 1018,
+       "y": 3076,
+       "w": 257,
+       "h": 246
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.col-12.col-lg-6 > div.article-grid > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.programs > div.programs__grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:an snhu student holding a pen while look",
+       "role": "image",
+       "text": "an snhu student holding a pen while looking at a laptop at h",
+       "edsText": "an snhu student holding a pen while looking at a laptop at h",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:social sciences",
+       "role": "heading",
+       "text": "social sciences",
+       "edsText": "social sciences",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:social sciences",
+       "role": "link",
+       "text": "social sciences",
+       "edsText": "social sciences",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 205,
+        "w": 150,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 205,
+        "w": 150,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 735,
+       "y": 3348,
+       "w": 257,
+       "h": 246
+      },
+      "eds": {
+       "x": 735,
+       "y": 3348,
+       "w": 257,
+       "h": 246
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.col-12.col-lg-6 > div.article-grid > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.programs > div.programs__grid > article.teaser"
+     },
+     "rows": [
+      {
+       "key": "image:kristina libby, 2017 graduate of snhu’s ",
+       "role": "image",
+       "text": "kristina libby, 2017 graduate of snhu’s bs in nursing progra",
+       "edsText": "kristina libby, 2017 graduate of snhu’s bs in nursing progra",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 257,
+        "h": 205,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 225,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 233,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:nursing & healthcare",
+       "role": "heading",
+       "text": "nursing & healthcare",
+       "edsText": "nursing & healthcare",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25
+       },
+       "eds": {
+        "x": 0,
+        "y": 205,
+        "w": 257,
+        "h": 25,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:nursing & healthcare",
+       "role": "link",
+       "text": "nursing & healthcare",
+       "edsText": "nursing & healthcare",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 205,
+        "w": 202,
+        "h": 24
+       },
+       "eds": {
+        "x": 16,
+        "y": 205,
+        "w": 202,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1018,
+       "y": 3348,
+       "w": 257,
+       "h": 246
+      },
+      "eds": {
+       "x": 1018,
+       "y": 3348,
+       "w": 257,
+       "h": 246
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".row.py-3=.faculty__list .person",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.row.pt-spacing-4 > div.col-12.col-lg-6 > div.row.py-3"
+     },
+     "eds": {
+      "path": "div.faculty > div.faculty__list > div.person"
+     },
+     "rows": [
+      {
+       "key": "image:dr. josh garrin",
+       "role": "image",
+       "text": "dr. josh garrin",
+       "edsText": "dr. josh garrin",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 16,
+        "w": 160,
+        "h": 160
+       },
+       "eds": {
+        "x": 15,
+        "y": 16,
+        "w": 160,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:dr. josh garrin",
+       "role": "heading",
+       "text": "dr. josh garrin",
+       "edsText": "dr. josh garrin",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 16,
+        "w": 350,
+        "h": 31
+       },
+       "eds": {
+        "x": 205,
+        "y": 16,
+        "w": 350,
+        "h": 31,
+        "sel": "h3.display-4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/31/640",
+        "eds": "25/31/640"
+       }
+      },
+      {
+       "key": "text:associate dean of psychology",
+       "role": "text",
+       "text": "associate dean of psychology",
+       "edsText": "associate dean of psychology",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 63,
+        "w": 350,
+        "h": 27
+       },
+       "eds": {
+        "x": 205,
+        "y": 63,
+        "w": 350,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:read dr. garrin's q&a",
+       "role": "link",
+       "text": "read dr. garrin's q&a",
+       "edsText": "read dr. garrin's q&a",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 109,
+        "w": 169,
+        "h": 20
+       },
+       "eds": {
+        "x": 205,
+        "y": 109,
+        "w": 169,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 720,
+       "y": 4502,
+       "w": 570,
+       "h": 192
+      },
+      "eds": {
+       "x": 720,
+       "y": 4502,
+       "w": 570,
+       "h": 192
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.row.pt-spacing-4 > div.col-12.col-lg-6 > div.row.py-3"
+     },
+     "eds": {
+      "path": "div.faculty > div.faculty__list > div.person"
+     },
+     "rows": [
+      {
+       "key": "image:dr. james winfield, associate dean of ac",
+       "role": "image",
+       "text": "dr. james winfield, associate dean of academic strategy mana",
+       "edsText": "dr. james winfield, associate dean of academic strategy mana",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 16,
+        "w": 160,
+        "h": 160
+       },
+       "eds": {
+        "x": 15,
+        "y": 16,
+        "w": 160,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:dr. james winfield",
+       "role": "heading",
+       "text": "dr. james winfield",
+       "edsText": "dr. james winfield",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 16,
+        "w": 350,
+        "h": 31
+       },
+       "eds": {
+        "x": 205,
+        "y": 16,
+        "w": 350,
+        "h": 31,
+        "sel": "h3.display-4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/31/640",
+        "eds": "25/31/640"
+       }
+      },
+      {
+       "key": "text:associate dean of academic strategy mana",
+       "role": "text",
+       "text": "associate dean of academic strategy management",
+       "edsText": "associate dean of academic strategy management",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 63,
+        "w": 350,
+        "h": 54
+       },
+       "eds": {
+        "x": 205,
+        "y": 63,
+        "w": 350,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:read dr. winfield’s q&a",
+       "role": "link",
+       "text": "read dr. winfield’s q&a",
+       "edsText": "read dr. winfield’s q&a",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 137,
+        "w": 185,
+        "h": 20
+       },
+       "eds": {
+        "x": 205,
+        "y": 137,
+        "w": 185,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 720,
+       "y": 4694,
+       "w": 570,
+       "h": 193
+      },
+      "eds": {
+       "x": 720,
+       "y": 4694,
+       "w": 570,
+       "h": 193
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.row.pt-spacing-4 > div.col-12.col-lg-6 > div.row.py-3"
+     },
+     "eds": {
+      "path": "div.faculty > div.faculty__list > div.person"
+     },
+     "rows": [
+      {
+       "key": "image:dr. jolivette wallace, associate dean of",
+       "role": "image",
+       "text": "dr. jolivette wallace, associate dean of business",
+       "edsText": "dr. jolivette wallace, associate dean of business",
+       "byPosition": false,
+       "origin": {
+        "x": 15,
+        "y": 16,
+        "w": 160,
+        "h": 160
+       },
+       "eds": {
+        "x": 15,
+        "y": 16,
+        "w": 160,
+        "h": 160,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:dr. jolivette wallace",
+       "role": "heading",
+       "text": "dr. jolivette wallace",
+       "edsText": "dr. jolivette wallace",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 16,
+        "w": 350,
+        "h": 31
+       },
+       "eds": {
+        "x": 205,
+        "y": 16,
+        "w": 350,
+        "h": 31,
+        "sel": "h3.display-4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/31/640",
+        "eds": "25/31/640"
+       }
+      },
+      {
+       "key": "text:associate dean of business",
+       "role": "text",
+       "text": "associate dean of business",
+       "edsText": "associate dean of business",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 63,
+        "w": 350,
+        "h": 27
+       },
+       "eds": {
+        "x": 205,
+        "y": 63,
+        "w": 350,
+        "h": 27,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:read dr. wallace's q&a",
+       "role": "link",
+       "text": "read dr. wallace's q&a",
+       "edsText": "read dr. wallace's q&a",
+       "byPosition": false,
+       "origin": {
+        "x": 205,
+        "y": 109,
+        "w": 182,
+        "h": 20
+       },
+       "eds": {
+        "x": 205,
+        "y": 109,
+        "w": 182,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 720,
+       "y": 4887,
+       "w": 570,
+       "h": 192
+      },
+      "eds": {
+       "x": 720,
+       "y": 4887,
+       "w": 570,
+       "h": 192
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".related-articles .article-teaser=.news__grid .teaser",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.news > div.news__grid > article.teaser.teaser--news"
+     },
+     "rows": [
+      {
+       "key": "image:a blue snhu folder and a pad of paper wi",
+       "role": "image",
+       "text": "a blue snhu folder and a pad of paper with a to-do list near",
+       "edsText": "a blue snhu folder and a pad of paper with a to-do list near",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:business | 8min read",
+       "role": "text",
+       "text": "business | 8min read",
+       "edsText": "business | 8min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "small.teaser__meta",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:6 jobs in business management to conside",
+       "role": "heading",
+       "text": "6 jobs in business management to consider",
+       "edsText": "6 jobs in business management to consider",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:6 jobs in business management to conside",
+       "role": "link",
+       "text": "6 jobs in business management to consider",
+       "edsText": "6 jobs in business management to consider",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 237,
+        "w": 307,
+        "h": 49
+       },
+       "eds": {
+        "x": 16,
+        "y": 237,
+        "w": 307,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 6777,
+       "w": 350,
+       "h": 328
+      },
+      "eds": {
+       "x": 165,
+       "y": 6777,
+       "w": 350,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.news > div.news__grid > article.teaser.teaser--news"
+     },
+     "rows": [
+      {
+       "key": "image:business professionals discussing the ad",
+       "role": "image",
+       "text": "business professionals discussing the advantages of an onlin",
+       "edsText": "business professionals discussing the advantages of an onlin",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:business | 8min read",
+       "role": "text",
+       "text": "business | 8min read",
+       "edsText": "business | 8min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "small.teaser__meta",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:what can you do with a master’s in organ",
+       "role": "heading",
+       "text": "what can you do with a master’s in organizational leadership",
+       "edsText": "what can you do with a master’s in organizational leadership",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 50,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:what can you do with a master’s in organ",
+       "role": "link",
+       "text": "what can you do with a master’s in organizational leadership",
+       "edsText": "what can you do with a master’s in organizational leadership",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 237,
+        "w": 318,
+        "h": 49
+       },
+       "eds": {
+        "x": 16,
+        "y": 237,
+        "w": 318,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 545,
+       "y": 6777,
+       "w": 350,
+       "h": 328
+      },
+      "eds": {
+       "x": 545,
+       "y": 6777,
+       "w": 350,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.row.no-gutters > div.col-12.col-lg-4 > article.article-teaser.card"
+     },
+     "eds": {
+      "path": "div.news > div.news__grid > article.teaser.teaser--news"
+     },
+     "rows": [
+      {
+       "key": "image:two people seated at a table during a bu",
+       "role": "image",
+       "text": "two people seated at a table during a business meeting, havi",
+       "edsText": "two people seated at a table during a business meeting, havi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 350,
+        "h": 209,
+        "sel": "img.teaser__image",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "box:span.teaser-arrow#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32
+       },
+       "eds": {
+        "x": 318,
+        "y": 0,
+        "w": 32,
+        "h": 32,
+        "sel": "span.teaser__arrow",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16
+       },
+       "eds": {
+        "x": 326,
+        "y": 8,
+        "w": 16,
+        "h": 16,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:business | 4min read",
+       "role": "text",
+       "text": "business | 4min read",
+       "edsText": "business | 4min read",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28
+       },
+       "eds": {
+        "x": 0,
+        "y": 209,
+        "w": 350,
+        "h": 28,
+        "sel": "small.teaser__meta",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "heading:mba vs. master’s in management: which is",
+       "role": "heading",
+       "text": "mba vs. master’s in management: which is right for you?",
+       "edsText": "mba vs. master’s in management: which is right for you?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 237,
+        "w": 350,
+        "h": 75,
+        "sel": "h2.teaser__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      },
+      {
+       "key": "link:mba vs. master’s in management: which is",
+       "role": "link",
+       "text": "mba vs. master’s in management: which is right for you?",
+       "edsText": "mba vs. master’s in management: which is right for you?",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 237,
+        "w": 304,
+        "h": 74
+       },
+       "eds": {
+        "x": 16,
+        "y": 237,
+        "w": 304,
+        "h": 74,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/25/640",
+        "eds": "20/25/640"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 925,
+       "y": 6777,
+       "w": 350,
+       "h": 328
+      },
+      "eds": {
+       "x": 925,
+       "y": 6777,
+       "w": 350,
+       "h": 328
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-trigger=.accordion__trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 11,
+   "edsMatches": 11,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-0-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6016,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6016,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-1-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6076,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6076,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-2-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6137,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6136,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-3-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6197,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6197,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-4-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6257,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6257,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-5-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6317,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6317,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-6-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6377,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6377,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-7-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6437,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6437,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-8-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6498,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6498,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small"
+     },
+     "eds": {
+      "path": "div.faq > div.accordion > button#faq-9-t"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 355,
+       "y": 6558,
+       "w": 730,
+       "h": 60
+      },
+      "eds": {
+       "x": 355,
+       "y": 6558,
+       "w": 730,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 23,
+  "within": 59,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

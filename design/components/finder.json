@@ -1,0 +1,53 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "finder",
+  "title": "Program finder",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".finder-head",
+      "description": "blue title bar"
+    },
+    {
+      "part": "field",
+      "selector": ".finder-field",
+      "repeats": true,
+      "description": "a select (label + options) or the CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true
+    },
+    {
+      "name": "selects",
+      "type": "list",
+      "part": "field",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "options",
+          "type": "list",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "field"
+    }
+  ]
+}

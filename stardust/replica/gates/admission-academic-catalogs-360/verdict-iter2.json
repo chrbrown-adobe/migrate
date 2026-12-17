@@ -1,0 +1,57 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/admission-academic-catalogs-360/diff-iter2.png",
+    "json": "stardust/replica/gates/admission-academic-catalogs-360/pixel-iter2.json",
+    "pct": 0,
+    "alignedPct": 0,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T21:23:27.471Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-academic-catalogs-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-academic-catalogs-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-academic-catalogs-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-academic-catalogs-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/admission-academic-catalogs-360/units-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/admission-academic-catalogs-360/live-snapshot.json",
+    "capturedAt": "2026-12-15T21:23:24.300Z",
+    "contentHash": "sha256:91164f70ba9ed94b26d743fc4629a6a8ef8fff9dda3bb81d7c2cad007b9f6dae"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T21:27:33.067Z"
+}

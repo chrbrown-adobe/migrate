@@ -1,0 +1,23 @@
+cap-probe  base 1440 → probe 2560 (from stardust/first-page/sizing.json)
+live   https://www.snhu.edu/
+  modules  13 sections: capped 1140 ×12, 542 ×1 · full-bleed ×0
+  contentMaxWidth 1140px (module) · shellMaxWidth fluid · root #main-content
+build  http://localhost:8791/index-proposed.html
+  modules  13 sections: capped 1140 ×12, 542 ×1 · full-bleed ×0
+  contentMaxWidth 1140px (module) · shellMaxWidth fluid · root #main-content
+rows
+  ✓ content cap: live 1140px = build 1140px (±20, shared module cap)
+  ✓ module 1/13: 542px = 542px
+  ✓ module 2/13: 1140px = 1140px
+  ✓ module 3/13: 1140px = 1140px
+  ✓ module 4/13: 1140px = 1140px
+  ✓ module 5/13: 1140px = 1140px
+  ✓ module 6/13: 1140px = 1140px
+  ✓ module 7/13: 1140px = 1140px
+  ✓ module 8/13: 1140px = 1140px
+  ✓ module 9/13: 1140px = 1140px
+  ✓ module 10/13: 1140px = 1140px
+  ✓ module 11/13: 1140px = 1140px
+  ✓ module 12/13: 1140px = 1140px
+  ✓ module 13/13: 1140px = 1140px
+cap-probe: PASS at 2560 — 0 of 14 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

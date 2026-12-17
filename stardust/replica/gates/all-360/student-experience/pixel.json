@@ -1,0 +1,457 @@
+{
+  "a": "stardust/replica/gates/all-360/student-experience/origin.png",
+  "b": "stardust/replica/gates/all-360/student-experience/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 12425,
+    "mode": "overlap"
+  },
+  "heightDelta": -15,
+  "differingPixels": 882564,
+  "pct": 19.73,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/student-experience/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.38,
+  "textBoxes": 270,
+  "textPixels": 1378708,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 9.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 41.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 25.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 28.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 31.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 26.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 11.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 9.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 50.4
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 25.9
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 35.8
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 23.6
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 24.3
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 26.9
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 32.3
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 3.5
+    },
+    {
+      "y0": 12000,
+      "y1": 12425,
+      "pct": 9.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.89,
+    "differingPixels": 174684,
+    "compared": {
+      "width": 360,
+      "height": 12482,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1565,
+        "shift": 53,
+        "cumulative": 53
+      },
+      {
+        "y": 3485,
+        "shift": -1,
+        "cumulative": 52
+      },
+      {
+        "y": 3934,
+        "shift": -12,
+        "cumulative": 40
+      },
+      {
+        "y": 10672,
+        "shift": -1,
+        "cumulative": 39
+      },
+      {
+        "y": 11251,
+        "shift": 3,
+        "cumulative": 42
+      },
+      {
+        "y": 11644,
+        "shift": -28,
+        "cumulative": 14
+      },
+      {
+        "y": 11927,
+        "shift": 1,
+        "cumulative": 15
+      }
+    ],
+    "maxOffset": 53,
+    "totalShift": 99,
+    "insertedRows": 57,
+    "deletedRows": 42,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.9,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.4,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 14.9,
+        "unaligned": 25.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 29,
+        "unaligned": 41.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.6,
+        "unaligned": 28.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.5,
+        "unaligned": 31.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.1,
+        "unaligned": 26.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.6,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.6,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 50.4
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.5,
+        "unaligned": 25.9
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 4.4,
+        "unaligned": 35.8
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.5,
+        "unaligned": 23.6
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.6,
+        "unaligned": 24.3
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 5.7,
+        "unaligned": 26.9
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 2.2,
+        "unaligned": 32.3
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 6.3,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 12000,
+        "y1": 12425,
+        "pct": 0.7,
+        "unaligned": 9.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/student-experience/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 124,
+    "totalShift": 99,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/student-experience",
+      "source": "https://www.snhu.edu/student-experience",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "18ccb8a484aa9af8",
+      "options": "bf5047b0a5c65691",
+      "reference": "51e24905efa50c48",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2940bb7c4d4b9a09",
+      "instruments": "5014c7b0f991df80",
+      "page content": "624c0b44de68ab7d",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block contact": "d0ed3e6323fb3d30",
+      "block deck": "0ea7693c4ae15ceb",
+      "block finder": "e3e5059b5b94de21",
+      "block link-card": "e7d4c274f4f7550c",
+      "block masthead": "aed56c94e55f82ac",
+      "block panels": "7d47c80810d422ea"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 157,
+          "controls": 58,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 117,
+          "controls": 52,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T19:12:53.154Z"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "slug": "about-us-social-impact",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "deck",
+    "link-card",
+    "feature"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Community Impact, Engagement &amp; Social Responsibility | SNHU",
+    "description": "SNHU students, faculty and staff participate in countless social responsibility initiatives to help others and make an impact in the community.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Community Impact, Engagement &amp; Social Responsibility | SNHU",
+    "description": "SNHU students, faculty and staff participate in countless social responsibility initiatives to help others and make an impact in the community.",
+    "url": "https://www.snhu.edu/about-us/social-impact"
+  },
+  "migratedAt": "2026-12-16T05:11:10Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "ec956e586219",
+  "sourceProposedSha": "fa35b7f0fe13",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box subtitle",
+    "deck cards cols-4 minimal",
+    "deck cards cols-2",
+    "deck stories",
+    "feature card"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/about-us-social-impact.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/about-us-social-impact.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 29,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact/sustainability-at-snhu",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/social-impact/center-for-new-americans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/global-days-of-service-2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/briefs/latest-chepp-research",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/briefs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/what-is-international-womens-day",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/social-impact/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/social-impact/_meta.json",
+  "driverVersion": "1"
+}

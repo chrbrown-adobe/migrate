@@ -1,0 +1,12 @@
+/* program siblings — modules the archetype does not carry (course pages). Encoder input styling only;
+   the delivered look is the program blocks' variants (grid icon-cards / text-center, costs wide). */
+.grid--12 { grid-template-columns: minmax(0, 1fr); }
+.grid--text-center p, .grid--text-center h2, .grid--text-center h3 { text-align: center; }
+.icon-cards { display: flex; flex-direction: column; margin: 0 -15px; }
+.icon-card { padding: 0 15px 1rem; text-align: center; }
+.program .icon-card__title { margin: 0 0 0.5rem; font-size: 1.25rem; line-height: 1.25; }
+.icon-card__title svg { display: block; width: 100px; height: 100px; margin: 0 auto 0.5rem; }
+@media (min-width: 992px) {
+  .icon-cards { flex-direction: row; }
+  .icon-card { flex: 1 1 0; }
+}

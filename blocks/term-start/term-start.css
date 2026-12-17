@@ -1,0 +1,76 @@
+/* term-start alert (classic template, static pages): lifted from stardust/prototypes/admission-online.css
+   (.term-start) — centred flex box below 576px, shrink-to-fit row above */
+.term-start {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0;
+  padding: 0.25rem;
+  border: 1px solid #c3c6ca;
+  border-radius: 0.1875rem;
+}
+
+.term-start .term-start-icon {
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+
+.term-start .term-start-icon :is(picture, img) {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+.term-start .term-start-item {
+  display: block;
+  margin: 0 0.3rem 0 0.5rem;
+}
+
+@media (width >= 576px) {
+  .term-start {
+    width: fit-content;
+    justify-content: flex-start;
+    padding: 0.5rem;
+  }
+
+  .term-start .term-start-item {
+    display: inline-block;
+    margin: 0 0.5rem;
+  }
+}
+
+/* with a CTA (the source's termStartCTA, online-degrees/classes/ai-training-course; measured at
+   1440 / 360): icon + dates centred over a full-width CTA below 576px; one row, the CTA last with
+   12px before it, from 576px */
+.term-start.has-cta {
+  flex-wrap: wrap;
+}
+
+.term-start.has-cta .term-start-cta {
+  flex: 0 0 100%;
+}
+
+.term-start.has-cta .term-start-cta .button-wrapper {
+  margin: 0;
+}
+
+.term-start.has-cta .term-start-cta a.button {
+  display: block;
+  width: 100%;
+}
+
+@media (width >= 576px) {
+  .term-start.has-cta {
+    flex-wrap: nowrap;
+  }
+
+  .term-start.has-cta .term-start-cta {
+    flex: none;
+    padding-left: 12px;
+  }
+
+  .term-start.has-cta .term-start-cta a.button {
+    width: auto;
+  }
+}

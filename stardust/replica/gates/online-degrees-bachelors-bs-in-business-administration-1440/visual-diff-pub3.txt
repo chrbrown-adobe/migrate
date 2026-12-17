@@ -1,0 +1,1269 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/vdiff-pub3/
+source side: the live snapshot stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live-snapshot.json (frozen 2026-12-15T19:17:01.033Z) — no live navigation; proto-full.png = stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 11868,
+  "textLen": 42974,
+  "images": [
+   {
+    "src": "snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bs-business-admin-masthead.jpg?h=803&iar=0&w=1920&hash=7B6B79BF3CC0817C75A1FF6C1C7569D0",
+    "natural": "1920x803",
+    "rendered": "1440x598",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault.jpg",
+    "natural": "640x480",
+    "rendered": "540x304",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dr-enrique-barreiro.jpeg?h=300&w=300&hash=99239B4E9BE8ED0FA5AA64BEE3E6E796",
+    "natural": "300x300",
+    "rendered": "300x300",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "maxresdefault.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault.jpg",
+    "natural": "640x480",
+    "rendered": "255x453",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "neche.png",
+    "natural": "320x320",
+    "rendered": "255x255",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acbsp-accreditation-transparent-logo.png",
+    "natural": "320x320",
+    "rendered": "255x255",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "flow-chart.svg?h=20&w=20&hash=B1739C6515DB94EE4CD01F2597CF6B34",
+    "natural": "150x150",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "piggy-bank.svg?h=20&w=20&hash=EBD39437A7ECD353306CF7A3CDFBD16E",
+    "natural": "150x150",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jonathan-oubenslimane-testimonial-image.png?h=300&w=400&hash=F62F6CAE9D676CA0FD6E9C3091DE5BE8",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pedro-borges.jpeg?h=300&w=400&hash=B0A6AA504511BB51962E2096BE09BFF6",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kelly-pilotte.jpg?h=300&w=400&hash=982585BB4346A3DB3D7FDC646CF898E9",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jerron-trice.png?h=300&w=400&hash=EEE92F3CF38EDC2B9E86B37803CE3FD4",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "georgina-bell-testimonial-image.png?h=300&w=400&hash=1A0F1C77ADAE1F81E09589AA162DE9B3",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jonathan-oubenslimane-testimonial-image.png?h=300&w=400&hash=F62F6CAE9D676CA0FD6E9C3091DE5BE8",
+    "natural": "400x300",
+    "rendered": "320x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "pedro-borges.jpeg?h=300&w=400&hash=B0A6AA504511BB51962E2096BE09BFF6",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "kelly-pilotte.jpg?h=300&w=400&hash=982585BB4346A3DB3D7FDC646CF898E9",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jerron-trice.png?h=300&w=400&hash=EEE92F3CF38EDC2B9E86B37803CE3FD4",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "georgina-bell-testimonial-image.png?h=300&w=400&hash=1A0F1C77ADAE1F81E09589AA162DE9B3",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jean-besson.jpg?h=220&w=220&hash=63F2567B563333C4BDE00568CC14C00C",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "marissa-markelon.jpg?h=220&w=220&hash=37265938AA0A4C9970737A2F83183378",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lynda-jarrett.jpeg?h=220&w=220&hash=12165C3F3B1B0F90847AE89CBF73241B",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bambi-dixon.jpg?h=220&w=220&hash=1DD20C8FE5AC1E5F19252617F72B9ECD",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "business-management-degree-homepage-new.jpg?h=248&w=440&hash=262B880A179D3B0D83E3E79B782260C5",
+    "natural": "440x248",
+    "rendered": "350x209",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "masters-organizational-leadership-homepage.jpg?h=248&w=440&hash=A1DD13E94001381EA6D331F4697DC273",
+    "natural": "440x248",
+    "rendered": "350x209",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "mba-vs-ms-management-homepage.jpg?h=248&w=440&hash=AE016ACD512436F45B64ED3911CC211D",
+    "natural": "440x248",
+    "rendered": "350x209",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Online Business Administration D",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "48.83px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Program Overview\n               ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Skills you’ll learn:",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Courses & Curriculum\n           ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Online business degree concentra",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Online business degree courses",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Commons: SNHU’s gen ed progr",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Apply for free in minutes",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Next term starts:\nJanuary 4, 202",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Online Student Experience\n      ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What to expect:",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "16px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dedicated Instructors",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What does an online course look ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What support services are availa",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "More about SNHU",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Admission\n                      ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "All it takes is 3 simple steps",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Accreditations",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Tuition Cost & Savings\n         ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Online undergraduate tuition",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transfer credits and lower your ",
+    "color": "rgb(11, 88, 159)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ways to save on online tuition",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Career Outlook\n                 ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Occupations",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What SNHU students are saying",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "31.25px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions\n     ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Related Programs",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Related Articles",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "6 Jobs in Business Management to",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What Can You Do With a Master’s ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "MBA vs. Master’s in Management: ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "Inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sources & Citations",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.06px",
+    "family": "Inter",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "col-12",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "row",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "col-lg-12",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "col-lg-12",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "row",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "my-3",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "my-3",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "my-3",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "my-3",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "my-3",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "my-3",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "my-3",
+    "width": 1070,
+    "left": 185
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 11863,
+  "textLen": 43095,
+  "images": [
+   {
+    "src": "media_166e8e436aeb809cef84c6e5114acbddded7b08a0.svg?width=750&format=svg&optimize=medium",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c06848594a241c9d3d37935666eb48db9d4e13c6.svg?width=750&format=svg&optimize=medium",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1f5ea484effcac7122f53756db026c388a3bb9178.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "1920x803",
+    "rendered": "1440x598",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "18x18",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "18x18",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "18x18",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "18x18",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "18x18",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "18x18",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1dca02661646df05c84b508b5a4ad6ee99981a863.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "640x480",
+    "rendered": "540x304",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "expect-week-terms.svg",
+    "natural": "100x100",
+    "rendered": "100x100",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "expect-learn-around-your-schedule.svg",
+    "natural": "150x150",
+    "rendered": "100x100",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "expect-online-support.svg",
+    "natural": "150x150",
+    "rendered": "100x100",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1643973776cc6a143bca1608ef06e2fbf42f0996d.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "300x300",
+    "rendered": "300x300",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1231f46da6507133ded77d8e1e6920de085c310fc.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "check.svg",
+    "natural": "18x18",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b0c8fbf2eec934ffe7ca2f493ae0d86b4cea2d99.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "640x480",
+    "rendered": "255x453",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_15d1f41c1d024a2e33e9593770b5b7e33930e2853.png?width=2000&format=webply&optimize=medium",
+    "natural": "320x320",
+    "rendered": "255x255",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_17a3b3684f2d58e214453a418b576e91b7cf09d3e.png?width=2000&format=webply&optimize=medium",
+    "natural": "320x320",
+    "rendered": "255x255",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1458b280e3c5a3848152dd45621c634ff1ac739c2.svg?width=2000&format=webply&optimize=medium",
+    "natural": "150x150",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1678d0b62578027eede2fe2b8aa3656bed54c1c76.svg?width=2000&format=webply&optimize=medium",
+    "natural": "150x150",
+    "rendered": "20x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ab2eab01d876b5ccae36c2284b24ee74f5851ff1.png?width=750&format=png&optimize=medium",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1d3a54343ad4f7e4f18b1bfd947193d7c5b34c897.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_103ef65414ce0075066b3fc3d062130cf8a2585fe.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_12a7406300110f102514b48724b25c5c3ea8e4fda.png?width=750&format=png&optimize=medium",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13b3340bb93997754e4536b4f3e9431db5f5f18db.png?width=750&format=png&optimize=medium",
+    "natural": "400x300",
+    "rendered": "44x44",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ab2eab01d876b5ccae36c2284b24ee74f5851ff1.png?width=2000&format=webply&optimize=medium",
+    "natural": "400x300",
+    "rendered": "320x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1d3a54343ad4f7e4f18b1bfd947193d7c5b34c897.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_103ef65414ce0075066b3fc3d062130cf8a2585fe.jpg?width=750&format=jpg&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_12a7406300110f102514b48724b25c5c3ea8e4fda.png?width=750&format=png&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_13b3340bb93997754e4536b4f3e9431db5f5f18db.png?width=750&format=png&optimize=medium",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1767908b3ef3a3426acbdd4b2176d436388ccb6c1.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18cee59a180082601bb280eb1aec6d3b81491edb9.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a4948a1a098cd2c649d3481a3ba83a1b766fdff9.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1e0678b573b2108b274952dac35deb94c16d36d10.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_131b42776c5794753a76641b92d42d763d0c6bf95.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "440x248",
+    "rendered": "350x209",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a0a9ff7e72811993f38ddebc408b8ec65855dd66.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "440x248",
+    "rendered": "350x209",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1eeedcfd39cd5edcdd2719413ec0dbc075adae366.jpg?width=2000&format=webply&optimize=medium",
+    "natural": "440x248",
+    "rendered": "350x209",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Online Business Administration D",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "48.8304px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Program Overview Why get a busin",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Skills you’ll learn:",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Courses & Curriculum Online busi",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Online business degree concentra",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Online business degree courses",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Commons: SNHU’s gen ed progr",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Apply for free in minutes",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Next term starts:January 4, 2027",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Online Student Experience What’s",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What to expect:",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "16px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dedicated Instructors",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What does an online course look ",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What support services are availa",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "More about SNHU",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Admission Applying to SNHU is fa",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "All it takes is 3 simple steps",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Accreditations",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Tuition Cost & Savings College c",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Online undergraduate tuition",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transfer credits and lower your ",
+    "color": "rgb(11, 88, 159)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ways to save on online tuition",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Career Outlook What can I do wit",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Occupations",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What SNHU students are saying",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "31.2496px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked QuestionsGet an",
+    "color": "rgb(0, 36, 78)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Related Programs",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Related Articles",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "6 Jobs in Business Management to",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What Can You Do With a Master’s ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "MBA vs. Master’s in Management: ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "20px",
+    "family": "inter",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sources & Citations",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "39.0608px",
+    "family": "inter",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "page-title-heading",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "masthead-inner",
+    "width": 1140,
+    "left": 150
+   },
+   {
+    "sel": "grid-col",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "grid-row",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "accordion-title",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "accordion-trigger",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "accordion-content",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "accordion-trigger",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "accordion-content",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "accordion-trigger",
+    "width": 1110,
+    "left": 165
+   },
+   {
+    "sel": "accordion-content",
+    "width": 1070,
+    "left": 185
+   },
+   {
+    "sel": "accordion-trigger",
+    "width": 1110,
+    "left": 165
+   }
+  ]
+ }
+}

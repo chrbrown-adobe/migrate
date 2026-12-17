@@ -1,0 +1,81 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-17T00:01:26.294Z",
+ "source": "https://www.snhu.edu/",
+ "build": "https://main--e6d01cfb--aemcoder.aem.live/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-2",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 1,
+  "warn": 5,
+  "decided": 0,
+  "classed": 1
+ },
+ "findings": [
+  {
+   "key": "state-extra@390 Virtual Assistant [click]",
+   "width": 390,
+   "path": "Virtual Assistant",
+   "action": "click",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on click on the build only"
+  },
+  {
+   "key": "state-extra@390 Virtual Assistant [key]",
+   "width": 390,
+   "path": "Virtual Assistant",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "link-text@390 (header)",
+   "width": 390,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: / (\"Southern New Hampshire University\" on the build only)"
+  },
+  {
+   "key": "state-extra@1440 Virtual Assistant [click]",
+   "width": 1440,
+   "path": "Virtual Assistant",
+   "action": "click",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on click on the build only"
+  },
+  {
+   "key": "link-text@1440 (header)",
+   "width": 1440,
+   "path": "(header)",
+   "id": "link-text",
+   "severity": "warn",
+   "detail": "1 link(s) paired by address, with text on one side only: / (\"Southern New Hampshire University\" on the build only)"
+  },
+  {
+   "key": "panel-visual@1440 Virtual Assistant [key]",
+   "width": 1440,
+   "path": "Virtual Assistant",
+   "action": "key",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 26.7% (bar 2%; source 480×650, build 480×650; texture 90% thick)",
+   "classed": {
+    "class": "owner",
+    "reason": "Third-party Salesforce/botframework chat (stardust/dynamic-features.md row 10 t-virtual-assistant, decision A2, needs-business-decision): the open panel's conversation is served by the bot, which the prototype does not load (interim: launcher + empty shell). Only the site owner can enable the bot on the new host."
+   }
+  }
+ ]
+}

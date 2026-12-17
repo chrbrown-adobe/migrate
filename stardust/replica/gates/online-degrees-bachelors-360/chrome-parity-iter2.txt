@@ -1,0 +1,15 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.snhu.edu/online-degrees/bachelors (live side from the live snapshot stardust/replica/gates/online-degrees-bachelors-360/live-snapshot.json, frozen 2026-12-15T19:51:04.018Z — no live navigation)
+  build: http://localhost:8791/online-degrees-bachelors-proposed.html
+
+■ header: 1 delta(s) — 4 paired of 4/4 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 360×50; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 360×50; selector body > header
+  advisory     REST STATE: 3 live / 3 build text(s) inside panels not shown at rest left out (live: off-canvas 3; build: off-canvas 3) — --strict-names counts them
+  ICON         icon #0: signature "snhu-mobile-header.svg" → "snhu-mobile-header-e97fa58f.svg"
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,27787 360×726; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,27786 360×726; selector body > footer
+
+✗ 1 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,235 @@
+{
+  "a": "stardust/replica/gates/wide-2560/admission-transferring-credits/origin.png",
+  "b": "stardust/replica/gates/wide-2560/admission-transferring-credits/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4969,
+    "mode": "overlap"
+  },
+  "heightDelta": -9,
+  "differingPixels": 424794,
+  "pct": 3.34,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/admission-transferring-credits/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.1
+    },
+    {
+      "y0": 4500,
+      "y1": 4969,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.78,
+    "differingPixels": 99575,
+    "compared": {
+      "width": 2560,
+      "height": 4979,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1434,
+        "shift": 10,
+        "cumulative": 10
+      },
+      {
+        "y": 4968,
+        "shift": -1,
+        "cumulative": 9
+      }
+    ],
+    "maxOffset": 10,
+    "totalShift": 11,
+    "insertedRows": 10,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.9,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.1,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.4,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 4500,
+        "y1": 4969,
+        "pct": 0.4,
+        "unaligned": 3.6
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/admission-transferring-credits/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 50,
+    "totalShift": 11,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits",
+      "source": "https://www.snhu.edu/admission/transferring-credits",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "701ff14d9734c1e5",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "6fb50d963f3e64ac",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "5cc9970710e89c98",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7b1fd62774b17725",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block carousel": "a3eae2b1261d1d12",
+      "block contact": "d0ed3e6323fb3d30",
+      "block copy": "cd87e314ca9ec8c8",
+      "block deck": "0ea7693c4ae15ceb",
+      "block hero": "8119051ba1a0d5d1",
+      "block link-card": "e7d4c274f4f7550c",
+      "block panels": "7d47c80810d422ea",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 218,
+          "controls": 72,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 17,
+          "within": 29,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T19:58:54.742Z"
+  }
+}

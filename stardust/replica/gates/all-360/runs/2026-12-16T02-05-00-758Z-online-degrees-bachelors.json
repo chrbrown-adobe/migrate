@@ -1,0 +1,216 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T02:05:00.756Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "online-degrees-bachelors"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "online-degrees-bachelors",
+      "path": "/online-degrees/bachelors",
+      "template": "online-degrees-bachelors",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.17,
+      "textPct": 3.1,
+      "heightDelta": 71,
+      "originH": 28513,
+      "edsH": 28442,
+      "alignedPct": 0.91,
+      "alignedUsed": true,
+      "totalShift": 91,
+      "steps": [
+        {
+          "y": 525,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 640,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 1555,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2042,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 11812,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 11865,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 12263,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 12568,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 13051,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 13347,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 16477,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 16928,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 285,
+      "offsetTolerance": 1425,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 4 hidden 0 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 7,
+      "unitsRecorded": null,
+      "units": {
+        "units": 32,
+        "within": 111,
+        "off": 4,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 4
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "accepted residual at the round cap (coordinator decision): (1) span-vs-paragraph rows — the source wraps the first related story’s date and excerpt and the second student quote’s degree line in inline <span>s, which DA cannot carry; text verbatim on the same lines (dy ≤ 2 px), only the measured element box differs; (2) the second related story card is 70 px shorter (frame 601 vs 671 px) because the EDS pipeline drops its two empty &nbsp; paragraphs — the page Δh 71 sits within the height and pixel criteria (aligned 0.91 %). Content 0/0, clipped 0",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/online-degrees-bachelors-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "26500-27000:35.7%",
+        "27000-27500:42.6%"
+      ],
+      "error": null
+    }
+  ]
+}

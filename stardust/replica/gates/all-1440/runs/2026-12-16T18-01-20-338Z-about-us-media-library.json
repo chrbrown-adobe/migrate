@@ -1,0 +1,457 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T18:01:20.336Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.live",
+    "edsHostOverride": null,
+    "only": [
+      "about-us-media-library",
+      "consumer-information-financial-aid-offer-terms-and-conditions",
+      "online-degrees-classes-introduction-to-creative-writing",
+      "online-degrees-classes-project-management"
+    ]
+  },
+  "totals": {
+    "pages": 4,
+    "pass": 1,
+    "pixelOnlyPass": 3,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 1,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 2,
+    "fontsDeadOnSource": 3,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 1,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "about-us-media-library",
+      "path": "/about-us/media-library",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.03,
+      "textPct": 6.48,
+      "heightDelta": -16,
+      "originH": 1735,
+      "edsH": 1751,
+      "alignedPct": 1.03,
+      "alignedUsed": true,
+      "totalShift": 16,
+      "steps": [
+        {
+          "y": 940,
+          "shift": 8,
+          "cumulative": 8
+        },
+        {
+          "y": 1272,
+          "shift": 8,
+          "cumulative": 16
+        }
+      ],
+      "offsetBound": 17,
+      "offsetTolerance": 86,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-media-library",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+      "path": "/consumer-information/financial-aid-offer-terms-and-conditions",
+      "template": "article",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (none vs OpenSansFallback, OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/consumer-information-financial-aid-offer-terms-and-conditions/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (none vs OpenSansFallback, OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/consumer-information-financial-aid-offer-terms-and-conditions/reference-unstable.json)"
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-creative-writing",
+      "path": "/online-degrees/classes/introduction-to-creative-writing",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.48,
+      "textPct": 18.55,
+      "heightDelta": -3,
+      "originH": 8060,
+      "edsH": 8063,
+      "alignedPct": 2.79,
+      "alignedUsed": true,
+      "totalShift": 31,
+      "steps": [
+        {
+          "y": 4079,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 4721,
+          "shift": 17,
+          "cumulative": 5
+        },
+        {
+          "y": 8058,
+          "shift": -2,
+          "cumulative": 3
+        }
+      ],
+      "offsetBound": 81,
+      "offsetTolerance": 403,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter",
+          "side": "eds"
+        },
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "font-not-loaded:Inter"
+      ],
+      "notes": [
+        "font-dead-on-source:Inter-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 16,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-introduction-to-creative-writing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-project-management",
+      "path": "/online-degrees/classes/project-management",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.03,
+      "textPct": 21.48,
+      "heightDelta": 92,
+      "originH": 7844,
+      "edsH": 7752,
+      "alignedPct": 3.76,
+      "alignedUsed": true,
+      "totalShift": 92,
+      "steps": [
+        {
+          "y": 1785,
+          "shift": -28,
+          "cumulative": -28
+        },
+        {
+          "y": 3908,
+          "shift": -10,
+          "cumulative": -38
+        },
+        {
+          "y": 4640,
+          "shift": -53,
+          "cumulative": -91
+        },
+        {
+          "y": 7843,
+          "shift": -1,
+          "cumulative": -92
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 392,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter",
+          "side": "eds"
+        },
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "font-not-loaded:Inter"
+      ],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 92px total, largest step 53px (strict bound 78px, tolerance 392px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-project-management",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:19.9%",
+        "4000-4500:24.2%",
+        "4500-5000:33.7%",
+        "5000-5500:24.9%",
+        "6500-7000:26%",
+        "7000-7500:51.8%",
+        "7500-7752:36.5%"
+      ],
+      "error": null
+    }
+  ]
+}

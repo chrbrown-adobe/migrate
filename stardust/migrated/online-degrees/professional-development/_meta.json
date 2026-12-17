@@ -1,0 +1,141 @@
+{
+  "slug": "online-degrees-professional-development",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "masthead",
+    "breadcrumb",
+    "deck",
+    "contact",
+    "finder"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "masthead",
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "retype",
+      "from": "listing",
+      "to": "static",
+      "template": "admission-online",
+      "evidence": "stardust/migrate/variance/static-1.json: cover masthead 1440x360 above the 855/285 classic columns, contact-then-finder sidebar = the static archetype composition (render-listing refused it toward static)",
+      "how": "rendered as a static sibling with migrate.mjs render --archetype online-degrees-professional-development=admission-online; state.mjs has no type field mutation (advance only), so state.json type stays listing until a retype path exists"
+    }
+  ],
+  "metadata": {
+    "title": "Professional Development Courses | Online at SNHU",
+    "description": "Advance your career with flexible online professional development courses and programs designed to build skills and achieve your goals.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Professional Development Courses | Online at SNHU",
+    "description": "Advance your career with flexible online professional development courses and programs designed to build skills and achieve your goals.",
+    "url": "https://www.snhu.edu/online-degrees/professional-development"
+  },
+  "migratedAt": "2026-12-16T05:11:10Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "cc0e76f79405",
+  "sourceProposedSha": "03d42f24a6c5",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "deck cards cols-2 minimal",
+    "deck stories"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-1.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/online-degrees-professional-development.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-professional-development.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 17,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing/ce#Grow your expertise",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/briefs/new-professional-skills-microcredentials",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/briefs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/career/what-are-soft-skills",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/career",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem/how-to-get-into-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/stem",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/professional-development/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/professional-development/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-15T21:37:02.266Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.snhu.edu/",
+    "da": {
+      "org": "aemcoder",
+      "site": "e6d01cfb",
+      "ref": "main"
+    },
+    "liveHost": "main--e6d01cfb--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 100,
+    "discovered": 1615,
+    "capped": true,
+    "pageCap": 100
+  },
+  "lastRun": {
+    "at": "2026-12-16T22:45:51.689Z",
+    "pages": {
+      "total": 116,
+      "verified": 116,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 9,
+      "converted": 9,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

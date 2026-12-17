@@ -1,0 +1,2877 @@
+{
+  "archetype": "https://www.snhu.edu/admission/online",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "title": "h1",
+    "crumb": ".breadcrumb",
+    "copy": ".contentCopy",
+    "related": ".related-links",
+    "aside": "aside",
+    "masthead": ".masthead",
+    "faq": ".accordion-item",
+    "deck": ".card-deck",
+    "card": ".card.my-3",
+    "contact": ".card-group",
+    "termstart": ".termStart",
+    "column": ".col-lg-9",
+    "carousel": ".carousel-container"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "title": {
+        "sel": "h1",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 38
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(10, 51, 112)",
+          "padding": "0px 0px 0px 0px",
+          "font": "oswald 32px/38.4px 500",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Online Admission"
+      },
+      "crumb": {
+        "sel": ".breadcrumb",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 24
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 14px/23.8px 400",
+          "borderRadius": "3px",
+          "heading": null,
+          "image": null,
+          "listStyle": null,
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Admission"
+      },
+      "copy": {
+        "sel": ".contentCopy",
+        "count": 9,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 109
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h1 oswald 32px/38.4px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 6,
+        "text": "Online Admission The SNHU application couldn't be simpler. A"
+      },
+      "related": {
+        "sel": ".related-links",
+        "count": 0
+      },
+      "aside": {
+        "sel": "aside",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 285,
+            "h": 4455
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 15px 0px 15px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Contact Us Online Admission 888.327.SNHU admissions@snhu.edu"
+      },
+      "masthead": {
+        "sel": ".masthead",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1440,
+            "h": 360
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(239, 239, 239)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": {
+            "w": 1440,
+            "h": 360
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": ""
+      },
+      "faq": {
+        "sel": ".accordion-item",
+        "count": 11,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 60
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(239, 239, 239, 0.25)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 3,
+        "text": "Undergraduate Admission Requirements TOEFL: 79 iBT with a mi"
+      },
+      "deck": {
+        "sel": ".card-deck",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 855,
+            "h": 261
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 2,
+        "text": "How to Apply in 2 (or 3) Easy Steps: .st0{fill:#21376D;} .st"
+      },
+      "card": {
+        "sel": ".card.my-3",
+        "count": 6,
+        "first": {
+          "rect": {
+            "w": 825,
+            "h": 148
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": {
+            "w": 344,
+            "h": 148
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 4,
+        "text": "According to 2025 survey data with 8,718 respondents. It’s e"
+      },
+      "contact": {
+        "sel": ".card-group",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 255,
+            "h": 176
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 0px 0px 0px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Contact Us Online Admission 888.327.SNHU admissions@snhu.edu"
+      },
+      "termstart": {
+        "sel": ".termStart",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 544,
+            "h": 58
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "8px 8px 8px 8px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "3px",
+          "heading": null,
+          "image": {
+            "w": 40,
+            "h": 40
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Undergrad Start Date: January 04 Grad Start Date: March 01"
+      },
+      "column": {
+        "sel": ".col-lg-9",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 855,
+            "h": 4455
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "padding": "0px 15px 0px 15px",
+          "font": "opensans 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h1 oswald 32px/38.4px 500 rgb(10, 51, 112)",
+          "image": {
+            "w": 40,
+            "h": 40
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Admission Undergrad Start Date: January 04 Grad Start Date: "
+      },
+      "carousel": {
+        "sel": ".carousel-container",
+        "count": 0
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.snhu.edu/tuition-and-financial-aid/online",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 473, h 38 → 62}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 109 → 374}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "related",
+          "msg": "\".related-links\" matches 0 on the archetype, 1 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 3336}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h2 oswald 22px/26.4px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{w 1440 → 825, h 360 → 315}; heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 1440 → 825, h 360 → 315}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "11 → 8 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 4 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "heading h2 opensans 16px/27.2px 400 rgb(10, 51, 112) → h3 opensans 16px/27.2px 400 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 261 → 345}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h4 oswald 26px/31.2px 500 rgb(10, 51, 112); image null → [object Object]"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "6 → 9 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "4 → 9 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 398, h 148 → 264}; image{w 344 → 398, h 148 → 252}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 3336}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 40 → 825, h 40 → 315}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 473,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Tuition & Financial Aid SNHU offers one of the lowest"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Tuition & Financial Aid"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 374
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Higher Education. Lower Cost. As a nonprofit university, you"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 146
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Tuition & Financial Aid Campus Tuition How to Pay for Colleg"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 3336
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Tuition & Financial Aid Campus Tuition How to Pay for Colleg"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Tuition & Financial Aid SNHU offers one of the lowest"
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 8,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 4,
+            "text": "Online Undergraduate Programs Online Undergraduate Programs "
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 345
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h4 oswald 26px/31.2px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 398,
+                "h": 252
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Tuition Comparison: Bachelor's in Business Administra"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 9,
+            "first": {
+              "rect": {
+                "w": 398,
+                "h": 264
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 398,
+                "h": 252
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 9,
+            "text": ""
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 176
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Student Financial Services 877.455.7648 studentfi"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 3336
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Tuition & Financial Aid Online Tuition & Financial Aid SNHU "
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/about-us/accreditations",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 635, h 38 → 62}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 109 → 150}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 3412}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h3 oswald 22px/26.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{w 1440 → 825, h 360 → 315}; heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 1440 → 825, h 360 → 315}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "11 → 15 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 4 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "rect{h 60 → 87}; heading h2 opensans 16px/27.2px 400 rgb(10, 51, 112) → h3 opensans 16px/27.2px 400 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 261 → 455}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h3 oswald 28px/33.6px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "6 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "4 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 148 → 512}; backgroundColor rgba(0, 0, 0, 0) → rgb(239, 239, 239); image [object Object] → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "contact",
+          "msg": "rect{h 176 → 149}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h3 oswald 22px/26.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 3412}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 40 → 825, h 40 → 315}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 635,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Accredited University – Online & Campus Programs Institution"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 150
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "SNHU is accredited by the institutional accreditor the New E"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 3412
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Accreditation accreditation@snhu.edu"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Accredited University – Online & Campus Programs Institution"
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 15,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 87
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 4,
+            "text": "New Hampshire Department of Education, Division of Higher Ed"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 455
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 28px/33.6px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "It’s important to note that there are different types of acc"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 512
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "In addition to meeting standards of quality, there are even "
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 149
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Accreditation accreditation@snhu.edu"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 3412
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU Accredited University – Online & Campus Programs "
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/about-us/newsroom",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 1376}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "crumb",
+          "msg": "\".breadcrumb\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "copy",
+          "msg": "\".contentCopy\" matches 9 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "aside",
+          "msg": "\"aside\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{h 360 → 270}; heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{h 360 → 270}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 11 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{w 855 → 760, h 261 → 1373}; image null → [object Object]"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "4 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 730, h 148 → 312}; backgroundColor rgba(0, 0, 0, 0) → rgb(239, 239, 239); heading null → h2 oswald 30px/36px 500 rgb(10, 51, 112); image{w 344 → 272, h 148 → 272}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "contact",
+          "msg": "1 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "contact",
+          "msg": "1 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "contact",
+          "msg": "rect{w 255 → 350, h 176 → 203}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "column",
+          "msg": "\".col-lg-9\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1376,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Newsroom"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 0
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 0
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 0
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 270
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 1440,
+                "h": 270
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Newsroom"
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 760,
+                "h": 1373
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 272,
+                "h": 272
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Latest University News Creating Pathways for Military-Connec"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 6,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 312
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 272,
+                "h": 272
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "Tomorrow Takes Shape: Celebrating SNHU’s 99th Commencement O"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 350,
+                "h": 203
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "Contact Media Relations Siobhan Lopez Director of Media Rela"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 0
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/about-us/social-impact",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 330, h 38 → 62}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 109 → 314}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "related",
+          "msg": "\".related-links\" matches 0 on the archetype, 1 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 4355}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h2 oswald 22px/26.4px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{w 1440 → 825, h 360 → 315}; heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 1440 → 825, h 360 → 315}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 11 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 261 → 281}; heading h2 oswald 30px/36px 500 rgb(10, 51, 112) → h3 oswald 22px/26.4px 500 rgb(10, 51, 112); image null → [object Object]"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "6 → 14 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "4 → 5 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 825 → 184, h 148 → 249}; heading null → h3 oswald 22px/26.4px 500 rgb(10, 51, 112); image{w 344 → 151, h 148 → 80}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "contact",
+          "msg": "\".card-group\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 4355}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 40 → 825, h 40 → 315}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 330,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Social Impact SNHU is dedicated to being a force for good."
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 314
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "At Southern New Hampshire University (SNHU), we envision a w"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 419
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About Us Accreditations Leadership & History You Belong Here"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 4355
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About Us Accreditations Leadership & History You Belong Here"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Social Impact SNHU is dedicated to being a force for good."
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 281
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 151,
+                "h": 80
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "62,000+ Global Days of Service Hours Finished by staff, stud"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 14,
+            "first": {
+              "rect": {
+                "w": 184,
+                "h": 249
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 151,
+                "h": 80
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 5,
+            "text": "62,000+ Global Days of Service Hours Finished by staff, stud"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 0
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 4355
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU Social Impact SNHU is dedicated to being a force "
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/about-us/diversity-and-inclusion",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 109 → 1488}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112); image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 3951}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "11 → 7 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "heading h2 opensans 16px/27.2px 400 rgb(10, 51, 112) → h3 opensans 16px/27.2px 400 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 261 → 827}; image null → [object Object]"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "6 → 4 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "4 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 148 → 230}; padding 0px 0px 0px 0px → 20px 20px 20px 20px; image{w 344 → 180, h 148 → 180}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "contact",
+          "msg": "1 → 2 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "contact",
+          "msg": "1 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "contact",
+          "msg": "rect{w 255 → 825, h 176 → 772}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h2 oswald 30px/36px 500 rgb(10, 51, 112); image null → [object Object]"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 3951}; image{w 40 → 825, h 40 → 464}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(10, 51, 112)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "You Belong Here"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 1488
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 825,
+                "h": 464
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "At SNHU, we embrace you. All of you. Whether you’re 18 or 81"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 3951
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us The Office of Diversity and Inclusion odi@snhu.ed"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 360
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 360
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 7,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Why is diversity important in online learning? At SNHU, we b"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 827
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 215,
+                "h": 215
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Explore More Content Serving with Purpose the SNHU Way: Park"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 230
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "20px 20px 20px 20px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 180,
+                "h": 180
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "“You're going to build a community of friends here — from yo"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 772
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 180,
+                "h": 180
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "What the SNHU Community is Saying “You're going to build a c"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 3951
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 825,
+                "h": 464
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU You Belong Here At SNHU, we embrace you. All of y"
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/about-us/ai-at-snhu",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 371, h 38 → 62}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 5037}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h3 oswald 22px/26.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{w 1440 → 825, h 360 → 315}; heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 1440 → 825, h 360 → 315}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "faq",
+          "msg": "11 → 12 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "faq",
+          "msg": "3 → 2 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "heading h2 opensans 16px/27.2px 400 rgb(10, 51, 112) → h3 opensans 16px/27.2px 400 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 261 → 827}; image null → [object Object]"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "card",
+          "msg": "\".card.my-3\" matches 6 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "contact",
+          "msg": "rect{h 176 → 149}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h3 oswald 22px/26.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 5037}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 40 → 825, h 40 → 315}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 371,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Artificial Intelligence at SNHU Policy, Vision & FAQs"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 109
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "At Southern New Hampshire University (SNHU), we're taking a "
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 0
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 5037
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us AI at SNHU AI@snhu.edu"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Artificial Intelligence at SNHU Policy, Vision & FAQs"
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 12,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(239, 239, 239, 0.25)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 opensans 16px/27.2px 400 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "How is SNHU ensuring AI tools are being used ethically? Sout"
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 827
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 215,
+                "h": 215
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Related Articles What is Artificial Intelligence (AI)? Jan 2"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 0
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 149
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us AI at SNHU AI@snhu.edu"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 5037
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU Artificial Intelligence at SNHU Policy, Vision & "
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/student-experience/career",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 1376, h 38 → 62}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 3 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 109 → 961}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112); image null → [object Object]"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "related",
+          "msg": "\".related-links\" matches 0 on the archetype, 1 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 4947}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h2 oswald 22px/26.4px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255)"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 11 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "deck",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "deck",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "deck",
+          "msg": "rect{h 261 → 800}; image null → [object Object]"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "6 → 5 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 148 → 231}; backgroundColor rgba(0, 0, 0, 0) → rgb(239, 239, 239); heading null → h4 oswald 26px/31.2px 500 rgb(10, 51, 112); image{w 344 → 150}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "contact",
+          "msg": "rect{h 176 → 375}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 4947}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h2 oswald 30px/36px 500 rgb(10, 51, 112); image{w 40 → 825, h 40 → 464}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1376,
+                "h": 62
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "SNHU Career Services Helping you get a return on your educat"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Student Experience"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 961
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 825,
+                "h": 464
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "SNHU Career Services Your career journey could be a straight"
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 306
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Related Content Alumni & Careers Accessibility at SNHU Acade"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 4947
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Related Content Alumni & Careers Accessibility at SNHU Acade"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 360
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 1440,
+                "h": 360
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "SNHU Career Services Helping you get a return on your educat"
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 800
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 215,
+                "h": 215
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Related Articles What Career is Right for Me? Feb 28, 2019 C"
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 5,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 231
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h4 oswald 26px/31.2px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 150,
+                "h": 150
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 4,
+            "text": "What SNHU Students are Saying Clyrese Minor ’23 “My career a"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 375
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Campus Career & Professional Development Center 6"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 4947
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 825,
+                "h": 464
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Student Experience SNHU Career Services Your career j"
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/about-us/faculty-at-snhu",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{w 825 → 199}; color rgb(10, 51, 112) → rgb(255, 255, 255)"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "copy",
+          "msg": "9 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "copy",
+          "msg": "6 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "copy",
+          "msg": "rect{h 109 → 347}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → null"
+        },
+        {
+          "kind": "EXTRA",
+          "probe": "related",
+          "msg": "\".related-links\" matches 0 on the archetype, 1 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "aside",
+          "msg": "rect{h 4455 → 1581}; heading h2 oswald 22px/26.4px 500 rgb(255, 255, 255) → h2 oswald 22px/26.4px 500 rgb(10, 51, 112)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "masthead",
+          "msg": "rect{w 1440 → 825, h 360 → 315}; heading null → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 1440 → 825, h 360 → 315}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "faq",
+          "msg": "\".accordion-item\" matches 11 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "deck",
+          "msg": "\".card-deck\" matches 2 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "6 → 5 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "card",
+          "msg": "4 → 3 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{h 148 → 190}; backgroundColor rgba(0, 0, 0, 0) → rgb(255, 255, 255); heading null → h2 oswald 30px/36px 500 rgb(10, 51, 112); image{w 344 → 150}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "contact",
+          "msg": "rect{h 176 → 509}"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "termstart",
+          "msg": "\".termStart\" matches 1 on the archetype, 0 on the sibling"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "column",
+          "msg": "rect{h 4455 → 1581}; heading h1 oswald 32px/38.4px 500 rgb(10, 51, 112) → h1 oswald 32px/38.4px 500 rgb(255, 255, 255); image{w 40 → 825, h 40 → 315}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "h1",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 199,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "oswald 32px/38.4px 500",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Faculty at SNHU"
+          },
+          "crumb": {
+            "sel": ".breadcrumb",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 24
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 14px/23.8px 400",
+              "borderRadius": "3px",
+              "heading": null,
+              "image": null,
+              "listStyle": null,
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU"
+          },
+          "copy": {
+            "sel": ".contentCopy",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 347
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "As a nonprofit institution and pioneer in innovative higher "
+          },
+          "related": {
+            "sel": ".related-links",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 146
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Faculty at SNHU Online Faculty Fulbright Scholar Faculty"
+          },
+          "aside": {
+            "sel": "aside",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 285,
+                "h": 1581
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(10, 51, 112)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Faculty at SNHU Online Faculty Fulbright Scholar Faculty Con"
+          },
+          "masthead": {
+            "sel": ".masthead",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 315
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(239, 239, 239)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Faculty at SNHU"
+          },
+          "faq": {
+            "sel": ".accordion-item",
+            "count": 0
+          },
+          "deck": {
+            "sel": ".card-deck",
+            "count": 0
+          },
+          "card": {
+            "sel": ".card.my-3",
+            "count": 5,
+            "first": {
+              "rect": {
+                "w": 825,
+                "h": 190
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 30px/36px 500 rgb(10, 51, 112)",
+              "image": {
+                "w": 150,
+                "h": 150
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 3,
+            "text": "What SNHU Students are Saying Naeem Jaraysi ‘20G “The profes"
+          },
+          "contact": {
+            "sel": ".card-group",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 255,
+                "h": 509
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 0px 0px 0px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h2 oswald 22px/26.4px 500 rgb(255, 255, 255)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Contact Us Siobhan Lopez Director of Media Relations 603.567"
+          },
+          "termstart": {
+            "sel": ".termStart",
+            "count": 0
+          },
+          "column": {
+            "sel": ".col-lg-9",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 855,
+                "h": 1581
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.55)",
+              "padding": "0px 15px 0px 15px",
+              "font": "opensans 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 oswald 32px/38.4px 500 rgb(255, 255, 255)",
+              "image": {
+                "w": 825,
+                "h": 315
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "About SNHU Faculty at SNHU As a nonprofit institution and pi"
+          },
+          "carousel": {
+            "sel": ".carousel-container",
+            "count": 0
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 8,
+    "varying": 8,
+    "probesVarying": [
+      "title",
+      "copy",
+      "related",
+      "aside",
+      "masthead",
+      "faq",
+      "deck",
+      "card",
+      "termstart",
+      "column",
+      "contact",
+      "crumb"
+    ]
+  }
+}

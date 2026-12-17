@@ -1,0 +1,15 @@
+/* SNHU replica — unique archetype (admission/academic-catalogs: breadcrumb + h1 + intro copy + embedded Kuali catalog).
+   Imports canon.css + classic.css (classic template chrome/base, breadcrumb, copy); adds only this archetype's modules.
+   Values lifted from the live page (stardust/replica/spec/admission-academic-catalogs-*.json, source rules).
+   The catalog app (#kuali-catalog) is the source's own Kuali embed (dynamic-features row 14, embed-passthrough):
+   its look comes from the Kuali stylesheet + the theme the runtime injects; nothing here restyles it. */
+
+/* page title (h1.my-3) */
+.catalog-page__title { margin: 1rem 0; }
+
+/* intro copy (contentCopy my-spacing-0) */
+.copy--flush { margin: 0; }
+
+/* catalog embed: the one site-base rule the live page lays over the Kuali widget (bootstrap reboot `label`,
+   screen.min.css) — ported scoped to the embed (CSS-portation fallback, JS-hydrated widget) */
+.catalog-embed label { display: inline-block; margin-bottom: 0.5rem; }

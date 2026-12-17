@@ -1,0 +1,44 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "page-title",
+  "title": "Page title",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "trail",
+      "selector": "nav.page-title-trail ul",
+      "description": "parent links, slash-separated"
+    },
+    {
+      "part": "heading",
+      "selector": ".page-title-heading h1",
+      "description": "the page title; its emphasised tail is the program line"
+    }
+  ],
+  "properties": [
+    {
+      "name": "crumbs",
+      "type": "list",
+      "part": "trail",
+      "description": "one link per list item, outermost first",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "part": "heading",
+      "required": true,
+      "description": "h1; an <em> tail renders as the second line"
+    }
+  ]
+}

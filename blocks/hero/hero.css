@@ -1,37 +1,209 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
+/* the hero section is full-bleed: no section rhythm, no container */
+main > .section.hero-container {
+  padding: 0;
+}
+
+main > .section.hero-container > div {
+  max-width: none;
   padding: 0;
 }
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+.hero .hero-media {
+  display: contents;
 }
 
-.hero picture {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
-}
-
-.hero img {
-  object-fit: cover;
+.hero .hero-media img {
+  display: block;
+  position: relative;
   width: 100%;
-  height: 100%;
+  height: 30vh;
+  object-fit: cover;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+.hero .hero-inner {
+  position: relative;
+}
+
+.hero .hero-box {
+  position: relative;
+  top: -5.5vh;
+  padding: 1.625rem;
+  background-color: var(--hero-blue);
+  color: #fff;
+  border-top-left-radius: 2.25rem;
+  border-bottom-right-radius: 2.25rem;
+  box-shadow: 0 12px 17px 0 rgb(0 0 0 / 14%), 0 5px 22px 0 rgb(0 0 0 / 12%), 0 7px 8px 0 rgb(0 0 0 / 20%);
+}
+
+.hero .hero-heading h1 {
+  margin: 0;
+  color: #fff;
+}
+
+.hero .hero-lede p {
+  margin: 1rem 0;
+  font-size: var(--fs-display-5);
+  font-weight: 500;
+  line-height: 1.25;
+  color: #d1d7df;
+}
+
+.hero .hero-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.hero .hero-buttons a.button {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+@media (width >= 992px) {
+  .hero .hero-media img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
   }
+
+  .hero .hero-inner {
+    display: flex;
+    align-items: center;
+    min-height: 40vh;
+    padding: 110px 150px;
+  }
+
+  .hero .hero-box {
+    top: 0;
+    flex: 0 1 542px;
+    max-width: 542px;
+    margin: 1rem 0 1rem 50%;
+    padding: 2.625rem;
+  }
+}
+
+/* box (classic template, listing masthead): the photo with a translucent blue box over its left
+   edge holding the h1 and the CTAs; stacked below 768px. Lifted from
+   stardust/prototypes/online-degrees-bachelors.css (.hero-box) */
+.hero.box {
+  margin: 1rem 0;
+  background-color: var(--gray);
+}
+
+.hero.box .hero-media img {
+  position: static;
+  height: auto;
+  object-fit: fill;
+}
+
+.hero.box .hero-inner {
+  display: block;
+  min-height: 0;
+  padding: 1rem;
+  background-color: var(--blue);
+}
+
+.hero.box .hero-box {
+  top: 0;
+  max-width: none;
+  margin: 0;
+  padding: 0.25rem;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.hero.box .hero-heading h1 {
+  margin: 1rem 0;
+}
+
+.hero.box .hero-buttons {
+  display: block;
+  padding-top: 0;
+}
+
+.hero.box .hero-buttons a.button {
+  margin-bottom: 1rem;
+}
+
+@media (width >= 768px) {
+  .hero.box .hero-inner {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    padding: 1rem;
+    background-color: rgb(10 51 112 / 66%);
+    transform: translateY(-50%);
+  }
+
+  .hero.box .hero-box {
+    padding: 25px;
+  }
+
+  .hero.box .hero-buttons p {
+    display: inline;
+  }
+
+  .hero.box .hero-buttons a.button {
+    display: inline-block;
+    width: auto;
+    margin-bottom: 0;
+  }
+
+  /* the source's 10px gap plus the space between its two inline buttons */
+  .hero.box .hero-buttons p + p a.button {
+    margin-left: calc(10px + 0.26em);
+  }
+}
+
+@media (width >= 992px) {
+  .hero.box .hero-inner {
+    display: block;
+    min-height: 0;
+    padding: 1rem;
+  }
+
+  .hero.box .hero-box {
+    flex: none;
+    max-width: none;
+    margin: 0;
+    padding: 25px;
+  }
+}
+
+/* box subtitle (listing siblings): the h1's second line, authored as emphasis after a break; and
+   a lead paragraph under the h1 (stardust/prototypes/listing-siblings.css .hero-box__sub/__copy) */
+.hero.box.subtitle .hero-heading h1 em {
+  display: block;
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.hero.box .hero-lede p {
+  margin: 0 0 1rem;
+  color: #fff;
+}
+
+/* box kicker (static: finish-your-degree): the source Page Headline's small line sits ABOVE the
+   title in the body face (www screen.min.css h1 .top), authored as emphasis before a break */
+.hero.box.kicker .hero-heading h1 em {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.hero.box.kicker .hero-heading h1 em + br {
+  display: none;
 }

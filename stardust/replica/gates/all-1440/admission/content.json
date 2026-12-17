@@ -1,0 +1,5042 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T16:00:02.160Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/admission/live-snapshot.json",
+   "capturedAt": "2026-12-16T11:10:28.972Z",
+   "contentHash": "sha256:021cc4dc575cbc20bcf0cfe20c55107ffa819464a166dc2d0e2ac8ee08d4d670"
+  }
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/admission",
+  "at": "2026-12-16T11:10:28.972Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3033,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-3.col-lg-4 > div.navbar.logo > a.navbar-brand",
+    "x": 165,
+    "y": 14,
+    "w": 220,
+    "h": 70,
+    "n": 8,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.navbar.logo > a.navbar-brand > img.desktopLogoImg",
+    "x": 165,
+    "y": 19,
+    "w": 220,
+    "h": 61,
+    "n": 9,
+    "text": "southern new hampshire university",
+    "file": "snhu-desktop-header"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 701,
+    "y": 30,
+    "w": 167,
+    "h": 42,
+    "n": 16,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 884,
+    "y": 30,
+    "w": 152,
+    "h": 42,
+    "n": 18,
+    "text": "apply now",
+    "href": "/admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 1053,
+    "y": 30,
+    "w": 148,
+    "h": 42,
+    "n": 20,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-7.col-lg-8 > div.search-toggle-container > button.btn.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "n": 79,
+    "text": "search snhu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-7.col-lg-8 > div.search-toggle-container > button.btn.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "n": 79,
+    "label": "search snhu",
+    "value": "search snhu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 225,
+    "y": 108,
+    "w": 131,
+    "h": 27,
+    "n": 101,
+    "text": "academic programs",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 534,
+    "y": 108,
+    "w": 67,
+    "h": 27,
+    "n": 163,
+    "text": "admission",
+    "href": "/admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 772,
+    "y": 108,
+    "w": 146,
+    "h": 27,
+    "n": 191,
+    "text": "tuition & financial aid",
+    "href": "/tuition-and-financial-aid"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 1083,
+    "y": 108,
+    "w": 78,
+    "h": 27,
+    "n": 207,
+    "text": "about snhu",
+    "href": "/about-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div > button#open-ai-chat",
+    "x": 1291,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "n": 251,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.masthead.my-3 > div.container > img",
+    "x": 165,
+    "y": 165,
+    "w": 825,
+    "h": 315,
+    "n": 262,
+    "text": "a student taking notes while working on a assignment",
+    "file": "admission-banner-optimized"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.overlay > div.content > h1.my-3.pt-spacing-0",
+    "x": 206,
+    "y": 259,
+    "w": 357,
+    "h": 38,
+    "n": 265,
+    "level": 1,
+    "text": "admission"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > h1.my-3.pt-spacing-0 > span.main.d-block",
+    "x": 206,
+    "y": 259,
+    "w": 357,
+    "h": 38,
+    "n": 266,
+    "text": "Admission"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div.my-3.contentCopy > p",
+    "x": 206,
+    "y": 313,
+    "w": 357,
+    "h": 27,
+    "n": 268,
+    "text": "Take the first step toward transforming your life"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div > a.btn.btn-cta",
+    "x": 206,
+    "y": 356,
+    "w": 152,
+    "h": 45,
+    "n": 270,
+    "text": "apply now",
+    "href": "/admission/apply-now"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 185,
+    "y": 532,
+    "w": 215,
+    "h": 26,
+    "n": 282,
+    "level": 2,
+    "text": "apply now"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 185,
+    "y": 566,
+    "w": 215,
+    "h": 82,
+    "n": 284,
+    "text": "Start your application today and see yourself succeed at SNHU."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > a.btn.btn-cta",
+    "x": 185,
+    "y": 679,
+    "w": 215,
+    "h": 45,
+    "n": 288,
+    "text": "apply now",
+    "href": "/admission/apply-now"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 470,
+    "y": 532,
+    "w": 215,
+    "h": 26,
+    "n": 296,
+    "level": 2,
+    "text": "request information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 470,
+    "y": 566,
+    "w": 215,
+    "h": 82,
+    "n": 298,
+    "text": "Find out more about enrolling at Southern New Hampshire University."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.text-center > a.btn.btn-cta",
+    "x": 470,
+    "y": 679,
+    "w": 215,
+    "h": 45,
+    "n": 302,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 755,
+    "y": 532,
+    "w": 215,
+    "h": 26,
+    "n": 310,
+    "level": 2,
+    "text": "schedule your visit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 755,
+    "y": 566,
+    "w": 215,
+    "h": 82,
+    "n": 312,
+    "text": "Tour our beautiful 300-acre campus in Manchester, New Hampshire."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.text-center > a.btn.btn-cta",
+    "x": 755,
+    "y": 660,
+    "w": 215,
+    "h": 64,
+    "n": 316,
+    "text": "schedule your visit",
+    "href": "/en/1N1TpJJ7/g/jVeMt0wj0F"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > img",
+    "x": 820,
+    "y": 796,
+    "w": 150,
+    "h": 150,
+    "n": 324,
+    "text": "headshot of jesus suarez",
+    "file": "jesus-suarez-testimonial"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3",
+    "x": 185,
+    "y": 796,
+    "w": 785,
+    "h": 34,
+    "n": 325,
+    "level": 3,
+    "text": "what snhu students are saying"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 185,
+    "y": 840,
+    "w": 120,
+    "h": 22,
+    "n": 328,
+    "text": "Jesús Suárez '21"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 185,
+    "y": 881,
+    "w": 785,
+    "h": 27,
+    "n": 329,
+    "text": "“I knew SNHU was trustworthy in that first call.”"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-deck > div.card-deck-header.row > h2",
+    "x": 165,
+    "y": 998,
+    "w": 259,
+    "h": 36,
+    "n": 332,
+    "level": 2,
+    "text": "upcoming term starts"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > h3",
+    "x": 185,
+    "y": 1178,
+    "w": 215,
+    "h": 27,
+    "n": 346,
+    "level": 3,
+    "text": "online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-center > h3 > a",
+    "x": 185,
+    "y": 1178,
+    "w": 215,
+    "h": 27,
+    "n": 347,
+    "text": "online",
+    "href": "/admission/online/term-start-dates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > p",
+    "x": 185,
+    "y": 1206,
+    "w": 215,
+    "h": 109,
+    "n": 348,
+    "text": "January 4, 2027 March 1, 2027"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > h3",
+    "x": 470,
+    "y": 1178,
+    "w": 215,
+    "h": 27,
+    "n": 366,
+    "level": 3,
+    "text": "campus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-center > h3 > a",
+    "x": 470,
+    "y": 1178,
+    "w": 215,
+    "h": 27,
+    "n": 367,
+    "text": "campus",
+    "href": "/admission/term-dates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > p",
+    "x": 470,
+    "y": 1206,
+    "w": 215,
+    "h": 109,
+    "n": 368,
+    "text": "January 4, 2027 January 4, 2027"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > h3",
+    "x": 755,
+    "y": 1178,
+    "w": 215,
+    "h": 27,
+    "n": 386,
+    "level": 3,
+    "text": "international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-center > h3 > a",
+    "x": 755,
+    "y": 1178,
+    "w": 215,
+    "h": 27,
+    "n": 387,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > p",
+    "x": 755,
+    "y": 1206,
+    "w": 215,
+    "h": 109,
+    "n": 388,
+    "text": "January 4, 2027"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 185,
+    "y": 1386,
+    "w": 312,
+    "h": 211,
+    "n": 400,
+    "text": "male online student sitting at a desk on his laptop while sm",
+    "file": "online-regional-center-admission-teaser-"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 521,
+    "y": 1384,
+    "w": 449,
+    "h": 27,
+    "n": 403,
+    "level": 2,
+    "text": "online admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2 > a",
+    "x": 521,
+    "y": 1384,
+    "w": 449,
+    "h": 27,
+    "n": 404,
+    "text": "online admission",
+    "href": "/admission/online"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 521,
+    "y": 1412,
+    "w": 449,
+    "h": 54,
+    "n": 406,
+    "text": "Applying to SNHU's online programs is simple. We are here to help every step of "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 185,
+    "y": 1654,
+    "w": 312,
+    "h": 174,
+    "n": 412,
+    "text": "snhu students talking in a student lounge",
+    "file": "campus-experience-teaser-campus-admissio"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 521,
+    "y": 1652,
+    "w": 449,
+    "h": 27,
+    "n": 415,
+    "level": 2,
+    "text": "campus admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2 > a",
+    "x": 521,
+    "y": 1652,
+    "w": 449,
+    "h": 27,
+    "n": 416,
+    "text": "campus admission",
+    "href": "/admission"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 521,
+    "y": 1679,
+    "w": 449,
+    "h": 82,
+    "n": 418,
+    "text": "At SNHU, we make the admission process easy. Whether you’re a prospective first-"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 185,
+    "y": 1884,
+    "w": 312,
+    "h": 211,
+    "n": 424,
+    "text": "campus graduate admission",
+    "file": "campus-graduate-admission-teaser-image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 521,
+    "y": 1882,
+    "w": 449,
+    "h": 27,
+    "n": 427,
+    "level": 2,
+    "text": "campus graduate admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2 > a",
+    "x": 521,
+    "y": 1882,
+    "w": 449,
+    "h": 27,
+    "n": 428,
+    "text": "campus graduate admission",
+    "href": "/admission/graduate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 521,
+    "y": 1909,
+    "w": 449,
+    "h": 54,
+    "n": 430,
+    "text": "Learn about the admission requirements, tuition and fees for SNHU's campus gradu"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 185,
+    "y": 2152,
+    "w": 312,
+    "h": 174,
+    "n": 436,
+    "text": "international student experience",
+    "file": "international-student-experience-teaser-"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 521,
+    "y": 2150,
+    "w": 449,
+    "h": 27,
+    "n": 439,
+    "level": 2,
+    "text": "international students"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2 > a",
+    "x": 521,
+    "y": 2150,
+    "w": 449,
+    "h": 27,
+    "n": 440,
+    "text": "international students",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 521,
+    "y": 2177,
+    "w": 449,
+    "h": 82,
+    "n": 442,
+    "text": "SNHU welcomes international students from around the globe. Learn more about app"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 185,
+    "y": 2382,
+    "w": 312,
+    "h": 211,
+    "n": 448,
+    "text": "two women studying outside sitting on the grass",
+    "file": "transfer-credits-admission-teaser-image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 521,
+    "y": 2380,
+    "w": 449,
+    "h": 27,
+    "n": 451,
+    "level": 2,
+    "text": "transferring credits"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > h2 > a",
+    "x": 521,
+    "y": 2380,
+    "w": 449,
+    "h": 27,
+    "n": 452,
+    "text": "transferring credits",
+    "href": "/admission/transferring-credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 521,
+    "y": 2407,
+    "w": 449,
+    "h": 82,
+    "n": 454,
+    "text": "At Southern New Hampshire University, we're transfer-friendly and accept up to 9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 1020,
+    "y": 165,
+    "w": 255,
+    "h": 47,
+    "n": 463,
+    "level": 2,
+    "text": "admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 226,
+    "w": 140,
+    "h": 22,
+    "n": 472,
+    "text": "online admission",
+    "href": "/admission/online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 261,
+    "w": 160,
+    "h": 22,
+    "n": 474,
+    "text": "transferring credits",
+    "href": "/admission/transferring-credits"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 296,
+    "w": 161,
+    "h": 22,
+    "n": 476,
+    "text": "academic calendars",
+    "href": "/admission/academic-calendars"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 332,
+    "w": 150,
+    "h": 22,
+    "n": 478,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 367,
+    "w": 212,
+    "h": 22,
+    "n": 480,
+    "text": "online student experience",
+    "href": "/student-experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 402,
+    "w": 130,
+    "h": 49,
+    "n": 482,
+    "text": "military student experience",
+    "href": "/student-experience/military-student-experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 464,
+    "w": 191,
+    "h": 49,
+    "n": 484,
+    "text": "security reports jeanne clery",
+    "href": "/consumer-information/security-reports-jeanne-clery"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.mb-spacing-0.list-unstyled > li > a.flex-shrink-1",
+    "x": 1040,
+    "y": 527,
+    "w": 193,
+    "h": 22,
+    "n": 486,
+    "text": "technical requirements",
+    "href": "/admission/technical-requirements"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 1020,
+    "y": 592,
+    "w": 255,
+    "h": 47,
+    "n": 490,
+    "level": 2,
+    "text": "find your program"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > select#degree-level",
+    "x": 1040,
+    "y": 661,
+    "w": 215,
+    "h": 41,
+    "n": 499,
+    "label": "select degree level",
+    "value": "select a degree level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > select#category",
+    "x": 1040,
+    "y": 722,
+    "w": 215,
+    "h": 41,
+    "n": 502,
+    "label": "select category",
+    "value": "all categories",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > a.btn.btn-cta",
+    "x": 1040,
+    "y": 784,
+    "w": 215,
+    "h": 45,
+    "n": 504,
+    "text": "find program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-group > div.row.no-gutters > h2",
+    "x": 1040,
+    "y": 881,
+    "w": 93,
+    "h": 26,
+    "n": 507,
+    "level": 2,
+    "text": "contact us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > address > div.font-weight-bold",
+    "x": 1040,
+    "y": 939,
+    "w": 215,
+    "h": 27,
+    "n": 517,
+    "text": "Online Admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > div > a",
+    "x": 1040,
+    "y": 968,
+    "w": 110,
+    "h": 22,
+    "n": 519,
+    "text": "888.327.snhu",
+    "href": "888.327.SNHU"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > div > a",
+    "x": 1040,
+    "y": 996,
+    "w": 178,
+    "h": 22,
+    "n": 521,
+    "text": "admissions@snhu.edu",
+    "href": "admissions@snhu.edu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > address > div",
+    "x": 1040,
+    "y": 1021,
+    "w": 215,
+    "h": 190,
+    "n": 522,
+    "text": "Office Hours Monday - Friday 8 am - 8 pm (ET) Saturday - Sunday 9 am -8 pm (ET)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > address > div.font-weight-bold",
+    "x": 1040,
+    "y": 1255,
+    "w": 215,
+    "h": 27,
+    "n": 538,
+    "text": "Campus Admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > div > a",
+    "x": 1040,
+    "y": 1284,
+    "w": 100,
+    "h": 22,
+    "n": 540,
+    "text": "603.645.9611",
+    "href": "603.645.9611"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > div > a",
+    "x": 1040,
+    "y": 1311,
+    "w": 170,
+    "h": 22,
+    "n": 542,
+    "text": "admission@snhu.edu",
+    "href": "admission@snhu.edu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > address > div",
+    "x": 1040,
+    "y": 1337,
+    "w": 215,
+    "h": 82,
+    "n": 543,
+    "text": "Office Hours Monday - Friday 8 am – 4:30 pm (ET)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 380,
+    "y": 2745,
+    "w": 147,
+    "h": 34,
+    "n": 551,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 527,
+    "y": 2745,
+    "w": 174,
+    "h": 34,
+    "n": 553,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 700,
+    "y": 2745,
+    "w": 153,
+    "h": 34,
+    "n": 555,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 853,
+    "y": 2745,
+    "w": 207,
+    "h": 34,
+    "n": 557,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 504,
+    "y": 2779,
+    "w": 95,
+    "h": 34,
+    "n": 560,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 599,
+    "y": 2779,
+    "w": 130,
+    "h": 34,
+    "n": 562,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 729,
+    "y": 2779,
+    "w": 125,
+    "h": 34,
+    "n": 564,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 855,
+    "y": 2779,
+    "w": 81,
+    "h": 34,
+    "n": 566,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 500,
+    "y": 2846,
+    "w": 143,
+    "h": 27,
+    "n": 571,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > b",
+    "x": 647,
+    "y": 2848,
+    "w": 293,
+    "h": 22,
+    "n": 572,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 537,
+    "y": 2873,
+    "w": 181,
+    "h": 27,
+    "n": 574,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 721,
+    "y": 2873,
+    "w": 182,
+    "h": 27,
+    "n": 575,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 243,
+    "y": 2932,
+    "w": 111,
+    "h": 34,
+    "n": 580,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 354,
+    "y": 2932,
+    "w": 206,
+    "h": 34,
+    "n": 582,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 560,
+    "y": 2932,
+    "w": 93,
+    "h": 34,
+    "n": 584,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 653,
+    "y": 2932,
+    "w": 134,
+    "h": 34,
+    "n": 586,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 787,
+    "y": 2932,
+    "w": 194,
+    "h": 34,
+    "n": 588,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 980,
+    "y": 2932,
+    "w": 217,
+    "h": 34,
+    "n": 590,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 558,
+    "y": 2982,
+    "w": 52,
+    "h": 50,
+    "n": 594,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 626,
+    "y": 2982,
+    "w": 52,
+    "h": 50,
+    "n": 597,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 694,
+    "y": 2982,
+    "w": 52,
+    "h": 50,
+    "n": 600,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 762,
+    "y": 2982,
+    "w": 52,
+    "h": 50,
+    "n": 603,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 830,
+    "y": 2982,
+    "w": 52,
+    "h": 50,
+    "n": 606,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 93,
+    "controls": 57,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/admission",
+  "at": "2026-12-16T16:00:02.012Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3101,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.container.header-top > a.brand",
+    "x": 165,
+    "y": 19,
+    "w": 370,
+    "h": 61,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > a.brand > img.brand-desktop",
+    "x": 165,
+    "y": 19,
+    "w": 220,
+    "h": 61,
+    "text": "southern new hampshire university",
+    "file": "media_166e8e436aeb809cef84c6e5114acbddde"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 701,
+    "y": 30,
+    "w": 167,
+    "h": 42,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 884,
+    "y": 30,
+    "w": 152,
+    "h": 42,
+    "text": "apply now",
+    "href": "/admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1053,
+    "y": 30,
+    "w": 148,
+    "h": 42,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > div.header-actions > button.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "text": "search snhu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > div.header-actions > button.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "label": "search snhu",
+    "value": "search snhu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 224,
+    "y": 108,
+    "w": 131,
+    "h": 27,
+    "text": "academic programs",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 360,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "academic programs"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 360,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "academic programs",
+    "value": "academic programs",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 533,
+    "y": 108,
+    "w": 67,
+    "h": 27,
+    "text": "admission",
+    "href": "/admission"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 605,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "admission"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 605,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "admission",
+    "value": "admission",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 771,
+    "y": 108,
+    "w": 146,
+    "h": 27,
+    "text": "tuition & financial aid",
+    "href": "/tuition-and-financial-aid"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 922,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "tuition & financial aid"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 922,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "tuition & financial aid",
+    "value": "tuition & financial aid",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 1083,
+    "y": 108,
+    "w": 78,
+    "h": 27,
+    "text": "about snhu",
+    "href": "/about-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 1166,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "about snhu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 1166,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "about snhu",
+    "value": "about snhu",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 1291,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 1291,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "label": "trigger",
+    "value": "virtual assistant",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-media > picture > img",
+    "x": 165,
+    "y": 165,
+    "w": 825,
+    "h": 315,
+    "text": "a student taking notes while working on a assignment",
+    "file": "media_12f82cac9e91969fca104740a748b0d87e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-heading > h1#admission",
+    "x": 206,
+    "y": 260,
+    "w": 447,
+    "h": 38,
+    "level": 1,
+    "text": "admission"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-lede > p",
+    "x": 206,
+    "y": 314,
+    "w": 447,
+    "h": 25,
+    "text": "Take the first step toward transforming your life"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.accent",
+    "x": 206,
+    "y": 355,
+    "w": 152,
+    "h": 45,
+    "text": "apply now",
+    "href": "/admission/apply-now"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h2#apply-now",
+    "x": 185,
+    "y": 512,
+    "w": 215,
+    "h": 36,
+    "level": 2,
+    "text": "apply now"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 185,
+    "y": 564,
+    "w": 215,
+    "h": 82,
+    "text": "Start your application today and see yourself succeed at SNHU."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-footer > p.button-wrapper > a.button.accent",
+    "x": 185,
+    "y": 712,
+    "w": 215,
+    "h": 45,
+    "text": "apply now",
+    "href": "/admission/apply-now"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h2#request-information",
+    "x": 470,
+    "y": 512,
+    "w": 215,
+    "h": 72,
+    "level": 2,
+    "text": "request information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 470,
+    "y": 600,
+    "w": 215,
+    "h": 82,
+    "text": "Find out more about enrolling at Southern New Hampshire University."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-footer > p.button-wrapper > a.button.accent",
+    "x": 470,
+    "y": 712,
+    "w": 215,
+    "h": 45,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h2#schedule-your-visit",
+    "x": 755,
+    "y": 512,
+    "w": 215,
+    "h": 72,
+    "level": 2,
+    "text": "schedule your visit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 755,
+    "y": 600,
+    "w": 215,
+    "h": 82,
+    "text": "Tour our beautiful 300-acre campus in Manchester, New Hampshire."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-footer > p.button-wrapper > a.button.accent",
+    "x": 755,
+    "y": 693,
+    "w": 215,
+    "h": 64,
+    "text": "schedule your visit",
+    "href": "/en/1N1TpJJ7/g/jVeMt0wj0F"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p.text-card-portrait > picture > img",
+    "x": 820,
+    "y": 830,
+    "w": 150,
+    "h": 150,
+    "text": "headshot of jesus suarez",
+    "file": "media_1d914b9aff44ac94cf82460f45eda284e0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-card.block > div.text-card-body > h3#what-snhu-students-are-saying",
+    "x": 185,
+    "y": 830,
+    "w": 785,
+    "h": 34,
+    "level": 3,
+    "text": "what snhu students are saying"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 185,
+    "y": 873,
+    "w": 120,
+    "h": 22,
+    "text": "Jesús Suárez '21"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-card.block > div.text-card-body > p",
+    "x": 185,
+    "y": 914,
+    "w": 785,
+    "h": 27,
+    "text": "“I knew SNHU was trustworthy in that first call.”"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck.cards > div.deck-head > h2#upcoming-term-starts",
+    "x": 165,
+    "y": 1032,
+    "w": 259,
+    "h": 36,
+    "level": 2,
+    "text": "upcoming term starts"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2#icon-06e9d46e > span.icon.icon-icon-06e9d46e > img",
+    "x": 242,
+    "y": 1086,
+    "w": 100,
+    "h": 100,
+    "text": "",
+    "file": "icon-06e9d46e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#online",
+    "x": 185,
+    "y": 1202,
+    "w": 215,
+    "h": 17,
+    "level": 3,
+    "text": "online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > h3#online > a",
+    "x": 185,
+    "y": 1200,
+    "w": 215,
+    "h": 27,
+    "text": "online",
+    "href": "/admission/online/term-start-dates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 185,
+    "y": 1227,
+    "w": 215,
+    "h": 109,
+    "text": "January 4, 2027 March 1, 2027"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2#icon-2a4a820f > span.icon.icon-icon-2a4a820f > img",
+    "x": 527,
+    "y": 1086,
+    "w": 100,
+    "h": 100,
+    "text": "",
+    "file": "icon-2a4a820f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#campus",
+    "x": 470,
+    "y": 1202,
+    "w": 215,
+    "h": 17,
+    "level": 3,
+    "text": "campus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > h3#campus > a",
+    "x": 470,
+    "y": 1200,
+    "w": 215,
+    "h": 27,
+    "text": "campus",
+    "href": "/admission/term-dates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 470,
+    "y": 1227,
+    "w": 215,
+    "h": 109,
+    "text": "January 4, 2027 January 4, 2027"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h2#icon-2bc6e200 > span.icon.icon-icon-2bc6e200 > img",
+    "x": 812,
+    "y": 1086,
+    "w": 100,
+    "h": 100,
+    "text": "",
+    "file": "icon-2bc6e200"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#international",
+    "x": 755,
+    "y": 1202,
+    "w": 215,
+    "h": 17,
+    "level": 3,
+    "text": "international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > h3#international > a",
+    "x": 755,
+    "y": 1200,
+    "w": 215,
+    "h": 27,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 755,
+    "y": 1227,
+    "w": 215,
+    "h": 109,
+    "text": "January 4, 2027 January 4, 2027"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 185,
+    "y": 1408,
+    "w": 327,
+    "h": 222,
+    "text": "male online student sitting at a desk on his laptop while sm",
+    "file": "media_11a1bde9bae018617381ef0346b6c6d70c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h2#online-admission",
+    "x": 532,
+    "y": 1406,
+    "w": 438,
+    "h": 27,
+    "level": 2,
+    "text": "online admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-body > h2#online-admission > a",
+    "x": 532,
+    "y": 1406,
+    "w": 438,
+    "h": 27,
+    "text": "online admission",
+    "href": "/admission/online"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 532,
+    "y": 1433,
+    "w": 438,
+    "h": 54,
+    "text": "Applying to SNHU's online programs is simple. We are here to help every step of "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 185,
+    "y": 1686,
+    "w": 327,
+    "h": 183,
+    "text": "snhu students talking in a student lounge",
+    "file": "media_17d49ed5e45b23112991e5c05579b4c754"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h2#campus-admission",
+    "x": 532,
+    "y": 1684,
+    "w": 438,
+    "h": 27,
+    "level": 2,
+    "text": "campus admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-body > h2#campus-admission > a",
+    "x": 532,
+    "y": 1684,
+    "w": 438,
+    "h": 27,
+    "text": "campus admission",
+    "href": "/admission"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 532,
+    "y": 1711,
+    "w": 438,
+    "h": 82,
+    "text": "At SNHU, we make the admission process easy. Whether you’re a prospective first-"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 185,
+    "y": 1925,
+    "w": 327,
+    "h": 222,
+    "text": "campus graduate admission",
+    "file": "media_170c75c3a6b86f85eb71e0ecd7c3fdeea6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h2#campus-graduate-admission",
+    "x": 532,
+    "y": 1923,
+    "w": 438,
+    "h": 27,
+    "level": 2,
+    "text": "campus graduate admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-body > h2#campus-graduate-admission > a",
+    "x": 532,
+    "y": 1923,
+    "w": 438,
+    "h": 27,
+    "text": "campus graduate admission",
+    "href": "/admission/graduate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 532,
+    "y": 1950,
+    "w": 438,
+    "h": 54,
+    "text": "Learn about the admission requirements, tuition and fees for SNHU's campus gradu"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 185,
+    "y": 2203,
+    "w": 327,
+    "h": 183,
+    "text": "international student experience",
+    "file": "media_122532a0583ddfbbd6047f85bf53599d5f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h2#international-students",
+    "x": 532,
+    "y": 2201,
+    "w": 438,
+    "h": 27,
+    "level": 2,
+    "text": "international students"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-body > h2#international-students > a",
+    "x": 532,
+    "y": 2201,
+    "w": 438,
+    "h": 27,
+    "text": "international students",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 532,
+    "y": 2228,
+    "w": 438,
+    "h": 82,
+    "text": "SNHU welcomes international students from around the globe. Learn more about app"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 185,
+    "y": 2442,
+    "w": 327,
+    "h": 222,
+    "text": "two women studying outside sitting on the grass",
+    "file": "media_1f7607286c06c8c0df1e814d0c46644766"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h2#transferring-credits",
+    "x": 532,
+    "y": 2440,
+    "w": 438,
+    "h": 27,
+    "level": 2,
+    "text": "transferring credits"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-body > h2#transferring-credits > a",
+    "x": 532,
+    "y": 2440,
+    "w": 438,
+    "h": 27,
+    "text": "transferring credits",
+    "href": "/admission/transferring-credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 532,
+    "y": 2467,
+    "w": 438,
+    "h": 82,
+    "text": "At Southern New Hampshire University, we're transfer-friendly and accept up to 9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.link-card.block > div.link-card-head > h2#admission-1",
+    "x": 1040,
+    "y": 175,
+    "w": 215,
+    "h": 26,
+    "level": 2,
+    "text": "admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 226,
+    "w": 140,
+    "h": 22,
+    "text": "online admission",
+    "href": "/admission/online"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 261,
+    "w": 160,
+    "h": 22,
+    "text": "transferring credits",
+    "href": "/admission/transferring-credits"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 296,
+    "w": 161,
+    "h": 22,
+    "text": "academic calendars",
+    "href": "/admission/academic-calendars"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 332,
+    "w": 150,
+    "h": 22,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 367,
+    "w": 212,
+    "h": 22,
+    "text": "online student experience",
+    "href": "/student-experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 402,
+    "w": 130,
+    "h": 49,
+    "text": "military student experience",
+    "href": "/student-experience/military-student-experience"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 464,
+    "w": 191,
+    "h": 49,
+    "text": "security reports jeanne clery",
+    "href": "/consumer-information/security-reports-jeanne-clery"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1040,
+    "y": 527,
+    "w": 193,
+    "h": 22,
+    "text": "technical requirements",
+    "href": "/admission/technical-requirements"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder.block > div.finder-head > h2#find-your-program",
+    "x": 1020,
+    "y": 592,
+    "w": 255,
+    "h": 47,
+    "level": 2,
+    "text": "find your program"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-form > div.finder-field > select#finder-1-1",
+    "x": 1040,
+    "y": 661,
+    "w": 215,
+    "h": 41,
+    "label": "select degree level",
+    "value": "select a degree level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-form > div.finder-field > select#finder-1-2",
+    "x": 1040,
+    "y": 722,
+    "w": 215,
+    "h": 41,
+    "label": "select category",
+    "value": "all categories",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-field.finder-cta > p.button-wrapper > a.button.accent",
+    "x": 1040,
+    "y": 784,
+    "w": 215,
+    "h": 45,
+    "text": "find program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact.groups > div.contact-head > h2#contact-us",
+    "x": 1040,
+    "y": 881,
+    "w": 93,
+    "h": 26,
+    "level": 2,
+    "text": "contact us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-body > address > p",
+    "x": 1040,
+    "y": 939,
+    "w": 215,
+    "h": 27,
+    "text": "Online Admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > p > a",
+    "x": 1040,
+    "y": 968,
+    "w": 110,
+    "h": 22,
+    "text": "888.327.snhu",
+    "href": "888.327.SNHU"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > p > a",
+    "x": 1040,
+    "y": 996,
+    "w": 178,
+    "h": 22,
+    "text": "admissions@snhu.edu",
+    "href": "admissions@snhu.edu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-body > address > p",
+    "x": 1040,
+    "y": 1021,
+    "w": 215,
+    "h": 163,
+    "text": "Office Hours Monday - Friday 8 am - 8 pm (ET) Saturday - Sunday 9 am -8 pm (ET)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-body > address > p",
+    "x": 1040,
+    "y": 1228,
+    "w": 215,
+    "h": 27,
+    "text": "Campus Admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > p > a",
+    "x": 1040,
+    "y": 1257,
+    "w": 100,
+    "h": 22,
+    "text": "603.645.9611",
+    "href": "603.645.9611"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "address > p > a",
+    "x": 1040,
+    "y": 1284,
+    "w": 170,
+    "h": 22,
+    "text": "admission@snhu.edu",
+    "href": "admission@snhu.edu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-body > address > p",
+    "x": 1040,
+    "y": 1309,
+    "w": 215,
+    "h": 82,
+    "text": "Office Hours Monday - Friday 8 am – 4:30 pm (ET)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 380,
+    "y": 2815,
+    "w": 147,
+    "h": 34,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 527,
+    "y": 2815,
+    "w": 174,
+    "h": 34,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 700,
+    "y": 2815,
+    "w": 153,
+    "h": 34,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 853,
+    "y": 2815,
+    "w": 207,
+    "h": 34,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 504,
+    "y": 2849,
+    "w": 95,
+    "h": 34,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 599,
+    "y": 2849,
+    "w": 130,
+    "h": 34,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 729,
+    "y": 2849,
+    "w": 125,
+    "h": 34,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 855,
+    "y": 2849,
+    "w": 81,
+    "h": 34,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 500,
+    "y": 2916,
+    "w": 143,
+    "h": 27,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > strong",
+    "x": 647,
+    "y": 2918,
+    "w": 293,
+    "h": 22,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 537,
+    "y": 2943,
+    "w": 181,
+    "h": 27,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 721,
+    "y": 2943,
+    "w": 182,
+    "h": 27,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 243,
+    "y": 3002,
+    "w": 111,
+    "h": 34,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 354,
+    "y": 3002,
+    "w": 206,
+    "h": 34,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 560,
+    "y": 3002,
+    "w": 93,
+    "h": 34,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 653,
+    "y": 3002,
+    "w": 134,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 787,
+    "y": 3002,
+    "w": 194,
+    "h": 34,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 980,
+    "y": 3002,
+    "w": 217,
+    "h": 34,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 558,
+    "y": 3051,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 626,
+    "y": 3051,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 694,
+    "y": 3051,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 762,
+    "y": 3051,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 830,
+    "y": 3051,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 95,
+    "controls": 61,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "admission",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "admission",
+   "variable": false,
+   "origin": {
+    "link": 8,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 7,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "apply now",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "request information",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "schedule your visit",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "find your program",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "what snhu students are saying",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "contact us",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "upcoming term starts",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 10,
+   "heading": "online",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "campus",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "international",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK",
+    "MOVED LINK",
+    "MOVED LINK"
+   ]
+  },
+  {
+   "index": 13,
+   "heading": "online admission",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "campus admission",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "campus graduate admission",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "international students",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "transferring credits",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"technical requirements\" short in band \"admission\" but visible elsewhere on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "technical requirements"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"upcoming term starts\": 0 origin → 3 served visible",
+   "band": 9,
+   "origin": 0,
+   "eds": 3,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"online\" short in band \"international\" but visible elsewhere on the served page",
+   "band": 12,
+   "n": 1,
+   "text": "online"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"campus\" short in band \"international\" but visible elsewhere on the served page",
+   "band": 12,
+   "n": 1,
+   "text": "campus"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"international\" short in band \"international\" but visible elsewhere on the served page",
+   "band": 12,
+   "n": 1,
+   "text": "international"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 4,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 5,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 734,
+    "y": 40,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 917,
+    "y": 40,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 1086,
+    "y": 40,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 225,
+    "y": 109,
+    "w": 131,
+    "h": 24
+   },
+   {
+    "x": 534,
+    "y": 109,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 772,
+    "y": 109,
+    "w": 146,
+    "h": 24
+   },
+   {
+    "x": 1083,
+    "y": 109,
+    "w": 78,
+    "h": 24
+   },
+   {
+    "x": 1338,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 1330,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 206,
+    "y": 254,
+    "w": 126,
+    "h": 47
+   },
+   {
+    "x": 206,
+    "y": 315,
+    "w": 357,
+    "h": 22
+   },
+   {
+    "x": 239,
+    "y": 367,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 529,
+    "w": 99,
+    "h": 32
+   },
+   {
+    "x": 185,
+    "y": 568,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 595,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 623,
+    "w": 49,
+    "h": 22
+   },
+   {
+    "x": 249,
+    "y": 690,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 529,
+    "w": 199,
+    "h": 32
+   },
+   {
+    "x": 470,
+    "y": 568,
+    "w": 153,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 595,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 623,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 527,
+    "y": 690,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 529,
+    "w": 190,
+    "h": 32
+   },
+   {
+    "x": 755,
+    "y": 568,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 595,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 623,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 806,
+    "y": 671,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 845,
+    "y": 690,
+    "w": 35,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 792,
+    "w": 346,
+    "h": 41
+   },
+   {
+    "x": 185,
+    "y": 840,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 883,
+    "w": 351,
+    "h": 22
+   },
+   {
+    "x": 165,
+    "y": 993,
+    "w": 259,
+    "h": 45
+   },
+   {
+    "x": 266,
+    "y": 1180,
+    "w": 53,
+    "h": 22
+   },
+   {
+    "x": 231,
+    "y": 1208,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 235,
+    "y": 1235,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 255,
+    "y": 1262,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 240,
+    "y": 1289,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 545,
+    "y": 1180,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 516,
+    "y": 1208,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 520,
+    "y": 1235,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 540,
+    "y": 1262,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 520,
+    "y": 1289,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 809,
+    "y": 1180,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 801,
+    "y": 1208,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 805,
+    "y": 1235,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 825,
+    "y": 1262,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 805,
+    "y": 1289,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1386,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1414,
+    "w": 440,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1441,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1654,
+    "w": 151,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1681,
+    "w": 421,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1708,
+    "w": 413,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1735,
+    "w": 338,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1884,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1911,
+    "w": 430,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 1939,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2152,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2179,
+    "w": 420,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2206,
+    "w": 395,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2233,
+    "w": 335,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2382,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2409,
+    "w": 409,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2436,
+    "w": 400,
+    "h": 22
+   },
+   {
+    "x": 521,
+    "y": 2464,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 172,
+    "w": 87,
+    "h": 32
+   },
+   {
+    "x": 1040,
+    "y": 226,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 261,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 296,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 332,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 367,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 402,
+    "w": 130,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 429,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 464,
+    "w": 191,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 491,
+    "w": 41,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 527,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 599,
+    "w": 158,
+    "h": 32
+   },
+   {
+    "x": 1094,
+    "y": 795,
+    "w": 107,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 878,
+    "w": 93,
+    "h": 32
+   },
+   {
+    "x": 1040,
+    "y": 941,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 968,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 996,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1023,
+    "w": 94,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1050,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1077,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1132,
+    "w": 135,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1159,
+    "w": 116,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1257,
+    "w": 151,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1284,
+    "w": 100,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1311,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1339,
+    "w": 94,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1366,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1393,
+    "w": 145,
+    "h": 22
+   },
+   {
+    "x": 392,
+    "y": 2751,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 539,
+    "y": 2751,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 712,
+    "y": 2751,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 865,
+    "y": 2751,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 516,
+    "y": 2784,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 611,
+    "y": 2784,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 741,
+    "y": 2784,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 867,
+    "y": 2784,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 500,
+    "y": 2848,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 647,
+    "y": 2848,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 537,
+    "y": 2875,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 721,
+    "y": 2875,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 255,
+    "y": 2937,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 366,
+    "y": 2937,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 572,
+    "y": 2937,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 665,
+    "y": 2937,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 799,
+    "y": 2937,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 992,
+    "y": 2937,
+    "w": 193,
+    "h": 22
+   }
+  ],
+  "eds": [
+   {
+    "x": 734,
+    "y": 40,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 917,
+    "y": 40,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 1086,
+    "y": 40,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 224,
+    "y": 109,
+    "w": 131,
+    "h": 24
+   },
+   {
+    "x": 533,
+    "y": 109,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 771,
+    "y": 109,
+    "w": 146,
+    "h": 24
+   },
+   {
+    "x": 1083,
+    "y": 109,
+    "w": 78,
+    "h": 24
+   },
+   {
+    "x": 1338,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 1330,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 206,
+    "y": 255,
+    "w": 126,
+    "h": 47
+   },
+   {
+    "x": 206,
+    "y": 313,
+    "w": 447,
+    "h": 27
+   },
+   {
+    "x": 239,
+    "y": 366,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 507,
+    "w": 134,
+    "h": 45
+   },
+   {
+    "x": 185,
+    "y": 566,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 593,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 620,
+    "w": 49,
+    "h": 22
+   },
+   {
+    "x": 249,
+    "y": 723,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 507,
+    "w": 104,
+    "h": 45
+   },
+   {
+    "x": 470,
+    "y": 543,
+    "w": 160,
+    "h": 45
+   },
+   {
+    "x": 470,
+    "y": 602,
+    "w": 153,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 629,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 656,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 527,
+    "y": 723,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 507,
+    "w": 193,
+    "h": 45
+   },
+   {
+    "x": 755,
+    "y": 543,
+    "w": 59,
+    "h": 45
+   },
+   {
+    "x": 755,
+    "y": 602,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 629,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 656,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 806,
+    "y": 704,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 845,
+    "y": 723,
+    "w": 35,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 826,
+    "w": 346,
+    "h": 41
+   },
+   {
+    "x": 185,
+    "y": 873,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 916,
+    "w": 351,
+    "h": 22
+   },
+   {
+    "x": 165,
+    "y": 1027,
+    "w": 259,
+    "h": 45
+   },
+   {
+    "x": 185,
+    "y": 1202,
+    "w": 53,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 1229,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 1256,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 1284,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 185,
+    "y": 1311,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 1202,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 1229,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 1256,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 1284,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 470,
+    "y": 1311,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 1202,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 1229,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 1256,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 1284,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 755,
+    "y": 1311,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1408,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1435,
+    "w": 401,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1462,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1686,
+    "w": 151,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1713,
+    "w": 421,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1740,
+    "w": 413,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1767,
+    "w": 338,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1925,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1952,
+    "w": 430,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 1979,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2203,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2230,
+    "w": 420,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2257,
+    "w": 395,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2284,
+    "w": 335,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2442,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2469,
+    "w": 409,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2496,
+    "w": 400,
+    "h": 22
+   },
+   {
+    "x": 532,
+    "y": 2523,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 172,
+    "w": 87,
+    "h": 32
+   },
+   {
+    "x": 1040,
+    "y": 226,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 261,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 296,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 332,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 367,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 402,
+    "w": 130,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 429,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 464,
+    "w": 191,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 491,
+    "w": 41,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 527,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 599,
+    "w": 158,
+    "h": 32
+   },
+   {
+    "x": 1094,
+    "y": 795,
+    "w": 107,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 878,
+    "w": 93,
+    "h": 32
+   },
+   {
+    "x": 1040,
+    "y": 941,
+    "w": 140,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 968,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 996,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1023,
+    "w": 94,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1050,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1077,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1131,
+    "w": 135,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1159,
+    "w": 116,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1230,
+    "w": 151,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1257,
+    "w": 100,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1284,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1311,
+    "w": 94,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1339,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 1040,
+    "y": 1366,
+    "w": 145,
+    "h": 22
+   },
+   {
+    "x": 392,
+    "y": 2821,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 539,
+    "y": 2821,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 712,
+    "y": 2821,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 865,
+    "y": 2821,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 516,
+    "y": 2854,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 611,
+    "y": 2854,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 741,
+    "y": 2854,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 867,
+    "y": 2854,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 500,
+    "y": 2918,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 647,
+    "y": 2918,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 537,
+    "y": 2945,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 721,
+    "y": 2945,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 255,
+    "y": 3007,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 366,
+    "y": 3007,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 572,
+    "y": 3007,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 665,
+    "y": 3007,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 799,
+    "y": 3007,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 992,
+    "y": 3007,
+    "w": 193,
+    "h": 22
+   }
+  ]
+ }
+}

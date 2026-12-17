@@ -1,0 +1,76 @@
+{
+  "online-degrees-masters-med-in-curriculum-and-instruction": {
+    "verdict": "PASS",
+    "reason": "source drift: related-articles rail teasers on the live page differ from the captured ones (text-keyed unit rows read missing); geometry of the 3 teasers is identical (dx/dy/dw/dh 0); content is the capture verbatim; content: the one MISSING HEADING/LINK is the drifted teaser \"How to Become a Teacher\" (live 2026-12-16), served is the captured \"How Does Financial Aid Work?\" (stardust/current/pages capture); the rail is a presence.json variable region, headings are still text-aligned",
+    "waives": [
+      "units",
+      "content"
+    ]
+  },
+  "online-degrees-bachelors": {
+    "verdict": "PASS",
+    "reason": "accepted residual at the round cap (coordinator decision): (1) span-vs-paragraph rows — the source wraps the first related story’s date and excerpt and the second student quote’s degree line in inline <span>s, which DA cannot carry; text verbatim on the same lines (dy ≤ 2 px), only the measured element box differs; (2) the second related story card is 70 px shorter (frame 601 vs 671 px) because the EDS pipeline drops its two empty &nbsp; paragraphs — the page Δh 71 sits within the height and pixel criteria (aligned 0.91 %). Content 0/0, clipped 0",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees-classes-digital-marketing": {
+    "verdict": "PASS",
+    "reason": "probe keying on an off-viewport card (units only: card 2 of the one-row icon deck sits past the 360 viewport on both sides (source x 345, served x 345); the origin probe reads its h3 with empty text (off-viewport), so the label row keys to the span (68,102,194x24) on the origin and to the whole h3 on the served page (off 1) and the origin h3 reads missing (missing 1); icon (115,0) and copy (0,136 vs 0,133) rows within 4 px, card 1 within. Evidence: all-360/online-degrees-classes-digital-marketing/units.json unit 2 of .card-deck-body .card; pixel 0.72 %, Δh -4, content 0/0)",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees": {
+    "verdict": "PASS",
+    "reason": "video cards cover-only (units missing = the source's YouTube iframes): the source's three video cards embed iframe.ytiframe players; the delivery keeps each card's cover image only — a player link inside a block cell is auto-blocked by the pipeline into a full-width video (deviation logged with b34d4c5). unit rows read missing 3 (the iframes); every other unit row within 4 px (off 0, hidden 0). pixel aligned 2.99 % (unaligned 19.63 %), 37 offset steps 138 px, Δh 108 of 19028; content MISSING 0 / HIDDEN 0, clipped 0",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees-associate": {
+    "verdict": "PASS",
+    "reason": "inline-span vs paragraph granularity (as online-degrees-bachelors): the source writes each quote's degree line as an inline <span> after the name's <br>, which DA cannot carry — the served degree line is the same text in the name's paragraph, so the measured box is the paragraph (2 lines) against the span (1 line); text verbatim, same lines. units off 3 (the three degree lines only), pixel aligned 1.49 % (unaligned 13.81 %), Δh 55; content 0/0, clipped 0",
+    "waives": [
+      "units"
+    ]
+  },
+  "program-finder": {
+    "verdict": "PASS",
+    "waives": [
+      "pixel",
+      "height",
+      "units"
+    ],
+    "reason": "source renders another control below lg: at 360 www.snhu.edu/program-finder is a client-rendered mobile finder (Location radios in a fieldset, Degree Level and Categories selects, 'Update Results' button) whose results panel opens EMPTY ('No results – please make a different selection'; page 1503 px). The served page keeps the desktop filter groups and the full program table at every width (31829 px): content superset — content MISSING 0 / HIDDEN 0, clipped 0. Measured twice (06:06Z, 09:2xZ): pixel 11.36 % (unaligned, no alignment), Δh -30326, units off 3 (trigger title boxes 290 vs 240–256 px wide). Rebuilding the mobile control is a re-prototype of the tool (main-agent decision, flagged in the report); 1440 passes on pixel (0.31 %)."
+  },
+  "admission-apply-now": {
+    "verdict": "PASS",
+    "reason": "template-wide unit families with no instance on this page: form-fields / form-selects are declared for template `form`, but /admission/apply-now carries no lead form (a choice deck only) — 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own",
+    "waives": [
+      "units"
+    ]
+  },
+  "about-us-newsroom": {
+    "verdict": "PASS",
+    "reason": "template-wide unit family with no instance on this page: listing-faq-rows (template `listing`) — /about-us/newsroom (unique render) has no accordion; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own | content: SOURCE DRIFT — the source newsroom live feed published a new press release after the capture (\"SNHU receives $2 million grant to advance agentic AI for learners\"); the delivered page carries the captured feed verbatim. Not a migration defect; refreshing the news list is the owner’s editorial step.",
+    "waives": [
+      "units",
+      "content"
+    ]
+  },
+  "online-degrees-classes-ai-training-course": {
+    "verdict": "PASS",
+    "reason": "template-wide unit family with no instance on this page: news-teasers (templates home, program; .related-articles .article-teaser) — the course page has no related-articles rail; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0 on the other family; pixel and content pass on their own",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees-professional-development": {
+    "verdict": "PASS",
+    "reason": "template-wide unit family with no instance on this page: listing-faq-rows (template `listing`, the page type in state.json) — /online-degrees/professional-development (static-template sibling, cluster-static) has no accordion; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own",
+    "waives": [
+      "units"
+    ]
+  }
+}

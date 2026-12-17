@@ -1,0 +1,137 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default",
+      "description": "full header: utility row, mega menu, search, Apply Now dialog, Virtual Assistant"
+    },
+    {
+      "name": "minimal",
+      "description": "form pages (page metadata nav: /nav-minimal): skip link, brand and utility links only; .site-header-minimal"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "skip-link",
+      "selector": ".skip-link",
+      "description": "Skip to main content (built)"
+    },
+    {
+      "part": "brand",
+      "selector": ".brand",
+      "description": "home link with the desktop and phone logos"
+    },
+    {
+      "part": "utility",
+      "selector": ".utility",
+      "description": "utility links (Request Info, Apply Now, SNHU Campus; the phone number on the minimal variant)"
+    },
+    {
+      "part": "search",
+      "selector": ".site-search",
+      "description": "search toggle and form (full variant)"
+    },
+    {
+      "part": "mega-menu",
+      "selector": ".mega-menu",
+      "description": "primary navigation: top links, columns of links (full variant)"
+    },
+    {
+      "part": "nav-item",
+      "selector": ".nav-item",
+      "repeats": true,
+      "description": "one top-level navigation entry and its dropdown"
+    },
+    {
+      "part": "apply-modal",
+      "selector": "#ModalCardDeck",
+      "description": "Apply Now dialog: a title and one card per audience (full variant)"
+    },
+    {
+      "part": "chat",
+      "selector": ".chatbot",
+      "description": "Virtual Assistant launcher and shell (full variant)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "brand",
+      "type": "list",
+      "part": "brand",
+      "description": "nav document section 1: desktop logo, phone logo, home link",
+      "of": [
+        {
+          "name": "logo",
+          "type": "image"
+        },
+        {
+          "name": "home",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "utility-links",
+      "type": "list",
+      "part": "utility",
+      "description": "nav document section 2: a list of links",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "navigation",
+      "type": "list",
+      "part": "mega-menu",
+      "description": "nav document section 3 (absent on /nav-minimal): nested list \u2014 top link, then columns headed by their leading text",
+      "of": [
+        {
+          "name": "top-link",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "columns",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "apply-cards",
+      "type": "list",
+      "part": "apply-modal",
+      "description": "nav document section 4: a title h2, then per card an h2, copy and a strong CTA link",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "copy",
+          "type": "richtext"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "nav",
+      "type": "select",
+      "options": [
+        "/nav",
+        "/nav-minimal"
+      ],
+      "default": "/nav",
+      "description": "page metadata `nav`: the nav document; /nav-minimal (brand + utility only) renders the minimal variant"
+    }
+  ]
+}

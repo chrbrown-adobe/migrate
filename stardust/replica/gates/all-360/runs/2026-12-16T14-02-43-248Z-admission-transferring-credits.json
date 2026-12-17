@@ -1,0 +1,321 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T14:02:43.247Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "admission-transferring-credits",
+      "student-experience-career"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 2,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "admission-transferring-credits",
+      "path": "/admission/transferring-credits",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.24,
+      "textPct": 25.46,
+      "heightDelta": -109,
+      "originH": 9371,
+      "edsH": 9480,
+      "alignedPct": 3.67,
+      "alignedUsed": true,
+      "totalShift": 119,
+      "steps": [
+        {
+          "y": 2319,
+          "shift": 69,
+          "cumulative": 69
+        },
+        {
+          "y": 2398,
+          "shift": -1,
+          "cumulative": 68
+        },
+        {
+          "y": 2706,
+          "shift": -1,
+          "cumulative": 67
+        },
+        {
+          "y": 3079,
+          "shift": -1,
+          "cumulative": 66
+        },
+        {
+          "y": 3801,
+          "shift": 43,
+          "cumulative": 109
+        },
+        {
+          "y": 6218,
+          "shift": 1,
+          "cumulative": 110
+        },
+        {
+          "y": 6272,
+          "shift": -1,
+          "cumulative": 109
+        },
+        {
+          "y": 7653,
+          "shift": 1,
+          "cumulative": 110
+        },
+        {
+          "y": 7800,
+          "shift": -1,
+          "cumulative": 109
+        }
+      ],
+      "offsetBound": 94,
+      "offsetTolerance": 468,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 119px total, largest step 69px (strict bound 94px, tolerance 468px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 29,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/admission-transferring-credits",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:21.1%",
+        "2500-3000:52.1%",
+        "3000-3500:48.9%",
+        "3500-4000:29.8%",
+        "4500-5000:23%",
+        "5000-5500:32.6%",
+        "5500-6000:57.8%",
+        "6000-6500:25.8%",
+        "8000-8500:25.8%",
+        "9000-9371:16.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-career",
+      "path": "/student-experience/career",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.68,
+      "textPct": 13.31,
+      "heightDelta": -14,
+      "originH": 9223,
+      "edsH": 9237,
+      "alignedPct": 5.3,
+      "alignedUsed": true,
+      "totalShift": 212,
+      "steps": [
+        {
+          "y": 3742,
+          "shift": 64,
+          "cumulative": 64
+        },
+        {
+          "y": 3961,
+          "shift": -27,
+          "cumulative": 37
+        },
+        {
+          "y": 4307,
+          "shift": -1,
+          "cumulative": 36
+        },
+        {
+          "y": 5120,
+          "shift": -42,
+          "cumulative": -6
+        },
+        {
+          "y": 5379,
+          "shift": -28,
+          "cumulative": -34
+        },
+        {
+          "y": 5494,
+          "shift": 1,
+          "cumulative": -33
+        },
+        {
+          "y": 8330,
+          "shift": 48,
+          "cumulative": 15
+        },
+        {
+          "y": 9132,
+          "shift": -1,
+          "cumulative": 14
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 461,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 212px total, largest step 64px (strict bound 92px, tolerance 461px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/student-experience-career",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:15.1%",
+        "3500-4000:42.2%",
+        "5000-5500:16.5%",
+        "5500-6000:33%",
+        "6000-6500:28.6%",
+        "6500-7000:20.6%",
+        "7000-7500:16%",
+        "7500-8000:21.2%",
+        "8000-8500:21.8%"
+      ],
+      "error": null
+    }
+  ]
+}

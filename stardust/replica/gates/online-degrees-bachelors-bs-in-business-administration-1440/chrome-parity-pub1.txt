@@ -1,0 +1,16 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration (live side from the live snapshot stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live-snapshot.json, frozen 2026-12-15T19:17:01.033Z — no live navigation)
+  build: https://main--e6d01cfb--aemcoder.aem.page/online-degrees/bachelors/bs-in-business-administration
+
+■ header: ✓ parity — 8 paired of 8/8 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 1440×148; selector body > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×148; selector body > header
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: zero-size clip 1) — --strict-names counts them
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,12016 1440×317; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,11866 1440×317; selector body > footer
+  advisory     REGION OFFSET: page Δy -150px (12016→11866) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 2 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

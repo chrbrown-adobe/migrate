@@ -1,0 +1,192 @@
+{
+  "slug": "admission-transferring-credits-finish-your-degree",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "admission-online",
+  "modules": [
+    "title",
+    "copy",
+    "breadcrumb",
+    "hero",
+    "deck",
+    "panels",
+    "finder",
+    "carousel",
+    "text-card",
+    "accordion"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Returning to College? Finish Your Degree Online | SNHU",
+    "description": "Pick up where you left off. Learn how transferring previous college credits to SNHU can help you finish your degree faster.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Returning to College? Finish Your Degree Online | SNHU",
+    "description": "Pick up where you left off. Learn how transferring previous college credits to SNHU can help you finish your degree faster.",
+    "url": "https://www.snhu.edu/admission/transferring-credits/finish-your-degree"
+  },
+  "migratedAt": "2026-12-16T06:00:27Z",
+  "designSha": "c9052860c93f",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "bf36ea451796",
+  "sourceProposedSha": "ddac9ce788c9",
+  "fidelityTier": "sibling",
+  "archetypeSource": "admission-online",
+  "archetypeSha": "14a112d04608",
+  "variants": [
+    "hero box subtitle",
+    "deck cards cols-3 minimal",
+    "deck cards cols-3",
+    "panels cols-2",
+    "carousel video"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/static-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/static/admission-transferring-credits-finish-your-degree.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/admission-transferring-credits-finish-your-degree.html via build-static.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [
+    {
+      "kind": "layout",
+      "source": "card-group-gray: popular-programs panel beside the program finder (6/6)",
+      "target": "panels (cols-2) then finder, stacked",
+      "reason": "no form inside a deck/panels cell; content complete, side-by-side left to cluster-static (design-debt finder beside a gray panel)"
+    }
+  ],
+  "assetsBundled": 28,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/online/term-start-dates",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-general-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/do-college-credits-expire",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-to-get-my-transcript",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/community-college-partnerships",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-long-is-an-associate-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-long-does-it-take-to-get-a-bachelors-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-to-get-a-bachelors-degree-faster",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-many-credits-to-graduate-college",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/work-life-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/transferring-credits/work-life-experience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/student-loans",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/ways-to-save",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college/financial-aid-101",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-to-expect-as-an-online-student",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "admission/transferring-credits/finish-your-degree/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "admission/transferring-credits/finish-your-degree/_meta.json",
+  "driverVersion": "1"
+}

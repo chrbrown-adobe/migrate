@@ -1,0 +1,271 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T20:30:04.980Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.snhu.edu/consumer-information/withdrawal-policy",
+      "http://localhost:8791/consumer-information-withdrawal-policy-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/first-page/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.snhu.edu/consumer-information/withdrawal-policy",
+    "http://localhost:8791/consumer-information-withdrawal-policy-proposed.html"
+  ],
+  "probeNote": "from stardust/first-page/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-content",
+      "isBody": false,
+      "leaves": 100,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "#main-content > div.container",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "content",
+        "px": 855,
+        "via": "fixed",
+        "selector": "#main-content > div.container > div.row > div.col-12.col-lg-9",
+        "tier": 3,
+        "share": 0.91,
+        "section": 0,
+        "w1": 855,
+        "maxWidth": "75%"
+      },
+      {
+        "kind": "module",
+        "px": 774,
+        "via": "fixed",
+        "selector": "div.col-12 > div.my-3.contentCopy > p > strong",
+        "tier": 8,
+        "share": 0.01,
+        "section": 0,
+        "w1": 774,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 817,
+        "via": "fixed",
+        "selector": "div.col-12 > div.my-3.contentCopy > p > a",
+        "tier": 8,
+        "share": 0.01,
+        "section": 0,
+        "w1": 817,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "fixed",
+        "selector": "div.col-12 > div.my-3.contentCopy > p > a",
+        "tier": 8,
+        "share": 0.01,
+        "section": 0,
+        "w1": 812,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 808,
+        "via": "fixed",
+        "selector": "div.col-12 > div.my-3.contentCopy > p > em",
+        "tier": 8,
+        "share": 0.01,
+        "section": 0,
+        "w1": 808,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 285,
+        "via": "fixed",
+        "selector": "#main-content > div.container > div.row > aside.col-12.col-lg-3",
+        "tier": 3,
+        "share": 0.09,
+        "section": 1,
+        "w1": 285,
+        "maxWidth": "25%"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.container > div.row > div.col-12.col-lg-9",
+        "px": 817,
+        "capSelector": "div.col-12 > div.my-3.contentCopy > p > a"
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.container > div.row > aside.col-12.col-lg-3",
+        "px": 285,
+        "capSelector": "#main-content > div.container > div.row > aside.col-12.col-lg-3"
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 855,
+    "contentFrom": "content",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 133
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-content",
+      "isBody": false,
+      "leaves": 100,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "#main-content > div.container",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "content",
+        "px": 855,
+        "via": "fixed",
+        "selector": "#main-content > div.container > div.article__layout > div.article__content",
+        "tier": 3,
+        "share": 0.91,
+        "section": 0,
+        "w1": 855,
+        "maxWidth": "75%"
+      },
+      {
+        "kind": "module",
+        "px": 774,
+        "via": "fixed",
+        "selector": "div.article__content > div.copy > p > strong",
+        "tier": 6,
+        "share": 0.01,
+        "section": 0,
+        "w1": 774,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 817,
+        "via": "fixed",
+        "selector": "div.article__content > div.copy > p > a",
+        "tier": 6,
+        "share": 0.01,
+        "section": 0,
+        "w1": 817,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "fixed",
+        "selector": "div.article__content > div.copy > p > a",
+        "tier": 6,
+        "share": 0.01,
+        "section": 0,
+        "w1": 812,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 808,
+        "via": "fixed",
+        "selector": "div.article__content > div.copy > p > em",
+        "tier": 6,
+        "share": 0.01,
+        "section": 0,
+        "w1": 808,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 285,
+        "via": "fixed",
+        "selector": "#main-content > div.container > div.article__layout > aside.article__aside",
+        "tier": 3,
+        "share": 0.09,
+        "section": 1,
+        "w1": 285,
+        "maxWidth": "25%"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.container > div.article__layout > div.article__content",
+        "px": 817,
+        "capSelector": "div.article__content > div.copy > p > a"
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.container > div.article__layout > aside.article__aside",
+        "px": 285,
+        "capSelector": "#main-content > div.container > div.article__layout > aside.article__aside"
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 855,
+    "contentFrom": "content",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 118
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 855px = build 855px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 1140px (#main-content > div.container) encloses the 855px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "817px = 817px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "285px = 285px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/consumer-information-withdrawal-policy-2560/cap-iter.json"
+}

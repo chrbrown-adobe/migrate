@@ -1,0 +1,1219 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T13:57:44.892Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "about-us",
+      "about-us-accreditations",
+      "about-us-ai-at-snhu",
+      "about-us-diversity-and-inclusion",
+      "about-us-leadership-and-history",
+      "online-degrees-professional-development",
+      "student-experience",
+      "tuition-and-financial-aid-online",
+      "tuition-and-financial-aid-paying-for-college"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 6,
+    "pixelOnlyPass": 7,
+    "overridePass": 1,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 3,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 5,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 4,
+    "referenceUnstable": 0,
+    "passWithOverrides": 7
+  },
+  "rows": [
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.53,
+      "textPct": 16.59,
+      "heightDelta": -37,
+      "originH": 9238,
+      "edsH": 9275,
+      "alignedPct": 1.24,
+      "alignedUsed": true,
+      "totalShift": 67,
+      "steps": [
+        {
+          "y": 330,
+          "shift": -7,
+          "cumulative": -7
+        },
+        {
+          "y": 661,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 757,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 813,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 920,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 976,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 1056,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 1128,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 1208,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 1264,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 1387,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 1458,
+          "shift": 1,
+          "cumulative": -6
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 461,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:36.1%",
+        "4000-4500:30.1%",
+        "4500-5000:32.5%",
+        "5000-5500:38.1%",
+        "5500-6000:31.1%",
+        "6000-6500:36.3%",
+        "6500-7000:36.2%",
+        "7000-7500:19%",
+        "8000-8500:29.5%",
+        "9000-9238:17.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-accreditations",
+      "path": "/about-us/accreditations",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.24,
+      "textPct": 16.47,
+      "heightDelta": 216,
+      "originH": 6715,
+      "edsH": 6499,
+      "alignedPct": 4.78,
+      "alignedUsed": true,
+      "totalShift": 240,
+      "steps": [
+        {
+          "y": 485,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 3308,
+          "shift": -225,
+          "cumulative": -219
+        },
+        {
+          "y": 3910,
+          "shift": 1,
+          "cumulative": -218
+        },
+        {
+          "y": 4108,
+          "shift": -1,
+          "cumulative": -219
+        },
+        {
+          "y": 4224,
+          "shift": 1,
+          "cumulative": -218
+        },
+        {
+          "y": 4313,
+          "shift": -1,
+          "cumulative": -219
+        },
+        {
+          "y": 4824,
+          "shift": 1,
+          "cumulative": -218
+        },
+        {
+          "y": 5039,
+          "shift": -1,
+          "cumulative": -219
+        },
+        {
+          "y": 5611,
+          "shift": 1,
+          "cumulative": -218
+        },
+        {
+          "y": 5759,
+          "shift": 2,
+          "cumulative": -216
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 335,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 10 step(s), 240px total — +6px at y=485, −225px at y=3308, +1px at y=3910, −1px at y=4108, +1px at y=4224, −1px at y=4313, … 4 more (bound 67px) — one step of 225px, over 200px (roster tolerance 335px)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5500-6000:23.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-ai-at-snhu",
+      "path": "/about-us/ai-at-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.93,
+      "textPct": 9.04,
+      "heightDelta": -45,
+      "originH": 11155,
+      "edsH": 11200,
+      "alignedPct": 0.98,
+      "alignedUsed": true,
+      "totalShift": 79,
+      "steps": [
+        {
+          "y": 427,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 6904,
+          "shift": -16,
+          "cumulative": -15
+        },
+        {
+          "y": 8448,
+          "shift": 19,
+          "cumulative": 4
+        },
+        {
+          "y": 9116,
+          "shift": 19,
+          "cumulative": 23
+        },
+        {
+          "y": 9445,
+          "shift": -1,
+          "cumulative": 22
+        },
+        {
+          "y": 9872,
+          "shift": 20,
+          "cumulative": 42
+        },
+        {
+          "y": 10199,
+          "shift": 2,
+          "cumulative": 44
+        },
+        {
+          "y": 11105,
+          "shift": 1,
+          "cumulative": 45
+        }
+      ],
+      "offsetBound": 112,
+      "offsetTolerance": 557,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "8000-8500:38.8%",
+        "8500-9000:15.8%",
+        "10000-10500:17.1%",
+        "11000-11155:30.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-diversity-and-inclusion",
+      "path": "/about-us/diversity-and-inclusion",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.09,
+      "textPct": 15.46,
+      "heightDelta": 118,
+      "originH": 8309,
+      "edsH": 8191,
+      "alignedPct": 5.01,
+      "alignedUsed": true,
+      "totalShift": 236,
+      "steps": [
+        {
+          "y": 2700,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 2816,
+          "shift": -6,
+          "cumulative": -18
+        },
+        {
+          "y": 3053,
+          "shift": -55,
+          "cumulative": -73
+        },
+        {
+          "y": 3451,
+          "shift": -27,
+          "cumulative": -100
+        },
+        {
+          "y": 3549,
+          "shift": -16,
+          "cumulative": -116
+        },
+        {
+          "y": 3822,
+          "shift": -27,
+          "cumulative": -143
+        },
+        {
+          "y": 4910,
+          "shift": -16,
+          "cumulative": -159
+        },
+        {
+          "y": 5013,
+          "shift": -16,
+          "cumulative": -175
+        },
+        {
+          "y": 5518,
+          "shift": 19,
+          "cumulative": -156
+        },
+        {
+          "y": 6185,
+          "shift": -1,
+          "cumulative": -157
+        },
+        {
+          "y": 6285,
+          "shift": 20,
+          "cumulative": -137
+        },
+        {
+          "y": 6979,
+          "shift": 18,
+          "cumulative": -119
+        }
+      ],
+      "offsetBound": 83,
+      "offsetTolerance": 415,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 236px total, largest step 55px (strict bound 83px, tolerance 415px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:15.2%",
+        "3000-3500:28.8%",
+        "3500-4000:25.6%",
+        "4500-5000:25.8%",
+        "5000-5500:63.4%",
+        "5500-6000:33.2%",
+        "6000-6500:23.3%",
+        "6500-7000:45.1%",
+        "7000-7500:23.6%",
+        "8000-8191:28.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "path": "/about-us/leadership-and-history",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.49,
+      "textPct": 1.95,
+      "heightDelta": 0,
+      "originH": 2722,
+      "edsH": 2722,
+      "alignedPct": 0.42,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 1443,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1496,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 27,
+      "offsetTolerance": 136,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-professional-development",
+      "path": "/online-degrees/professional-development",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.92,
+      "textPct": 19.2,
+      "heightDelta": -82,
+      "originH": 5133,
+      "edsH": 5215,
+      "alignedPct": 3.54,
+      "alignedUsed": true,
+      "totalShift": 84,
+      "steps": [
+        {
+          "y": 866,
+          "shift": 8,
+          "cumulative": 8
+        },
+        {
+          "y": 1011,
+          "shift": 8,
+          "cumulative": 16
+        },
+        {
+          "y": 1383,
+          "shift": 7,
+          "cumulative": 23
+        },
+        {
+          "y": 2038,
+          "shift": 19,
+          "cumulative": 42
+        },
+        {
+          "y": 2776,
+          "shift": 19,
+          "cumulative": 61
+        },
+        {
+          "y": 3105,
+          "shift": -1,
+          "cumulative": 60
+        },
+        {
+          "y": 3532,
+          "shift": 20,
+          "cumulative": 80
+        },
+        {
+          "y": 3859,
+          "shift": 2,
+          "cumulative": 82
+        }
+      ],
+      "offsetBound": 51,
+      "offsetTolerance": 256,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .p — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 84px total, largest step 20px (strict bound 51px, tolerance 256px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "template-wide unit family with no instance on this page: listing-faq-rows (template `listing`, the page type in state.json) — /online-degrees/professional-development (static-template sibling, cluster-static) has no accordion; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:24.4%",
+        "1500-2000:43.9%",
+        "2500-3000:32.9%",
+        "3000-3500:29.7%",
+        "3500-4000:25.5%",
+        "4000-4500:34.3%",
+        "5000-5133:37.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience",
+      "path": "/student-experience",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.92,
+      "textPct": 18.39,
+      "heightDelta": -71,
+      "originH": 12425,
+      "edsH": 12496,
+      "alignedPct": 4.13,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 1565,
+          "shift": 53,
+          "cumulative": 53
+        },
+        {
+          "y": 3485,
+          "shift": -1,
+          "cumulative": 52
+        },
+        {
+          "y": 3934,
+          "shift": -12,
+          "cumulative": 40
+        },
+        {
+          "y": 8744,
+          "shift": 19,
+          "cumulative": 59
+        },
+        {
+          "y": 9030,
+          "shift": 1,
+          "cumulative": 60
+        },
+        {
+          "y": 9411,
+          "shift": 18,
+          "cumulative": 78
+        },
+        {
+          "y": 10123,
+          "shift": 19,
+          "cumulative": 97
+        },
+        {
+          "y": 10672,
+          "shift": -1,
+          "cumulative": 96
+        },
+        {
+          "y": 11251,
+          "shift": 2,
+          "cumulative": 98
+        },
+        {
+          "y": 11646,
+          "shift": -27,
+          "cumulative": 71
+        }
+      ],
+      "offsetBound": 124,
+      "offsetTolerance": 621,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 153px total, largest step 53px (strict bound 124px, tolerance 621px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:25.4%",
+        "3500-4000:41.2%",
+        "5000-5500:25.2%",
+        "5500-6000:28.2%",
+        "6000-6500:31.8%",
+        "6500-7000:26.5%",
+        "8000-8500:50.4%",
+        "8500-9000:26.1%",
+        "9000-9500:39.3%",
+        "9500-10000:27.4%",
+        "10000-10500:30.3%",
+        "10500-11000:32.2%",
+        "11000-11500:38.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "path": "/tuition-and-financial-aid/online",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.11,
+      "textPct": 20.07,
+      "heightDelta": 55,
+      "originH": 7086,
+      "edsH": 7031,
+      "alignedPct": 3.38,
+      "alignedUsed": true,
+      "totalShift": 175,
+      "steps": [
+        {
+          "y": 384,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 1202,
+          "shift": -112,
+          "cumulative": -106
+        },
+        {
+          "y": 2276,
+          "shift": -1,
+          "cumulative": -107
+        },
+        {
+          "y": 2456,
+          "shift": 1,
+          "cumulative": -106
+        },
+        {
+          "y": 5084,
+          "shift": 36,
+          "cumulative": -70
+        },
+        {
+          "y": 5140,
+          "shift": 8,
+          "cumulative": -62
+        },
+        {
+          "y": 5302,
+          "shift": 8,
+          "cumulative": -54
+        },
+        {
+          "y": 5382,
+          "shift": -1,
+          "cumulative": -55
+        },
+        {
+          "y": 5453,
+          "shift": 1,
+          "cumulative": -54
+        },
+        {
+          "y": 7085,
+          "shift": -1,
+          "cumulative": -55
+        }
+      ],
+      "offsetBound": 71,
+      "offsetTolerance": 354,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 175px total, largest step 112px (strict bound 71px, tolerance 354px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:26.7%",
+        "3000-3500:18.6%",
+        "4000-4500:18.5%",
+        "4500-5000:15.7%",
+        "5000-5500:16%",
+        "5500-6000:31.7%",
+        "6000-6500:22.5%",
+        "7000-7031:90.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "path": "/tuition-and-financial-aid/paying-for-college",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.42,
+      "textPct": 10.71,
+      "heightDelta": -85,
+      "originH": 12632,
+      "edsH": 12717,
+      "alignedPct": 11.42,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 11.42% > 10%"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:17.8%",
+        "7500-8000:27.6%",
+        "9000-9500:24%",
+        "9500-10000:17.3%",
+        "10000-10500:41.6%",
+        "10500-11000:30.7%",
+        "11500-12000:22.5%",
+        "12500-12632:39%"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "a": "stardust/replica/gates/wide-2560/online-degrees-professional-development/origin.png",
+  "b": "stardust/replica/gates/wide-2560/online-degrees-professional-development/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2415,
+    "mode": "overlap"
+  },
+  "heightDelta": -7,
+  "differingPixels": 173679,
+  "pct": 2.81,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/online-degrees-professional-development/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2415,
+      "pct": 2.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.08,
+    "differingPixels": 67120,
+    "compared": {
+      "width": 2560,
+      "height": 2422,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 984,
+        "shift": 7,
+        "cumulative": 7
+      }
+    ],
+    "maxOffset": 7,
+    "totalShift": 7,
+    "insertedRows": 7,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.7,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2415,
+        "pct": 0.1,
+        "unaligned": 2.8
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/online-degrees-professional-development/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 24,
+    "totalShift": 7,
+    "pass": true
+  },
+  "reason": null
+}

@@ -1,0 +1,33 @@
+
+Content diff @ 1440px (profile "generic", roots: #main-content, header, footer)
+source side: the live snapshot stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live-snapshot.json (frozen 2026-12-15T19:17:01.033Z) — no live navigation
+root "#main-content"
+  source: 715 text nodes — 24 headings, 0 eyebrows, 109 CTAs, 582 body; 26 img
+  build: 714 text nodes — 24 headings, 0 eyebrows, 109 CTAs, 581 body; 26 img
+  editable texts (outermost h*/p/ul/ol): source 265 / build 286
+  attributes (placeholder/aria-label/title): source 29 / build 30; icons: source 20 / build 15
+  accepted (invisible, nothing lost): 7 SAME IMAGE — "flow-chart.svg ↔ flow-chart-44b2bae9.svg", "piggy-bank.svg ↔ piggy-bank-dec5545f.svg", "jonathan-oubenslimane-testimonial-image.png ↔ jonathan-oubenslimane-testimonial-image-fbd8651c.png", "pedro-borges.jpeg ↔ pedro-borges-c8decdcd.jpeg" …
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 26; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 11 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 7 (owner 0, auto 7) · advisory 11
+  🟡 MISSING BODY [#main-content]: source body "Plus, if you're an active-duty U.S. service memb"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "to maximize your benefits"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main-content]: build body "Plus, if you're an active-duty U.S. service memb" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [#main-content]: build <nav> aria-label="On this page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [#main-content]: source empty icon box (60×60) at "it really did teach me a lot within mark" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "i (could) do my courses online and also " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "the degree just came with the knowledge," has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "my academic advisor was awesome at suppo" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source empty icon box (0×0) at "i feel like i set my own pace. i set my " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

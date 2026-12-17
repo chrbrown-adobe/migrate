@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.snhu.edu/online-degrees/bachelors (live side from the live snapshot stardust/replica/gates/online-degrees-bachelors-1440/live-snapshot.json, frozen 2026-12-15T19:55:42.621Z — no live navigation)
+  build: http://localhost:8791/online-degrees-bachelors-proposed.html
+
+■ header: ✓ parity — 8 paired of 8/8 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 1440×149; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×149; selector body > header
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: zero-size clip 1) — --strict-names counts them
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,13389 1440×302; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,13389 1440×302; selector body > footer
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

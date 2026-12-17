@@ -1,0 +1,64 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "table",
+  "title": "Table",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "no-header",
+      "class": "no-header",
+      "description": "every row is a body row (the source table has no th row)"
+    },
+    {
+      "name": "inline",
+      "class": "inline",
+      "description": "no source cell holds a paragraph: the <p> aem.js wraps bare cell text in draws no margin (source rows 60 px at 1440, not 76)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "table",
+      "selector": ".table table",
+      "description": "full-width collapsed table, 1px #dee2e6 ruled cells, 0.5rem padding"
+    },
+    {
+      "part": "header",
+      "selector": ".table thead th",
+      "description": "bold header cells (first row unless no-header)"
+    },
+    {
+      "part": "cell",
+      "selector": ".table tbody td",
+      "repeats": true,
+      "description": "body cells, top-aligned"
+    }
+  ],
+  "properties": [
+    {
+      "name": "header",
+      "type": "list",
+      "part": "header",
+      "description": "first row: one cell per column heading",
+      "of": [
+        {
+          "name": "heading",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "rows",
+      "type": "list",
+      "part": "cell",
+      "required": true,
+      "of": [
+        {
+          "name": "cell",
+          "type": "richtext"
+        }
+      ]
+    }
+  ]
+}

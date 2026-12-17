@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T03-38-01-910Z",
+          "at": "2026-12-16T04:53:55.637Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T05-06-31-233Z",
+          "at": "2026-12-16T05:56:25.821Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T07-04-05-278Z",
+          "at": "2026-12-16T07:16:39.157Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T08-24-40-863Z",
+          "at": "2026-12-16T08:38:45.197Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T09-50-51-528Z",
+          "at": "2026-12-16T10:03:27.550Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T15-51-12-770Z",
+          "at": "2026-12-16T16:42:19.766Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 3 = inline-span vs paragraph granularity of the quote degree lines (DA carries no span); pixel aligned 1.34 %, Δh 16, content 0/0; overrides.json waives units only",
+          "at": "2026-12-16T08:39:26.337Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

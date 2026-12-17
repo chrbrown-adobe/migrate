@@ -1,0 +1,61 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "carousel",
+  "title": "Card carousel",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "video",
+      "class": "video",
+      "description": "article media library: title row only; the slides are the auto-blocked players + captions authored after it in its section, one shown at a time, round arrows centred under the track"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".carousel-title"
+    },
+    {
+      "part": "slide",
+      "selector": ".carousel-slide",
+      "repeats": true,
+      "description": "white card: title (strong), copy, outline CTA"
+    },
+    {
+      "part": "arrows",
+      "selector": ".carousel-arrow",
+      "description": "desktop scroll arrows"
+    },
+    {
+      "part": "video-slide",
+      "selector": ".carousel-video-slide",
+      "repeats": true,
+      "description": "video look: one player (cover, player on click) + caption heading"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "part": "title"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "part": "slide",
+      "of": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

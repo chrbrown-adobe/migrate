@@ -1,0 +1,184 @@
+{
+  "a": "stardust/replica/gates/wide-2560/student-experience-military-student-experience/origin.png",
+  "b": "stardust/replica/gates/wide-2560/student-experience-military-student-experience/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3271,
+    "mode": "overlap"
+  },
+  "heightDelta": -26,
+  "differingPixels": 476190,
+  "pct": 5.69,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/student-experience-military-student-experience/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3271,
+      "pct": 11.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.05,
+    "differingPixels": 341536,
+    "compared": {
+      "width": 2560,
+      "height": 3297,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1731,
+        "shift": 26,
+        "cumulative": 26
+      }
+    ],
+    "maxOffset": 26,
+    "totalShift": 26,
+    "insertedRows": 26,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 11.8,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.8,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3271,
+        "pct": 0.1,
+        "unaligned": 11.4
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/student-experience-military-student-experience/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 33,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/military-student-experience",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/student-experience/military-student-experience",
+      "source": "https://www.snhu.edu/student-experience/military-student-experience",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "b3eeb063a7ae04dc",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "23b758dbc09eb948",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7b82f58c730b8ffc",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block contact": "d0ed3e6323fb3d30",
+      "block cta-row": "96a2e5acf5c1e5a0",
+      "block deck": "0ea7693c4ae15ceb",
+      "block feature": "a193f909943c7871",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block inquiry": "bd86fb16d52926ed",
+      "block link-card": "e7d4c274f4f7550c",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 96,
+          "controls": 64,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-16T22:06:12.914Z"
+  }
+}

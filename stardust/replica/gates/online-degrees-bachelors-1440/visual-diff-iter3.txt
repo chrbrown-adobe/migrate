@@ -1,0 +1,1519 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/online-degrees-bachelors-1440/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/online-degrees-bachelors-1440/live-snapshot.json (frozen 2026-12-15T19:55:42.621Z) — no live navigation; proto-full.png = stardust/replica/gates/online-degrees-bachelors-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 13140,
+  "textLen": 15228,
+  "images": [
+   {
+    "src": "snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-page-masthead-image.png?h=340&w=890&hash=8168DE4D318BF05A20252EDA00B0A91F",
+    "natural": "890x340",
+    "rendered": "825x315",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jesus-suarez-bachelors-grad.jpg?h=293&w=440&hash=F8E132886BA7461F764E1CB7519C0364",
+    "natural": "440x293",
+    "rendered": "344x229",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "accounting-and-finance-student.jpg?h=248&w=440&hash=791CDBCAA4EE6A1BBAC2FFAC98C3357C",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "business-student.jpg?h=248&w=440&hash=2940F324A178518F6324496AAA6579D2",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "computer-science-student.jpg?h=248&w=440&hash=5B8C8619ED090BC7E0EB1BB649F73BBB",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "criminal-justice-student.jpg?h=248&w=440&hash=A3E7DD78ED27F1633E8ED48C5B4C5BB6",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cybersecurity-student.jpg?h=248&w=440&hash=4ED8F4C9320ABE8F94E8DEFD80F5FC9C",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "technology-student.jpg?h=248&w=440&hash=437A4CEB40CE7EF2C0717CE585DB8121",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "health-student.jpg?h=248&w=440&hash=F60C8ABF147D8A0D62EC3FFCB3B68510",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "liberal-arts-student.jpg?h=248&w=440&hash=4F9EBC413077ED49DE469EED2C2C8F9D",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "two-students-working-on-a-computer.png?h=352&w=626&hash=048DCB0B11F1678D05BFA17E6512B929",
+    "natural": "626x352",
+    "rendered": "358x201",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nursing-student.jpg?h=248&w=440&hash=972C84C5DF5D6773F2FA7BA4D8264C33",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "psychology-and-counseling-student.jpg?h=248&w=440&hash=834097552910909FD835C5E7A5F8C1C3",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-science-student.jpg?h=248&w=440&hash=5E4A4880CD3C43681B24C33B922161F1",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "technology-engineering-student.jpg?h=248&w=440&hash=688AD7AA10C0539A166131E8BCAE3125",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-degree-programs-2021.jpg?h=135&w=240&hash=130510A5F9F1DB45E7C2FAE5819E4981",
+    "natural": "240x135",
+    "rendered": "255x143",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-degree-salary-2021.jpg?h=135&w=240&hash=887D798191AE45372ED32FD3AE0DA21D",
+    "natural": "240x135",
+    "rendered": "255x143",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-degree-job-security-2021.jpg?h=135&w=240&hash=26ADABDA5AAD1F91F46B6C38A08F3917",
+    "natural": "240x135",
+    "rendered": "255x143",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "daniel-sylvester-body.jpg?h=220&w=220&hash=FC8AE245028B553B4FA74EDB22798226",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jason-greenwood-body.jpg?h=220&w=220&hash=BA671E06E2CFF97FC235CC012308B30B",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "msinhealthcareadministration-bambi-dixon.jpg?h=220&w=220&hash=558ABDA8DEC4029F3E1D38B3F939C2FF",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "erika-patrick-body.jpg?h=220&w=220&hash=C037FBB4B28819580DAB0645557D3536",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bsgameprogramming-kyle-bernelle.jpg?h=440&w=440&hash=EE3F06CF776C3CD769BF6C8700ED7854",
+    "natural": "440x440",
+    "rendered": "235x235",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bsbusinessadmin-jazmyn-kirksey.jpg?h=440&w=440&hash=D7712E3308999445B46641745C66CBFB",
+    "natural": "440x440",
+    "rendered": "235x235",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bsenvironmentalscience-matt-malatt.jpg?h=440&w=440&hash=77ABFF0B63852788D322170045616B69",
+    "natural": "440x440",
+    "rendered": "235x235",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault.jpg",
+    "natural": "640x480",
+    "rendered": "344x193",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault.jpg",
+    "natural": "640x480",
+    "rendered": "312x175",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-neasc-logo.png?h=295&w=295&hash=E9CB4A551D456E8BE0DC5A5030E79691",
+    "natural": "295x295",
+    "rendered": "184x184",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acbsp-accreditation-logo.jpg?h=320&w=320&hash=85B38DFFDBF7DAA00E4C94A758CFD8C2",
+    "natural": "320x320",
+    "rendered": "184x184",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ccne-optimized-logo.jpg?h=295&w=295&hash=A484DC7A80EE78BDFCEF4F0E5AA322B1",
+    "natural": "295x295",
+    "rendered": "184x184",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cahiim-accredited-logo.png?h=246&w=265&hash=A96546945EB641EF2BAC017903AEA350",
+    "natural": "265x246",
+    "rendered": "184x171",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "faculty-image-michael-baker.png?h=295&w=295&hash=39BA6AFB9D0B0E3102FB40BE72361C24",
+    "natural": "295x295",
+    "rendered": "312x312",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "faculty-image-kiki-berk.png?h=295&w=295&hash=C9340190ABB0BCD922CCB7776DC4A5D5",
+    "natural": "295x295",
+    "rendered": "312x312",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "faculty-image-lyndsay-goss.png?h=295&w=295&hash=3FDC2BB589527C4769A75173DCD33CB7",
+    "natural": "295x295",
+    "rendered": "312x312",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-heidi-nolan.jpg?modified=20191126195956&h=180&w=180&la=en&hash=F046E7DE5C7FB0971FA6D26D39BB71FAC2411C1D",
+    "natural": "440x440",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adam-waters-testimonial.jpg?modified=20191010200056&h=180&w=180&hash=9A383F62FE9BA50B4D02DCF5853F42AC",
+    "natural": "180x180",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-grace-donahue.jpg?modified=20191126201936&h=180&w=180&hash=E4DD48A7F70C2CDA9D183683706AC997",
+    "natural": "180x180",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "annie-klupshas-testimonial.jpg?h=180&w=180&hash=EC01845D90DC505C9158DC97BE721FD7",
+    "natural": "180x180",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "rasheeda-davis-testimonial.jpg?modified=20191003152550&h=180&w=180&hash=4EA28212B1E0940A33384330BE74CD17",
+    "natural": "180x180",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tyler-kerby-testimonial.jpg?modified=20191010195631&h=180&w=180&hash=7241989DFB88BD01843A563106304F01",
+    "natural": "180x180",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "jobs-with-bachelors-degree-blog.jpg?h=440&w=440&hash=0F9A184DC2EEE36EA4C5170446CCE4E7",
+    "natural": "440x440",
+    "rendered": "215x215",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bethanie-blog.png?h=440&w=440&hash=50629471C297623C365F2D8CB382C2E9",
+    "natural": "440x440",
+    "rendered": "215x215",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "top-business-degrees-2021-blog.jpg?h=440&w=440&hash=FF7179AC253EA4277B288FF406B37BD5",
+    "natural": "440x440",
+    "rendered": "215x215",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Bachelor’s Degrees Online",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Affordable, Accredited Online Ba",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Popular Bachelor’s Programs",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Benefits of an SNHU Bachelor’s D",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Areas of Study",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Accounting & Finance",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Business",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Computer Science",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Criminal Justice",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cybersecurity",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Game Art & Graphic Design",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Health",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Liberal Arts",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Math & Science",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Nursing",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Psychology",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Social Sciences",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Technology & Engineering",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "3 Reasons to Earn Your Bachelor’",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "1. Increase your earning potenti",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2. Reach your goals",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "3. Decrease likelihood of unempl",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What SNHU Students Are Saying",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What to Expect as an Online Stud",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Long Does It Take to Earn a ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Earn Your Degree At Your Pace",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Accreditations",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured Faculty",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dr. Michael Baker",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dr. Kiki Berk",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lyndsay Goss",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Can I get a degree online?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What degrees can I get online?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How much does an online bachelor",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What is the fastest way to get a",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What is the easiest degree to ge",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do online degrees say \"online\"?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is an online degree recognized/r",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore More: SNHU’s Bachelor’s ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Jobs Can You Get with a Bac",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bethanie Thomas: Mapping Her Fut",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Top Business Degrees in Dema",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "References",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sources & Citations (1, 2)",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Find Your Program",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Contact Us",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "row",
+    "width": 1140,
+    "left": 150
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 13140,
+  "textLen": 15228,
+  "images": [
+   {
+    "src": "snhu-desktop-header-6283591f.svg",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header-e97fa58f.svg",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-page-masthead-image-6cfc8409.png",
+    "natural": "890x340",
+    "rendered": "825x315",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jesus-suarez-bachelors-grad-6b9d1e0a.jpg",
+    "natural": "440x293",
+    "rendered": "344x229",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "accounting-and-finance-student-9b276f3f.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "business-student-cee2a2d5.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "computer-science-student-b4b6ff61.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "criminal-justice-student-9266c037.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cybersecurity-student-c6272d99.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "technology-student-3750c8db.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "health-student-8546a644.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "liberal-arts-student-9f8a1307.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "two-students-working-on-a-computer-48ac7e3e.png",
+    "natural": "626x352",
+    "rendered": "358x201",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nursing-student-a2cc65b7.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "psychology-and-counseling-student-acd454e9.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "social-science-student-deac830f.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "technology-engineering-student-8c1c06b4.jpg",
+    "natural": "440x248",
+    "rendered": "358x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-degree-programs-2021-306cf89b.jpg",
+    "natural": "240x135",
+    "rendered": "255x143",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-degree-salary-2021-cd914ca6.jpg",
+    "natural": "240x135",
+    "rendered": "255x143",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-degree-job-security-2021-10840a76.jpg",
+    "natural": "240x135",
+    "rendered": "255x143",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "daniel-sylvester-body-37b8b6e3.jpg",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jason-greenwood-body-0d290f1a.jpg",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "msinhealthcareadministration-bambi-dixon-2ebc3061.jpg",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "erika-patrick-body-2b3768b7.jpg",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bsgameprogramming-kyle-bernelle-364478aa.jpg",
+    "natural": "440x440",
+    "rendered": "235x235",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bsbusinessadmin-jazmyn-kirksey-2435f6f0.jpg",
+    "natural": "440x440",
+    "rendered": "235x235",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bsenvironmentalscience-matt-malatt-d41624ac.jpg",
+    "natural": "440x440",
+    "rendered": "235x235",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault-30485210.jpg",
+    "natural": "640x480",
+    "rendered": "344x193",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault-94a3b455.jpg",
+    "natural": "640x480",
+    "rendered": "312x175",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "homepage-neasc-logo-9ccbdee7.png",
+    "natural": "295x295",
+    "rendered": "184x184",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "acbsp-accreditation-logo-e0196d9b.jpg",
+    "natural": "320x320",
+    "rendered": "184x184",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ccne-optimized-logo-c3228783.jpg",
+    "natural": "295x295",
+    "rendered": "184x184",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cahiim-accredited-logo-dc968ac4.png",
+    "natural": "265x246",
+    "rendered": "184x171",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "faculty-image-michael-baker-4461dc50.png",
+    "natural": "295x295",
+    "rendered": "312x312",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "faculty-image-kiki-berk-4a0e235b.png",
+    "natural": "295x295",
+    "rendered": "312x312",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "faculty-image-lyndsay-goss-243fb3ed.png",
+    "natural": "295x295",
+    "rendered": "312x312",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-heidi-nolan-0615700f.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adam-waters-testimonial-aa0a8135.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "bachelors-grace-donahue-047efce6.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "annie-klupshas-testimonial-069d96be.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "rasheeda-davis-testimonial-ccb7bfd9.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "tyler-kerby-testimonial-2dc715ff.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "jobs-with-bachelors-degree-blog-50a39096.jpg",
+    "natural": "440x440",
+    "rendered": "215x215",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bethanie-blog-df187989.png",
+    "natural": "440x440",
+    "rendered": "215x215",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "top-business-degrees-2021-blog-ce7e942e.jpg",
+    "natural": "440x440",
+    "rendered": "215x215",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Bachelor’s Degrees Online",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Affordable, Accredited Online Ba",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Popular Bachelor’s Programs",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Benefits of an SNHU Bachelor’s D",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Areas of Study",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Accounting & Finance",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Business",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Computer Science",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Criminal Justice",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cybersecurity",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Game Art & Graphic Design",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Health",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Liberal Arts",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Math & Science",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Nursing",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Psychology",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Social Sciences",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Technology & Engineering",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "3 Reasons to Earn Your Bachelor’",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "1. Increase your earning potenti",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2. Reach your goals",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "3. Decrease likelihood of unempl",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What SNHU Students Are Saying",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What to Expect as an Online Stud",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How Long Does It Take to Earn a ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Earn Your Degree At Your Pace",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Accreditations",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured Faculty",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dr. Michael Baker",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Dr. Kiki Berk",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lyndsay Goss",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Can I get a degree online?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What degrees can I get online?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How much does an online bachelor",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What is the fastest way to get a",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What is the easiest degree to ge",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do online degrees say \"online\"?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is an online degree recognized/r",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explore More: SNHU’s Bachelor’s ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What Jobs Can You Get with a Bac",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bethanie Thomas: Mapping Her Fut",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Top Business Degrees in Dema",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "References",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sources & Citations (1, 2)",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Find Your Program",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Contact Us",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "listing__layout",
+    "width": 1140,
+    "left": 150
+   }
+  ]
+ }
+}

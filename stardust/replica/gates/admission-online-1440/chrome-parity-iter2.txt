@@ -1,0 +1,15 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.snhu.edu/admission/online (live side from the live snapshot stardust/replica/gates/admission-online-1440/live-snapshot.json, frozen 2026-12-15T20:42:52.868Z — no live navigation)
+  build: http://localhost:8791/admission-online-proposed.html
+
+■ header: ✓ parity — 8 paired of 8/8 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 1440×149; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×149; selector body > header
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: zero-size clip 1) — --strict-names counts them
+
+■ footer: ✓ parity — 18 paired of 18/18 texts, 0/0 icons
+  region live:  footer — outermost <footer>, box 0,5063 1440×302; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,5654 1440×302; selector body > footer
+  advisory     REGION OFFSET: page Δy +591px (5063→5654) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 2 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

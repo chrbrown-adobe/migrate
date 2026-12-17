@@ -1,0 +1,73 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "calculator",
+  "title": "Transfer-credit calculator",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "aside",
+      "class": "aside"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".calculator-title"
+    },
+    {
+      "part": "amount",
+      "selector": ".calculator-amount",
+      "repeats": true
+    },
+    {
+      "part": "steps",
+      "selector": "fieldset.calculator-steps",
+      "description": "radio rail"
+    },
+    {
+      "part": "desc",
+      "selector": ".calculator-desc",
+      "repeats": true
+    },
+    {
+      "part": "note",
+      "selector": ".calculator-note"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "part": "title",
+      "required": true
+    },
+    {
+      "name": "steps",
+      "type": "list",
+      "part": "steps",
+      "of": [
+        {
+          "name": "credits",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "savings",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "note",
+      "type": "richtext",
+      "part": "note"
+    }
+  ]
+}

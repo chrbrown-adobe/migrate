@@ -1,0 +1,67 @@
+/* plain text card (classic template, static pages): lifted from stardust/prototypes/admission-online.css
+   (.text-card) — the floated portrait is contained by the card */
+.text-card {
+  margin: 1rem 0;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.text-card .text-card-body {
+  display: flow-root;
+}
+
+.text-card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.text-card .text-card-body > p:last-child {
+  margin-bottom: 0;
+}
+
+.text-card .text-card-portrait {
+  float: right;
+  margin: 0;
+}
+
+.text-card.left .text-card-portrait {
+  float: left;
+}
+
+.text-card .text-card-portrait img {
+  display: block;
+}
+
+/* no side variant (static siblings: the source's unclassed portrait, drawn right at its 150px
+   attribute size) */
+.text-card:not(.left, .right) .text-card-portrait img {
+  width: 150px;
+  height: auto;
+}
+
+/* `small`: the source's 125px portrait (width="125": the SNHU Explains icon, a stat badge) */
+.text-card.small .text-card-portrait img {
+  width: 125px;
+  height: auto;
+}
+
+/* `text-card (box)`: the source's bordered Card with no portrait (www .card + .card-body 20px):
+   its h2 in the card body, its buttons side by side; in the sidebar the h2 takes the sidebar
+   title size (as .contact) */
+.text-card.box {
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 7%);
+}
+
+.text-card.box h2 {
+  margin: 0 0 0.5rem;
+}
+
+.text-card.box .button-wrapper {
+  display: inline-block;
+  margin: 0 14px 0 0;
+}
+
+@media (width >= 992px) {
+  .section.aside .text-card.box h2 {
+    font-size: 1.375rem;
+  }
+}

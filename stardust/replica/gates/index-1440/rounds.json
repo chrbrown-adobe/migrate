@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-15T16:52:21.415Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-15T17:00:07.996Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-15T17:36:46.414Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "iter3: pixel 0.06% PASS, content-diff 0 structural, chrome-parity 0, clip 0, units PASS, overflow ok; the only failing probe is header-contract (header-contract-iter3.txt): its one remaining error panel-visual@1440 Virtual Assistant [key] is the third-party Salesforce/botframework chat conversation (dynamic-features.md row 10, A2), classed owner in stardust/chrome/header-decisions.json; the header ledger closed (CAPPED, accept-residual) right after this round, 360 iter3 passed with the same state.",
+          "at": "2026-12-15T17:40:48.441Z",
+          "counted": 3
+        }
+      ]
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1",
+          "at": "2026-12-15T18:18:45.247Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub2",
+          "at": "2026-12-15T18:27:49.560Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "pub3",
+          "at": "2026-12-15T18:36:32.738Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pub3: pixel 0.35% dh 0, content 0, clip 0; failed only on chrome-parity nav dx 2-3px (fixed: source white space around nav items, standalone chrome-parity quiet) and unit-geometry selector errors (EDS selectors added to units.json, standalone 23/23 PASS at 1440 and 360)",
+          "at": "2026-12-15T18:45:20.039Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-15T21-51-58-828Z",
+          "at": "2026-12-15T21:53:37.806Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-15T21-55-35-477Z",
+          "at": "2026-12-15T21:57:15.358Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-15T22-57-02-895Z",
+          "at": "2026-12-15T22:58:42.921Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T00-35-38-703Z",
+          "at": "2026-12-16T00:37:35.975Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-16T15-51-12-770Z",
+          "at": "2026-12-16T16:10:08.575Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

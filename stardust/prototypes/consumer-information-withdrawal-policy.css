@@ -1,0 +1,28 @@
+/* SNHU replica — article archetype (consumer-information/withdrawal-policy: document page without masthead).
+   Imports canon.css + classic.css (classic template chrome/base, breadcrumb, copy); adds only this archetype's modules.
+   Values lifted from the live page (stardust/replica/spec/consumer-information-withdrawal-policy-*.json, source rules). */
+
+/* layout: content column (9/12) + aside (3/12) from 992px; stacked below (bootstrap row/col, 15px gutters) */
+.article__layout { display: flex; flex-wrap: wrap; margin: 0 -15px; }
+.article__content, .article__aside { flex: 0 0 100%; max-width: 100%; padding: 0 15px; min-width: 0; }
+@media (min-width: 992px) {
+  .article__content { flex: 0 0 75%; max-width: 75%; }
+  .article__aside { flex: 0 0 25%; max-width: 25%; }
+}
+.article img { max-width: 100%; height: auto; }
+
+/* page title (h1.my-3) */
+.article__title { margin: 1rem 0; }
+
+/* related-links card (card--color-block gray): header .75rem 1.25rem, 22px from lg; list li padding-bottom .5rem */
+.related { margin: 1rem 0; background-color: var(--gray); }
+.related__title { margin: 0; padding: 12px 20px; font-size: 1.875rem; overflow-wrap: break-word; background-color: var(--gray); border-bottom: 1px solid rgba(0, 0, 0, 0.125); }
+.related__body { padding: 12px 20px 20px; }
+.related__list { margin: 0 0 0.25rem; padding: 0; list-style: none; }
+.related__list li { padding-bottom: 0.5rem; }
+.related__list li:last-child { padding-bottom: 0; }
+.related__list a { text-decoration: none; }
+.related__list a:hover { color: #2066a2; text-decoration-line: underline; text-decoration-thickness: 2px; }
+@media (min-width: 992px) {
+  .related__title { padding: 10px 20px; font-size: 1.375rem; }
+}

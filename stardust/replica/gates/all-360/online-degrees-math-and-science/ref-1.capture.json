@@ -1,0 +1,41 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/online-degrees/math-and-science",
+  "width": 360,
+  "vh": 900,
+  "height": 5243,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 17,
+    "intervals": 8,
+    "chains": 9,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-360/online-degrees-math-and-science/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T18:55:42.410Z",
+    "contentHash": "sha256:91fa12b5d69168714131e3a16674b9ed2031f85bb73699797edb9a69f6ae765c"
+  },
+  "at": "2026-12-16T18:55:45.799Z"
+}

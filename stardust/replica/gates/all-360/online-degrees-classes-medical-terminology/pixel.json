@@ -1,0 +1,571 @@
+{
+  "a": "stardust/replica/gates/all-360/online-degrees-classes-medical-terminology/origin.png",
+  "b": "stardust/replica/gates/all-360/online-degrees-classes-medical-terminology/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 11576,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 244185,
+  "pct": 5.86,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/online-degrees-classes-medical-terminology/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 12.77,
+  "textBoxes": 244,
+  "textPixels": 1100850,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 10.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 12
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 18
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 11.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 14.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 6.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3.4
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 2.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 0
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 0
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 0.2
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0.1
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 0
+    },
+    {
+      "y0": 11500,
+      "y1": 11576,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.7,
+    "differingPixels": 29086,
+    "compared": {
+      "width": 360,
+      "height": 11601,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1489,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 1655,
+        "shift": -1,
+        "cumulative": -3
+      },
+      {
+        "y": 1750,
+        "shift": -2,
+        "cumulative": -5
+      },
+      {
+        "y": 2010,
+        "shift": -2,
+        "cumulative": -7
+      },
+      {
+        "y": 2077,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 2473,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 2553,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 2636,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 2689,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 2787,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 2911,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 3414,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 3611,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 4081,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 4804,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 4931,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 5011,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 5094,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 5286,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 5397,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 5885,
+        "shift": -1,
+        "cumulative": -8
+      },
+      {
+        "y": 5969,
+        "shift": 1,
+        "cumulative": -7
+      },
+      {
+        "y": 6674,
+        "shift": 15,
+        "cumulative": 8
+      },
+      {
+        "y": 7250,
+        "shift": -1,
+        "cumulative": 7
+      },
+      {
+        "y": 7315,
+        "shift": -1,
+        "cumulative": 6
+      },
+      {
+        "y": 7481,
+        "shift": -2,
+        "cumulative": 4
+      },
+      {
+        "y": 7521,
+        "shift": -1,
+        "cumulative": 3
+      },
+      {
+        "y": 7715,
+        "shift": -1,
+        "cumulative": 2
+      },
+      {
+        "y": 7754,
+        "shift": -1,
+        "cumulative": 1
+      },
+      {
+        "y": 8819,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 11576,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 49,
+    "insertedRows": 24,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.8,
+        "unaligned": 6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.1,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.2,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 12
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.2,
+        "unaligned": 18
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.8,
+        "unaligned": 9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.9,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.2,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.5,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.8,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11500,
+        "y1": 11577,
+        "pct": 1.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/online-degrees-classes-medical-terminology/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 116,
+    "totalShift": 49,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/medical-terminology",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/medical-terminology",
+      "source": "https://www.snhu.edu/online-degrees/classes/medical-terminology",
+      "masks": "74234e98afe7498f",
+      "presence": "552144b96fe0ad93",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "6a3c97863cd10baf",
+      "options": "bf5047b0a5c65691",
+      "reference": "8866ac7cd5fb31d3",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "7df1f00aa0a9cc55",
+      "instruments": "5014c7b0f991df80",
+      "page content": "a3a3becbc4b6b25d",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block costs": "64e345b76182db36",
+      "block grid": "3333536889b90f25",
+      "block inner-nav": "76e6ddb0660caedb",
+      "block masthead": "aed56c94e55f82ac",
+      "block page-title": "cb4eb93ed3e74f8f",
+      "block stats": "eecc2123f26bf0b2",
+      "block teasers": "0bc05318ac1c5a73",
+      "block testimonials": "aad02dff5965554a",
+      "block vtabs": "258d12adeeeecd64"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 3,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 10,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 4,
+          "findings": 34,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [
+          "#innerNavbar=.inner-nav"
+        ],
+        "reason": "In-page nav (360): which links show in the slid strip is scroll-spy state of the settle, not content. Source spy (www.min.js InnerNavigationController) activates the last link only while the line (header+nav+110px) is inside its 141px [data-rendering] container; the settle scrolls in 400px steps, so it hits or skips it by load-time layout. Evidence: healthcare-statistics frozen snapshot shows the strip slid to Tuition & Fees, two live re-captures with the same settle (spy-trace.mjs, 2026-12-16) show it on Online Experience; all nav links are served",
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 199,
+          "controls": 26,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 6,
+          "textNodes": 157,
+          "controls": 57,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 14,
+          "within": 37,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T18:49:25.641Z"
+  }
+}

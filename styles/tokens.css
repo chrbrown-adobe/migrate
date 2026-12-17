@@ -1,0 +1,38 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --inkblue: #00244e;
+  --blue: #0a3370;
+  --brightblue: #2066a2;
+  --brightblue-hover: #1a5282;
+  --hero-blue: #004274;
+  --goldenyellow: #fdb913;
+  --goldenyellow-hover: #fdcb54;
+  --paleblue: #e6f1fa;
+  --gray: #efefef;
+  --gentlegrey: #f5f5f5;
+  --teaser-blue: #0069a7;
+  --text: rgb(0 0 0 / 72%);
+  --text-strong: rgb(0 0 0 / 90%);
+  --text-muted: rgb(0 0 0 / 55%);
+  --font: inter, arimo, sans-serif;
+  --font-classic: opensans, arimo, sans-serif;
+  --font-classic-head: oswald, sans-serif;
+  --container: 1140px;
+  --gutter: 15px;
+  --space-1: 1rem;
+  --space-2: 1.625rem;
+  --space-4: 2.625rem;
+  --fs-h1: clamp(2.4413rem, 1.8776rem + 1.5657vw, 3.0519rem);
+  --fs-h2: clamp(1.9531rem, 1.5025rem + 1.2516vw, 2.4413rem);
+  --fs-h3: clamp(1.5625rem, 1.2019rem + 1.0016vw, 1.9531rem);
+  --fs-display-4: 1.5625rem;
+  --fs-display-5: 1.25rem;
+}
+
+@media (width >= 992px) {
+  :root {
+    --space-2: 2.625rem;
+    --space-4: 4.25rem;
+  }
+}

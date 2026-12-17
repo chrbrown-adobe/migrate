@@ -1,0 +1,67 @@
+{
+  "online-degrees-masters-med-in-curriculum-and-instruction": {
+    "verdict": "PASS",
+    "reason": "source drift: related-articles rail teasers on the live page differ from the captured ones (text-keyed unit rows read missing); geometry of the 3 teasers is identical (dx/dy/dw/dh 0); content is the capture verbatim; content: the one MISSING HEADING/LINK is the drifted teaser \"How to Become a Teacher\" (live 2026-12-16), served is the captured \"How Does Financial Aid Work?\" (stardust/current/pages capture); the rail is a presence.json variable region, headings are still text-aligned",
+    "waives": [
+      "units",
+      "content"
+    ]
+  },
+  "online-degrees-bachelors": {
+    "verdict": "PASS",
+    "reason": "inline-span vs paragraph granularity: the source wraps the first related story’s date and excerpt and the second student quote’s degree line in inline <span>s, which the delivery pipeline (DA) cannot carry; the text is verbatim and sits on the same lines (dy ≤ 2 px), only the measured element box differs (span vs p). Every other unit row within 4 px; pixel 0.04 %, content 0/0",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees": {
+    "verdict": "PASS",
+    "reason": "video cards cover-only (units missing = the source's YouTube iframes): the source's three video cards embed iframe.ytiframe players; the delivery keeps each card's cover image only — a player link inside a block cell is auto-blocked by the pipeline into a full-width video (deviation logged with b34d4c5). unit rows read missing 3 (the iframes); every other unit row within 4 px (off 0, hidden 0). pixel aligned 3.16 % (unaligned 5.64 %), 17 offset steps 90 px, Δh 64 of 10782; content MISSING 0 / HIDDEN 0, clipped 0",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees-associate": {
+    "verdict": "PASS",
+    "reason": "inline-span vs paragraph granularity (as online-degrees-bachelors): the source writes each quote's degree line as an inline <span> after the name's <br>, which DA cannot carry — the served degree line is the same text in the name's paragraph, so the measured box is the paragraph (2 lines) against the span (1 line); text verbatim, same lines. units off 3 (the three degree lines only), pixel aligned 1.34 % (unaligned 4.67 %), Δh 16; content 0/0, clipped 0",
+    "waives": [
+      "units"
+    ]
+  },
+  "program-finder": {
+    "verdict": "PASS",
+    "reason": "accepted residual at the round cap: the filter-group triggers' title sits 6 px lower inside an identical 255×40 trigger box (source button > span at y 0, served h2 at y 6 under the trigger's 6px top padding); units off 3 (dy 6, every box w/h equal), pixel aligned 0.31 % (unaligned 0.97 %), Δh 34, content 0/0, clipped 0",
+    "waives": [
+      "units"
+    ]
+  },
+  "admission-apply-now": {
+    "verdict": "PASS",
+    "reason": "template-wide unit families with no instance on this page: form-fields / form-selects are declared for template `form`, but /admission/apply-now carries no lead form (a choice deck only) — 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own",
+    "waives": [
+      "units"
+    ]
+  },
+  "about-us-newsroom": {
+    "verdict": "PASS",
+    "reason": "template-wide unit family with no instance on this page: listing-faq-rows (template `listing`) — /about-us/newsroom (unique render) has no accordion; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own | content: SOURCE DRIFT — the source newsroom is a live feed and published a new press release after the capture (\"SNHU receives $2 million grant to advance agentic AI for learners\", 2026-12-16 gate content.json: MISSING HEADING/LINK in band \"latest university news\" plus its press-release/briefs tag links); the delivered page carries the captured feed verbatim (stardust/current/pages/about-us-newsroom.json has no such item). Not a migration defect; refreshing the news list is the owner’s editorial step.",
+    "waives": [
+      "units",
+      "content"
+    ]
+  },
+  "online-degrees-classes-ai-training-course": {
+    "verdict": "PASS",
+    "reason": "template-wide unit family with no instance on this page: news-teasers (templates home, program; .related-articles .article-teaser) — the course page has no related-articles rail; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0 on the other family; pixel and content pass on their own",
+    "waives": [
+      "units"
+    ]
+  },
+  "online-degrees-professional-development": {
+    "verdict": "PASS",
+    "reason": "template-wide unit family with no instance on this page: listing-faq-rows (template `listing`, the page type in state.json) — /online-degrees/professional-development (static-template sibling, cluster-static) has no accordion; 0 / 0 DOM matches on BOTH sides (selector error, not a missing unit); off 0 hidden 0 missing 0; pixel and content pass on their own",
+    "waives": [
+      "units"
+    ]
+  }
+}

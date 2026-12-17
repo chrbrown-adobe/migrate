@@ -1,17 +1,36 @@
-import { createOptimizedPicture } from '../../scripts/aem.js';
+const ITEM = {
+  values: 'value',
+  badges: 'badge-card',
+};
 
+/**
+ * Cards: a row of repeating units. Each authored row is one card; each cell keeps its authored
+ * nodes (moved, never rebuilt). A cell holding only images is the card's media. Variants
+ * (values, badges) carry the source's look.
+ * @param {Element} block
+ */
 export default function decorate(block) {
-  /* change to ul, li */
-  const ul = document.createElement('ul');
+  const variant = Object.keys(ITEM).find((v) => block.classList.contains(v));
+  const itemClass = ITEM[variant] || 'cards-card';
   [...block.children].forEach((row) => {
-    const li = document.createElement('li');
-    while (row.firstElementChild) li.append(row.firstElementChild);
-    [...li.children].forEach((div) => {
-      if (div.children.length === 1 && div.querySelector('picture')) div.className = 'cards-card-image';
-      else div.className = 'cards-card-body';
+    if (row.classList.contains(itemClass)) return;
+    row.classList.add(itemClass);
+    [...row.children].forEach((cell) => {
+      if (cell.querySelector('img') && !cell.textContent.trim()) {
+        cell.className = 'cards-media';
+      } else {
+        cell.className = 'cards-body';
+      }
+      if (variant === 'values') {
+        // the source sets the title in a display-3 span inside a smaller h2 (its line box shows it)
+        cell.querySelectorAll('h2').forEach((h) => {
+          if (h.querySelector(':scope > .display')) return;
+          const span = document.createElement('span');
+          span.className = 'display';
+          span.append(...h.childNodes);
+          h.append(span);
+        });
+      }
     });
-    ul.append(li);
   });
-  ul.querySelectorAll('picture > img').forEach((img) => img.closest('picture').replaceWith(createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }])));
-  block.replaceChildren(ul);
 }

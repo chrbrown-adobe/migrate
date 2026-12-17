@@ -1,0 +1,2676 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T00:28:35.313Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "online-degrees-masters-ms-in-organizational-leadership",
+      "online-degrees-masters-med-in-curriculum-and-instruction",
+      "online-degrees-bachelors-bs-in-health-science",
+      "online-degrees-classes-the-heart-of-mathematics",
+      "online-degrees-classes-fundamentals-of-information-technology",
+      "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "online-degrees-classes-cyber-security-foundations",
+      "online-degrees-classes-introduction-to-psychology",
+      "online-degrees-classes-introduction-to-communication",
+      "online-degrees-classes-fundamentals-of-design",
+      "online-degrees-classes-human-resource-functions",
+      "online-degrees-classes-entrepreneurship",
+      "online-degrees-classes-digital-marketing",
+      "online-degrees-classes-project-management",
+      "online-degrees-classes-introduction-to-creative-writing",
+      "online-degrees-classes-medical-terminology",
+      "online-degrees-classes-introductory-drawing",
+      "online-degrees-classes-introduction-to-scripting",
+      "online-degrees-classes-foundations-in-software-development",
+      "online-degrees-classes-managing-and-leading-in-business",
+      "online-degrees-classes-financial-accounting",
+      "online-degrees-classes-energy-and-society",
+      "online-degrees-classes-applied-statistics",
+      "online-degrees-classes-healthcare-statistics"
+    ]
+  },
+  "totals": {
+    "pages": 24,
+    "pass": 23,
+    "pixelOnlyPass": 23,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 24,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 21,
+    "referenceUnstable": 0,
+    "passWithOverrides": 23
+  },
+  "rows": [
+    {
+      "slug": "online-degrees-bachelors-bs-in-health-science",
+      "path": "/online-degrees/bachelors/bs-in-health-science",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.68,
+      "textPct": 13.58,
+      "heightDelta": 83,
+      "originH": 10706,
+      "edsH": 10623,
+      "alignedPct": 1.21,
+      "alignedUsed": true,
+      "totalShift": 105,
+      "steps": [
+        {
+          "y": 4296,
+          "shift": -17,
+          "cumulative": -17
+        },
+        {
+          "y": 6659,
+          "shift": -5,
+          "cumulative": -22
+        },
+        {
+          "y": 8182,
+          "shift": 10,
+          "cumulative": -12
+        },
+        {
+          "y": 9444,
+          "shift": -71,
+          "cumulative": -83
+        },
+        {
+          "y": 9881,
+          "shift": 1,
+          "cumulative": -82
+        },
+        {
+          "y": 10638,
+          "shift": -1,
+          "cumulative": -83
+        }
+      ],
+      "offsetBound": 107,
+      "offsetTolerance": 535,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 4,
+      "unitsRecorded": null,
+      "units": {
+        "units": 24,
+        "within": 32,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-bachelors-bs-in-health-science",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "9500-10000:41.9%",
+        "10000-10500:19.9%",
+        "10500-10623:53.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-applied-statistics",
+      "path": "/online-degrees/classes/applied-statistics",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.7,
+      "textPct": 10.58,
+      "heightDelta": -151,
+      "originH": 6891,
+      "edsH": 7042,
+      "alignedPct": 2.25,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4206,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5230,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6037,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 6890,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 69,
+      "offsetTolerance": 344,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 69px, tolerance 344px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-applied-statistics",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:59.9%",
+        "6500-6891:67.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-cyber-security-foundations",
+      "path": "/online-degrees/classes/cyber-security-foundations",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.41,
+      "textPct": 11.8,
+      "heightDelta": -151,
+      "originH": 8441,
+      "edsH": 8592,
+      "alignedPct": 2.62,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4716,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6213,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7381,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8440,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 84,
+      "offsetTolerance": 422,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 84px, tolerance 422px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 19,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-cyber-security-foundations",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:26.3%",
+        "7500-8000:53.2%",
+        "8000-8441:49.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-digital-marketing",
+      "path": "/online-degrees/classes/digital-marketing",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.45,
+      "textPct": 12.14,
+      "heightDelta": -151,
+      "originH": 8293,
+      "edsH": 8444,
+      "alignedPct": 2.66,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4731,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6228,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7276,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8292,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 83,
+      "offsetTolerance": 414,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 83px, tolerance 414px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-digital-marketing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:38.2%",
+        "7500-8000:44.6%",
+        "8000-8293:63.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-energy-and-society",
+      "path": "/online-degrees/classes/energy-and-society",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.53,
+      "textPct": 15.13,
+      "heightDelta": -126,
+      "originH": 8185,
+      "edsH": 8311,
+      "alignedPct": 3.15,
+      "alignedUsed": true,
+      "totalShift": 178,
+      "steps": [
+        {
+          "y": 2822,
+          "shift": -25,
+          "cumulative": -25
+        },
+        {
+          "y": 5034,
+          "shift": 16,
+          "cumulative": -9
+        },
+        {
+          "y": 6532,
+          "shift": 68,
+          "cumulative": 59
+        },
+        {
+          "y": 7399,
+          "shift": 68,
+          "cumulative": 127
+        },
+        {
+          "y": 8184,
+          "shift": -1,
+          "cumulative": 126
+        }
+      ],
+      "offsetBound": 82,
+      "offsetTolerance": 409,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 178px total, largest step 68px (strict bound 82px, tolerance 409px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-energy-and-society",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:25.1%",
+        "7000-7500:19.7%",
+        "7500-8000:58.7%",
+        "8000-8185:36.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-entrepreneurship",
+      "path": "/online-degrees/classes/entrepreneurship",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.57,
+      "textPct": 10.67,
+      "heightDelta": -151,
+      "originH": 6945,
+      "edsH": 7096,
+      "alignedPct": 2.23,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4200,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5224,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6091,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 6944,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 69,
+      "offsetTolerance": 347,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 69px, tolerance 347px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-entrepreneurship",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:59.8%",
+        "6500-6945:66.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-financial-accounting",
+      "path": "/online-degrees/classes/financial-accounting",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.21,
+      "textPct": 11.14,
+      "heightDelta": -151,
+      "originH": 8391,
+      "edsH": 8542,
+      "alignedPct": 2.52,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4814,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6311,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7358,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8390,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 84,
+      "offsetTolerance": 419,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 84px, tolerance 419px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-financial-accounting",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:29.6%",
+        "7500-8000:48.7%",
+        "8000-8391:54.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-foundations-in-software-development",
+      "path": "/online-degrees/classes/foundations-in-software-development",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.51,
+      "textPct": 10.99,
+      "heightDelta": -151,
+      "originH": 7428,
+      "edsH": 7579,
+      "alignedPct": 2.54,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4743,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5767,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6574,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 7427,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 371,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 74px, tolerance 371px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-foundations-in-software-development",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:63.2%",
+        "7000-7428:66.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-design",
+      "path": "/online-degrees/classes/fundamentals-of-design",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.45,
+      "textPct": 11.55,
+      "heightDelta": -151,
+      "originH": 8048,
+      "edsH": 8199,
+      "alignedPct": 2.82,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4770,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6267,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7194,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8047,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 402,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 80px, tolerance 402px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 15,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-fundamentals-of-design",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:44.6%",
+        "7500-8000:61.7%",
+        "8000-8048:91.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-information-technology",
+      "path": "/online-degrees/classes/fundamentals-of-information-technology",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.59,
+      "textPct": 11.64,
+      "heightDelta": -151,
+      "originH": 8092,
+      "edsH": 8243,
+      "alignedPct": 2.66,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4711,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6208,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7075,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8091,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 81,
+      "offsetTolerance": 404,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 81px, tolerance 404px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-fundamentals-of-information-technology",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:62.8%",
+        "7500-8000:44.5%",
+        "8000-8092:68.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-healthcare-statistics",
+      "path": "/online-degrees/classes/healthcare-statistics",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.97,
+      "textPct": 11.42,
+      "heightDelta": -151,
+      "originH": 7619,
+      "edsH": 7770,
+      "alignedPct": 2.47,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4738,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5762,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6629,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 7618,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 76,
+      "offsetTolerance": 380,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 76px, tolerance 380px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-healthcare-statistics",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:53.9%",
+        "7000-7500:50.3%",
+        "7500-7619:54.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-human-resource-functions",
+      "path": "/online-degrees/classes/human-resource-functions",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.29,
+      "textPct": 17.27,
+      "heightDelta": -167,
+      "originH": 7545,
+      "edsH": 7712,
+      "alignedPct": 2.75,
+      "alignedUsed": true,
+      "totalShift": 169,
+      "steps": [
+        {
+          "y": 1917,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 4800,
+          "shift": 16,
+          "cumulative": 32
+        },
+        {
+          "y": 5824,
+          "shift": 68,
+          "cumulative": 100
+        },
+        {
+          "y": 6691,
+          "shift": 68,
+          "cumulative": 168
+        },
+        {
+          "y": 7544,
+          "shift": -1,
+          "cumulative": 167
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 377,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 169px total, largest step 68px (strict bound 75px, tolerance 377px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-human-resource-functions",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:50.4%",
+        "7000-7500:63.7%",
+        "7500-7545:92.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-communication",
+      "path": "/online-degrees/classes/introduction-to-communication",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.47,
+      "textPct": 12.15,
+      "heightDelta": -151,
+      "originH": 7554,
+      "edsH": 7705,
+      "alignedPct": 2.37,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4216,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5713,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6700,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 7553,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 76,
+      "offsetTolerance": 377,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 76px, tolerance 377px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 16,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-introduction-to-communication",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:44.1%",
+        "7000-7500:61.2%",
+        "7500-7554:92.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-creative-writing",
+      "path": "/online-degrees/classes/introduction-to-creative-writing",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.26,
+      "textPct": 11.63,
+      "heightDelta": -151,
+      "originH": 8060,
+      "edsH": 8211,
+      "alignedPct": 2.68,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4721,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6218,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7206,
+          "shift": 67,
+          "cumulative": 151
+        },
+        {
+          "y": 7261,
+          "shift": 1,
+          "cumulative": 152
+        },
+        {
+          "y": 8059,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 81,
+      "offsetTolerance": 403,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 81px, tolerance 403px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 16,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-introduction-to-creative-writing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:43.2%",
+        "7500-8000:60.7%",
+        "8000-8060:93.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-psychology",
+      "path": "/online-degrees/classes/introduction-to-psychology",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.05,
+      "textPct": 11.51,
+      "heightDelta": -151,
+      "originH": 8216,
+      "edsH": 8367,
+      "alignedPct": 2.29,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4757,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6254,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7361,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8215,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 82,
+      "offsetTolerance": 410,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 82px, tolerance 410px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 18,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-introduction-to-psychology",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:28.7%",
+        "7500-8000:65.2%",
+        "8000-8216:53.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-scripting",
+      "path": "/online-degrees/classes/introduction-to-scripting",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.37,
+      "textPct": 11.55,
+      "heightDelta": -151,
+      "originH": 7265,
+      "edsH": 7416,
+      "alignedPct": 2.14,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4141,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5165,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6152,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 7264,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 363,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 73px, tolerance 363px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 16,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-introduction-to-scripting",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:53.5%",
+        "6500-7000:35.9%",
+        "7000-7265:61.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-introductory-drawing",
+      "path": "/online-degrees/classes/introductory-drawing",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.81,
+      "textPct": 11.7,
+      "heightDelta": -151,
+      "originH": 7686,
+      "edsH": 7837,
+      "alignedPct": 3,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4643,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6153,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6900,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 7685,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 77,
+      "offsetTolerance": 384,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 77px, tolerance 384px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-introductory-drawing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:24%",
+        "7000-7500:58.2%",
+        "7500-7686:45.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-managing-and-leading-in-business",
+      "path": "/online-degrees/classes/managing-and-leading-in-business",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.46,
+      "textPct": 9.68,
+      "heightDelta": -151,
+      "originH": 8028,
+      "edsH": 8179,
+      "alignedPct": 2.71,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4938,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6435,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7242,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 8027,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 401,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 80px, tolerance 401px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-managing-and-leading-in-business",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:42.2%",
+        "7500-8000:54.8%",
+        "8000-8028:92.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-medical-terminology",
+      "path": "/online-degrees/classes/medical-terminology",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.16,
+      "textPct": 10.95,
+      "heightDelta": -151,
+      "originH": 7554,
+      "edsH": 7705,
+      "alignedPct": 2.5,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4808,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5832,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6699,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 7553,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 76,
+      "offsetTolerance": 377,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 76px, tolerance 377px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-medical-terminology",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6500-7000:45.8%",
+        "7000-7500:62.6%",
+        "7500-7554:92.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-project-management",
+      "path": "/online-degrees/classes/project-management",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.19,
+      "textPct": 10.12,
+      "heightDelta": -83,
+      "originH": 7844,
+      "edsH": 7927,
+      "alignedPct": 3.17,
+      "alignedUsed": true,
+      "totalShift": 189,
+      "steps": [
+        {
+          "y": 4642,
+          "shift": -52,
+          "cumulative": -52
+        },
+        {
+          "y": 6243,
+          "shift": 68,
+          "cumulative": 16
+        },
+        {
+          "y": 6990,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7843,
+          "shift": -1,
+          "cumulative": 83
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 392,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 189px total, largest step 68px (strict bound 78px, tolerance 392px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 12,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-project-management",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:17.1%",
+        "5000-5500:16.7%",
+        "7000-7500:43.4%",
+        "7500-7844:43.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "path": "/online-degrees/classes/role-of-data-analysis-in-organizations",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.58,
+      "textPct": 10.37,
+      "heightDelta": -151,
+      "originH": 7978,
+      "edsH": 8129,
+      "alignedPct": 2.75,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4789,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6324,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 7192,
+          "shift": 67,
+          "cumulative": 151
+        },
+        {
+          "y": 7247,
+          "shift": 1,
+          "cumulative": 152
+        },
+        {
+          "y": 7977,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 398,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 80px, tolerance 398px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-role-of-data-analysis-in-organizations",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:48.1%",
+        "7500-7978:56.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes-the-heart-of-mathematics",
+      "path": "/online-degrees/classes/the-heart-of-mathematics",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.31,
+      "textPct": 9.86,
+      "heightDelta": -151,
+      "originH": 6879,
+      "edsH": 7030,
+      "alignedPct": 2.28,
+      "alignedUsed": true,
+      "totalShift": 153,
+      "steps": [
+        {
+          "y": 4262,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 5286,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6093,
+          "shift": 68,
+          "cumulative": 152
+        },
+        {
+          "y": 6878,
+          "shift": -1,
+          "cumulative": 151
+        }
+      ],
+      "offsetBound": 69,
+      "offsetTolerance": 343,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 153px total, largest step 68px (strict bound 69px, tolerance 343px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-the-heart-of-mathematics",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:59.5%",
+        "6500-6879:55.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+      "path": "/online-degrees/masters/med-in-curriculum-and-instruction",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.87,
+      "textPct": 19.89,
+      "heightDelta": -316,
+      "originH": 11912,
+      "edsH": 12228,
+      "alignedPct": 6.16,
+      "alignedUsed": true,
+      "totalShift": 328,
+      "steps": [
+        {
+          "y": 5982,
+          "shift": 297,
+          "cumulative": 297
+        },
+        {
+          "y": 7718,
+          "shift": -5,
+          "cumulative": 292
+        },
+        {
+          "y": 11068,
+          "shift": 25,
+          "cumulative": 317
+        },
+        {
+          "y": 11844,
+          "shift": -1,
+          "cumulative": 316
+        }
+      ],
+      "offsetBound": 119,
+      "offsetTolerance": 595,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 4 step(s), 328px total — +297px at y=5982, −5px at y=7718, +25px at y=11068, −1px at y=11844 (bound 119px) — one step of 297px, over 200px (roster tolerance 595px)",
+        "content MISSING 2 / HIDDEN 0",
+        "units off 1 hidden 0 missing 3"
+      ],
+      "notes": [
+        "font-dead-on-source:Inter-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 4,
+      "unitsRecorded": null,
+      "units": {
+        "units": 25,
+        "within": 29,
+        "off": 1,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 0,
+        "requiredOff": 4
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-masters-med-in-curriculum-and-instruction",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:22.2%",
+        "5500-6000:20.7%",
+        "6000-6500:18.3%",
+        "6500-7000:15.9%",
+        "9000-9500:36.5%",
+        "9500-10000:66.6%",
+        "10000-10500:19.8%",
+        "10500-11000:64.7%",
+        "11000-11500:50%",
+        "11500-11912:71.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-masters-ms-in-organizational-leadership",
+      "path": "/online-degrees/masters/ms-in-organizational-leadership",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.45,
+      "textPct": 7.38,
+      "heightDelta": 6,
+      "originH": 11311,
+      "edsH": 11305,
+      "alignedPct": 0.67,
+      "alignedUsed": true,
+      "totalShift": 6,
+      "steps": [
+        {
+          "y": 6726,
+          "shift": -5,
+          "cumulative": -5
+        },
+        {
+          "y": 11310,
+          "shift": -1,
+          "cumulative": -6
+        }
+      ],
+      "offsetBound": 113,
+      "offsetTolerance": 565,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 4,
+      "unitsRecorded": null,
+      "units": {
+        "units": 22,
+        "within": 30,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-masters-ms-in-organizational-leadership",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

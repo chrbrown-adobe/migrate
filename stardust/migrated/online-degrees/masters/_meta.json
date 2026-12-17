@@ -1,0 +1,621 @@
+{
+  "slug": "online-degrees-masters",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "copy",
+    "programs",
+    "feature",
+    "accordion",
+    "deck",
+    "finder",
+    "contact",
+    "video"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Online Master's Programs | SNHU",
+    "description": "Choose from 100+ accredited master's degree programs, online at SNHU.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Online Master's Programs | SNHU",
+    "description": "Choose from 100+ accredited master's degree programs, online at SNHU.",
+    "url": "https://www.snhu.edu/online-degrees/masters"
+  },
+  "migratedAt": "2026-12-16T02:44:26Z",
+  "designSha": "fba6f7b467c6",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "86de1286ad70",
+  "sourceProposedSha": "308f35c4d7f5",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors",
+  "archetypeSha": "4390a54f6af8",
+  "variants": [
+    "feature card",
+    "deck quotes aside"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/listing-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/listing/online-degrees-masters.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-masters.html via build-listing.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [
+    {
+      "kind": "asset-path",
+      "source": "/-/media/images/body-copy/mba-16-percent-weekly-average-earnings.svg?…hash=4A10…",
+      "target": "https://www.snhu.edu/-/media/images/body-copy/mba-16-percent-weekly-average-earnings.svg?… (left on the source host)",
+      "reason": "harvest --fill got HTTP 200 without image bytes for the capture's src (the page loads the newsroom-body variant); the render keeps the source URL; media-reconcile decides at deploy"
+    }
+  ],
+  "assetsBundled": 32,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/community/fatma-salem-pease",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/education-leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/online-teaching",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/special-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-family-nurse-practitioner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-patient-safety-and-quality",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-higher-education-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-human-resources-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing/digital-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-business-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-engineering-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-entrepreneurship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-healthcare-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-human-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-music-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-operations-and-supply-chain-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/public-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mfa-in-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-nurse-educator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-organizational-leadership/construction",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/child-and-adolescent-development-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/forensic-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/industrial-organizational-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-sport-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/classes/asynchronous",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/liberal-arts/adanze-chukwuocha",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/business/melanie-martinez",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/social-sciences/emily-bevens",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-is-a-masters-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-are-the-graduate-degrees",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-is-an-ma-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/what-is-an-ms-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/is-a-masters-degree-worth-it",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom/education/how-long-does-it-take-to-get-a-masters-degree",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/difference-between-bachelors-and-masters",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/master-of-arts-vs-master-of-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/masters/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/masters/_meta.json",
+  "driverVersion": "1"
+}

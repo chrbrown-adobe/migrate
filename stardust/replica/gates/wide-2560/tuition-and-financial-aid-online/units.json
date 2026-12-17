@@ -1,0 +1,784 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T22:12:20.042Z",
+  "tol": 4,
+  "n": 11,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/tuition-and-financial-aid/online",
+  "at": "2026-12-16T22:07:41.924Z",
+  "docH": 3887
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid/online",
+  "at": "2026-12-16T22:12:19.946Z",
+  "docH": 3851
+ },
+ "results": [
+  {
+   "sel": ".accordion-item .accordion-trigger=.accordion.classic .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#d53dfe55fd6a40a8a28ab69e3ab9d8d1-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:online undergraduate programs",
+       "role": "text",
+       "text": "online undergraduate programs",
+       "edsText": "online undergraduate programs",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#online-undergraduate-programs",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "online undergraduate programs",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 260,
+       "h": 22,
+       "absY": 1548,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:online undergraduate programs"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 1573,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 1530,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#d53dfe55fd6a40a8a28ab69e3ab9d8d1-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:online graduate programs",
+       "role": "text",
+       "text": "online graduate programs",
+       "edsText": "online graduate programs",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#online-graduate-programs",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "online graduate programs",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 213,
+       "h": 22,
+       "absY": 1608,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:online graduate programs"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 1633,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 1590,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#106db97ce60a4fae969e39abba474780-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how much is online tuition?",
+       "role": "text",
+       "text": "how much is online tuition?",
+       "edsText": "how much is online tuition?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#how-much-is-online-tuition",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-0-t",
+       "text": "how much is online tuition?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 223,
+       "h": 22,
+       "absY": 2718,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how much is online tuition?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2743,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2700,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#106db97ce60a4fae969e39abba474780-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is online tuition the same as in-person ",
+       "role": "text",
+       "text": "is online tuition the same as in-person tuition?",
+       "edsText": "is online tuition the same as in-person tuition?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#is-online-tuition-the-same-as-in-person-tuition",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-1-t",
+       "text": "is online tuition the same as in-person tuition?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 372,
+       "h": 22,
+       "absY": 2778,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is online tuition the same as in-person "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2803,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2760,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#106db97ce60a4fae969e39abba474780-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can you get aid for online college?",
+       "role": "text",
+       "text": "can you get aid for online college?",
+       "edsText": "can you get aid for online college?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#can-you-get-aid-for-online-college",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-2-t",
+       "text": "can you get aid for online college?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 272,
+       "h": 22,
+       "absY": 2838,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can you get aid for online college?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2863,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2820,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#106db97ce60a4fae969e39abba474780-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how can you find employer benefits for o",
+       "role": "text",
+       "text": "how can you find employer benefits for online college?",
+       "edsText": "how can you find employer benefits for online college?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#how-can-you-find-employer-benefits-for-online-college",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-3-t",
+       "text": "how can you find employer benefits for online college?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 437,
+       "h": 22,
+       "absY": 2898,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how can you find employer benefits for o"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2923,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2880,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -43,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#106db97ce60a4fae969e39abba474780-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can you get tax benefits for online coll",
+       "role": "text",
+       "text": "can you get tax benefits for online college?",
+       "edsText": "can you get tax benefits for online college?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#can-you-get-tax-benefits-for-online-college",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-4-t",
+       "text": "can you get tax benefits for online college?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 343,
+       "h": 22,
+       "absY": 2959,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can you get tax benefits for online coll"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2983,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2941,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -42,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#01623675cf9d470d8ebdf61e6bcb5887-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:sources & citations",
+       "role": "text",
+       "text": "sources & citations",
+       "edsText": "sources & citations",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#sources--citations",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-0-t",
+       "text": "sources & citations",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 154,
+       "h": 22,
+       "absY": 3391,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:sources & citations"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 3408,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 3373,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -35,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

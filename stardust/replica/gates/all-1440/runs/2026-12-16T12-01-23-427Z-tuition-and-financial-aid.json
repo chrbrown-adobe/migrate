@@ -1,0 +1,1521 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T12:01:23.425Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "tuition-and-financial-aid",
+      "admission",
+      "admission-transferring-credits",
+      "student-experience-graduation",
+      "student-experience-military-student-experience",
+      "tuition-and-financial-aid-online",
+      "about-us-social-impact",
+      "student-experience-career",
+      "about-us-faculty-at-snhu",
+      "about-us-why-snhu",
+      "tuition-and-financial-aid-paying-for-college",
+      "student-experience-graduation-event-schedule",
+      "admission-transferring-credits-finish-your-degree",
+      "about-us-social-impact-community-partnerships"
+    ]
+  },
+  "totals": {
+    "pages": 14,
+    "pass": 0,
+    "pixelOnlyPass": 10,
+    "overridePass": 0,
+    "fail": 12,
+    "error": 2,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 3,
+    "failUnits": 14,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 6,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 6,
+    "referenceUnstable": 2,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "path": "/about-us/faculty-at-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.21,
+      "textPct": 1.14,
+      "heightDelta": 0,
+      "originH": 2132,
+      "edsH": 2132,
+      "alignedPct": 0.21,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-faculty-at-snhu",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "about-us-social-impact",
+      "path": "/about-us/social-impact",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.85,
+      "textPct": 14.65,
+      "heightDelta": -2,
+      "originH": 4905,
+      "edsH": 4907,
+      "alignedPct": 8.03,
+      "alignedUsed": true,
+      "totalShift": 38,
+      "steps": [
+        {
+          "y": 2106,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 2190,
+          "shift": -2,
+          "cumulative": -11
+        },
+        {
+          "y": 3392,
+          "shift": -7,
+          "cumulative": -18
+        },
+        {
+          "y": 4057,
+          "shift": 19,
+          "cumulative": 1
+        },
+        {
+          "y": 4855,
+          "shift": 1,
+          "cumulative": 2
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 245,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-social-impact",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:18.2%",
+        "3000-3500:18.3%",
+        "3500-4000:16.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-social-impact-community-partnerships",
+      "path": "/about-us/social-impact/community-partnerships",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.47,
+      "textPct": 14.99,
+      "heightDelta": 188,
+      "originH": 4864,
+      "edsH": 4676,
+      "alignedPct": 4.69,
+      "alignedUsed": true,
+      "totalShift": 188,
+      "steps": [
+        {
+          "y": 959,
+          "shift": -15,
+          "cumulative": -15
+        },
+        {
+          "y": 3049,
+          "shift": -102,
+          "cumulative": -117
+        },
+        {
+          "y": 3406,
+          "shift": -1,
+          "cumulative": -118
+        },
+        {
+          "y": 3932,
+          "shift": -12,
+          "cumulative": -130
+        },
+        {
+          "y": 3977,
+          "shift": -3,
+          "cumulative": -133
+        },
+        {
+          "y": 4004,
+          "shift": -3,
+          "cumulative": -136
+        },
+        {
+          "y": 4031,
+          "shift": -3,
+          "cumulative": -139
+        },
+        {
+          "y": 4058,
+          "shift": -3,
+          "cumulative": -142
+        },
+        {
+          "y": 4210,
+          "shift": -46,
+          "cumulative": -188
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 243,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 188px total, largest step 102px (strict bound 49px, tolerance 243px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-social-impact-community-partnerships",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-4676:29.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "about-us-why-snhu",
+      "path": "/about-us/why-snhu",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.51,
+      "textPct": 14.76,
+      "heightDelta": -86,
+      "originH": 3468,
+      "edsH": 3554,
+      "alignedPct": 11.51,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 11.51% > 10%",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/about-us-why-snhu",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:22.6%",
+        "3000-3468:15.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "admission",
+      "path": "/admission",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.92,
+      "textPct": 14.34,
+      "heightDelta": -68,
+      "originH": 3033,
+      "edsH": 3101,
+      "alignedPct": 8.61,
+      "alignedUsed": true,
+      "totalShift": 72,
+      "steps": [
+        {
+          "y": 1094,
+          "shift": 14,
+          "cumulative": 14
+        },
+        {
+          "y": 1760,
+          "shift": 27,
+          "cumulative": 41
+        },
+        {
+          "y": 2277,
+          "shift": 19,
+          "cumulative": 60
+        },
+        {
+          "y": 2480,
+          "shift": 10,
+          "cumulative": 70
+        },
+        {
+          "y": 3031,
+          "shift": -2,
+          "cumulative": 68
+        }
+      ],
+      "offsetBound": 30,
+      "offsetTolerance": 151,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 72px total, largest step 27px (strict bound 30px, tolerance 151px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/admission",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.9%",
+        "2000-2500:19.5%",
+        "3000-3033:88.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "admission-transferring-credits",
+      "path": "/admission/transferring-credits",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.3,
+      "textPct": 16.62,
+      "heightDelta": -64,
+      "originH": 4969,
+      "edsH": 5033,
+      "alignedPct": 3.61,
+      "alignedUsed": true,
+      "totalShift": 66,
+      "steps": [
+        {
+          "y": 1690,
+          "shift": 65,
+          "cumulative": 65
+        },
+        {
+          "y": 2404,
+          "shift": -1,
+          "cumulative": 64
+        }
+      ],
+      "offsetBound": 50,
+      "offsetTolerance": 248,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 12"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 66px total, largest step 65px (strict bound 50px, tolerance 248px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 12,
+        "errors": 0,
+        "requiredOff": 12
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/admission-transferring-credits",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:21.4%",
+        "2500-3000:28.7%",
+        "3000-3500:28.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "admission-transferring-credits-finish-your-degree",
+      "path": "/admission/transferring-credits/finish-your-degree",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.94,
+      "textPct": 15.4,
+      "heightDelta": 27,
+      "originH": 3732,
+      "edsH": 3705,
+      "alignedPct": 2.78,
+      "alignedUsed": true,
+      "totalShift": 47,
+      "steps": [
+        {
+          "y": 733,
+          "shift": -36,
+          "cumulative": -36
+        },
+        {
+          "y": 1775,
+          "shift": 1,
+          "cumulative": -35
+        },
+        {
+          "y": 2172,
+          "shift": 8,
+          "cumulative": -27
+        },
+        {
+          "y": 2470,
+          "shift": 1,
+          "cumulative": -26
+        },
+        {
+          "y": 3680,
+          "shift": -1,
+          "cumulative": -27
+        }
+      ],
+      "offsetBound": 37,
+      "offsetTolerance": 186,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 1 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback",
+        "offsets within the roster tolerance: 47px total, largest step 36px (strict bound 37px, tolerance 186px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/admission-transferring-credits-finish-your-degree",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.4%",
+        "3500-3705:15.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-career",
+      "path": "/student-experience/career",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.22,
+      "textPct": 10.35,
+      "heightDelta": -17,
+      "originH": 5857,
+      "edsH": 5874,
+      "alignedPct": 4.51,
+      "alignedUsed": true,
+      "totalShift": 211,
+      "steps": [
+        {
+          "y": 2948,
+          "shift": 95,
+          "cumulative": 95
+        },
+        {
+          "y": 3424,
+          "shift": -27,
+          "cumulative": 68
+        },
+        {
+          "y": 4088,
+          "shift": -43,
+          "cumulative": 25
+        },
+        {
+          "y": 4612,
+          "shift": -27,
+          "cumulative": -2
+        },
+        {
+          "y": 5059,
+          "shift": 19,
+          "cumulative": 17
+        }
+      ],
+      "offsetBound": 59,
+      "offsetTolerance": 292,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 211px total, largest step 95px (strict bound 59px, tolerance 292px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-career",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:39.7%",
+        "4000-4500:17.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-graduation",
+      "path": "/student-experience/graduation",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.04,
+      "textPct": 20.22,
+      "heightDelta": -368,
+      "originH": 5555,
+      "edsH": 5923,
+      "alignedPct": 15.04,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 15.04% > 10%",
+        "Δh -368px > 5% of 5555",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-graduation",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:21.2%",
+        "2500-3000:26.1%",
+        "3000-3500:18.1%",
+        "3500-4000:19.9%",
+        "4000-4500:28%",
+        "4500-5000:17.1%",
+        "5500-5555:89.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "student-experience-graduation-event-schedule",
+      "path": "/student-experience/graduation/event-schedule",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.61,
+      "textPct": 12.48,
+      "heightDelta": 24,
+      "originH": 2383,
+      "edsH": 2359,
+      "alignedPct": 1.82,
+      "alignedUsed": true,
+      "totalShift": 24,
+      "steps": [
+        {
+          "y": 973,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 1494,
+          "shift": -12,
+          "cumulative": -24
+        }
+      ],
+      "offsetBound": 24,
+      "offsetTolerance": 119,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-graduation-event-schedule",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "student-experience-military-student-experience",
+      "path": "/student-experience/military-student-experience",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.49,
+      "textPct": 16.87,
+      "heightDelta": -26,
+      "originH": 3271,
+      "edsH": 3297,
+      "alignedPct": 6.58,
+      "alignedUsed": true,
+      "totalShift": 26,
+      "steps": [
+        {
+          "y": 1731,
+          "shift": 26,
+          "cumulative": 26
+        }
+      ],
+      "offsetBound": 33,
+      "offsetTolerance": 163,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the served side (3 / 0 DOM matches); .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 26,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/student-experience-military-student-experience",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:20.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid",
+      "path": "/tuition-and-financial-aid",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.07,
+      "textPct": 14.02,
+      "heightDelta": 13,
+      "originH": 2705,
+      "edsH": 2692,
+      "alignedPct": 2.22,
+      "alignedUsed": true,
+      "totalShift": 29,
+      "steps": [
+        {
+          "y": 664,
+          "shift": -20,
+          "cumulative": -20
+        },
+        {
+          "y": 930,
+          "shift": 8,
+          "cumulative": -12
+        },
+        {
+          "y": 2704,
+          "shift": -1,
+          "cumulative": -13
+        }
+      ],
+      "offsetBound": 27,
+      "offsetTolerance": 135,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 29px total, largest step 20px (strict bound 27px, tolerance 135px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 11,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/tuition-and-financial-aid",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "path": "/tuition-and-financial-aid/online",
+      "template": "static",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (none vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/tuition-and-financial-aid-online/reference-unstable.json)",
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .card-deck-body .col-lg-4 > .card--color-block=.panels .panel — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (none vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/tuition-and-financial-aid-online/reference-unstable.json)"
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "path": "/tuition-and-financial-aid/paying-for-college",
+      "template": "static",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/tuition-and-financial-aid-paying-for-college/reference-unstable.json)",
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): .accordion-item .accordion-trigger=.accordion.classic .accordion-trigger — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs OswaldFallback) after priming; not frozen (stardust/replica/gates/all-1440/tuition-and-financial-aid-paying-for-college/reference-unstable.json)"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "a": "stardust/replica/gates/all-360/online-degrees-technology-engineering/origin.png",
+  "b": "stardust/replica/gates/all-360/online-degrees-technology-engineering/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8405,
+    "mode": "overlap"
+  },
+  "heightDelta": 32,
+  "differingPixels": 263926,
+  "pct": 8.72,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/online-degrees-technology-engineering/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.25,
+  "textBoxes": 175,
+  "textPixels": 768727,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 12.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 18.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 16.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 8.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 17.1
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 11.1
+    },
+    {
+      "y0": 8000,
+      "y1": 8405,
+      "pct": 11.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.81,
+    "differingPixels": 24620,
+    "compared": {
+      "width": 360,
+      "height": 8439,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 427,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1227,
+        "shift": -4,
+        "cumulative": -3
+      },
+      {
+        "y": 2838,
+        "shift": -4,
+        "cumulative": -7
+      },
+      {
+        "y": 4022,
+        "shift": -4,
+        "cumulative": -11
+      },
+      {
+        "y": 4342,
+        "shift": -4,
+        "cumulative": -15
+      },
+      {
+        "y": 4833,
+        "shift": 1,
+        "cumulative": -14
+      },
+      {
+        "y": 5198,
+        "shift": -1,
+        "cumulative": -15
+      },
+      {
+        "y": 6363,
+        "shift": -16,
+        "cumulative": -31
+      },
+      {
+        "y": 8436,
+        "shift": -1,
+        "cumulative": -32
+      }
+    ],
+    "maxOffset": 32,
+    "totalShift": 36,
+    "insertedRows": 2,
+    "deletedRows": 34,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.9,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.6,
+        "unaligned": 4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.9,
+        "unaligned": 5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.3,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.8,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 18.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.2,
+        "unaligned": 16.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 17.1
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 8000,
+        "y1": 8437,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/online-degrees-technology-engineering/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 84,
+    "totalShift": 36,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/technology-engineering",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/technology-engineering",
+      "source": "https://www.snhu.edu/online-degrees/technology-engineering",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "cd23ac418108f82c",
+      "options": "bf5047b0a5c65691",
+      "reference": "0d0724a625095b04",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "85d9d49ca0461bd4",
+      "instruments": "5014c7b0f991df80",
+      "page content": "b87ccf3454947c1d",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block copy": "cd87e314ca9ec8c8",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 204,
+          "controls": 96,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 116,
+          "controls": 87,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T19:09:57.694Z"
+  }
+}

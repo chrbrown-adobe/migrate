@@ -1,0 +1,211 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T02:32:49.990Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "online-degrees-classes-digital-marketing"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 1,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "online-degrees-classes-digital-marketing",
+      "path": "/online-degrees/classes/digital-marketing",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.17,
+      "textPct": 15.19,
+      "heightDelta": -4,
+      "originH": 12169,
+      "edsH": 12173,
+      "alignedPct": 0.72,
+      "alignedUsed": true,
+      "totalShift": 52,
+      "steps": [
+        {
+          "y": 1409,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 1614,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 1814,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 1893,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 1993,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 2046,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 2129,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 2240,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 2839,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 3035,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 3193,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 3393,
+          "shift": -1,
+          "cumulative": -3
+        }
+      ],
+      "offsetBound": 122,
+      "offsetTolerance": 608,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 1 hidden 0 missing 1"
+      ],
+      "notes": [
+        "font-dead-on-source:Inter-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": [
+          "#innerNavbar=.inner-nav"
+        ]
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 16,
+        "within": 33,
+        "off": 1,
+        "hidden": 0,
+        "missing": 1,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-classes-digital-marketing",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6500:19.2%",
+        "6500-7000:22.6%",
+        "10000-10500:15.6%",
+        "10500-11000:18.2%"
+      ],
+      "error": null
+    }
+  ]
+}

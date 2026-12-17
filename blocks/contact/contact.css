@@ -1,0 +1,55 @@
+/* contact box (classic template sidebar): lifted from stardust/prototypes/classic.css (.contact) */
+.contact {
+  margin: 1rem 0;
+  box-shadow: inset 1px 0 0 0 rgb(0 0 0 / 7%), inset -1px -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.contact .contact-head {
+  display: flex;
+  padding: 12px 20px;
+  background-color: var(--blue);
+}
+
+.contact .contact-head :is(h2, h3) {
+  margin: 0;
+  color: #fff;
+  font-size: 1.875rem;
+}
+
+.contact .contact-body {
+  padding: 20px;
+}
+
+.contact address {
+  margin: 0 0 4px;
+  font-style: normal;
+}
+
+.contact address p {
+  margin: 0;
+}
+
+/* the line without a link is the label */
+.contact address p:not(:has(a)) {
+  font-weight: 700;
+}
+
+@media (width >= 992px) {
+  .contact .contact-head :is(h2, h3) {
+    font-size: 1.375rem;
+  }
+}
+
+/* `contact (groups)` (article template): one ruled group per source contact card — the card's
+   bold name line, then plain lines (www screen.min.css .card-minimal, .font-weight-bold) */
+.contact.groups .contact-body + .contact-body {
+  box-shadow: inset 0 1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.contact.groups address p:not(:has(a)) {
+  font-weight: inherit;
+}
+
+.contact.groups address p:first-child:not(:has(a)) {
+  font-weight: 700;
+}

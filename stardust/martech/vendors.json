@@ -1,0 +1,58 @@
+{
+ "pages": 7,
+ "vendors": [
+  {
+   "host": "www.snhu.edu",
+   "pages": 7,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.youtube.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "video: YouTube",
+   "class": "V",
+   "inCsp": false
+  },
+  {
+   "host": "unify-snhu.my.site.com",
+   "pages": 3,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "api.consentjs.datagrail.io",
+   "pages": 1,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.googletagmanager.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": "tag manager: Google Tag Manager",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "snhu.kuali.co",
+   "pages": 1,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "dataLayer": 6,
+  "gtag(": 1
+ },
+ "cspHosts": []
+}

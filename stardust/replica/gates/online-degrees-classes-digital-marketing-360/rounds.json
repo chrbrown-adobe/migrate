@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T00-56-48-058Z",
+          "at": "2026-12-16T01:46:58.616Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T02-04-08-304Z",
+          "at": "2026-12-16T02:28:45.193Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T02-31-40-188Z",
+          "at": "2026-12-16T02:32:49.989Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T02-52-53-329Z",
+          "at": "2026-12-16T03:14:11.323Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T17-53-21-292Z",
+          "at": "2026-12-16T19:12:53.178Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units only: card 2 of the one-row icon deck sits past the 360 viewport on both sides (source x 345, served x 345); the origin probe reads its h3 with empty text (off-viewport), so the label row keys to the span (68,102,194x24) on the origin and to the whole h3 on the served page (off 1) and the origin h3 reads missing (missing 1); icon (115,0) and copy (0,136 vs 0,133) rows within 4 px, card 1 within. Evidence: all-360/online-degrees-classes-digital-marketing/units.json unit 2 of .card-deck-body .card; pixel 0.72 %, Δh -4, content 0/0",
+          "at": "2026-12-16T02:33:04.118Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

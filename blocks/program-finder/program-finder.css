@@ -1,0 +1,148 @@
+/* program finder (/program-finder): filters 3/12 beside the results 9/12 from 992px; lifted from
+   stardust/prototypes/listing-siblings.css (.pf-tool) and the source's measured card/table */
+.program-finder {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 1rem -15px;
+}
+
+.program-finder .program-finder-filters,
+.program-finder .program-finder-results {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.program-finder .program-finder-form {
+  margin-bottom: 1rem;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: inset 1px 1px 0 0 rgb(0 0 0 / 7%), inset -1px -1px 0 0 rgb(0 0 0 / 7%);
+}
+
+.program-finder :is(th, td) p {
+  margin: 0;
+}
+
+.program-finder .program-finder-button {
+  display: block;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--brightblue);
+  border-radius: 50rem;
+  background-color: var(--brightblue);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+
+.program-finder .program-finder-button p {
+  margin: 0;
+}
+
+.program-finder .program-finder-trigger {
+  margin: 0 -20px;
+  padding: 6px 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 7%);
+  cursor: pointer;
+}
+
+.program-finder .program-finder-trigger :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--blue);
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.program-finder .program-finder-title {
+  display: block;
+}
+
+.program-finder .program-finder-panel {
+  margin: 0 0 20px;
+  padding: 17px 0 0 4px;
+  border: 0;
+}
+
+.program-finder .program-finder-panel ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.program-finder .program-finder-panel li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.program-finder .program-finder-panel input {
+  accent-color: var(--goldenyellow);
+}
+
+.program-finder .program-finder-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.program-finder .program-finder-caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.program-finder th {
+  padding: 17.5px 20px;
+  background-color: var(--blue);
+  color: #fff;
+  text-align: left;
+}
+
+.program-finder th[colspan] {
+  text-align: center;
+}
+
+.program-finder td {
+  padding: 1rem 20px;
+  border-bottom: 1px solid rgb(0 0 0 / 7%);
+}
+
+.program-finder tr.odd {
+  background-color: rgb(0 0 0 / 2%);
+}
+
+.program-finder .program-finder-name td:first-child a:any-link {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.program-finder .program-finder-conc td:first-child {
+  padding-left: 40px;
+}
+
+.program-finder .program-finder-conc td:first-child a:any-link {
+  color: inherit;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+@media (width >= 992px) {
+  .program-finder .program-finder-filters {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .program-finder .program-finder-results {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+}

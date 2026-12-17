@@ -1,0 +1,79 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "utility",
+      "selector": ".footer-utility",
+      "description": "footer utility link list"
+    },
+    {
+      "part": "signature",
+      "selector": ".signature",
+      "description": "copyright and address lines"
+    },
+    {
+      "part": "legal",
+      "selector": ".footer-links",
+      "description": "legal links"
+    },
+    {
+      "part": "social",
+      "selector": ".social-links",
+      "description": "social icon links"
+    }
+  ],
+  "properties": [
+    {
+      "name": "utility-links",
+      "type": "list",
+      "part": "utility",
+      "description": "footer document section 1",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "signature",
+      "type": "richtext",
+      "part": "signature",
+      "description": "footer document section 2: one paragraph per line, bold runs kept"
+    },
+    {
+      "name": "legal-links",
+      "type": "list",
+      "part": "legal",
+      "description": "footer document section 3",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "social-links",
+      "type": "list",
+      "part": "social",
+      "description": "footer document section 4: icon links, titled",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

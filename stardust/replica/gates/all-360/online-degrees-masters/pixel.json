@@ -1,0 +1,729 @@
+{
+  "a": "stardust/replica/gates/all-360/online-degrees-masters/origin.png",
+  "b": "stardust/replica/gates/all-360/online-degrees-masters/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 19751,
+    "mode": "overlap"
+  },
+  "heightDelta": 16,
+  "differingPixels": 239558,
+  "pct": 3.37,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/online-degrees-masters/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.1,
+  "textBoxes": 487,
+  "textPixels": 2359624,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 5.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 6.5
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 6.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 7.9
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 8.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 1
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 1.1
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 1.3
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 0.9
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0.9
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 1.2
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 0.2
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 1.2
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 1.8
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 0.5
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 1.2
+    },
+    {
+      "y0": 15500,
+      "y1": 16000,
+      "pct": 1
+    },
+    {
+      "y0": 16000,
+      "y1": 16500,
+      "pct": 0.7
+    },
+    {
+      "y0": 16500,
+      "y1": 17000,
+      "pct": 0.5
+    },
+    {
+      "y0": 17000,
+      "y1": 17500,
+      "pct": 0.4
+    },
+    {
+      "y0": 17500,
+      "y1": 18000,
+      "pct": 0.4
+    },
+    {
+      "y0": 18000,
+      "y1": 18500,
+      "pct": 6.2
+    },
+    {
+      "y0": 18500,
+      "y1": 19000,
+      "pct": 17.1
+    },
+    {
+      "y0": 19000,
+      "y1": 19500,
+      "pct": 4.9
+    },
+    {
+      "y0": 19500,
+      "y1": 19751,
+      "pct": 12.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.15,
+    "differingPixels": 81854,
+    "compared": {
+      "width": 360,
+      "height": 19782,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1315,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 1524,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 1584,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 8790,
+        "shift": 2,
+        "cumulative": 0
+      },
+      {
+        "y": 9695,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 9748,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 10330,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 10383,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 10965,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 11018,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 11432,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 11485,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 12111,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 12180,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 12594,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 12663,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 13800,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 13869,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 14283,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 14336,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 15453,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 15506,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 15904,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 15973,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 18342,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 18418,
+        "shift": -15,
+        "cumulative": -14
+      },
+      {
+        "y": 18570,
+        "shift": -1,
+        "cumulative": -15
+      },
+      {
+        "y": 19766,
+        "shift": -1,
+        "cumulative": -16
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 46,
+    "insertedRows": 15,
+    "deletedRows": 31,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.9,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.8,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.3,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.2,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.4,
+        "unaligned": 4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.3,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.1,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.3,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.5,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 6.3,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.9,
+        "unaligned": 1
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.8,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.4,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 1.2,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.8,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0.9,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 1,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 1.6,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 0.7,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 15500,
+        "y1": 16000,
+        "pct": 1.2,
+        "unaligned": 1
+      },
+      {
+        "y0": 16000,
+        "y1": 16500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 16500,
+        "y1": 17000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 17000,
+        "y1": 17500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 17500,
+        "y1": 18000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 18000,
+        "y1": 18500,
+        "pct": 3.8,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 18500,
+        "y1": 19000,
+        "pct": 0.2,
+        "unaligned": 17.1
+      },
+      {
+        "y0": 19000,
+        "y1": 19500,
+        "pct": 0.4,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 19500,
+        "y1": 19767,
+        "pct": 0.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/online-degrees-masters/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 198,
+    "totalShift": 46,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/masters",
+      "source": "https://www.snhu.edu/online-degrees/masters",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "cd23ac418108f82c",
+      "options": "bf5047b0a5c65691",
+      "reference": "c790c2be1a2cefa1",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "158bc54407fec18d",
+      "instruments": "5014c7b0f991df80",
+      "page content": "720c2c504ad34238",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block contact": "d0ed3e6323fb3d30",
+      "block copy": "cd87e314ca9ec8c8",
+      "block deck": "0ea7693c4ae15ceb",
+      "block feature": "a193f909943c7871",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 363,
+          "controls": 161,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 243,
+          "controls": 148,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T19:04:13.347Z"
+  }
+}

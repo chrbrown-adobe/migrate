@@ -1,0 +1,161 @@
+[live-session] waiting to pace live navigations to main--e6d01cfb--aemcoder.aem.page (4000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 3791 ms
+
+Content diff @ 360px (profile "generic", roots: #main-content, header, footer)
+source side: the live snapshot stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/live-snapshot.json (frozen 2026-12-15T19:22:27.662Z) — no live navigation
+root "#main-content"
+  source: 715 text nodes — 24 headings, 0 eyebrows, 109 CTAs, 582 body; 26 img
+  build: 697 text nodes — 24 headings, 0 eyebrows, 109 CTAs, 564 body; 45 img
+  editable texts (outermost h*/p/ul/ol): source 265 / build 456
+  attributes (placeholder/aria-label/title): source 29 / build 106; icons: source 20 / build 33
+  accepted (invisible, nothing lost): 2 SAME IMAGE — "flow-chart.svg ↔ media_1458b280e3c5a3848152dd45621c634ff1ac739c2.svg", "piggy-bank.svg ↔ media_1678d0b62578027eede2fe2b8aa3656bed54c1c76.svg"; 1 SAME ICON — "glyph ↔ 0 0 60 61 / 3 shape(s)"
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 12
+  attributes (placeholder/aria-label/title): source 25 / build 34; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+  accepted (invisible, nothing lost): 3 SAME ICON — "glyph ↔ bg:facebook-white.svg", "glyph ↔ bg:linkedin-white.svg", "glyph ↔ bg:youtube-white.svg"
+
+Findings: 137 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 6 (owner 0, auto 6) · advisory 137
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Course ID:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "Plus, if you're an active-duty U.S. service memb"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "to maximize your benefits"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#main-content]: build body "Plus, if you're an active-duty U.S. service memb" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Information" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#main-content]: build <nav> aria-label="On this page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="master's in accounting" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online accounting degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online business analytics concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online entrepreneurship concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online finance degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="healthcare administration degree online" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="licensure and certification disclosure page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online HR degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online I/O psychology concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online psychology degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online international business concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online management information systems concentrat" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online marketing degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online organizational leadership concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online project management concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online public administration concentration" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="sports management degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Request Info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="full BS in Business Administration curriculum" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="general education courses" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online faculty at SNHU" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Since our founding in 1932" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Apply Now" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="888.327.SNHU" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="admissions@snhu.edu" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="New England Commission of Higher Education (NECH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="ACBSP accreditation page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="online tuition and financial aid" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="what you can do with a business degree" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Jonathan Oubenslimane" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Pedro Borges" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Kelly Pilotte" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Jerron Trice" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Gigi Bell" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Jean Besson '14" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Marissa Markelon '19" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="Lynda Jarrett '23" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="up to 90 credits" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="8-week terms" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="military discounts" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="how to pay for college" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#main-content]: build <a> title="the differences between a major, minor and conce" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [#main-content]: source inline svg 0 0 100 100 / 9 shape(s) (100×100) at "8-week terms" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source inline svg 0 0 272 272 / 7 shape(s) (100×100) at "learn around your schedule" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [#main-content]: source inline svg 0 0 272 272 / 3 shape(s) (100×100) at "24/7 online support" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON MOVED [#main-content]: source image jonathan-oubenslimane-testimonial-image.png (44×44) at "thumbnail of. click to access testimonia" is at "button#1" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main-content]: source image pedro-borges.jpeg (44×44) at "thumbnail of. click to access testimonia" is at "button#2" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main-content]: source image kelly-pilotte.jpg (44×44) at "thumbnail of. click to access testimonia" is at "button#3" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main-content]: source image jerron-trice.png (44×44) at "thumbnail of business administration (bs" is at "button#4" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main-content]: source image georgina-bell-testimonial-image.png (44×44) at "thumbnail of. click to access testimonia" is at "button#5" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON KIND [#main-content]: source empty icon box (0×0) vs build inline svg 0 0 60 61 / 3 shape(s) (0×0) at "i (could) do my courses online and also ". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [#main-content]: source empty icon box (0×0) vs build inline svg 0 0 60 61 / 3 shape(s) (0×0) at "the degree just came with the knowledge,". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [#main-content]: source empty icon box (0×0) vs build inline svg 0 0 60 61 / 3 shape(s) (0×0) at "my academic advisor was awesome at suppo". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [#main-content]: source empty icon box (0×0) vs build inline svg 0 0 60 61 / 3 shape(s) (0×0) at "i feel like i set my own pace. i set my ". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "management strategies" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "international business practices" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "team collaboration" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "data-driven strategies" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "ethical business practices" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "audience communication tactics" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "chat with your advisors get hands-on hel" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "drop in for tutoring work with a tutor, " has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "learn from industry professionals instru" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "use the online library access 600,000+ r" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "reach out for accessibility help receive" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "focus on your well-being connect with pr" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "awarded the 21st century distance learni" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "among u.s. news & world report’s “most i" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "ranked 2022–2023 top 10 military friendl" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [#main-content]: build image check.svg (18×18) at "named by military times as one of the be" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA TITLE [header]: build <a> title="Academic Programs" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Academic Programs" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Admission" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Admission" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Tuition & Financial Aid" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="Tuition & Financial Aid" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="About SNHU" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [header]: build <a> title="About SNHU" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build css icon bg:instagram-white.svg (29×29) at "follow us on instagram". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [footer]: source empty icon box (29×29) vs build css icon bg:tiktok-white.svg (29×29) at "follow us on tiktok". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.

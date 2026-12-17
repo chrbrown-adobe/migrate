@@ -1,0 +1,27 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.snhu.edu/ (live side from the live snapshot stardust/replica/gates/index-1440/live-snapshot.json, frozen 2026-12-15T16:50:15.058Z — no live navigation)
+  build: https://main--e6d01cfb--aemcoder.aem.live/
+
+■ header: 7 delta(s) — 8 paired of 8/8 texts, 1/1 icons
+  region live:  header — outermost <header>, box 0,0 1440×148; selector body > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×148; selector body > header
+  PAIR         "Request Info"  Δx +165px (708→873)
+  PAIR         "Apply Now"  Δx +165px (887→1052)
+  PAIR         "SNHU Campus"  Δx +165px (1053→1218)
+  PAIR         "Academic Programs"  Δx -194px (211→17)
+  PAIR         "Admission"  Δx -328px (526→198)
+  PAIR         "Tuition & Financial Aid"  Δx -424px (759→335); Δw -12px (172→160); Δh +27px (27→54)
+  PAIR         "About SNHU"  Δx -564px (1074→510)
+  advisory     REST STATE: 1 live / 1 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: zero-size clip 1) — --strict-names counts them
+
+■ footer: 5 delta(s) — 18 paired of 18/18 texts, 0/5 icons
+  region live:  footer — outermost <footer>, box 0,7775 1440×317; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,8003 1440×317; selector body > footer
+  advisory     REGION OFFSET: page Δy +228px (7775→8003) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  PAIR         "Copyright © 2026"  tag <div> → <span>; Δx +3px (502→505)
+  PAIR         "Southern New Hampshire University"  tag <b> → <strong>; Δx -2px (655→653)
+  PAIR         "2500 North River Road"  tag <div> → <span>; Δx +2px (535→537)
+  PAIR         "Manchester, NH 03106"  tag <div> → <span>; Δx -2px (722→720)
+  ICONS        0 live vs 5 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+✗ 12 delta(s), 2 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

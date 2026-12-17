@@ -1,0 +1,477 @@
+{
+  "index": {
+    "archetype": "https://www.snhu.edu/",
+    "type": "landing",
+    "prototype": "stardust/prototypes/index-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 0.1,
+        "alignedPct": 0.1,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "pass (0 deltas; extra hidden \"|\" span gone)",
+        "headerContract": "capped: 1 error classed owner (1440-only, Virtual Assistant)",
+        "units": "pass (23 compared, 0 off)",
+        "rounds": "3 of 3 (iter1 fail, iter2 fail, iter3 pass); iter4 confirmation attempts ended without a verdict (page.goto timeouts on the local server under parallel probes), not counted",
+        "verdict": "stardust/replica/gates/index-360/verdict-iter3.json"
+      },
+      "1440": {
+        "pixel": 0.06,
+        "alignedPct": 0.06,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (0 deltas)",
+        "headerContract": "capped: 1 error classed owner (panel-visual@1440 Virtual Assistant [key])",
+        "units": "pass (23 compared, 0 off)",
+        "rounds": "3 of 3 (iter1 fail, iter2 fail, iter3 fail on header-contract only) — closed accept-residual",
+        "verdict": "stardust/replica/gates/index-1440/verdict-iter3.json"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 14 rows failed (stardust/replica/gates/index-2560/cap-iter.json)",
+    "headerParity": {
+      "verdict": "stardust/chrome/header-parity.json",
+      "errors": 1,
+      "classed": {
+        "panel-visual@1440 Virtual Assistant [key]": "owner — dynamic-features.md row 10 (t-virtual-assistant, A2)"
+      },
+      "warnings": [
+        "Back links href \"#\" resolve to /index-proposed on the prototype URL (same markup as source)",
+        "logo link accessible text present on build only",
+        "Virtual Assistant shell also opens on click / at 390 (source bot not loaded headless)"
+      ],
+      "rounds": "prototype stage 3 of 3 — closed accept-residual"
+    },
+    "residuals": [
+      "header-contract panel-visual@1440 Virtual Assistant [key]: open chat panel differs 26.7% — the conversation is served by the third-party Salesforce/botframework bot, not loaded in the prototype (dynamics row 10, owner decision A2)",
+      "1440 gate iter3 recorded fail solely because the header-contract ledger was closed (accept-residual) after that round; all other probes passed"
+    ],
+    "motion": {
+      "observed": [
+        "desktop search open: max-height 250ms ease (panel), margin-top 250ms ease (nav list), input box-shadow 150ms ease-in-out, toggle background-color/box-shadow 150ms",
+        "mobile menu (390): slidenav animation 250ms, burger bars transform 200ms / opacity 150ms",
+        "Apply Now modal: close button box-shadow 150ms",
+        "teaser card hover/active: box-shadow 400ms cubic-bezier(.51,0,0,1), image scale(1.05) 400ms, arrow background #0069a7, title link color #000102 (transitions on the hover state only)",
+        "CTA button hover: background/border to #fdcb54 150ms, text colour unchanged #0a3370",
+        "desktop nav item hover: background rgba(0,0,0,.3), chevron rotate",
+        "testimonial thumbnail click: active state swap (no transition)",
+        "accordion click: opens instantly (no transition)",
+        "skip link: focus to #main-content without hash change"
+      ],
+      "implemented": [
+        "search open transitions + input border-color/box-shadow 150ms, focus keeps the grey border",
+        "mobile slidenav + bar transitions",
+        "Apply Now modal close box-shadow",
+        "teaser hover transitions moved to :hover/:active, title link hover #000102",
+        "CTA hover colour fixed to #0a3370 (.btn.btn-cta:hover)",
+        "nav item hover + chevron",
+        "testimonial tabs",
+        "skip link focus handler"
+      ],
+      "dead": [
+        "header scroll-morph (static on both)",
+        "accordion animation — the build's invented 0.3s grid-template-rows/padding transition was removed",
+        "a.btn-primary hover (no measured diff on live)",
+        "Virtual Assistant conversation (third-party, not loaded)"
+      ],
+      "evidence": {
+        "live": "stardust/replica/motion/index.json",
+        "build": "stardust/replica/motion/index-build.json",
+        "compare": "stardust/replica/motion/index-compare.json — 12 parity, 2 'missing' are class-name-only (active/desktop-show vs is-active/is-open), 0 extra"
+      }
+    },
+    "status": "residuals"
+  },
+  "online-degrees-bachelors-bs-in-business-administration": {
+    "archetype": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+    "type": "program",
+    "prototype": "stardust/prototypes/online-degrees-bachelors-bs-in-business-administration-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 1.94,
+        "alignedPct": 1.94,
+        "dh": -1,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "pass (within tolerance, 1 advisory group)",
+        "chromeBands": "header 4.74% (inherited canon chrome, same 4.74% as the gated home prototype), footer 2.96% bottom-aligned / 1.03% top-aligned (1px page-height delta)",
+        "units": "pass (26 compared, 0 off)",
+        "sourceSpec": "compare exit 0 (total offset 6px)",
+        "rounds": "1 of 3 (iter1 pass, full)",
+        "verdict": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/"
+      },
+      "1440": {
+        "pixel": 0.01,
+        "alignedPct": 0.01,
+        "dh": -1,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (within tolerance, 1 advisory group)",
+        "chromeBands": "header 0.46%, footer 1.62% (0.00% top-aligned)",
+        "units": "pass (26 compared, 0 off)",
+        "sourceSpec": "compare exit 0 (0 sections with a height delta)",
+        "rounds": "2 of 3 (iter1 fail: content-diff 9 red — tab role swap, carousel arrow icons; iter2 pass, full)",
+        "verdict": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 15 rows failed (stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-2560/cap-iter.json)",
+    "headerParity": {
+      "verdict": "shared canon chrome (gated with index); chrome-parity quiet at 1440 and 360",
+      "errors": 0
+    },
+    "residuals": [
+      "360 header band 4.74% vs live: shared canon header (logo/utility links sub-pixel), identical to the index archetype at 360 — inherited, not page-level",
+      "Save-card CTA labels kept on one line (white-space: nowrap) — the self-hosted Inter wraps \"Maximize your benefits\" 2px earlier than the source face",
+      "Virtual Assistant chat panel: as index (owner decision A2)"
+    ],
+    "motion": {
+      "observed": [
+        "in-page nav link hover: inset box-shadow (no transition)",
+        "outline CTA hover (ways-to-save cards): background-color/color 150ms",
+        "related-article teaser hover: box-shadow 400ms, image scale 400ms, arrow background, title colour",
+        "tabs, accordions, course rows, tuition calculator steps, carousel next, testimonial thumbs: instant state swaps (no sampled motion)",
+        "in-page nav marks the section in view (active class) and slides the list to keep the marked link visible (left 1s linear)"
+      ],
+      "implemented": [
+        "inner-nav hover/active box-shadow + scroll-spy with list slide",
+        "btn-outline-primary hover 150ms (canon .btn transition)",
+        "teaser hover (canon)",
+        "vertical tabs / mobile toggles, tuition mobile toggles, calculator step swap, carousel arrows (hidden attribute in place of d-none/d-block classes)"
+      ],
+      "dead": [
+        "header scroll-morph",
+        "tab/accordion/course/calculator/carousel/testimonial pokes: no sampled motion on live",
+        "vertical tab hover: no measured diff on live"
+      ],
+      "compare": "stardust/replica/motion/online-degrees-bachelors-bs-in-business-administration-compare.json — 8 parity, 3 missing (d-block/d-none/d-lg-block: same effect via the hidden attribute), 0 extra"
+    },
+    "status": "approved"
+  },
+  "online-degrees-bachelors": {
+    "archetype": "https://www.snhu.edu/online-degrees/bachelors",
+    "type": "listing",
+    "prototype": "stardust/prototypes/online-degrees-bachelors-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 1.26,
+        "alignedPct": 1.26,
+        "dh": -1,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "iter3: 1 ICON delta (live logo ~0.7px lower, source .navbar-brand box model) — fixed after the cap; build-side re-check against the frozen live snapshot: within tolerance, 1 advisory group",
+        "chromeBands": "header 0.12%, footer 1.19% bottom-aligned (iter3); post-cap build: header 0.12%, footer 1.74%",
+        "units": "pass (32 compared, 0 off)",
+        "sourceSpec": "compare exit 0 (total offset 0px)",
+        "rounds": "3 of 3 (iter1 fail: unit-geometry 3 missing card boxes + heading face; iter2 fail: chrome-parity ICON only; iter3 fail: chrome-parity ICON only, every pass-bar item met) — accept-residual recorded; post-cap pixel-compare vs frozen baseline 0.00% (build-postcap.png)",
+        "verdict": "stardust/replica/gates/online-degrees-bachelors-360/"
+      },
+      "1440": {
+        "pixel": 0.01,
+        "alignedPct": 0.01,
+        "dh": -1,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (within tolerance, 1 advisory group)",
+        "chromeBands": "header 0.63%, footer 1.55% bottom-aligned",
+        "units": "pass (32 compared, 0 off)",
+        "sourceSpec": "compare exit 0 (total offset 0px)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 + iter3 confirmations, full) — one earlier attempt ended exit 5 (reference unstable: dead local() fallback faces reported inconsistently; re-frozen --force, noise floor 0.00%), not counted",
+        "verdict": "stardust/replica/gates/online-degrees-bachelors-1440/"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/online-degrees-bachelors-2560/cap-iter.json; sizing model stardust/first-page/sizing.json, stardust/replica/sizing.json absent)",
+    "headerParity": {
+      "verdict": "canon chrome markup unchanged, re-themed for the classic template (body.tpl-classic: OpenSans/Oswald, 50px mobile header, natural-width utility items, footer top margin 100px, 20px social icons); chrome-parity quiet at 1440 and at 360 after the post-cap logo fix",
+      "errors": 0
+    },
+    "residuals": [
+      "360 round cap reached on chrome-parity ICON only (live logo ~0.7px lower) — fixed after the cap and verified build-side (chrome-parity vs live snapshot exit 0, pixel-compare 0.00% vs frozen baseline); accept-residual recorded",
+      "classic template family (OpenSans + Oswald, text rgba(0,0,0,.55), the source fonts self-hosted) themed in online-degrees-bachelors.css under body.tpl-classic — back-port candidate for canon.css when the next classic-template archetype lands",
+      "Virtual Assistant chat panel: as index (owner decision A2); the canon chat shell's \"Send\" / aria-label \"Message\" stay advisory content-diff EXTRA lines",
+      "live references frozen with --force at both widths: the source's local(\"Arial\") fallback faces are dead on Linux and reported inconsistently between captures (noise floor 0.00%, height spread 0)"
+    ],
+    "motion": {
+      "observed": [
+        "FAQ / references trigger hover: background #efefef, transition all 0.1s on the hover state",
+        "btn-primary / btn-cta hover: background-color 150ms ease-in-out",
+        "accordion click: instant panel toggle (no sampled motion)",
+        "header static across the scroll traversal"
+      ],
+      "implemented": [
+        "faq__trigger hover background with 0.1s transition",
+        "canon .btn transitions (btn-primary, btn-cta)",
+        "FAQ and references accordions: aria-expanded + hidden panel (listing.js)"
+      ],
+      "dead": [
+        "header scroll-morph",
+        "accordion click motion",
+        "story title, breadcrumb and copy link hovers: no measured diff on live"
+      ],
+      "compare": "stardust/replica/motion/online-degrees-bachelors-compare.json — 10 parity, 0 missing, 0 extra"
+    },
+    "status": "approved"
+  },
+  "consumer-information-withdrawal-policy": {
+    "archetype": "https://www.snhu.edu/consumer-information/withdrawal-policy",
+    "type": "article",
+    "prototype": "stardust/prototypes/consumer-information-withdrawal-policy-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 0,
+        "alignedPct": 0,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "pass (within tolerance, 1 advisory group; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "header 0.12%, footer 0% bottom-aligned (header texture thin-edge)",
+        "units": "pass (8 compared, 0 off)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 full confirmation after interaction parity, identical) — one earlier attempt ended exit 5 (reference unstable: dead local() fallback faces reported inconsistently; re-frozen --force, noise floor 0.00%), not counted",
+        "verdict": "stardust/replica/gates/consumer-information-withdrawal-policy-360/"
+      },
+      "1440": {
+        "pixel": 0.01,
+        "alignedPct": 0.01,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (within tolerance, 1 advisory group; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "header 0.63%, footer 0% bottom-aligned (header band identical to the listing archetype)",
+        "units": "pass (8 compared, 0 off)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 full confirmation after interaction parity, identical) — one earlier attempt ended exit 5 (reference unstable: dead local() fallback faces reported inconsistently; re-frozen --force, noise floor 0.00%), not counted",
+        "verdict": "stardust/replica/gates/consumer-information-withdrawal-policy-1440/"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/consumer-information-withdrawal-policy-2560/cap-iter.json; sizing model stardust/first-page/sizing.json, stardust/replica/sizing.json absent)",
+    "headerParity": {
+      "verdict": "classic template (OpenSans/Oswald) like the listing: canon chrome markup unchanged, re-themed by body.tpl-classic, now the shared layer stardust/prototypes/classic.css (moved verbatim out of online-degrees-bachelors.css together with the breadcrumb and copy modules; listing re-verified pixel-identical, 0.00 % / Δh 0 at 1440 and 360); chrome-parity quiet at 1440 and 360",
+      "errors": 0
+    },
+    "residuals": [
+      "Virtual Assistant chat panel: as index (owner decision A2); the canon chat shell's \"Send\" / aria-label \"Message\" stay advisory content-diff EXTRA lines",
+      "header mega-menu dropdown labels (\"By Location\", \"By Degree Level\", hidden at rest) read as an advisory FONT FORK (Oswald→sys) in content-diff — not rendered at rest, visual-diff 0 flags",
+      "live reference at 1440 frozen with --force (360 froze stable on the same run): the source's local(\"Arial\") fallback faces are dead on Linux and reported inconsistently between captures (noise floor 0.00%, height spread 0)"
+    ],
+    "motion": {
+      "observed": [
+        "header static across the scroll traversal"
+      ],
+      "implemented": [],
+      "dead": [
+        "header scroll-morph",
+        "related-links hover: no measured diff on live",
+        "copy link hover: no measured diff on live",
+        "breadcrumb link hover: no measured diff on live"
+      ],
+      "compare": "stardust/replica/motion/consumer-information-withdrawal-policy-compare.json — 0 parity, 0 missing, 0 extra (4 dead on live)"
+    },
+    "status": "approved"
+  },
+  "admission-online": {
+    "archetype": "https://www.snhu.edu/admission/online",
+    "type": "static",
+    "prototype": "stardust/prototypes/admission-online-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 0,
+        "alignedPct": 0,
+        "dh": -1,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "pass (within tolerance, 2 advisory groups: rest-state panels, region offset; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "header 0.12%, footer 1.74% bottom-aligned (both textures thin-edge)",
+        "units": "pass (17 compared, 0 off: static-deck-panels 6, static-faq-rows 11)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 full confirmation after interaction parity, identical)",
+        "verdict": "stardust/replica/gates/admission-online-360/"
+      },
+      "1440": {
+        "pixel": 0.02,
+        "alignedPct": 0.02,
+        "dh": -1,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (within tolerance, 2 advisory groups: rest-state panels, region offset; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "header 0.63%, footer 1.55% bottom-aligned (footer texture thin-edge; header band identical to the article archetype)",
+        "units": "pass (17 compared, 0 off: static-deck-panels 6, static-faq-rows 11)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 full confirmation after interaction parity, identical)",
+        "verdict": "stardust/replica/gates/admission-online-1440/"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/admission-online-2560/cap-iter.json; sizing model stardust/first-page/sizing.json, stardust/replica/sizing.json absent)",
+    "headerParity": {
+      "verdict": "classic template (OpenSans/Oswald) like the listing and article: canon chrome markup unchanged, re-themed by body.tpl-classic (classic.css); the feature, deck, faq, finder and contact modules moved verbatim from online-degrees-bachelors.css into classic.css (listing and article re-verified pixel-identical, 0.00 % / Δh 0 at 1440 and 360); chrome-parity quiet at 1440 and 360",
+      "errors": 0
+    },
+    "residuals": [
+      "Virtual Assistant chat panel: as index (owner decision A2); the canon chat shell's \"Send\" / aria-label \"Message\" stay advisory content-diff EXTRA lines",
+      "chrome-parity REGION OFFSET advisory (footer at another page y in the probe's own build load: +591px at 1440, +1343px at 360) — the stitched captures, measure.mjs and source-spec place the build footer at the live y (5063 / 8526, Δh -1); advisory only, as on earlier archetypes",
+      "masthead height is the source's viewport model (min-height 30vh, 40vh from 768px), lifted as-is: equal at the gate's 900px viewport height, tracks the viewport elsewhere exactly as live"
+    ],
+    "motion": {
+      "observed": [
+        "header static across the scroll traversal",
+        "accordion trigger hover: colour #0a3370 → rgba(0,0,0,.55), 0.1s",
+        "CTA / Find Program button hover: background, 150ms (canon .btn)"
+      ],
+      "implemented": [
+        "accordion trigger hover colour (admission-online.css)",
+        "accordion open/close (static.js, as listing.js)"
+      ],
+      "dead": [
+        "header scroll-morph",
+        "accordion widget: no sampled motion (panel toggles without animation)",
+        "copy link hover: no measured diff on live"
+      ],
+      "compare": "stardust/replica/motion/admission-online-compare.json — 9 parity, 0 missing, 0 extra (3 dead on live)"
+    },
+    "status": "approved"
+  },
+  "admission-request-information": {
+    "archetype": "https://www.snhu.edu/admission/request-information",
+    "type": "form",
+    "prototype": "stardust/prototypes/admission-request-information-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 0,
+        "alignedPct": 0,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "pass (header 1/1 texts + 1/1 icons, footer 18/18 texts; 0 advisory groups; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "page diff 20 px at 1440 / 25 px at 360 in total (0.00 %), header and footer bands included",
+        "units": "pass (13 compared, 0 off: form-fields 7, form-selects 6)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "2 of 3 (iter1 full: pixel 0.00 % but 1 nothing-lost (sr-only thank-you label) + 1 font fork on a hidden h2; iter2 full confirmation after the fixes and interaction parity: pass)",
+        "verdict": "stardust/replica/gates/admission-request-information-360/"
+      },
+      "1440": {
+        "pixel": 0,
+        "alignedPct": 0,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (header 1/1 texts + 1/1 icons, footer 18/18 texts; 0 advisory groups; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "page diff 20 px at 1440 / 25 px at 360 in total (0.00 %), header and footer bands included",
+        "units": "pass (13 compared, 0 off: form-fields 7, form-selects 6)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "2 of 3 (iter1 full: pixel 0.00 % but 1 nothing-lost (sr-only thank-you label) + 1 font fork on a hidden h2; iter2 full confirmation after the fixes and interaction parity: pass)",
+        "verdict": "stardust/replica/gates/admission-request-information-1440/"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/admission-request-information-2560/cap-iter.json; sizing model stardust/first-page/sizing.json, stardust/replica/sizing.json absent)",
+    "headerParity": {
+      "verdict": "MINIMAL header variant of the canon header (deferred item 3 of reconcile-first-page.md resolved): same .site-header/.header-top/.brand/.utility markup with the page's own utility link only (phone), no mega menu, search, Apply modal or chat; selected by class site-header--minimal (+ data-nav=\"/nav-minimal\"), i.e. in EDS page metadata `nav: /nav-minimal` whose nav document holds brand + tools sections only, header.js adding the class when the nav document has no sections list. Variant rules in canon.css (new selectors only: source columns col-2/col-10 below 992, canon 4/8 above; utility width auto) — no existing archetype matches them. build-form.mjs picks the variant when the source header has no nav.mega-menu (apply-now keeps the full canon header). chrome-parity quiet at 1440 and 360 (96 / 50 px tall, as live)",
+      "errors": 0
+    },
+    "residuals": [
+      "program-of-interest personalization: the gate instrument's live session restores a program (Online / Bachelor's / Business / BS Business Admin) and focuses First Name; the prototype freezes that observed state (build-form.mjs --state/--focus). A clean session shows the empty cascade (disabled level/area/program selects) — permanent capture-state residual, not a design change",
+      "lead form submit held (dynamic-features row 8 f-request-info: rebuild-native, interim; owner decision A3): no action, data-endpoint=\"pending\"; the 31 hidden attribution inputs (utm_*, click ids, landingUrl, ssTestIds) are not carried",
+      "content-diff advisory only: the 13 hidden Vue data blobs (data_*) of the source are carried as the program catalogue (assets/data/admission-request-information-programs.json) and option lists, not as text; the \"All Subjects\" area option value is \"all\" (the source's value is not in the capture)"
+    ],
+    "motion": {
+      "observed": [
+        "header static across the scroll traversal",
+        "Get Info button hover: background, 150ms (canon .btn)",
+        "blur validation: invalidElement / validElement on the left control, span.error.invalid-feedback message (\"Please enter your first name.\"), red border + .2rem shadow, 150ms border/box-shadow transitions"
+      ],
+      "implemented": [
+        "blur validation with the source's data-invalidrequired / data-invalidpattern messages (form.js: is-invalid / is-valid, .lead-form__error); select messages on their own line from 992px as the source's flex .select-group",
+        "program cascade attend → level → area → program from the captured catalogue (form.js)"
+      ],
+      "dead": [
+        "header scroll-morph",
+        "military \"Yes\": no sampled change (branch/status row stays hidden on live)",
+        "consent link hover, header phone link hover: no measured diff on live"
+      ],
+      "compare": "stardust/replica/motion/admission-request-information-compare.json — 7 parity, 3 class-name MISSING (invalidElement / validElement / invalid-feedback: implemented as is-invalid / is-valid / .lead-form__error text, same pixels — probe at 1440: every message at the live x/y/w/h), 0 extra (4 dead on live)"
+    },
+    "status": "approved"
+  },
+  "admission-academic-catalogs": {
+    "archetype": "https://www.snhu.edu/admission/academic-catalogs",
+    "type": "unique",
+    "prototype": "stardust/prototypes/admission-academic-catalogs-proposed.html",
+    "widths": {
+      "360": {
+        "pixel": 0,
+        "alignedPct": 0,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 360)",
+        "chromeParity": "pass (within tolerance, 1 advisory group: rest-state panels; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "header 0.12% (thin-edge), footer 0.00%",
+        "units": "n/a (no repeated-unit family declared: the catalog widget is the Kuali embed, not re-authored)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 full confirmation after interaction parity, identical: 21 px)",
+        "verdict": "stardust/replica/gates/admission-academic-catalogs-360/"
+      },
+      "1440": {
+        "pixel": 0.05,
+        "alignedPct": 0.05,
+        "dh": 0,
+        "contentDiff": 0,
+        "clipped": 0,
+        "overflow": "ok (scrollWidth 1440)",
+        "chromeParity": "pass (within tolerance, 1 advisory group: rest-state panels; standalone run vs the frozen live snapshot exit 0)",
+        "chromeBands": "header 0.63%, footer 0.00% (header band identical to the article archetype; all 1355 differing px sit in the header)",
+        "units": "n/a (no repeated-unit family declared: the catalog widget is the Kuali embed, not re-authored)",
+        "sourceSpec": "compare exit 0 (total offset 0px, 0 nodes off) after one fix: the site-base label rule (Kuali header Δh -12)",
+        "rounds": "1 of 3 (iter1 pass, full; iter2 full confirmation after interaction parity, identical: 1355 px)",
+        "verdict": "stardust/replica/gates/admission-academic-catalogs-1440/"
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 5 rows failed (stardust/replica/gates/admission-academic-catalogs-2560/cap-iter.json; sizing model stardust/first-page/sizing.json, stardust/replica/sizing.json absent)",
+    "headerParity": {
+      "verdict": "classic template (OpenSans/Oswald) like listing, article and static: canon chrome markup unchanged, re-themed by body.tpl-classic (classic.css); no shared layer touched (breadcrumb and copy reused from classic.css, new rules only in admission-academic-catalogs.css); chrome-parity quiet at 1440 and 360",
+      "errors": 0
+    },
+    "residuals": [
+      "catalog widget = embed-passthrough (dynamic-features row 14 catalog-app; CSS-portation fallback, JS-hydrated widget): the prototype carries the source's own Kuali embed (snhu.kuali.co style.css, #kuali-catalog mount, window.subdomain / window.catalogId, catalog.js) read from the capture, not a recreation; it hydrates live on both sides (Kuali API answers access-control-allow-origin *), so the gate compares the same runtime. Chosen over a static recreation because the embed gated stable (reference noise floor 0.00% at both widths, both rounds identical). The catalog's content and look stay owned by Kuali; a Kuali release changes both sides alike",
+      "one site-base rule ported scoped to the embed: bootstrap reboot `label { display:inline-block; margin-bottom:.5rem }` (screen.min.css) as `.catalog-embed label` — the live site CSS lays it over the Kuali search label (spec compare Kuali header Δh -12 without it)",
+      "the source's inline glue script after the Kuali runtime (header-form submit suppression for input#Search, nested window load reset) targets an element that does not exist and a load event that never fires — dead on live, dropped",
+      "page <title>: the Kuali runtime retitles the document to \"Home\" on both sides; the authored head title is the capture's og:title \"Academic Catalog\" (server title not readable: plain fetch answers the bot page, not circumvented)",
+      "visual-diff @1440 iter2: one advisory CONTENT GAP (build main 854px vs 1498px in the probe's own build load: the Kuali cover image hydrating late) — iter1 none, 360 none; the stitched captures and source-spec measure the build at 2049px, Δh 0; embed hydration timing, not content",
+      "Virtual Assistant chat panel: as index (owner decision A2); the canon chat shell's \"Send\" / aria-label \"Message\" stay advisory content-diff EXTRA lines",
+      "header mega-menu dropdown labels (hidden at rest) read as an advisory FONT FORK (Oswald→sys) in content-diff, as on the article archetype — not rendered at rest"
+    ],
+    "motion": {
+      "observed": [
+        "header static across the scroll traversal",
+        "Kuali print button hover: background, 150ms",
+        "Kuali nav 'Welcome' toggle: caret rotate class + transform transition 200ms",
+        "Kuali go-to-top button show class on scroll"
+      ],
+      "implemented": [
+        "nothing re-authored: every fired behaviour is the Kuali runtime's own, carried by the embed (4 parity)"
+      ],
+      "dead": [
+        "header scroll-morph",
+        "breadcrumb link hover: no measured diff on live",
+        "copy link hover: no measured diff on live",
+        "Kuali nav link hover: no measured diff on live",
+        "Kuali title link hover: no measured diff on live",
+        "Kuali nav toggle: no sampled box change"
+      ],
+      "compare": "stardust/replica/motion/admission-academic-catalogs-compare.json — 4 parity, 0 missing, 0 extra (6 dead or unobserved on live)"
+    },
+    "status": "approved"
+  },
+  "siblings": {}
+}

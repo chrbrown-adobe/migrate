@@ -1,0 +1,235 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-15T21:24:55.880Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.snhu.edu/admission/academic-catalogs",
+      "http://localhost:8791/admission-academic-catalogs-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/first-page/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.snhu.edu/admission/academic-catalogs",
+    "http://localhost:8791/admission-academic-catalogs-proposed.html"
+  ],
+  "probeNote": "from stardust/first-page/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-content",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "#main-content > div.container",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#top > div > div.style__header___wMFci > span",
+        "tier": 9,
+        "share": 0.1,
+        "section": 3,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 250,
+        "via": "fixed",
+        "selector": "#top > div > div.style__body___4vbIC > div.style__sticky___lKmHv",
+        "tier": 9,
+        "share": 0.48,
+        "section": 3,
+        "w1": 250,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "fixed",
+        "selector": "#kuali-catalog-main",
+        "tier": 9,
+        "share": 0.05,
+        "section": 3,
+        "w1": 812,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.container > div.row > div.col-12 > nav",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.container > div.row > div.col-12 > h1.my-3.pt-spacing-0",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.container > div.row > div.col-12 > div.my-3.contentCopy",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "div.container > div.row > div.col-12 > div",
+        "px": 812,
+        "capSelector": "#kuali-catalog-main"
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 1140,
+    "contentFrom": "shell",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 78
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main-content",
+      "isBody": false,
+      "leaves": 21,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1140,
+        "via": "max-width",
+        "selector": "#main-content > div.container",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1140,
+        "maxWidth": "1140px"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#top > div > div.style__header___wMFci > span",
+        "tier": 7,
+        "share": 0.1,
+        "section": 3,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 250,
+        "via": "fixed",
+        "selector": "#top > div > div.style__body___4vbIC > div.style__sticky___lKmHv",
+        "tier": 7,
+        "share": 0.48,
+        "section": 3,
+        "w1": 250,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "fixed",
+        "selector": "#kuali-catalog-main",
+        "tier": 7,
+        "share": 0.05,
+        "section": 3,
+        "w1": 812,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main-content > div.container > nav.breadcrumb",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#main-content > div.container > h1.catalog-page__title",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main-content > div.container > div.copy.copy--flush",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#main-content > div.container > div.catalog-embed",
+        "px": 812,
+        "capSelector": "#kuali-catalog-main"
+      }
+    ],
+    "shellMaxWidth": 1140,
+    "contentMaxWidth": 1140,
+    "contentFrom": "shell",
+    "maxCap": 1140,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 68
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1140px = build 1140px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/4",
+        "detail": "812px = 812px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/admission-academic-catalogs-2560/cap-iter.json"
+}

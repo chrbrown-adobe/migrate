@@ -1,0 +1,69 @@
+.faculty .faculty-intro {
+  margin: 0;
+}
+
+.faculty .faculty-list {
+  padding-top: 1rem;
+}
+
+.faculty .person {
+  display: flex;
+  margin: 0 -15px;
+  padding: 1rem 0;
+}
+
+.faculty .person-media,
+.faculty .person-media p {
+  display: contents;
+}
+
+.faculty .person-media img {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  width: calc(41.6667% - 30px);
+  height: auto;
+  margin: 0 15px;
+  border-radius: 8px;
+}
+
+.faculty .person-text {
+  flex: 0 0 58.3333%;
+  max-width: 58.3333%;
+  padding: 0 15px;
+}
+
+.faculty .person-text h3 {
+  margin-bottom: 1rem;
+  font-size: var(--fs-display-4);
+  font-weight: 640;
+  line-height: 1.25;
+}
+
+@media (width >= 576px) {
+  .faculty .person-media img {
+    width: calc(33.3333% - 30px);
+  }
+
+  .faculty .person-text {
+    flex-basis: 66.6667%;
+    max-width: 66.6667%;
+  }
+}
+
+@media (width >= 992px) {
+  .faculty {
+    display: flex;
+    align-items: center;
+    margin: 0 -15px;
+  }
+
+  .faculty > div {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 15px;
+  }
+
+  .faculty .faculty-list {
+    padding-top: 0;
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "a": "stardust/replica/gates/wide-2560/online-degrees-classes-introduction-to-communication/origin.png",
+  "b": "stardust/replica/gates/wide-2560/online-degrees-classes-introduction-to-communication/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7554,
+    "mode": "overlap"
+  },
+  "heightDelta": -15,
+  "differingPixels": 485149,
+  "pct": 2.51,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/online-degrees-classes-introduction-to-communication/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 5.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 10.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 9.1
+    },
+    {
+      "y0": 7500,
+      "y1": 7554,
+      "pct": 10.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.26,
+    "differingPixels": 50969,
+    "compared": {
+      "width": 2560,
+      "height": 7570,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4216,
+        "shift": 16,
+        "cumulative": 16
+      },
+      {
+        "y": 7553,
+        "shift": -1,
+        "cumulative": 15
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 17,
+    "insertedRows": 16,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.1,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 7500,
+        "y1": 7554,
+        "pct": 1.9,
+        "unaligned": 10.6
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/online-degrees-classes-introduction-to-communication/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 76,
+    "totalShift": 17,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-communication",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes/introduction-to-communication",
+      "source": "https://www.snhu.edu/online-degrees/classes/introduction-to-communication",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "6a3c97863cd10baf",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "e6743ec81c178f8e",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "42287a8c2c43d6f3",
+      "instruments": "5014c7b0f991df80",
+      "page content": "10fa54b208a0140c",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block costs": "64e345b76182db36",
+      "block grid": "3333536889b90f25",
+      "block inner-nav": "76e6ddb0660caedb",
+      "block masthead": "aed56c94e55f82ac",
+      "block page-title": "cb4eb93ed3e74f8f",
+      "block stats": "eecc2123f26bf0b2",
+      "block teasers": "0bc05318ac1c5a73",
+      "block testimonials": "aad02dff5965554a",
+      "block vtabs": "258d12adeeeecd64"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 168,
+          "controls": 65,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 16,
+          "within": 37,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T21:24:23.272Z"
+  }
+}

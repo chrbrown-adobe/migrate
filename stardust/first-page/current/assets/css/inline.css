@@ -1,0 +1,334 @@
+
+    @font-face {
+        font-family: "Inter-fallback";
+        size-adjust: 107.00%;
+        ascent-override: 90%;
+        src: local("Arial");
+    }
+    body {
+        font-family: Inter, Inter-fallback, sans-serif;
+    }
+
+/* --- */
+
+/* --- */
+
+    /* Hide the Salesforce chat buttons */
+    .embeddedMessagingConversationButton {
+        visibility: hidden;
+    }
+
+    /* Make the Chatbot div a floating window and style it according to Figma */
+    #chatbot-popup {
+        z-index: 99999;
+        position: fixed;
+        bottom: 13px;
+        right: 13px;
+        border: 1px solid #ccc;
+        background-color: #fff;
+        box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.14),
+            0px 3px 4px 0px rgba(0, 0, 0, 0.12),
+            0px 1px 5px 0px rgba(0, 0, 0, 0.2);
+        border-radius: 8px;
+        height: 650px;
+        width: 480px;
+    }
+
+    @media only screen and (max-width: 574px) {
+        #chatbot-popup {
+            width: calc(100% - 30px);
+            height: calc(100% - 25px);
+            right: 0;
+            margin: 0 15px;
+        }
+    }
+
+
+    /* Add height to the window for the chat text input */
+    #webchat {
+        height: calc(100% - 60px);
+    }
+
+    /* Style the header of the Chatbot window */
+    #chatbot-header {
+        background-color: #004274;
+        color: #F5F5F5;
+        padding: 16px;
+        font-size: 20px;
+        line-height: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: inherit;
+        border-top-right-radius: 8px;
+        border-top-left-radius: 8px;
+    }
+
+    /* Style the close button */
+    #close-button {
+        cursor: pointer;
+    }
+
+    /* Style the open chat button */
+    #open-ai-chat {
+        z-index: 101;
+        position: fixed;
+        bottom: 2rem;
+        right: 1.8rem;
+        background-color: #004274;
+        border-radius: 100px;
+        color: #F5F5F5;
+        border: 2px solid #f5f5f5;
+        height: 49px;
+        width: 120px;
+        cursor: pointer;
+        align-items: center;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 1rem;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 10px;
+        display: none;
+        /* Hide the button until the chat is ready */
+    }
+
+    #open-ai-chat .chat-bubble-icon {
+        background-image: url("data:image/svg+xml,%3Csvg width='18' height='19' viewBox='0 0 18 19' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M18 9.00002C18.0034 10.3199 17.695 11.6219 17.1 12.8C16.3944 14.2118 15.3097 15.3992 13.9674 16.2293C12.6251 17.0594 11.0782 17.4994 9.49998 17.5C8.18012 17.5034 6.8781 17.1951 5.69999 16.6L0 18.5L1.9 12.8C1.30493 11.6219 0.996557 10.3199 0.999998 9.00002C1.00061 7.42177 1.44061 5.87487 2.27072 4.53257C3.10082 3.19027 4.28825 2.10559 5.69999 1.40003C6.8781 0.804959 8.18012 0.496587 9.49998 0.500028H9.99998C12.0843 0.61502 14.053 1.49479 15.5291 2.97088C17.0052 4.44698 17.885 6.41567 18 8.50002V9.00002Z' fill='%23F5F5F5'/%3E%3Cg clip-path='url(%23clip0_756_7148)'%3E%3Crect x='4.5' y='8' width='2' height='2' rx='1' fill='%23004274'/%3E%3Crect x='8.5' y='8' width='2' height='2' rx='1' fill='%23004274'/%3E%3Crect x='12.5' y='8' width='2' height='2' rx='1' fill='%23004274'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_756_7148'%3E%3Crect width='10' height='2' fill='white' transform='translate(4.5 8)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        display: flex;
+        width: 26px;
+        height: 24px;
+    }
+
+    /* Style the open chat button on hover */
+    #open-ai-chat:hover,
+    #open-ai-chat:active {
+        background-color: #00244E;
+    }
+
+    /* Style the open chat button on focus */
+    #open-ai-chat:focus {
+        outline: 3px solid #00244E;
+        box-shadow: 0 0 0 5px #f5f5f5;
+    }
+
+    /* Top padding for the first default AI chat message */
+    .webchat__basic-transcript__activity:first-child {
+        padding-top: 16px !important;
+    }
+
+    /* Hide the status/time message below the chat bubbles */
+    .webchat__stacked-layout__status {
+        display: none !important;
+    }
+
+    /* Start of removing/modifying default exterior spacing around the chat bubbles */
+    #webchat section article {
+        margin-top: 0 !important;
+    }
+
+    .webchat__stacked-layout__attachment-row {
+        margin-top: 16px !important;
+    }
+
+    .webchat__stacked-layout {
+        margin-left: 16px !important;
+        margin-right: 16px !important;
+    }
+
+    .webchat__basic-transcript__activity {
+        padding-top: 0 !important;
+    }
+
+    .webchat__basic-transcript__activity-active-descendant {
+        padding-bottom: 0 !important;
+    }
+
+    .webchat__basic-transcript__activity-body:not(:empty) {
+        padding-bottom: 0 !important;
+    }
+
+    .webchat__bubble--from-user {
+        margin-top: 42px !important;
+        margin-bottom: 42px !important;
+    }
+
+    /* End of removing/modifying default exterior spacing around the chat bubbles */
+
+    /* Width and bottom padding of the chat bubbles */
+    .webchat__stacked-layout__content {
+        width: 85%;
+        flex: none !important;
+    }
+
+    /* Font and interior spacing of the chat bubbles */
+    .webchat__text-content {
+        font-family: inherit !important;
+        color: #474747;
+        padding: 16px !important;
+    }
+
+    #webchat section article strong {
+        font-weight: 700 !important;
+        color: #1A1A1A;
+        font-size: 16px;
+    }
+
+    /* Background color and border of the AI chat bubbles */
+    .webchat__bubble:not(.webchat__bubble--from-user) .webchat__bubble__content {
+        border-radius: 0 12px 12px 12px !important;
+        border-width: 0 !important;
+        background-color: #F5F5F5 !important;
+    }
+
+    /* Start SNHU Virtual Assistant label */
+    .webchat__stacked-layout__main {
+        flex-wrap: wrap !important
+    }
+
+    .webchat__stacked-layout__avatar-gutter {
+        width: 100% !important;
+    }
+
+    .webchat__defaultAvatar {
+        border-radius: 0 !important;
+        height: 20px !important;
+        width: 100% !important;
+    }
+
+    .webchat__initialsAvatar:not(.webchat__initialsAvatar--fromUser) {
+        background-color: transparent !important;
+    }
+
+    .webchat__initialsAvatar {
+        color: inherit !important;
+        font-family: 'OpenSans', 'Inter' !important;
+        -webkit-box-pack: center !important;
+        justify-content: left !important;
+        width: 100% !important;
+        height: inherit !important;
+        font-size: 12.8px !important;
+    }
+
+    /* End SNHU Virtual Assistant */
+
+    .webchat__bubble--hide-nub .webchat__bubble__nub-pad {
+        width: 0 !important;
+    }
+
+    /* Horizontal separator between chat bubbles */
+    .ac-container.ac-adaptiveCard {
+        padding: 16px !important;
+    }
+
+    /* Background color and border of the user chat bubbles */
+    .webchat__bubble--from-user .webchat__bubble__content {
+        border-radius: 12px 12px 0 12px !important;
+        border-width: 0 !important;
+        background-color: #E6F1F7 !important;
+    }
+
+    /* Start button styles in the AI chat bubbles */
+    .ac-pushButton,
+    .webchat__suggested-action {
+        color: #fff !important;
+        background-color: #0069A7 !important;
+        border-radius: 50rem !important;
+        padding: 12px 32px !important;
+        font-family: 'OpenSans', 'Inter' !important;
+        font-weight: 640 !important;
+        border: 2px solid #0069A7;
+        font-size: 16px;
+        line-height: 1.2;
+
+        div {
+            white-space: pre-wrap !important;
+        }
+    }
+
+    #webchat section article .ac-pushButton:hover,
+    .webchat__suggested-action:hover {
+        color: #fff !important;
+        background-color: #1a5282 !important;
+        border-color: #1a5282 !important;
+    }
+
+    .ac-pushButton[aria-pressed="true"] {
+        color: #fff !important;
+        background-color: #1a5282 !important;
+        border-color: #1a5282 !important;
+    }
+
+    .webchat__suggested-actions__flow-box {
+        padding-left: 16px !important;
+    }
+
+    /* End button styles in the AI chat bubbles */
+
+    /* Link styles in the AI chat bubbles */
+    #webchat section article a {
+        text-decoration: underline solid 2px !important;
+    }
+
+    /* List styles in the AI chat bubbles */
+    #webchat section article ul {
+        list-style-type: disc;
+
+        li {
+            margin-bottom: .5rem;
+            line-height: 1.5;
+            overflow-wrap: break-word;
+        }
+    }
+
+    /* Reference list styles in the AI chat bubbles */
+    .webchat__link-definitions__list-item-box {
+        border: none !important;
+        background-color: transparent !important;
+    }
+
+    .webchat__link-definitions__badge {
+        border: none !important;
+        background: transparent !important;
+        font-size: 12.8px !important;
+        font-family: 'OpenSans', 'Inter' !important;
+        color: rgba(0, 0, 0, 0.55) !important;
+        font-weight: 700 !important;
+        margin: 0 !important;
+    }
+
+    .webchat__link-definitions__list-item-text {
+        text-wrap: auto !important;
+    }
+
+    .webchat__link-definitions__header::before {
+        content: 'References:';
+        font-family: 'OpenSans', 'Inter' !important;
+        color: rgba(0, 0, 0, 0.55) !important;
+    }
+
+    .webchat__link-definitions__header-text {
+        visibility: hidden !important;
+        order: 1 !important;
+    }
+
+    /* Style the chat input box */
+    .webchat__send-box__main {
+        margin: 6px 16px 6px 16px;
+        border: 1px solid #B3B3B3 !important;
+        border-radius: 8px;
+    }
+
+    .webchat__send-box-text-box__input:not(:disabled):not([aria-disabled="true"]) {
+        font-family: 'Inter', 'OpenSans';
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.2;
+        color: #474747 !important;
+    }
+
+    /* Style the chat send button */
+    .webchat__icon-button__shade {
+        background-color: none;
+    }

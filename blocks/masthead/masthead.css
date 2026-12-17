@@ -1,0 +1,156 @@
+/* masthead (program template): photo + program-facts card */
+main > .section.masthead-container {
+  padding: 0;
+}
+
+main > .section.masthead-container > .masthead-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.masthead {
+  position: relative;
+  overflow: hidden;
+}
+
+.masthead .masthead-image img {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.masthead .masthead-inner {
+  padding: 0 var(--gutter);
+}
+
+.masthead .masthead-info {
+  padding: 1.625rem 1rem;
+  background: #fff;
+  color: var(--inkblue);
+  text-align: center;
+}
+
+.masthead .masthead-info p {
+  margin: 0;
+}
+
+.masthead .masthead-fact + .masthead-fact {
+  padding-top: 1rem;
+}
+
+.masthead .masthead-value {
+  font-size: var(--fs-display-4);
+  font-weight: 640;
+  line-height: 1.25;
+}
+
+.masthead .masthead-ctas {
+  padding-top: 1.625rem;
+}
+
+.masthead .masthead-ctas a.button {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.masthead .masthead-ctas a.button.secondary {
+  border: 2px solid var(--brightblue);
+  background: transparent;
+  color: var(--brightblue);
+}
+
+.masthead .masthead-ctas a.button.secondary:hover {
+  background-color: var(--brightblue);
+  color: #fff;
+}
+
+@media (width >= 992px) {
+  .masthead .masthead-image img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  .masthead .masthead-inner {
+    position: relative;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .masthead .masthead-info {
+    width: 380px;
+    margin: 4.25rem 0;
+    padding: 2.625rem 1.625rem;
+    border-radius: 0.5rem;
+    box-shadow: 2px 2px 6px 0 rgb(255 255 255 / 12%);
+  }
+
+  .masthead .masthead-fact + .masthead-fact {
+    padding-top: 1.625rem;
+  }
+
+  .masthead .masthead-ctas {
+    padding-top: 2.625rem;
+  }
+
+  .masthead .masthead-ctas .button-wrapper:last-child a.button {
+    margin-bottom: 0;
+  }
+}
+
+/* variant `cover` (classic template, static pages; stardust/prototypes/admission-online.css .masthead--cover):
+   an image-only band — the photo covers a box of min-height 30vh, 40vh from 768px */
+.masthead.cover {
+  min-height: 30vh;
+  background-color: var(--gray);
+}
+
+.masthead.cover .masthead-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+.masthead.cover .masthead-inner {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .masthead.cover {
+    min-height: 40vh;
+  }
+}
+
+/* variant `cover title` (classic template, static siblings; www screen.min.css .masthead-c
+   .overlay): the page title centred over the cover image on a navy 66% scrim, white */
+.masthead.cover.title .masthead-title {
+  display: flex;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgb(10 51 112 / 66%);
+  text-align: center;
+}
+
+.masthead.cover.title .masthead-title h1 {
+  margin: 1rem 0 0;
+  color: #fff;
+}
+
+.masthead.cover.title .masthead-title h1 em {
+  font-family: var(--font);
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 400;
+}

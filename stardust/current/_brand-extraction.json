@@ -1,0 +1,1340 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-15T16:53:36.255Z",
+    "track": "site-scope",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json (100 live Playwright records)",
+      "stardust/current/pages/*.html (rendered DOM sidecars)",
+      "https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-desktop-header.svg",
+      "https://www.snhu.edu/favicon.ico"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.10.0",
+    "notes": [
+      "Palette roles assigned from census roles + the site's own CSS custom properties (--inkblue, --blue, --goldenyellow, --brightblue, --gray, --paleblue, --veniceblue).",
+      "Content-cap sizing model not re-probed here: Track A wrote stardust/first-page/sizing.json (containerMaxWidth 1140px, fluid shell) for the home page; replica owns stardust/replica/sizing.json."
+    ]
+  },
+  "site": {
+    "name": "Southern New Hampshire University",
+    "shortName": "SNHU",
+    "tagline": "Flexible and affordable, SNHU offers over 200 career-focused programs to more than 200,000 learners online and on our 300-acre NH campus.",
+    "originUrl": "https://www.snhu.edu"
+  },
+  "origins": [
+    {
+      "origin": "https://www.snhu.edu",
+      "role": "primary",
+      "pages": 100,
+      "contributes": [
+        "palette",
+        "type",
+        "motifs",
+        "voice",
+        "logo",
+        "favicon",
+        "systemComponents"
+      ]
+    }
+  ],
+  "logo": {
+    "path": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsic": "260x72",
+    "source": "header img.desktopLogoImg",
+    "sourceUrl": "https://www.snhu.edu/-/media/images/logos/snhu-logos/snhu-desktop-header.svg",
+    "variantsCaptured": [
+      "desktop header SVG"
+    ],
+    "variantsNotCaptured": [
+      "mobile header SVG (snhu-mobile-header.svg, seen in DOM)",
+      "inverted/monochrome footer mark"
+    ],
+    "sourceSelector": "header img.desktopLogoImg",
+    "alt": "Southern New Hampshire University"
+  },
+  "favicon": {
+    "path": "stardust/current/assets/favicon.ico",
+    "sourceUrl": "https://www.snhu.edu/favicon.ico",
+    "notes": "no <link rel=icon> in the DOM; crawler probe reported /favicon.ico unreachable, a later direct fetch returned 200 image/x-icon (15086 bytes)"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 2123,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "body",
+        "#menu > ul > li:nth-of-type(1) > a",
+        "#menu > ul > li:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "program-finder",
+        "online-degrees-bachelors",
+        "online-degrees"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/program-finder",
+          "selector": "body",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors",
+          "selector": "#menu > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees",
+          "selector": "#menu > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "cssCustomProperty": "--white"
+    },
+    {
+      "role": "text-primary",
+      "value": "#000000b8",
+      "occurrences": 2573,
+      "usedAs": [
+        "text"
+      ],
+      "sourceSelectors": [
+        "#main-content > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > p",
+        "#main-content > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > p:nth-of-type(1)",
+        "#main-content > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > p"
+      ],
+      "sources": [
+        "online-degrees-bachelors-bs-in-business-administration",
+        "online-degrees-masters-med-in-curriculum-and-instruction",
+        "online-degrees-masters-ms-in-organizational-leadership"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "#main-content > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+          "selector": "#main-content > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > p:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/masters/ms-in-organizational-leadership",
+          "selector": "#main-content > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > p",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "heading",
+      "value": "#0a3370",
+      "occurrences": 2770,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "sourceSelectors": [
+        "header > div:nth-of-type(1) > div > a",
+        "div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > h3 > div",
+        "header > div:nth-of-type(1) > div > a"
+      ],
+      "sources": [
+        "online-degrees",
+        "consumer-information",
+        "online-degrees-bachelors-bs-in-business-administration"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/online-degrees",
+          "selector": "header > div:nth-of-type(1) > div > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/consumer-information",
+          "selector": "div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > h3 > div",
+          "prop": "button-text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "header > div:nth-of-type(1) > div > a",
+          "prop": "text"
+        }
+      ],
+      "cssCustomProperty": "--blue"
+    },
+    {
+      "role": "primary",
+      "value": "#fdb913",
+      "occurrences": 952,
+      "usedAs": [
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "header > div:nth-of-type(1) > div > a",
+        "div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > a",
+        "div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > a"
+      ],
+      "sources": [
+        "online-degrees-bachelors-bs-in-business-administration"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "header > div:nth-of-type(1) > div > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > a",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > a",
+          "prop": "button-background"
+        }
+      ],
+      "cssCustomProperty": "--goldenyellow"
+    },
+    {
+      "role": "link",
+      "value": "#2066a2",
+      "occurrences": 5801,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "sourceSelectors": [
+        "div > div:nth-of-type(2) > div > table > tbody:nth-of-type(1) > tr > td:nth-of-type(2) > a",
+        "div > div:nth-of-type(2) > div > table > tbody:nth-of-type(1) > tr > td:nth-of-type(2) > a",
+        "nav > ol > li > a"
+      ],
+      "sources": [
+        "program-finder",
+        "online-degrees-business"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/program-finder",
+          "selector": "div > div:nth-of-type(2) > div > table > tbody:nth-of-type(1) > tr > td:nth-of-type(2) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/program-finder",
+          "selector": "div > div:nth-of-type(2) > div > table > tbody:nth-of-type(1) > tr > td:nth-of-type(2) > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/business",
+          "selector": "nav > ol > li > a",
+          "prop": "text"
+        }
+      ],
+      "cssCustomProperty": "--brightblue (--primary)"
+    },
+    {
+      "role": "ink",
+      "value": "#00244e",
+      "occurrences": 2120,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "nav > div > ul > li:nth-of-type(1) > a",
+        "nav > div > ul > li:nth-of-type(1) > a",
+        "nav > div > ul > li:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "online-degrees-masters-med-in-curriculum-and-instruction",
+        "online-degrees-bachelors-bs-in-business-administration",
+        "online-degrees-bachelors-bs-in-health-science"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+          "selector": "nav > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "nav > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+          "selector": "nav > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "cssCustomProperty": "--inkblue"
+    },
+    {
+      "role": "surface",
+      "value": "#efefef",
+      "occurrences": 688,
+      "usedAs": [
+        "background"
+      ],
+      "sourceSelectors": [
+        "#main-content > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1)",
+        "#main-content > div:nth-of-type(5) > div > div > div:nth-of-type(1) > div > p:nth-of-type(1)",
+        "#main-content > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "online-degrees",
+        "online-degrees-bachelors-bs-in-business-administration",
+        "online-degrees-bachelors"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/online-degrees",
+          "selector": "#main-content > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "#main-content > div:nth-of-type(5) > div > div > div:nth-of-type(1) > div > p:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors",
+          "selector": "#main-content > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1)",
+          "prop": "background"
+        }
+      ],
+      "cssCustomProperty": "--gray"
+    },
+    {
+      "role": "surface-pale",
+      "value": "#e6f1fa",
+      "occurrences": 0,
+      "usedAs": [
+        "background"
+      ],
+      "sourceSelectors": [],
+      "sources": [],
+      "citations": [],
+      "cssCustomProperty": "--paleblue",
+      "notes": "declared as a CSS custom property on every page; computed census weight below the aggregate cut"
+    },
+    {
+      "role": "accent-blue",
+      "value": "#0b589f",
+      "occurrences": 41,
+      "usedAs": [
+        "text",
+        "border"
+      ],
+      "sourceSelectors": [
+        "#CurriculumTabs-tab-0",
+        "#CurriculumTabs-tab-0",
+        "#CurriculumTabs-tab-0"
+      ],
+      "sources": [
+        "online-degrees-bachelors-bs-in-business-administration",
+        "online-degrees-bachelors-bs-in-health-science",
+        "online-degrees-masters-med-in-curriculum-and-instruction"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "#CurriculumTabs-tab-0",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+          "selector": "#CurriculumTabs-tab-0",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+          "selector": "#CurriculumTabs-tab-0",
+          "prop": "border"
+        }
+      ],
+      "cssCustomProperty": "--veniceblue"
+    },
+    {
+      "role": "footer-gray",
+      "value": "#727577",
+      "occurrences": 105,
+      "usedAs": [
+        "background"
+      ],
+      "sourceSelectors": [
+        "footer > div:nth-of-type(3)",
+        "footer > div:nth-of-type(3)",
+        "footer > div:nth-of-type(3)"
+      ],
+      "sources": [
+        "index",
+        "online-degrees-bachelors-bs-in-business-administration",
+        "online-degrees-bachelors-bs-in-health-science"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/",
+          "selector": "footer > div:nth-of-type(3)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+          "selector": "footer > div:nth-of-type(3)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+          "selector": "footer > div:nth-of-type(3)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#c3c6ca",
+      "occurrences": 123,
+      "usedAs": [
+        "border"
+      ],
+      "sourceSelectors": [
+        "#inqAppModality",
+        "#sideInqFirstName",
+        "#main-content > div > div > div > div > div > div:nth-of-type(2)"
+      ],
+      "sources": [
+        "admission-request-information",
+        "student-experience-military-student-experience",
+        "online-degrees-classes-ai-training-course"
+      ],
+      "citations": [
+        {
+          "url": "https://www.snhu.edu/admission/request-information",
+          "selector": "#inqAppModality",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.snhu.edu/student-experience/military-student-experience",
+          "selector": "#sideInqFirstName",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.snhu.edu/online-degrees/classes/ai-training-course",
+          "selector": "#main-content > div > div > div > div > div > div:nth-of-type(2)",
+          "prop": "border"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Oswald",
+      "stack": "Oswald, sans-serif",
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "48.83px",
+          "fontWeight": 640,
+          "count": 26
+        },
+        "h2": {
+          "fontSize": "39.06px",
+          "fontWeight": 640,
+          "count": 276
+        },
+        "h3": {
+          "fontSize": "31.25px",
+          "fontWeight": 640,
+          "count": 123
+        },
+        "h4": {
+          "fontSize": "26px",
+          "fontWeight": 500,
+          "count": 19
+        },
+        "h5": {
+          "fontSize": "20px",
+          "fontWeight": 640,
+          "count": 4
+        }
+      },
+      "notes": "Oswald on display headings (813 measurements); Inter also carries 706 heading measurements (card/section titles)"
+    },
+    "bodyFamily": {
+      "name": "OpenSans",
+      "stack": "OpenSans, Inter, Inter-fallback, sans-serif",
+      "sizes": [
+        "16px"
+      ],
+      "weights": [
+        400
+      ]
+    },
+    "families": [
+      {
+        "family": "OpenSans",
+        "count": 1684,
+        "headings": 441,
+        "text": 672,
+        "buttons": 571
+      },
+      {
+        "family": "Inter",
+        "count": 1387,
+        "headings": 706,
+        "text": 312,
+        "buttons": 369
+      },
+      {
+        "family": "Oswald",
+        "count": 813,
+        "headings": 813,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "family": "sans-serif",
+        "count": 1,
+        "headings": 0,
+        "text": 0,
+        "buttons": 1
+      }
+    ],
+    "sizes": [
+      {
+        "px": 48.83,
+        "count": 26,
+        "headings": 26,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 39.06,
+        "count": 280,
+        "headings": 280,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 32,
+        "count": 74,
+        "headings": 74,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 31.25,
+        "count": 157,
+        "headings": 157,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 30,
+        "count": 338,
+        "headings": 338,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 28,
+        "count": 166,
+        "headings": 166,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 26,
+        "count": 20,
+        "headings": 20,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 25,
+        "count": 12,
+        "headings": 12,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 22,
+        "count": 215,
+        "headings": 215,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 119,
+        "headings": 86,
+        "text": 0,
+        "buttons": 33
+      },
+      {
+        "px": 16,
+        "count": 2472,
+        "headings": 586,
+        "text": 978,
+        "buttons": 908
+      },
+      {
+        "px": 14,
+        "count": 6,
+        "headings": 0,
+        "text": 6,
+        "buttons": 0
+      }
+    ],
+    "scaleAudit": {
+      "kind": "modular",
+      "name": "major third (1.25)",
+      "basis": "h1 48.83 / h2 39.06 / h3 31.25 / body 25 → 20 → 16: 16×1.25^n",
+      "offScale": [
+        32,
+        30,
+        28,
+        26,
+        22
+      ],
+      "notes": "Census sizes 48.83/39.06/31.25/25/20/16 form a 1.25 ratio; 32/30/28/26/22 also appear (card/section titles) off the scale"
+    },
+    "source": "_computed-styles.json#aggregate.type"
+  },
+  "spacing": {
+    "notes": "no spacing census instrument output; section bands use .pb-spacing-4 / .pt-spacing-4 utility classes (Bootstrap-derived spacing utilities); container max 1140px per stardust/first-page/sizing.json",
+    "containerMaxWidth": "1140px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "8px",
+      "secondary": "3px",
+      "pill": "100px",
+      "mode": "800px",
+      "occurrences": [
+        {
+          "value": "800px",
+          "count": 817
+        },
+        {
+          "value": "3px",
+          "count": 168
+        },
+        {
+          "value": "8px",
+          "count": 164
+        },
+        {
+          "value": "100px",
+          "count": 98
+        },
+        {
+          "value": "6px",
+          "count": 88
+        },
+        {
+          "value": "0px 6px",
+          "count": 82
+        },
+        {
+          "value": "5px 5px 0px 0px",
+          "count": 82
+        },
+        {
+          "value": "50%",
+          "count": 29
+        },
+        {
+          "value": "2px",
+          "count": 1
+        },
+        {
+          "value": "36px 0px",
+          "count": 1
+        },
+        {
+          "value": "4px",
+          "count": 1
+        }
+      ],
+      "notes": "800px is the cross-page count mode (pill-shaped buttons render with 800px); 8px is the area mode (cards). Home-only and cross-page agree."
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.07) 1px 1px 0px 0px inset, rgba(0, 0, 0, 0.07) -1px -1px 0px 0px inset",
+        "count": 121,
+        "uses": "inset-hairline",
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/about-us",
+            "selector": "#main-content > div > div > div > div > div > div:nth-of-type(3) > div"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us/accreditations",
+            "selector": "#main-content > div > div > div > div > div > div:nth-of-type(5) > div"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us/accreditations",
+            "selector": "div > div > div > div:nth-of-type(7) > div:nth-of-type(2) > div:nth-of-type(1) > div > div"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.12) 0px 2px 4px 0px",
+        "count": 100,
+        "uses": "card",
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "header"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us",
+            "selector": "header"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us/accessibility",
+            "selector": "header"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.24) 0px 1px 2px 0px, rgba(0, 0, 0, 0.12) 0px 1px 3px 0px",
+        "count": 82,
+        "uses": "raised",
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "#main-content > div:nth-of-type(7) > div > div > div:nth-of-type(2) > div > article:nth-of-type(1)"
+          },
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "#main-content > div:nth-of-type(7) > div > div > div:nth-of-type(2) > div > article:nth-of-type(2)"
+          },
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "#main-content > div:nth-of-type(7) > div > div > div:nth-of-type(2) > div > article:nth-of-type(3)"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgb(245, 245, 245) 0px, rgb(255, 255, 255) 100%)",
+        "count": 100,
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "header"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us",
+            "selector": "header"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us/accessibility",
+            "selector": "header"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(245, 245, 245) 35%)",
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+            "selector": "div:nth-of-type(9) > div > div:nth-of-type(2) > div > section > div > div > div:nth-of-type(9)"
+          },
+          {
+            "url": "https://www.snhu.edu/online-degrees/bachelors/bs-in-health-science",
+            "selector": "div:nth-of-type(9) > div > div:nth-of-type(2) > div > section > div > div > div:nth-of-type(9)"
+          },
+          {
+            "url": "https://www.snhu.edu/online-degrees/masters/med-in-curriculum-and-instruction",
+            "selector": "div:nth-of-type(9) > div > div:nth-of-type(2) > div > section > div > div > div:nth-of-type(9)"
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      "masthead (photo hero with ink-blue text panel)",
+      "pill CTA (golden-yellow Apply / outline Request Info)",
+      "card-deck",
+      "card-group",
+      "accordion FAQ",
+      "vertical tabs (curriculum)",
+      "inner anchor navbar",
+      "article teaser",
+      "accreditation logo strip",
+      "color-block card",
+      "band backgrounds: white / gray / gentlegrey / paleblue / inkblue"
+    ],
+    "source": "_computed-styles.json#aggregate.motifs"
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#fdb913",
+        "color": "#00244e",
+        "borderRadius": "800px",
+        "hover": "#fdcb54"
+      },
+      "secondary": {
+        "background": "transparent",
+        "color": "#2066a2",
+        "borderRadius": "800px",
+        "hover": "#2066a2 fill, white text"
+      },
+      "overlay": {
+        "background": "#00244e99",
+        "hover": "#00244ecc"
+      }
+    },
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "8px",
+      "boxShadow": "rgba(0, 0, 0, 0.12) 0px 2px 4px 0px"
+    },
+    "inputs": {
+      "borderRadius": "3px",
+      "borderColor": "#c3c6ca"
+    },
+    "hover": [
+      {
+        "kind": "button",
+        "count": 99,
+        "from": {
+          "backgroundColor": "rgba(0, 36, 78, 0.6)",
+          "boxShadow": "none"
+        },
+        "to": {
+          "backgroundColor": "rgba(0, 36, 78, 0.8)",
+          "boxShadow": "rgba(0, 36, 78, 0.25) 0px 0px 0px 2px"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "header > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > button"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us",
+            "selector": "header > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > button"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 63,
+        "from": {
+          "backgroundColor": "rgb(253, 185, 19)",
+          "borderColor": "rgb(253, 185, 19)"
+        },
+        "to": {
+          "backgroundColor": "rgb(253, 203, 84)",
+          "borderColor": "rgb(253, 203, 84)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > a"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us",
+            "selector": "div > div > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 32,
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        "to": {
+          "backgroundColor": "rgb(239, 239, 239)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/about-us/accreditations",
+            "selector": "div > div > div > div:nth-of-type(10) > div > div:nth-of-type(1) > h3 > div"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us/ai-at-snhu",
+            "selector": "div > div > div > div:nth-of-type(4) > div > div:nth-of-type(5) > h3 > div"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 27,
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(32, 102, 162)"
+        },
+        "to": {
+          "backgroundColor": "rgb(32, 102, 162)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/about-us/newsroom",
+            "selector": "#main-content > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+          },
+          {
+            "url": "https://www.snhu.edu/admission/transferring-credits/finish-your-degree",
+            "selector": "#main-content > div > div > div > div > div > div:nth-of-type(2) > a:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 9,
+        "from": {
+          "backgroundColor": "rgb(32, 102, 162)",
+          "borderColor": "rgb(32, 102, 162)"
+        },
+        "to": {
+          "backgroundColor": "rgb(26, 82, 130)",
+          "borderColor": "rgb(26, 82, 130)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/about-us/contact-us",
+            "selector": "div > div > div > div > div > div > div > a"
+          },
+          {
+            "url": "https://www.snhu.edu/about-us/diversity-and-inclusion",
+            "selector": "div:nth-of-type(4) > div > div > div > div > div > div > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 6,
+        "from": {
+          "backgroundColor": "rgb(32, 102, 162)",
+          "borderColor": "rgb(32, 102, 162)"
+        },
+        "to": {
+          "backgroundColor": "rgb(26, 82, 130)",
+          "borderColor": "rgb(24, 75, 119)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/admission/apply-now",
+            "selector": "div > div > div > div > div:nth-of-type(2) > div > div > a"
+          },
+          {
+            "url": "https://www.snhu.edu/admission/transferring-credits",
+            "selector": "div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div > a"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 1,
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)"
+        },
+        "to": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(0, 66, 116)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "count": 1,
+        "from": {
+          "color": "rgb(10, 51, 112)",
+          "borderColor": "rgb(10, 51, 112) rgb(10, 51, 112) rgba(0, 0, 0, 0.07)"
+        },
+        "to": {
+          "color": "rgba(0, 0, 0, 0.55)",
+          "borderColor": "rgba(0, 0, 0, 0.55) rgba(0, 0, 0, 0.55) rgba(0, 0, 0, 0.07)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/about-us/ai-at-snhu",
+            "selector": "div > div > div > div:nth-of-type(5) > div > div:nth-of-type(1) > h3 > div"
+          }
+        ]
+      },
+      {
+        "kind": "link",
+        "count": 1,
+        "from": {
+          "color": "rgb(0, 36, 78)"
+        },
+        "to": {
+          "color": "rgb(0, 1, 2)"
+        },
+        "sources": [
+          {
+            "url": "https://www.snhu.edu/",
+            "selector": "div:nth-of-type(7) > div > div > div:nth-of-type(2) > div > article:nth-of-type(1) > h2 > a"
+          }
+        ]
+      }
+    ]
+  },
+  "systemComponents": [
+    {
+      "kind": "header",
+      "occurrences": 99,
+      "selector": "header",
+      "ctaLabels": [
+        "Request Info",
+        "Apply Now",
+        "SNHU Campus",
+        "Academic Programs",
+        "Admission",
+        "Tuition & Financial Aid",
+        "About SNHU",
+        "my.SNHU Login"
+      ],
+      "notes": "mega-menu header on 99/100 pages; admission-request-information carries a reduced funnel header (logo + phone)"
+    },
+    {
+      "kind": "footer",
+      "occurrences": 96,
+      "selector": "footer",
+      "ctaLabels": [
+        "Academic Catalogs",
+        "University Store",
+        "Admission Portal Login",
+        "Athletics",
+        "International",
+        "Employment",
+        "Library",
+        "Contact Us",
+        "Consumer Information",
+        "Site Map",
+        "Privacy Policy",
+        "Accessibility at SNHU",
+        "SMS Terms & Conditions"
+      ]
+    },
+    {
+      "kind": "breadcrumb",
+      "occurrences": 85,
+      "selector": ".breadcrumb"
+    },
+    {
+      "kind": "sidebar",
+      "occurrences": 66,
+      "selector": "#main-content aside.col-lg-3",
+      "notes": "right-rail program finder / request-info / related links"
+    },
+    {
+      "kind": "virtual-assistant",
+      "occurrences": 98,
+      "selector": "#open-ai-chat",
+      "ctaLabels": [
+        "Virtual Assistant"
+      ]
+    }
+  ],
+  "iconFont": {
+    "families": [
+      "FontAwesome",
+      "Material Icons"
+    ],
+    "glyphs": [],
+    "notes": "FontAwesome and Material Icons detected by the census; no class→codepoint table captured"
+  },
+  "voice": {
+    "heroHeadline": "Get your degree, your way",
+    "tagline": "At Southern New Hampshire University, we believe there are no limits to what you can do, what you can be, or what you can achieve. This is a university that goes the extra mile - so you can too.",
+    "firstParagraph": "Flexible and affordable, SNHU offers over 200 career-focused programs to more than 200,000 learners online and on our 300-acre NH campus.",
+    "ctaSamples": [
+      "Request Info",
+      "Apply Now",
+      "Find Program"
+    ],
+    "linkList": [
+      "Online Degrees",
+      "Academic Programs",
+      "Tuition & Financial Aid",
+      "Admission",
+      "About SNHU"
+    ],
+    "heroImage": {
+      "url": "https://www.snhu.edu/-/media/images/testing/deg-homepage-masthead.jpg?h=1000&iar=0&w=2350&hash=C14FE276FC378086269F853AEC2461D1",
+      "alt": "A Collage of SNHU students",
+      "page": "index",
+      "resolvedBy": "largest raster in the home masthead-hero"
+    },
+    "heroMedium": null
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "Skip to main content",
+        "pages": 100
+      },
+      {
+        "label": "Request Info",
+        "pages": 99
+      },
+      {
+        "label": "Apply Now",
+        "pages": 99
+      },
+      {
+        "label": "SNHU Campus",
+        "pages": 99
+      },
+      {
+        "label": "Academic Programs",
+        "pages": 99
+      },
+      {
+        "label": "Admission",
+        "pages": 99
+      },
+      {
+        "label": "Tuition & Financial Aid",
+        "pages": 99
+      },
+      {
+        "label": "About SNHU",
+        "pages": 99
+      },
+      {
+        "label": "Virtual Assistant",
+        "pages": 98
+      },
+      {
+        "label": "my.SNHU Login",
+        "pages": 96
+      },
+      {
+        "label": "Academic Catalogs",
+        "pages": 96
+      },
+      {
+        "label": "University Store",
+        "pages": 96
+      },
+      {
+        "label": "Admission Portal Login",
+        "pages": 96
+      },
+      {
+        "label": "Athletics",
+        "pages": 96
+      },
+      {
+        "label": "International",
+        "pages": 96
+      },
+      {
+        "label": "Employment",
+        "pages": 96
+      },
+      {
+        "label": "Library",
+        "pages": 96
+      },
+      {
+        "label": "Contact Us",
+        "pages": 96
+      },
+      {
+        "label": "Consumer Information",
+        "pages": 96
+      },
+      {
+        "label": "Site Map",
+        "pages": 96
+      }
+    ],
+    "headingFrequency": [
+      {
+        "label": "Frequently Asked Questions",
+        "pages": 51
+      },
+      {
+        "label": "Find Your Program",
+        "pages": 31
+      },
+      {
+        "label": "Contact Us",
+        "pages": 29
+      },
+      {
+        "label": "Related Articles",
+        "pages": 26
+      },
+      {
+        "label": "Accreditations",
+        "pages": 26
+      },
+      {
+        "label": "Apply for free in minutes",
+        "pages": 25
+      },
+      {
+        "label": "Tuition & Fees",
+        "pages": 22
+      },
+      {
+        "label": "What SNHU students are saying",
+        "pages": 21
+      },
+      {
+        "label": "Why SNHU? A faster way to upskill and get ahead",
+        "pages": 21
+      },
+      {
+        "label": "Finish in Just 8 Weeks",
+        "pages": 21
+      },
+      {
+        "label": "Upskill for Your Career",
+        "pages": 21
+      },
+      {
+        "label": "Earn College Credits",
+        "pages": 21
+      },
+      {
+        "label": "Career-focused curriculum",
+        "pages": 21
+      },
+      {
+        "label": "Next class starts: January 4, 2027",
+        "pages": 21
+      },
+      {
+        "label": "College that fits your life",
+        "pages": 21
+      },
+      {
+        "label": "What does an online course look like?",
+        "pages": 21
+      },
+      {
+        "label": "What's next See where a single course can take you",
+        "pages": 21
+      },
+      {
+        "label": "Transfer Your Credits",
+        "pages": 21
+      },
+      {
+        "label": "References",
+        "pages": 20
+      },
+      {
+        "label": "Highly Recommended ★★★★★★★★★☆",
+        "pages": 19
+      },
+      {
+        "label": "Sources & Citations",
+        "pages": 18
+      },
+      {
+        "label": "Skills you'll learn:",
+        "pages": 15
+      },
+      {
+        "label": "6 Jobs in Business Management to Consider",
+        "pages": 11
+      },
+      {
+        "label": "What Can You Do With a Master’s in Organizational Leadership?",
+        "pages": 11
+      },
+      {
+        "label": "MBA vs. Master’s in Management: Which is Right for You?",
+        "pages": 11
+      },
+      {
+        "label": "What SNHU Students are Saying",
+        "pages": 10
+      },
+      {
+        "label": "What SNHU Students Are Saying",
+        "pages": 10
+      },
+      {
+        "label": "Consumer Information",
+        "pages": 10
+      },
+      {
+        "label": "Featured Faculty",
+        "pages": 10
+      },
+      {
+        "label": "Learn from instructors with industry experience",
+        "pages": 9
+      },
+      {
+        "label": "Sources & Citations (1)",
+        "pages": 6
+      },
+      {
+        "label": "How to Become a Data Scientist",
+        "pages": 6
+      },
+      {
+        "label": "Best Cybersecurity Certifications for Beginners",
+        "pages": 6
+      },
+      {
+        "label": "Exploring the Four Primary Areas of Engineering: Types and Salaries",
+        "pages": 6
+      },
+      {
+        "label": "Featured faculty",
+        "pages": 5
+      },
+      {
+        "label": "About Us",
+        "pages": 4
+      },
+      {
+        "label": "Computer Science",
+        "pages": 4
+      },
+      {
+        "label": "Sources & Citations (1, 2)",
+        "pages": 4
+      },
+      {
+        "label": "Accounting & Finance",
+        "pages": 4
+      },
+      {
+        "label": "Business",
+        "pages": 4
+      }
+    ],
+    "headingsUppercasePercent": 0.4,
+    "distinctHeadings": 1149,
+    "distinctCtaLabels": 1570,
+    "toneGuess": "supportive, outcome-focused, plain-spoken (affordability, flexibility, career)"
+  },
+  "crossPromo": {
+    "detected": false,
+    "notes": "no single block repeats across all page types beyond the shell; apply-cta-band / accreditation strip repeat within program pages only (see migration.json modules)"
+  },
+  "embedDominated": [],
+  "register": "brand"
+}

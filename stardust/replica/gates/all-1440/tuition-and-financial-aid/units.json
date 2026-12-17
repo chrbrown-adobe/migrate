@@ -1,0 +1,1063 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T16:41:25.127Z",
+  "tol": 4,
+  "n": 11,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/tuition-and-financial-aid",
+  "at": "2026-12-16T11:42:04.206Z",
+  "docH": 2705
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid",
+  "at": "2026-12-16T16:41:25.034Z",
+  "docH": 2692
+ },
+ "results": [
+  {
+   "sel": ".accordion-item .accordion-trigger=.accordion.classic .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 17,
+   "edsMatches": 17,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 1: get your fsa id",
+       "role": "text",
+       "text": "step 1: get your fsa id",
+       "edsText": "step 1: get your fsa id",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-1-get-your-fsa-id",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "step 1: get your fsa id",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 180,
+       "h": 22,
+       "absY": 967,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 1: get your fsa id"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 961,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 949,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 2: submit the fafsa",
+       "role": "text",
+       "text": "step 2: submit the fafsa",
+       "edsText": "step 2: submit the fafsa",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-2-submit-the-fafsa",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "step 2: submit the fafsa",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 198,
+       "h": 22,
+       "absY": 1027,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 2: submit the fafsa"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1021,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1009,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 3: review your fafsa submission sum",
+       "role": "text",
+       "text": "step 3: review your fafsa submission summary",
+       "edsText": "step 3: review your fafsa submission summary",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-3-review-your-fafsa-submission-summary",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-2-t",
+       "text": "step 3: review your fafsa submission summary",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 384,
+       "h": 22,
+       "absY": 1087,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 3: review your fafsa submission sum"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1081,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1069,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 4: evaluate your financial aid offe",
+       "role": "text",
+       "text": "step 4: evaluate your financial aid offer",
+       "edsText": "step 4: evaluate your financial aid offer",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-4-evaluate-your-financial-aid-offer",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-3-t",
+       "text": "step 4: evaluate your financial aid offer",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 313,
+       "h": 22,
+       "absY": 1147,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 4: evaluate your financial aid offe"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1141,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1129,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 5: secure funding",
+       "role": "text",
+       "text": "step 5: secure funding",
+       "edsText": "step 5: secure funding",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-5-secure-funding",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-4-t",
+       "text": "step 5: secure funding",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 177,
+       "h": 22,
+       "absY": 1207,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 5: secure funding"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1201,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1189,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 6: work hard!",
+       "role": "text",
+       "text": "step 6: work hard!",
+       "edsText": "step 6: work hard!",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-6-work-hard",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-5-t",
+       "text": "step 6: work hard!",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 146,
+       "h": 22,
+       "absY": 1268,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 6: work hard!"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1262,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1250,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-6"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 7: repeat",
+       "role": "text",
+       "text": "step 7: repeat",
+       "edsText": "step 7: repeat",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-7-repeat",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-6-t",
+       "text": "step 7: repeat",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 114,
+       "h": 22,
+       "absY": 1328,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 7: repeat"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1322,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1310,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#4f84bc8430744c2cac2708f4e5dae416-7"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:step 8: contact us",
+       "role": "text",
+       "text": "step 8: contact us",
+       "edsText": "step 8: contact us",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#step-8-contact-us",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-7-t",
+       "text": "step 8: contact us",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 142,
+       "h": 22,
+       "absY": 1388,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:step 8: contact us"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1382,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1370,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#26499f592e01484c834c5955314e173b-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what is financial aid?",
+       "role": "text",
+       "text": "what is financial aid?",
+       "edsText": "what is financial aid?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#what-is-financial-aid",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-0-t",
+       "text": "what is financial aid?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 174,
+       "h": 22,
+       "absY": 1723,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is financial aid?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1717,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1705,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#26499f592e01484c834c5955314e173b-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:i don't think i qualify for financial ai",
+       "role": "text",
+       "text": "i don't think i qualify for financial aid, should i even bot",
+       "edsText": "i don't think i qualify for financial aid, should i even bot",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#i-dont-think-i-qualify-for-financial-aid-should-i-even-bother-applying",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-1-t",
+       "text": "i don't think i qualify for financial aid, should i even bot",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 554,
+       "h": 22,
+       "absY": 1783,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:i don't think i qualify for financial ai"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1777,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1765,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 10,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#26499f592e01484c834c5955314e173b-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is there a difference in financial aid b",
+       "role": "text",
+       "text": "is there a difference in financial aid between undergraduate",
+       "edsText": "is there a difference in financial aid between undergraduate",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#is-there-a-difference-in-financial-aid-between-undergraduate-and-graduate-students",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-2-t",
+       "text": "is there a difference in financial aid between undergraduate",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 680,
+       "h": 22,
+       "absY": 1843,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is there a difference in financial aid b"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 1837,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 165,
+       "y": 1825,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -12,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 11,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

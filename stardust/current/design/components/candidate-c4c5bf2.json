@@ -1,0 +1,24 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-c4c5bf2",
+  "title": "Candidate c4c5bf2",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

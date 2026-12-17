@@ -1,0 +1,7159 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T18:29:44.312Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/online-degrees-classes/live-snapshot.json",
+   "capturedAt": "2026-12-16T08:17:13.972Z",
+   "contentHash": "sha256:70d26ec2b5e6a535cff4b6482002ec5dd7e424a38bc563da45dfa23d01b3487d"
+  }
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/classes",
+  "at": "2026-12-16T08:17:13.972Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 8960,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-3.col-lg-4 > div.navbar.logo > a.navbar-brand",
+    "x": 15,
+    "y": 3,
+    "w": 90,
+    "h": 43,
+    "n": 8,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.navbar.logo > a.navbar-brand > img.mobileLogoImg",
+    "x": 15,
+    "y": 13,
+    "w": 90,
+    "h": 27,
+    "n": 10,
+    "text": "southern new hampshire university",
+    "file": "snhu-mobile-header"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 106,
+    "y": 5,
+    "w": 63,
+    "h": 40,
+    "n": 16,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 168,
+    "y": 5,
+    "w": 54,
+    "h": 40,
+    "n": 18,
+    "text": "apply now",
+    "href": "/online-degrees/classes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 222,
+    "y": 5,
+    "w": 68,
+    "h": 40,
+    "n": 20,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.navbar.navbar-nav > div.container > button.d-lg-none.navbar-toggler",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "n": 85,
+    "text": "| | |"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.navbar.navbar-nav > div.container > button.d-lg-none.navbar-toggler",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "n": 85,
+    "label": "trigger",
+    "value": "| | |",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "n": 251,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ol.breadcrumb > li.breadcrumb-item > a",
+    "x": 15,
+    "y": 66,
+    "w": 101,
+    "h": 24,
+    "n": 263,
+    "text": "online degrees",
+    "href": "/online-degrees"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.masthead.my-3 > div.container > img",
+    "x": 15,
+    "y": 106,
+    "w": 330,
+    "h": 126,
+    "n": 266,
+    "text": "two students sitting in a lounge while doing course work",
+    "file": "course-work-only-masthead"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.overlay > div.content > h1.my-3.pt-spacing-0",
+    "x": 35,
+    "y": 268,
+    "w": 290,
+    "h": 77,
+    "n": 269,
+    "level": 1,
+    "text": "online courses for college credit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > h1.my-3.pt-spacing-0 > span.main.d-block",
+    "x": 35,
+    "y": 268,
+    "w": 290,
+    "h": 77,
+    "n": 270,
+    "text": "Online Courses for College Credit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div.my-3.contentCopy > p",
+    "x": 35,
+    "y": 361,
+    "w": 290,
+    "h": 109,
+    "n": 272,
+    "text": "Take one of our transfer-friendly online courses to earn college credit and mast"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 522,
+    "w": 330,
+    "h": 72,
+    "n": 275,
+    "level": 2,
+    "text": "earn college credits in as few as 8 weeks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 610,
+    "w": 330,
+    "h": 218,
+    "n": 276,
+    "text": "Whether you’re a current student, working professional or just curious about col"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3.has-svg",
+    "x": 15,
+    "y": 859,
+    "w": 330,
+    "h": 126,
+    "n": 287,
+    "level": 3,
+    "text": "catch up or get ahead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h3.has-svg > span.display-5",
+    "x": 86,
+    "y": 956,
+    "w": 187,
+    "h": 32,
+    "n": 289,
+    "text": "Catch up or get ahead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > p",
+    "x": 15,
+    "y": 994,
+    "w": 330,
+    "h": 109,
+    "n": 291,
+    "text": "By taking transfer-friendly online courses now, you may be able to lighten your "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3.has-svg",
+    "x": 15,
+    "y": 1134,
+    "w": 330,
+    "h": 126,
+    "n": 300,
+    "level": 3,
+    "text": "transfer your credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h3.has-svg > span.display-5",
+    "x": 91,
+    "y": 1231,
+    "w": 178,
+    "h": 32,
+    "n": 302,
+    "text": "Transfer your credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > p",
+    "x": 15,
+    "y": 1269,
+    "w": 330,
+    "h": 82,
+    "n": 304,
+    "text": "Credits you earn can transfer to SNHU degree programs or to another university, "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text-center > p > a",
+    "x": 42,
+    "y": 1325,
+    "w": 273,
+    "h": 22,
+    "n": 305,
+    "text": "depending on their transfer policy",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3.has-svg",
+    "x": 15,
+    "y": 1382,
+    "w": 330,
+    "h": 126,
+    "n": 314,
+    "level": 3,
+    "text": "upskill for career moves"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h3.has-svg > span.display-5",
+    "x": 76,
+    "y": 1479,
+    "w": 208,
+    "h": 32,
+    "n": 316,
+    "text": "Upskill for career moves"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > div.text-center > p",
+    "x": 15,
+    "y": 1517,
+    "w": 330,
+    "h": 82,
+    "n": 318,
+    "text": "For moving up the ladder or changing fields entirely, new skills can help make y"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 1630,
+    "w": 330,
+    "h": 36,
+    "n": 320,
+    "level": 2,
+    "text": "hundreds of course options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 1682,
+    "w": 330,
+    "h": 218,
+    "n": 321,
+    "text": "Choose from , and in as few as 8 weeks, earn college credits that may be applied"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h3",
+    "x": 15,
+    "y": 1916,
+    "w": 330,
+    "h": 67,
+    "n": 324,
+    "level": 3,
+    "text": "popular snhu courses — 8 weeks long, 100% online"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 1999,
+    "w": 330,
+    "h": 184,
+    "n": 330,
+    "text": "juliana zambrano, who earned her online bachelor's in busine",
+    "file": "cwo-business-card-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h4",
+    "x": 15,
+    "y": 2195,
+    "w": 330,
+    "h": 31,
+    "n": 333,
+    "level": 4,
+    "text": "business:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 2235,
+    "w": 330,
+    "h": 109,
+    "n": 335,
+    "text": "Build valuable expertise in key areas of business to help you navigate challenge"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#daf38a936577400ebaf716a401db4fb0 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 2360,
+    "w": 330,
+    "h": 60,
+    "n": 339,
+    "level": 2,
+    "text": "view business courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#daf38a936577400ebaf716a401db4fb0-0",
+    "x": 15,
+    "y": 2360,
+    "w": 330,
+    "h": 60,
+    "n": 340,
+    "text": "view business courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#daf38a936577400ebaf716a401db4fb0-0",
+    "x": 15,
+    "y": 2360,
+    "w": 330,
+    "h": 60,
+    "n": 340,
+    "label": "trigger",
+    "value": "view business courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 2436,
+    "w": 330,
+    "h": 184,
+    "n": 364,
+    "text": "michelle littejohn, who earned her online bachelor's in grap",
+    "file": "cwo-game-art-graphic-design-card-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h4",
+    "x": 15,
+    "y": 2633,
+    "w": 330,
+    "h": 62,
+    "n": 367,
+    "level": 4,
+    "text": "game development & graphic design:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 2703,
+    "w": 330,
+    "h": 109,
+    "n": 369,
+    "text": "Unleash your creativity and master the tools, techniques and visual storytelling"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#245a2467282a4423809311241b7b8270 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 2829,
+    "w": 330,
+    "h": 87,
+    "n": 373,
+    "level": 2,
+    "text": "view game development and graphic design courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#245a2467282a4423809311241b7b8270-0",
+    "x": 15,
+    "y": 2829,
+    "w": 330,
+    "h": 87,
+    "n": 374,
+    "text": "view game development and graphic design courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#245a2467282a4423809311241b7b8270-0",
+    "x": 15,
+    "y": 2829,
+    "w": 330,
+    "h": 87,
+    "n": 374,
+    "label": "trigger",
+    "value": "view game development and graphic design courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 2932,
+    "w": 330,
+    "h": 184,
+    "n": 390,
+    "text": "kristina libby, who earned her bachelor's in nursing from sn",
+    "file": "cwo-healthcare-card-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h4",
+    "x": 15,
+    "y": 3129,
+    "w": 330,
+    "h": 31,
+    "n": 393,
+    "level": 4,
+    "text": "healthcare:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 3168,
+    "w": 330,
+    "h": 109,
+    "n": 395,
+    "text": "Deepen your understanding of healthcare concepts and practices while examining h"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#471682815a5c4435abbda9b4a8536745 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 3294,
+    "w": 330,
+    "h": 60,
+    "n": 399,
+    "level": 2,
+    "text": "view healthcare courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#471682815a5c4435abbda9b4a8536745-0",
+    "x": 15,
+    "y": 3294,
+    "w": 330,
+    "h": 60,
+    "n": 400,
+    "text": "view healthcare courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#471682815a5c4435abbda9b4a8536745-0",
+    "x": 15,
+    "y": 3294,
+    "w": 330,
+    "h": 60,
+    "n": 400,
+    "label": "trigger",
+    "value": "view healthcare courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 3370,
+    "w": 330,
+    "h": 184,
+    "n": 418,
+    "text": "mariel embry, who earned her online bachelor's in creative w",
+    "file": "cwo-liberal-arts-card-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h4",
+    "x": 15,
+    "y": 3566,
+    "w": 330,
+    "h": 31,
+    "n": 421,
+    "level": 4,
+    "text": "liberal arts:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 3605,
+    "w": 330,
+    "h": 109,
+    "n": 423,
+    "text": "Grow your curiosity, strengthen reasoning and actively use critical thinking and"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#2beb3cdfb3e541098bb0d0dc549f7b1b > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 3731,
+    "w": 330,
+    "h": 60,
+    "n": 427,
+    "level": 2,
+    "text": "view liberal arts courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#2beb3cdfb3e541098bb0d0dc549f7b1b-0",
+    "x": 15,
+    "y": 3731,
+    "w": 330,
+    "h": 60,
+    "n": 428,
+    "text": "view liberal arts courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#2beb3cdfb3e541098bb0d0dc549f7b1b-0",
+    "x": 15,
+    "y": 3731,
+    "w": 330,
+    "h": 60,
+    "n": 428,
+    "label": "trigger",
+    "value": "view liberal arts courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 3807,
+    "w": 330,
+    "h": 184,
+    "n": 444,
+    "text": "stephen kupryk, who earned his online bachelor's in psycholo",
+    "file": "cwo-social-sciences-card-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h4",
+    "x": 15,
+    "y": 4004,
+    "w": 330,
+    "h": 31,
+    "n": 447,
+    "level": 4,
+    "text": "social sciences:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 4043,
+    "w": 330,
+    "h": 136,
+    "n": 449,
+    "text": "Analyze how people think, act and connect by studying the social, cultural and p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#36074c765c504fc1853b5d3494bfdcfa > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 4196,
+    "w": 330,
+    "h": 60,
+    "n": 453,
+    "level": 2,
+    "text": "view social sciences courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#36074c765c504fc1853b5d3494bfdcfa-0",
+    "x": 15,
+    "y": 4196,
+    "w": 330,
+    "h": 60,
+    "n": 454,
+    "text": "view social sciences courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#36074c765c504fc1853b5d3494bfdcfa-0",
+    "x": 15,
+    "y": 4196,
+    "w": 330,
+    "h": 60,
+    "n": 454,
+    "label": "trigger",
+    "value": "view social sciences courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 15,
+    "y": 4272,
+    "w": 330,
+    "h": 184,
+    "n": 468,
+    "text": "juan muñoz, who earned his online bachelor's in general stud",
+    "file": "cwo-stem-card-teaser"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h4",
+    "x": 15,
+    "y": 4468,
+    "w": 330,
+    "h": 31,
+    "n": 471,
+    "level": 4,
+    "text": "stem:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 15,
+    "y": 4507,
+    "w": 330,
+    "h": 109,
+    "n": 473,
+    "text": "Gain analytical and problem-solving skills in science, technology, engineering a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#fa993b114ecd4939b9e9e3034bb34075 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 4633,
+    "w": 330,
+    "h": 60,
+    "n": 477,
+    "level": 2,
+    "text": "view stem courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#fa993b114ecd4939b9e9e3034bb34075-0",
+    "x": 15,
+    "y": 4633,
+    "w": 330,
+    "h": 60,
+    "n": 478,
+    "text": "view stem courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#fa993b114ecd4939b9e9e3034bb34075-0",
+    "x": 15,
+    "y": 4633,
+    "w": 330,
+    "h": 60,
+    "n": 478,
+    "label": "trigger",
+    "value": "view stem courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 4709,
+    "w": 330,
+    "h": 82,
+    "n": 504,
+    "text": "Not sure what course you want? Explore our for a full list of course offerings."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > p > a",
+    "x": 45,
+    "y": 4739,
+    "w": 138,
+    "h": 22,
+    "n": 505,
+    "text": "academic catalog",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-deck > div.card-deck-header.row > h2",
+    "x": 15,
+    "y": 4823,
+    "w": 330,
+    "h": 72,
+    "n": 508,
+    "level": 2,
+    "text": "individual online courses start soon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > p > strong",
+    "x": 15,
+    "y": 4915,
+    "w": 280,
+    "h": 22,
+    "n": 519,
+    "text": "Undergraduate term starts 01/4/27"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > ul > li",
+    "x": 55,
+    "y": 4957,
+    "w": 290,
+    "h": 54,
+    "n": 521,
+    "text": "Individual 3-credit undergraduate classes cost $1,062 ($354 per credit)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > ul > li",
+    "x": 55,
+    "y": 5011,
+    "w": 290,
+    "h": 27,
+    "n": 522,
+    "text": "8-week terms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > p > strong",
+    "x": 15,
+    "y": 5088,
+    "w": 224,
+    "h": 22,
+    "n": 532,
+    "text": "Graduate term starts 3/1/27"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > ul > li",
+    "x": 55,
+    "y": 5129,
+    "w": 290,
+    "h": 54,
+    "n": 534,
+    "text": "Individual 3-credit graduate classes cost $1,977 ($659 per credit)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > ul > li",
+    "x": 55,
+    "y": 5184,
+    "w": 290,
+    "h": 27,
+    "n": 535,
+    "text": "10-week terms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 5259,
+    "w": 330,
+    "h": 82,
+    "n": 537,
+    "text": "Please note that financial aid is not available for students taking individual c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > p > a",
+    "x": 154,
+    "y": 5315,
+    "w": 55,
+    "h": 22,
+    "n": 538,
+    "text": "tuition",
+    "href": "/tuition-and-financial-aid/online"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 5356,
+    "w": 330,
+    "h": 72,
+    "n": 539,
+    "level": 2,
+    "text": "why take individual online courses?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 5444,
+    "w": 330,
+    "h": 136,
+    "n": 540,
+    "text": "Earn college credits quickly and affordably that you can transfer to a degree pr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 5596,
+    "w": 330,
+    "h": 136,
+    "n": 542,
+    "text": "Learn career-focused, in-demand skills employers are looking for to help advance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 5748,
+    "w": 330,
+    "h": 136,
+    "n": 544,
+    "text": "Individual courses are a great way to get a feel for the online experience and s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 5900,
+    "w": 330,
+    "h": 82,
+    "n": 546,
+    "text": "Individual courses at SNHU are built to move you forward. Find yours and get sta"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 5998,
+    "w": 330,
+    "h": 108,
+    "n": 548,
+    "level": 2,
+    "text": "snhu makes it easy to get started — and has been teaching online since 1995"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6122,
+    "w": 290,
+    "h": 24,
+    "n": 552,
+    "text": "No application fees"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6154,
+    "w": 290,
+    "h": 24,
+    "n": 553,
+    "text": "No entrance exams"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6186,
+    "w": 290,
+    "h": 24,
+    "n": 554,
+    "text": "Accredited and affordable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6218,
+    "w": 290,
+    "h": 24,
+    "n": 555,
+    "text": "Terms start frequently"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6250,
+    "w": 290,
+    "h": 24,
+    "n": 558,
+    "text": "Courses developed by subject experts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6282,
+    "w": 290,
+    "h": 24,
+    "n": 559,
+    "text": "Personal academic support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6314,
+    "w": 290,
+    "h": 24,
+    "n": 560,
+    "text": "200+ transfer-friendly programs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6346,
+    "w": 290,
+    "h": 48,
+    "n": 561,
+    "text": "Access to SNHU Career Services while enrolled"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.my-spacing-0 > h2",
+    "x": 15,
+    "y": 6418,
+    "w": 330,
+    "h": 36,
+    "n": 563,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a0dff57e682b48d4a577417784c921e0 > div.accordion-item > h3.accordion-heading",
+    "x": 15,
+    "y": 6471,
+    "w": 330,
+    "h": 87,
+    "n": 566,
+    "level": 3,
+    "text": "can individual online courses get you a job?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-0",
+    "x": 15,
+    "y": 6471,
+    "w": 330,
+    "h": 87,
+    "n": 567,
+    "text": "can individual online courses get you a job?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-0",
+    "x": 15,
+    "y": 6471,
+    "w": 330,
+    "h": 87,
+    "n": 567,
+    "label": "trigger",
+    "value": "can individual online courses get you a job?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a0dff57e682b48d4a577417784c921e0 > div.accordion-item > h3.accordion-heading",
+    "x": 15,
+    "y": 6558,
+    "w": 330,
+    "h": 87,
+    "n": 575,
+    "level": 3,
+    "text": "do individual online courses count as college credits?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-1",
+    "x": 15,
+    "y": 6558,
+    "w": 330,
+    "h": 87,
+    "n": 576,
+    "text": "do individual online courses count as college credits?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-1",
+    "x": 15,
+    "y": 6558,
+    "w": 330,
+    "h": 87,
+    "n": 576,
+    "label": "trigger",
+    "value": "do individual online courses count as college credits?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a0dff57e682b48d4a577417784c921e0 > div.accordion-item > h3.accordion-heading",
+    "x": 15,
+    "y": 6646,
+    "w": 330,
+    "h": 87,
+    "n": 583,
+    "level": 3,
+    "text": "how long does it take to do an online class?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-2",
+    "x": 15,
+    "y": 6646,
+    "w": 330,
+    "h": 87,
+    "n": 584,
+    "text": "how long does it take to do an online class?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-2",
+    "x": 15,
+    "y": 6646,
+    "w": 330,
+    "h": 87,
+    "n": 584,
+    "label": "trigger",
+    "value": "how long does it take to do an online class?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a0dff57e682b48d4a577417784c921e0 > div.accordion-item > h3.accordion-heading",
+    "x": 15,
+    "y": 6733,
+    "w": 330,
+    "h": 87,
+    "n": 591,
+    "level": 3,
+    "text": "what kind of individual online courses can i take?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-3",
+    "x": 15,
+    "y": 6733,
+    "w": 330,
+    "h": 87,
+    "n": 592,
+    "text": "what kind of individual online courses can i take?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-3",
+    "x": 15,
+    "y": 6733,
+    "w": 330,
+    "h": 87,
+    "n": 592,
+    "label": "trigger",
+    "value": "what kind of individual online courses can i take?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a0dff57e682b48d4a577417784c921e0 > div.accordion-item > h3.accordion-heading",
+    "x": 15,
+    "y": 6820,
+    "w": 330,
+    "h": 87,
+    "n": 599,
+    "level": 3,
+    "text": "can i take online courses in the summer?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-4",
+    "x": 15,
+    "y": 6820,
+    "w": 330,
+    "h": 87,
+    "n": 600,
+    "text": "can i take online courses in the summer?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-4",
+    "x": 15,
+    "y": 6820,
+    "w": 330,
+    "h": 87,
+    "n": 600,
+    "label": "trigger",
+    "value": "can i take online courses in the summer?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a0dff57e682b48d4a577417784c921e0 > div.accordion-item > h3.accordion-heading",
+    "x": 15,
+    "y": 6908,
+    "w": 330,
+    "h": 60,
+    "n": 614,
+    "level": 3,
+    "text": "how do online classes work?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-5",
+    "x": 15,
+    "y": 6908,
+    "w": 330,
+    "h": 60,
+    "n": 615,
+    "text": "how do online classes work?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-5",
+    "x": 15,
+    "y": 6908,
+    "w": 330,
+    "h": 60,
+    "n": 615,
+    "label": "trigger",
+    "value": "how do online classes work?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 15,
+    "y": 7000,
+    "w": 330,
+    "h": 61,
+    "n": 642,
+    "level": 2,
+    "text": "request information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 7083,
+    "w": 113,
+    "h": 39,
+    "n": 651,
+    "text": "First Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 7144,
+    "w": 111,
+    "h": 39,
+    "n": 655,
+    "text": "Last Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 7205,
+    "w": 146,
+    "h": 39,
+    "n": 659,
+    "text": "Phone Number"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > label.form-control-placeholder",
+    "x": 35,
+    "y": 7266,
+    "w": 73,
+    "h": 39,
+    "n": 663,
+    "text": "Email"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#sideInqCountry",
+    "x": 35,
+    "y": 7328,
+    "w": 290,
+    "h": 41,
+    "n": 669,
+    "label": "select country",
+    "value": "united states",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqState",
+    "x": 35,
+    "y": 7389,
+    "w": 290,
+    "h": 41,
+    "n": 675,
+    "label": "select a state",
+    "value": "select a state",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#sideInqModality",
+    "x": 35,
+    "y": 7450,
+    "w": 290,
+    "h": 41,
+    "n": 685,
+    "label": "select a location",
+    "value": "online",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqDegree",
+    "x": 35,
+    "y": 7511,
+    "w": 290,
+    "h": 41,
+    "n": 690,
+    "label": "select academic level",
+    "value": "select academic level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqCategories",
+    "x": 35,
+    "y": 7572,
+    "w": 290,
+    "h": 41,
+    "n": 695,
+    "label": "select an area of study",
+    "value": "select an area of study",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > div.select-group.d-lg-flex > select#sideInqExperienceAchievement",
+    "x": 35,
+    "y": 7634,
+    "w": 290,
+    "h": 41,
+    "n": 701,
+    "label": "select a program",
+    "value": "select a program",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > fieldset > legend",
+    "x": 35,
+    "y": 7695,
+    "w": 290,
+    "h": 54,
+    "n": 759,
+    "text": "Have you served in the U.S. Military or are you a military dependent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset > div.custom-control.custom-radio > label.custom-control-label",
+    "x": 121,
+    "y": 7757,
+    "w": 26,
+    "h": 27,
+    "n": 765,
+    "text": "Yes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > button.btn.btn-lg",
+    "x": 35,
+    "y": 7804,
+    "w": 290,
+    "h": 50,
+    "n": 768,
+    "text": "submit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > div.form-group > small",
+    "x": 35,
+    "y": 7874,
+    "w": 290,
+    "h": 218,
+    "n": 770,
+    "text": "By clicking “Submit”, I provide my elec. sig. and agree to receive marketing ema"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-group > small > a",
+    "x": 35,
+    "y": 8049,
+    "w": 237,
+    "h": 40,
+    "n": 771,
+    "text": "sms terms and conditions apply",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 106,
+    "y": 8249,
+    "w": 147,
+    "h": 34,
+    "n": 814,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 93,
+    "y": 8283,
+    "w": 174,
+    "h": 34,
+    "n": 816,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 104,
+    "y": 8316,
+    "w": 153,
+    "h": 34,
+    "n": 818,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 76,
+    "y": 8350,
+    "w": 207,
+    "h": 34,
+    "n": 820,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 133,
+    "y": 8383,
+    "w": 95,
+    "h": 34,
+    "n": 823,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 115,
+    "y": 8417,
+    "w": 130,
+    "h": 34,
+    "n": 825,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 117,
+    "y": 8451,
+    "w": 125,
+    "h": 34,
+    "n": 827,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 139,
+    "y": 8484,
+    "w": 81,
+    "h": 34,
+    "n": 829,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 8551,
+    "w": 360,
+    "h": 27,
+    "n": 834,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > b",
+    "x": 34,
+    "y": 8580,
+    "w": 293,
+    "h": 22,
+    "n": 835,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 8605,
+    "w": 360,
+    "h": 27,
+    "n": 837,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 8632,
+    "w": 360,
+    "h": 27,
+    "n": 838,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 125,
+    "y": 8691,
+    "w": 111,
+    "h": 34,
+    "n": 843,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 77,
+    "y": 8725,
+    "w": 206,
+    "h": 34,
+    "n": 845,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 133,
+    "y": 8759,
+    "w": 93,
+    "h": 34,
+    "n": 847,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 113,
+    "y": 8792,
+    "w": 134,
+    "h": 34,
+    "n": 849,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 83,
+    "y": 8826,
+    "w": 194,
+    "h": 34,
+    "n": 851,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 72,
+    "y": 8859,
+    "w": 217,
+    "h": 34,
+    "n": 853,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 34,
+    "y": 8909,
+    "w": 52,
+    "h": 50,
+    "n": 857,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 94,
+    "y": 8909,
+    "w": 52,
+    "h": 50,
+    "n": 860,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 154,
+    "y": 8909,
+    "w": 52,
+    "h": 50,
+    "n": 863,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 214,
+    "y": 8909,
+    "w": 52,
+    "h": 50,
+    "n": 866,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 274,
+    "y": 8909,
+    "w": 52,
+    "h": 50,
+    "n": 869,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 3,
+    "textNodes": 112,
+    "controls": 49,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes",
+  "at": "2026-12-16T18:29:44.205Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8884,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.container.header-top > a.brand",
+    "x": 15,
+    "y": 3,
+    "w": 83,
+    "h": 43,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > a.brand > img.brand-mobile",
+    "x": 15,
+    "y": 13,
+    "w": 90,
+    "h": 27,
+    "text": "southern new hampshire university",
+    "file": "media_1c06848594a241c9d3d37935666eb48db9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 106,
+    "y": 5,
+    "w": 63,
+    "h": 40,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 168,
+    "y": 5,
+    "w": 54,
+    "h": 40,
+    "text": "apply now",
+    "href": "/online-degrees/classes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 222,
+    "y": 5,
+    "w": 68,
+    "h": 40,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.mega-menu > div.container > button.nav-toggle",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "text": "| | |"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.mega-menu > div.container > button.nav-toggle",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "label": "trigger",
+    "value": "| | |",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "label": "trigger",
+    "value": "virtual assistant",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 15,
+    "y": 66,
+    "w": 101,
+    "h": 24,
+    "text": "online degrees",
+    "href": "/online-degrees"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-media > picture > img",
+    "x": 15,
+    "y": 106,
+    "w": 330,
+    "h": 126,
+    "text": "two students sitting in a lounge while doing course work",
+    "file": "media_1261899ea57e11e6bcf02036f025a766a2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-heading > h1#online-courses-for-college-credit",
+    "x": 35,
+    "y": 268,
+    "w": 290,
+    "h": 77,
+    "level": 1,
+    "text": "online courses for college credit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-lede > p",
+    "x": 35,
+    "y": 361,
+    "w": 290,
+    "h": 100,
+    "text": "Take one of our transfer-friendly online courses to earn college credit and mast"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#earn-college-credits-in-as-few-as-8-weeks",
+    "x": 15,
+    "y": 513,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "earn college credits in as few as 8 weeks"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 601,
+    "w": 330,
+    "h": 218,
+    "text": "Whether you’re a current student, working professional or just curious about col"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#icon-catch-up-or-get-ahead-catch-up-or-get-ahead",
+    "x": 15,
+    "y": 851,
+    "w": 330,
+    "h": 126,
+    "level": 3,
+    "text": "catch up or get ahead"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h3#icon-catch-up-or-get-ahead-catch-up-or-get-ahead > span.icon.icon-icon-catch-up-or-get-ahead > img",
+    "x": 130,
+    "y": 851,
+    "w": 100,
+    "h": 100,
+    "text": "",
+    "file": "icon-catch-up-or-get-ahead"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 15,
+    "y": 984,
+    "w": 330,
+    "h": 109,
+    "text": "By taking transfer-friendly online courses now, you may be able to lighten your "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#icon-transfer-your-credits-transfer-your-credits",
+    "x": 15,
+    "y": 1124,
+    "w": 330,
+    "h": 126,
+    "level": 3,
+    "text": "transfer your credits"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h3#icon-transfer-your-credits-transfer-your-credits > span.icon.icon-icon-transfer-your-credits > img",
+    "x": 130,
+    "y": 1124,
+    "w": 100,
+    "h": 100,
+    "text": "",
+    "file": "icon-transfer-your-credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 15,
+    "y": 1257,
+    "w": 330,
+    "h": 82,
+    "text": "Credits you earn can transfer to SNHU degree programs or to another university, "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > p > a",
+    "x": 42,
+    "y": 1314,
+    "w": 273,
+    "h": 22,
+    "text": "depending on their transfer policy",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card > div.deck-card-body > h3#icon-upskill-for-career-moves-upskill-for-career-moves",
+    "x": 15,
+    "y": 1371,
+    "w": 330,
+    "h": 126,
+    "level": 3,
+    "text": "upskill for career moves"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "h3#icon-upskill-for-career-moves-upskill-for-career-moves > span.icon.icon-icon-upskill-for-career-moves > img",
+    "x": 130,
+    "y": 1371,
+    "w": 100,
+    "h": 100,
+    "text": "",
+    "file": "icon-upskill-for-career-moves"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-body > div.deck-card-text > p",
+    "x": 15,
+    "y": 1504,
+    "w": 330,
+    "h": 82,
+    "text": "For moving up the ladder or changing fields entirely, new skills can help make y"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#hundreds-of-course-options",
+    "x": 15,
+    "y": 1618,
+    "w": 330,
+    "h": 36,
+    "level": 2,
+    "text": "hundreds of course options"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 1670,
+    "w": 330,
+    "h": 218,
+    "text": "Choose from , and in as few as 8 weeks, earn college credits that may be applied"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h3#popular-snhu-courses--8-weeks-long-100-online",
+    "x": 15,
+    "y": 1903,
+    "w": 330,
+    "h": 67,
+    "level": 3,
+    "text": "popular snhu courses — 8 weeks long, 100% online"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 1986,
+    "w": 330,
+    "h": 184,
+    "text": "juliana zambrano, who earned her online bachelor's in busine",
+    "file": "media_1dcba8ff9a8b748a39f8e49ac8d2bfd0bd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h4#business",
+    "x": 15,
+    "y": 2183,
+    "w": 330,
+    "h": 31,
+    "level": 4,
+    "text": "business:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 15,
+    "y": 2222,
+    "w": 330,
+    "h": 109,
+    "text": "Build valuable expertise in key areas of business to help you navigate challenge"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#view-business-courses",
+    "x": 35,
+    "y": 2363,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "view business courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-business-courses > span#accordion-1-0-t",
+    "x": 35,
+    "y": 2365,
+    "w": 177,
+    "h": 22,
+    "text": "view business courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-business-courses > span#accordion-1-0-t",
+    "x": 35,
+    "y": 2365,
+    "w": 177,
+    "h": 22,
+    "label": "trigger",
+    "value": "view business courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 2424,
+    "w": 330,
+    "h": 184,
+    "text": "michelle littejohn, who earned her online bachelor's in grap",
+    "file": "media_1fd3b96a62c8272547f4365f357cfc0e0c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h4#game-development--graphic-design",
+    "x": 15,
+    "y": 2620,
+    "w": 330,
+    "h": 62,
+    "level": 4,
+    "text": "game development & graphic design:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 15,
+    "y": 2690,
+    "w": 330,
+    "h": 109,
+    "text": "Unleash your creativity and master the tools, techniques and visual storytelling"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#view-game-development-and-graphic-design-courses",
+    "x": 35,
+    "y": 2832,
+    "w": 290,
+    "h": 54,
+    "level": 2,
+    "text": "view game development and graphic design courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-game-development-and-graphic-design-courses > span#accordion-2-0-t",
+    "x": 35,
+    "y": 2834,
+    "w": 231,
+    "h": 49,
+    "text": "view game development and graphic design courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-game-development-and-graphic-design-courses > span#accordion-2-0-t",
+    "x": 35,
+    "y": 2834,
+    "w": 231,
+    "h": 49,
+    "label": "trigger",
+    "value": "view game development and graphic design courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 2919,
+    "w": 330,
+    "h": 184,
+    "text": "kristina libby, who earned her bachelor's in nursing from sn",
+    "file": "media_133578ee0a55aa1a7466d2caa4d053f009"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h4#healthcare",
+    "x": 15,
+    "y": 3115,
+    "w": 330,
+    "h": 31,
+    "level": 4,
+    "text": "healthcare:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 15,
+    "y": 3154,
+    "w": 330,
+    "h": 109,
+    "text": "Deepen your understanding of healthcare concepts and practices while examining h"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#view-healthcare-courses",
+    "x": 35,
+    "y": 3296,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "view healthcare courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-healthcare-courses > span#accordion-3-0-t",
+    "x": 35,
+    "y": 3298,
+    "w": 195,
+    "h": 22,
+    "text": "view healthcare courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-healthcare-courses > span#accordion-3-0-t",
+    "x": 35,
+    "y": 3298,
+    "w": 195,
+    "h": 22,
+    "label": "trigger",
+    "value": "view healthcare courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 3356,
+    "w": 330,
+    "h": 184,
+    "text": "mariel embry, who earned her online bachelor's in creative w",
+    "file": "media_1b583f84b56700e6cabb4b28ebaee5e170"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h4#liberal-arts",
+    "x": 15,
+    "y": 3553,
+    "w": 330,
+    "h": 31,
+    "level": 4,
+    "text": "liberal arts:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 15,
+    "y": 3592,
+    "w": 330,
+    "h": 109,
+    "text": "Grow your curiosity, strengthen reasoning and actively use critical thinking and"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#view-liberal-arts-courses",
+    "x": 35,
+    "y": 3733,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "view liberal arts courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-liberal-arts-courses > span#accordion-4-0-t",
+    "x": 35,
+    "y": 3735,
+    "w": 195,
+    "h": 22,
+    "text": "view liberal arts courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-liberal-arts-courses > span#accordion-4-0-t",
+    "x": 35,
+    "y": 3735,
+    "w": 195,
+    "h": 22,
+    "label": "trigger",
+    "value": "view liberal arts courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 3794,
+    "w": 330,
+    "h": 184,
+    "text": "stephen kupryk, who earned his online bachelor's in psycholo",
+    "file": "media_17711f51e22363258adcc0b21fb78aeb3d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h4#social-sciences",
+    "x": 15,
+    "y": 3990,
+    "w": 330,
+    "h": 31,
+    "level": 4,
+    "text": "social sciences:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 15,
+    "y": 4029,
+    "w": 330,
+    "h": 136,
+    "text": "Analyze how people think, act and connect by studying the social, cultural and p"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#view-social-sciences-courses",
+    "x": 35,
+    "y": 4198,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "view social sciences courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-social-sciences-courses > span#accordion-5-0-t",
+    "x": 35,
+    "y": 4200,
+    "w": 224,
+    "h": 22,
+    "text": "view social sciences courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-social-sciences-courses > span#accordion-5-0-t",
+    "x": 35,
+    "y": 4200,
+    "w": 224,
+    "h": 22,
+    "label": "trigger",
+    "value": "view social sciences courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-media > picture > img",
+    "x": 15,
+    "y": 4258,
+    "w": 330,
+    "h": 184,
+    "text": "juan muñoz, who earned his online bachelor's in general stud",
+    "file": "media_194ee73b16c3a9e3ca7cec50da1391e8a5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h4#stem",
+    "x": 15,
+    "y": 4454,
+    "w": 330,
+    "h": 31,
+    "level": 4,
+    "text": "stem:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 15,
+    "y": 4493,
+    "w": 330,
+    "h": 109,
+    "text": "Gain analytical and problem-solving skills in science, technology, engineering a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#view-stem-courses",
+    "x": 35,
+    "y": 4635,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "view stem courses"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-stem-courses > span#accordion-6-0-t",
+    "x": 35,
+    "y": 4637,
+    "w": 150,
+    "h": 22,
+    "text": "view stem courses"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#view-stem-courses > span#accordion-6-0-t",
+    "x": 35,
+    "y": 4637,
+    "w": 150,
+    "h": 22,
+    "label": "trigger",
+    "value": "view stem courses",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 4695,
+    "w": 330,
+    "h": 82,
+    "text": "Not sure what course you want? Explore our for a full list of course offerings."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 45,
+    "y": 4725,
+    "w": 138,
+    "h": 22,
+    "text": "academic catalog",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck.cards > div.deck-head > h2#individual-online-courses-start-soon",
+    "x": 15,
+    "y": 4809,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "individual online courses start soon"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > p > strong",
+    "x": 15,
+    "y": 4901,
+    "w": 280,
+    "h": 22,
+    "text": "Undergraduate term starts 01/4/27"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > ul > li",
+    "x": 55,
+    "y": 4942,
+    "w": 290,
+    "h": 54,
+    "text": "Individual 3-credit undergraduate classes cost $1,062 ($354 per credit)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > ul > li",
+    "x": 55,
+    "y": 4997,
+    "w": 290,
+    "h": 27,
+    "text": "8-week terms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > p > strong",
+    "x": 15,
+    "y": 5074,
+    "w": 224,
+    "h": 22,
+    "text": "Graduate term starts 3/1/27"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > ul > li",
+    "x": 55,
+    "y": 5115,
+    "w": 290,
+    "h": 54,
+    "text": "Individual 3-credit graduate classes cost $1,977 ($659 per credit)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.deck-card-text > ul > li",
+    "x": 55,
+    "y": 5170,
+    "w": 290,
+    "h": 27,
+    "text": "10-week terms"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 5245,
+    "w": 330,
+    "h": 82,
+    "text": "Please note that financial aid is not available for students taking individual c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 154,
+    "y": 5301,
+    "w": 55,
+    "h": 22,
+    "text": "tuition",
+    "href": "/tuition-and-financial-aid/online"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#why-take-individual-online-courses",
+    "x": 15,
+    "y": 5342,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "why take individual online courses?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 5430,
+    "w": 330,
+    "h": 136,
+    "text": "Earn college credits quickly and affordably that you can transfer to a degree pr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 5582,
+    "w": 330,
+    "h": 136,
+    "text": "Learn career-focused, in-demand skills employers are looking for to help advance"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 5734,
+    "w": 330,
+    "h": 136,
+    "text": "Individual courses are a great way to get a feel for the online experience and s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 5886,
+    "w": 330,
+    "h": 82,
+    "text": "Individual courses at SNHU are built to move you forward. Find yours and get sta"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.breadcrumb-container > div.default-content-wrapper > h2#snhu-makes-it-easy-to-get-started--and-has-been-teaching-online-since-1995",
+    "x": 15,
+    "y": 5984,
+    "w": 330,
+    "h": 108,
+    "level": 2,
+    "text": "snhu makes it easy to get started — and has been teaching online since 1995"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6108,
+    "w": 193,
+    "h": 24,
+    "text": "No application fees"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6132,
+    "w": 193,
+    "h": 24,
+    "text": "No entrance exams"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6156,
+    "w": 193,
+    "h": 24,
+    "text": "Accredited and affordable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6180,
+    "w": 193,
+    "h": 24,
+    "text": "Terms start frequently"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6204,
+    "w": 290,
+    "h": 24,
+    "text": "Courses developed by subject experts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6228,
+    "w": 290,
+    "h": 24,
+    "text": "Personal academic support"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6252,
+    "w": 290,
+    "h": 24,
+    "text": "200+ transfer-friendly programs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul > li",
+    "x": 55,
+    "y": 6276,
+    "w": 290,
+    "h": 48,
+    "text": "Access to SNHU Career Services while enrolled"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.classic > div.accordion-title > h2#frequently-asked-questions",
+    "x": 15,
+    "y": 6340,
+    "w": 330,
+    "h": 36,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h3#can-individual-online-courses-get-you-a-job",
+    "x": 35,
+    "y": 6409,
+    "w": 290,
+    "h": 54,
+    "level": 3,
+    "text": "can individual online courses get you a job?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#can-individual-online-courses-get-you-a-job > span#accordion-7-0-t",
+    "x": 35,
+    "y": 6411,
+    "w": 263,
+    "h": 49,
+    "text": "can individual online courses get you a job?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#can-individual-online-courses-get-you-a-job > span#accordion-7-0-t",
+    "x": 35,
+    "y": 6411,
+    "w": 263,
+    "h": 49,
+    "label": "trigger",
+    "value": "can individual online courses get you a job?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h3#do-individual-online-courses-count-as-college-credits",
+    "x": 35,
+    "y": 6496,
+    "w": 290,
+    "h": 54,
+    "level": 3,
+    "text": "do individual online courses count as college credits?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#do-individual-online-courses-count-as-college-credits > span#accordion-7-1-t",
+    "x": 35,
+    "y": 6498,
+    "w": 225,
+    "h": 49,
+    "text": "do individual online courses count as college credits?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#do-individual-online-courses-count-as-college-credits > span#accordion-7-1-t",
+    "x": 35,
+    "y": 6498,
+    "w": 225,
+    "h": 49,
+    "label": "trigger",
+    "value": "do individual online courses count as college credits?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h3#how-long-does-it-take-to-do-an-online-class",
+    "x": 35,
+    "y": 6583,
+    "w": 290,
+    "h": 54,
+    "level": 3,
+    "text": "how long does it take to do an online class?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#how-long-does-it-take-to-do-an-online-class > span#accordion-7-2-t",
+    "x": 35,
+    "y": 6585,
+    "w": 242,
+    "h": 49,
+    "text": "how long does it take to do an online class?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#how-long-does-it-take-to-do-an-online-class > span#accordion-7-2-t",
+    "x": 35,
+    "y": 6585,
+    "w": 242,
+    "h": 49,
+    "label": "trigger",
+    "value": "how long does it take to do an online class?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h3#what-kind-of-individual-online-courses-can-i-take",
+    "x": 35,
+    "y": 6671,
+    "w": 290,
+    "h": 54,
+    "level": 3,
+    "text": "what kind of individual online courses can i take?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#what-kind-of-individual-online-courses-can-i-take > span#accordion-7-3-t",
+    "x": 35,
+    "y": 6673,
+    "w": 241,
+    "h": 49,
+    "text": "what kind of individual online courses can i take?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#what-kind-of-individual-online-courses-can-i-take > span#accordion-7-3-t",
+    "x": 35,
+    "y": 6673,
+    "w": 241,
+    "h": 49,
+    "label": "trigger",
+    "value": "what kind of individual online courses can i take?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h3#can-i-take-online-courses-in-the-summer",
+    "x": 35,
+    "y": 6758,
+    "w": 290,
+    "h": 54,
+    "level": 3,
+    "text": "can i take online courses in the summer?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#can-i-take-online-courses-in-the-summer > span#accordion-7-4-t",
+    "x": 35,
+    "y": 6760,
+    "w": 250,
+    "h": 49,
+    "text": "can i take online courses in the summer?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#can-i-take-online-courses-in-the-summer > span#accordion-7-4-t",
+    "x": 35,
+    "y": 6760,
+    "w": 250,
+    "h": 49,
+    "label": "trigger",
+    "value": "can i take online courses in the summer?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h3#how-do-online-classes-work",
+    "x": 35,
+    "y": 6846,
+    "w": 290,
+    "h": 27,
+    "level": 3,
+    "text": "how do online classes work?"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#how-do-online-classes-work > span#accordion-7-5-t",
+    "x": 35,
+    "y": 6848,
+    "w": 227,
+    "h": 22,
+    "text": "how do online classes work?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h3#how-do-online-classes-work > span#accordion-7-5-t",
+    "x": 35,
+    "y": 6848,
+    "w": 227,
+    "h": 22,
+    "label": "trigger",
+    "value": "how do online classes work?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry.block > div.inquiry-head > h2#request-information",
+    "x": 15,
+    "y": 6922,
+    "w": 330,
+    "h": 50,
+    "level": 2,
+    "text": "request information"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-country",
+    "x": 35,
+    "y": 7237,
+    "w": 290,
+    "h": 41,
+    "label": "select country",
+    "value": "select country",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-a-state",
+    "x": 35,
+    "y": 7298,
+    "w": 290,
+    "h": 41,
+    "label": "select a state",
+    "value": "select a state",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-a-location",
+    "x": 35,
+    "y": 7359,
+    "w": 290,
+    "h": 41,
+    "label": "select a location",
+    "value": "select a location",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-academic-level",
+    "x": 35,
+    "y": 7421,
+    "w": 290,
+    "h": 41,
+    "label": "select academic level",
+    "value": "select academic level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-an-area-of-study",
+    "x": 35,
+    "y": 7482,
+    "w": 290,
+    "h": 41,
+    "label": "select an area of study",
+    "value": "select an area of study",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > select#inquiry-select-a-program",
+    "x": 35,
+    "y": 7543,
+    "w": 290,
+    "h": 41,
+    "label": "select a program",
+    "value": "select a program",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset > div#inquiry-have-you-served-in-the-u-s-military-or-are-you-a-military-dependent-legend > p",
+    "x": 35,
+    "y": 7604,
+    "w": 290,
+    "h": 54,
+    "text": "Have you served in the U.S. Military or are you a military dependent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > label",
+    "x": 131,
+    "y": 7666,
+    "w": 26,
+    "h": 27,
+    "text": "Yes"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field > div.inquiry-submit",
+    "x": 35,
+    "y": 7714,
+    "w": 290,
+    "h": 48,
+    "text": "submit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.inquiry-form > div.inquiry-field.inquiry-note > p",
+    "x": 35,
+    "y": 7782,
+    "w": 290,
+    "h": 221,
+    "text": "By clicking “Submit”, I provide my elec. sig. and agree to receive marketing ema"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inquiry-field.inquiry-note > p > a",
+    "x": 35,
+    "y": 7960,
+    "w": 241,
+    "h": 40,
+    "text": "sms terms and conditions apply",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 106,
+    "y": 8175,
+    "w": 147,
+    "h": 34,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 93,
+    "y": 8208,
+    "w": 174,
+    "h": 34,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 104,
+    "y": 8242,
+    "w": 153,
+    "h": 34,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 76,
+    "y": 8275,
+    "w": 207,
+    "h": 34,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 133,
+    "y": 8309,
+    "w": 95,
+    "h": 34,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 115,
+    "y": 8342,
+    "w": 130,
+    "h": 34,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 117,
+    "y": 8376,
+    "w": 125,
+    "h": 34,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 139,
+    "y": 8410,
+    "w": 81,
+    "h": 34,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 8476,
+    "w": 360,
+    "h": 27,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > strong",
+    "x": 34,
+    "y": 8505,
+    "w": 293,
+    "h": 22,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 8530,
+    "w": 360,
+    "h": 27,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 8558,
+    "w": 360,
+    "h": 27,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 125,
+    "y": 8617,
+    "w": 111,
+    "h": 34,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 77,
+    "y": 8650,
+    "w": 206,
+    "h": 34,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 133,
+    "y": 8684,
+    "w": 93,
+    "h": 34,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 113,
+    "y": 8718,
+    "w": 134,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 83,
+    "y": 8751,
+    "w": 194,
+    "h": 34,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 72,
+    "y": 8785,
+    "w": 217,
+    "h": 34,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 34,
+    "y": 8834,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 94,
+    "y": 8834,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 154,
+    "y": 8834,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 214,
+    "y": 8834,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 274,
+    "y": 8834,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 3,
+    "textNodes": 175,
+    "controls": 75,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "online courses for college credit",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "earn college credits in as few as 8 weeks",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "catch up or get ahead",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "transfer your credits",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "upskill for career moves",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "hundreds of course options",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "popular snhu courses — 8 weeks long, 100% online",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "view business courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "view game development and graphic design courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "view healthcare courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "view liberal arts courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "view social sciences courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "view stem courses",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "individual online courses start soon",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "why take individual online courses?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "snhu makes it easy to get started — and has been teaching online since 1995",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 8,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "can individual online courses get you a job?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 19,
+   "heading": "do individual online courses count as college credits?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "how long does it take to do an online class?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 21,
+   "heading": "what kind of individual online courses can i take?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 22,
+   "heading": "can i take online courses in the summer?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 23,
+   "heading": "how do online classes work?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 24,
+   "heading": "request information",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT TEXT",
+    "CONTROL STATE",
+    "CONTROL STATE"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "CONTROL STATE",
+   "msg": "select country: origin \"united states\" → served \"select country\" (band \"request information\")",
+   "band": 24,
+   "label": "select country",
+   "origin": "united states",
+   "eds": "select country"
+  },
+  {
+   "sev": "🟠",
+   "kind": "CONTROL STATE",
+   "msg": "select a location: origin \"online\" → served \"select a location\" (band \"request information\")",
+   "band": 24,
+   "label": "select a location",
+   "origin": "online",
+   "eds": "select a location"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"request information\": 7 origin → 3 served visible",
+   "band": 24,
+   "origin": 7,
+   "eds": 3,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 2,
+  "countDeltas": 1,
+  "findings": 3,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 119,
+    "y": 10,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 131,
+    "y": 23,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 184,
+    "y": 10,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 187,
+    "y": 23,
+    "w": 27,
+    "h": 17
+   },
+   {
+    "x": 245,
+    "y": 10,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 258,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 250,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 35,
+    "y": 263,
+    "w": 228,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 302,
+    "w": 176,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 363,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 390,
+    "w": 108,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 417,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 445,
+    "w": 40,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 517,
+    "w": 291,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 553,
+    "w": 174,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 612,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 639,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 666,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 693,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 721,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 748,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 775,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 802,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 86,
+    "y": 956,
+    "w": 187,
+    "h": 32
+   },
+   {
+    "x": 27,
+    "y": 996,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1023,
+    "w": 330,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 1050,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 75,
+    "y": 1077,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 91,
+    "y": 1231,
+    "w": 178,
+    "h": 32
+   },
+   {
+    "x": 38,
+    "y": 1271,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1298,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 42,
+    "y": 1325,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 314,
+    "y": 1325,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1479,
+    "w": 208,
+    "h": 32
+   },
+   {
+    "x": 18,
+    "y": 1519,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 18,
+    "y": 1546,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 135,
+    "y": 1573,
+    "w": 89,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1625,
+    "w": 317,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 1684,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 1684,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1712,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "x": 71,
+    "y": 1712,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1739,
+    "w": 329,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1766,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1793,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1820,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1847,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1875,
+    "w": 102,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1912,
+    "w": 297,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1945,
+    "w": 272,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 2191,
+    "w": 95,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 2237,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2264,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2291,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2318,
+    "w": 192,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2378,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2629,
+    "w": 299,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 2660,
+    "w": 74,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 2705,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2732,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2760,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2787,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2847,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2874,
+    "w": 181,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3125,
+    "w": 116,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 3170,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3197,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3224,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3251,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3312,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3562,
+    "w": 123,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 3607,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3635,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3662,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3689,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3749,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4000,
+    "w": 162,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 4045,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4072,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4099,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4126,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4154,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4214,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4464,
+    "w": 59,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 4509,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4537,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4564,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4591,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4651,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4711,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4739,
+    "w": 30,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 4739,
+    "w": 138,
+    "h": 22
+   },
+   {
+    "x": 184,
+    "y": 4739,
+    "w": 111,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4766,
+    "w": 125,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4818,
+    "w": 287,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 4854,
+    "w": 117,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 4915,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 4959,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 4986,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5013,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5088,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5131,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5158,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5186,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5261,
+    "w": 329,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5288,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5315,
+    "w": 139,
+    "h": 22
+   },
+   {
+    "x": 154,
+    "y": 5315,
+    "w": 55,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 5315,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5351,
+    "w": 304,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 5387,
+    "w": 104,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 5446,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 176,
+    "y": 5446,
+    "w": 149,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5474,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5501,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5528,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5555,
+    "w": 48,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5598,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 197,
+    "y": 5598,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5626,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5653,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5680,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5707,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5750,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 203,
+    "y": 5750,
+    "w": 139,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5777,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5805,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5832,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5859,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5902,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5929,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5957,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5993,
+    "w": 307,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 6029,
+    "w": 279,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 6065,
+    "w": 311,
+    "h": 45
+   },
+   {
+    "x": 55,
+    "y": 6123,
+    "w": 143,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6155,
+    "w": 145,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6187,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6219,
+    "w": 167,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6251,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6283,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6315,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6347,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6371,
+    "w": 62,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 6413,
+    "w": 316,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 6489,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6516,
+    "w": 80,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6576,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6603,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6664,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6691,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6751,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6778,
+    "w": 151,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6838,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6865,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6926,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7007,
+    "w": 237,
+    "h": 45
+   },
+   {
+    "x": 51,
+    "y": 7091,
+    "w": 81,
+    "h": 22
+   },
+   {
+    "x": 51,
+    "y": 7152,
+    "w": 79,
+    "h": 22
+   },
+   {
+    "x": 51,
+    "y": 7213,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 51,
+    "y": 7274,
+    "w": 41,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7697,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7724,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 59,
+    "y": 7759,
+    "w": 22,
+    "h": 22
+   },
+   {
+    "x": 121,
+    "y": 7759,
+    "w": 26,
+    "h": 22
+   },
+   {
+    "x": 144,
+    "y": 7815,
+    "w": 71,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 7875,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7897,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7919,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7941,
+    "w": 243,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7962,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7984,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 8006,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 8028,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 8049,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 175,
+    "y": 8049,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 8071,
+    "w": 107,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 8071,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 118,
+    "y": 8254,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 105,
+    "y": 8288,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 8322,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 8355,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8389,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 127,
+    "y": 8422,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 8456,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 8489,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 115,
+    "y": 8553,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 8580,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 8607,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8634,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 8697,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 8730,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8764,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 8797,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8831,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 84,
+    "y": 8864,
+    "w": 193,
+    "h": 22
+   }
+  ],
+  "eds": [
+   {
+    "x": 119,
+    "y": 10,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 131,
+    "y": 23,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 184,
+    "y": 10,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 187,
+    "y": 23,
+    "w": 27,
+    "h": 17
+   },
+   {
+    "x": 245,
+    "y": 10,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 258,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 250,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 35,
+    "y": 263,
+    "w": 228,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 302,
+    "w": 176,
+    "h": 47
+   },
+   {
+    "x": 35,
+    "y": 360,
+    "w": 232,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 385,
+    "w": 212,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 410,
+    "w": 237,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 435,
+    "w": 165,
+    "h": 27
+   },
+   {
+    "x": 15,
+    "y": 508,
+    "w": 291,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 544,
+    "w": 174,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 603,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 630,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 658,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 685,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 712,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 739,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 766,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 794,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 86,
+    "y": 948,
+    "w": 187,
+    "h": 32
+   },
+   {
+    "x": 27,
+    "y": 986,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1013,
+    "w": 330,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 1040,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 75,
+    "y": 1067,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 91,
+    "y": 1221,
+    "w": 178,
+    "h": 32
+   },
+   {
+    "x": 38,
+    "y": 1259,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1287,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 42,
+    "y": 1314,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 314,
+    "y": 1314,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1468,
+    "w": 208,
+    "h": 32
+   },
+   {
+    "x": 18,
+    "y": 1506,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 18,
+    "y": 1533,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 135,
+    "y": 1560,
+    "w": 89,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1613,
+    "w": 317,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 1672,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 1672,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1699,
+    "w": 56,
+    "h": 22
+   },
+   {
+    "x": 71,
+    "y": 1699,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1726,
+    "w": 329,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1753,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1780,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1808,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1835,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1862,
+    "w": 102,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1899,
+    "w": 297,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 1933,
+    "w": 272,
+    "h": 41
+   },
+   {
+    "x": 15,
+    "y": 2179,
+    "w": 95,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 2224,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2251,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2278,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2305,
+    "w": 192,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2365,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2616,
+    "w": 299,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 2647,
+    "w": 74,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 2692,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2719,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2746,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 2773,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2834,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2861,
+    "w": 181,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3111,
+    "w": 116,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 3156,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3184,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3211,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3238,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3298,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3549,
+    "w": 123,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 3594,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3621,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3648,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3675,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 3735,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 3986,
+    "w": 162,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 4031,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4058,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4085,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4113,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4140,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4200,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4450,
+    "w": 59,
+    "h": 39
+   },
+   {
+    "x": 15,
+    "y": 4495,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4523,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4550,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4577,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 4637,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4697,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4725,
+    "w": 30,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 4725,
+    "w": 138,
+    "h": 22
+   },
+   {
+    "x": 184,
+    "y": 4725,
+    "w": 111,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4752,
+    "w": 125,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 4804,
+    "w": 287,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 4840,
+    "w": 117,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 4901,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 4944,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 4972,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 4999,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5074,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5117,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5144,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 5172,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5247,
+    "w": 329,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5274,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5301,
+    "w": 139,
+    "h": 22
+   },
+   {
+    "x": 154,
+    "y": 5301,
+    "w": 55,
+    "h": 22
+   },
+   {
+    "x": 208,
+    "y": 5301,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5337,
+    "w": 304,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 5373,
+    "w": 104,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 5432,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 176,
+    "y": 5432,
+    "w": 149,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5460,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5487,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5514,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5541,
+    "w": 48,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5584,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 197,
+    "y": 5584,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5611,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5639,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5666,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5693,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5736,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 203,
+    "y": 5736,
+    "w": 139,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5763,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5791,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5818,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5845,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5888,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5915,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5943,
+    "w": 104,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 5979,
+    "w": 307,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 6015,
+    "w": 279,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 6051,
+    "w": 311,
+    "h": 45
+   },
+   {
+    "x": 55,
+    "y": 6109,
+    "w": 143,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6133,
+    "w": 145,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6157,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6181,
+    "w": 167,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6205,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6229,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6253,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6277,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 6301,
+    "w": 62,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 6335,
+    "w": 316,
+    "h": 45
+   },
+   {
+    "x": 35,
+    "y": 6411,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6438,
+    "w": 80,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6498,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6525,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6585,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6613,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6673,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6700,
+    "w": 151,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6760,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6787,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6848,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6931,
+    "w": 174,
+    "h": 32
+   },
+   {
+    "x": 35,
+    "y": 7606,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 7633,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 64,
+    "y": 7668,
+    "w": 22,
+    "h": 22
+   },
+   {
+    "x": 131,
+    "y": 7668,
+    "w": 26,
+    "h": 22
+   },
+   {
+    "x": 144,
+    "y": 7724,
+    "w": 71,
+    "h": 27
+   },
+   {
+    "x": 35,
+    "y": 7784,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7806,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7828,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7850,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7872,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7894,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7916,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7938,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7960,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 178,
+    "y": 7960,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 35,
+    "y": 7982,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7982,
+    "w": 3,
+    "h": 18
+   },
+   {
+    "x": 118,
+    "y": 8180,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 105,
+    "y": 8213,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 8247,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 8280,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8314,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 127,
+    "y": 8348,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 8381,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 8415,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 115,
+    "y": 8478,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 8505,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 8532,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8560,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 8622,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 8656,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 8689,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 8723,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 8756,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 84,
+    "y": 8790,
+    "w": 193,
+    "h": 22
+   }
+  ]
+ }
+}

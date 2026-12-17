@@ -1,0 +1,3728 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-16T19:09:14.481Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/program-finder-minors/live-snapshot.json",
+   "capturedAt": "2026-12-16T08:02:20.357Z",
+   "contentHash": "sha256:30c071eec88bf0bca26689c143f9ce196c458738c0ccff3e56e3bc82a6edfa42"
+  }
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/program-finder/minors",
+  "at": "2026-12-16T08:02:20.357Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3142,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-3.col-lg-4 > div.navbar.logo > a.navbar-brand",
+    "x": 15,
+    "y": 3,
+    "w": 90,
+    "h": 43,
+    "n": 8,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.navbar.logo > a.navbar-brand > img.mobileLogoImg",
+    "x": 15,
+    "y": 13,
+    "w": 90,
+    "h": 27,
+    "n": 10,
+    "text": "southern new hampshire university",
+    "file": "snhu-mobile-header"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 106,
+    "y": 5,
+    "w": 63,
+    "h": 40,
+    "n": 16,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 168,
+    "y": 5,
+    "w": 54,
+    "h": 40,
+    "n": 18,
+    "text": "apply now",
+    "href": "/program-finder/minors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 222,
+    "y": 5,
+    "w": 68,
+    "h": 40,
+    "n": 20,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.navbar.navbar-nav > div.container > button.d-lg-none.navbar-toggler",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "n": 85,
+    "text": "| | |"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.navbar.navbar-nav > div.container > button.d-lg-none.navbar-toggler",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "n": 85,
+    "label": "trigger",
+    "value": "| | |",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "n": 251,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.masthead.my-3 > div.container > img",
+    "x": 15,
+    "y": 66,
+    "w": 330,
+    "h": 126,
+    "n": 262,
+    "text": "a student sitting at a couch in a study hall while talking t",
+    "file": "minors-masthead"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.overlay > div.content > h1.my-3.pt-spacing-0",
+    "x": 35,
+    "y": 228,
+    "w": 290,
+    "h": 38,
+    "n": 265,
+    "level": 1,
+    "text": "academic minors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > h1.my-3.pt-spacing-0 > span.main.d-block",
+    "x": 35,
+    "y": 228,
+    "w": 290,
+    "h": 38,
+    "n": 266,
+    "text": "Academic Minors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div > a.btn.btn-cta",
+    "x": 35,
+    "y": 283,
+    "w": 290,
+    "h": 45,
+    "n": 268,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.content > div > a.btn.btn-cta",
+    "x": 35,
+    "y": 344,
+    "w": 290,
+    "h": 45,
+    "n": 269,
+    "text": "apply now",
+    "href": "/admission/apply-now/application"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 441,
+    "w": 330,
+    "h": 72,
+    "n": 271,
+    "level": 2,
+    "text": "enhance your major. choose a minor."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 529,
+    "w": 330,
+    "h": 190,
+    "n": 272,
+    "text": "If you’re looking to focus your degree, broaden your career path or just explore"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 736,
+    "w": 330,
+    "h": 36,
+    "n": 273,
+    "level": 2,
+    "text": "why choose a minor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul > li",
+    "x": 55,
+    "y": 788,
+    "w": 290,
+    "h": 24,
+    "n": 275,
+    "text": "Follow your passion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul > li",
+    "x": 55,
+    "y": 820,
+    "w": 290,
+    "h": 24,
+    "n": 276,
+    "text": "Specialize your skillset"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.my-3.contentCopy > ul > li",
+    "x": 55,
+    "y": 852,
+    "w": 290,
+    "h": 24,
+    "n": 277,
+    "text": "Expand your expertise"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > img",
+    "x": 175,
+    "y": 912,
+    "w": 150,
+    "h": 150,
+    "n": 285,
+    "text": "matt dipirro, associate dean at snhu",
+    "file": "faculty-image-matthew-dipirro"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3",
+    "x": 35,
+    "y": 912,
+    "w": 290,
+    "h": 101,
+    "n": 286,
+    "level": 3,
+    "text": "what snhu faculty are saying"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 35,
+    "y": 1020,
+    "w": 290,
+    "h": 136,
+    "n": 287,
+    "text": "\"For its lean size, a minor can do a lot for you… [It shows employers you can] p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > strong > em",
+    "x": 35,
+    "y": 1174,
+    "w": 229,
+    "h": 22,
+    "n": 290,
+    "text": "– Matt DiPirro, Associate Dean"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > h2",
+    "x": 15,
+    "y": 1235,
+    "w": 330,
+    "h": 36,
+    "n": 292,
+    "level": 2,
+    "text": "diversify your degree"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > div.my-3.contentCopy > p",
+    "x": 15,
+    "y": 1287,
+    "w": 330,
+    "h": 27,
+    "n": 293,
+    "text": "Explore over 25+ online minors at SNHU"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1332,
+    "w": 330,
+    "h": 60,
+    "n": 297,
+    "level": 2,
+    "text": "accounting & finance"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-0",
+    "x": 15,
+    "y": 1332,
+    "w": 330,
+    "h": 60,
+    "n": 298,
+    "text": "accounting & finance"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-0",
+    "x": 15,
+    "y": 1332,
+    "w": 330,
+    "h": 60,
+    "n": 298,
+    "label": "trigger",
+    "value": "accounting & finance",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1392,
+    "w": 330,
+    "h": 60,
+    "n": 309,
+    "level": 2,
+    "text": "art & design"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-1",
+    "x": 15,
+    "y": 1392,
+    "w": 330,
+    "h": 60,
+    "n": 310,
+    "text": "art & design"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-1",
+    "x": 15,
+    "y": 1392,
+    "w": 330,
+    "h": 60,
+    "n": 310,
+    "label": "trigger",
+    "value": "art & design",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1452,
+    "w": 330,
+    "h": 60,
+    "n": 319,
+    "level": 2,
+    "text": "business"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-2",
+    "x": 15,
+    "y": 1452,
+    "w": 330,
+    "h": 60,
+    "n": 320,
+    "text": "business"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-2",
+    "x": 15,
+    "y": 1452,
+    "w": 330,
+    "h": 60,
+    "n": 320,
+    "label": "trigger",
+    "value": "business",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1512,
+    "w": 330,
+    "h": 60,
+    "n": 341,
+    "level": 2,
+    "text": "communication & writing"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-3",
+    "x": 15,
+    "y": 1512,
+    "w": 330,
+    "h": 60,
+    "n": 342,
+    "text": "communication & writing"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-3",
+    "x": 15,
+    "y": 1512,
+    "w": 330,
+    "h": 60,
+    "n": 342,
+    "label": "trigger",
+    "value": "communication & writing",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1572,
+    "w": 330,
+    "h": 60,
+    "n": 357,
+    "level": 2,
+    "text": "criminal justice"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-4",
+    "x": 15,
+    "y": 1572,
+    "w": 330,
+    "h": 60,
+    "n": 358,
+    "text": "criminal justice"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-4",
+    "x": 15,
+    "y": 1572,
+    "w": 330,
+    "h": 60,
+    "n": 358,
+    "label": "trigger",
+    "value": "criminal justice",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1633,
+    "w": 330,
+    "h": 60,
+    "n": 367,
+    "level": 2,
+    "text": "history & culture"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-5",
+    "x": 15,
+    "y": 1633,
+    "w": 330,
+    "h": 60,
+    "n": 368,
+    "text": "history & culture"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-5",
+    "x": 15,
+    "y": 1633,
+    "w": 330,
+    "h": 60,
+    "n": 368,
+    "label": "trigger",
+    "value": "history & culture",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1693,
+    "w": 330,
+    "h": 60,
+    "n": 381,
+    "level": 2,
+    "text": "literature & philosophy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-6",
+    "x": 15,
+    "y": 1693,
+    "w": 330,
+    "h": 60,
+    "n": 382,
+    "text": "literature & philosophy"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-6",
+    "x": 15,
+    "y": 1693,
+    "w": 330,
+    "h": 60,
+    "n": 382,
+    "label": "trigger",
+    "value": "literature & philosophy",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1753,
+    "w": 330,
+    "h": 60,
+    "n": 397,
+    "level": 2,
+    "text": "math & science"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-7",
+    "x": 15,
+    "y": 1753,
+    "w": 330,
+    "h": 60,
+    "n": 398,
+    "text": "math & science"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-7",
+    "x": 15,
+    "y": 1753,
+    "w": 330,
+    "h": 60,
+    "n": 398,
+    "label": "trigger",
+    "value": "math & science",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1813,
+    "w": 330,
+    "h": 60,
+    "n": 409,
+    "level": 2,
+    "text": "psychology"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-8",
+    "x": 15,
+    "y": 1813,
+    "w": 330,
+    "h": 60,
+    "n": 410,
+    "text": "psychology"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-8",
+    "x": 15,
+    "y": 1813,
+    "w": 330,
+    "h": 60,
+    "n": 410,
+    "label": "trigger",
+    "value": "psychology",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1873,
+    "w": 330,
+    "h": 60,
+    "n": 419,
+    "level": 2,
+    "text": "social science"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-9",
+    "x": 15,
+    "y": 1873,
+    "w": 330,
+    "h": 60,
+    "n": 420,
+    "text": "social science"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-9",
+    "x": 15,
+    "y": 1873,
+    "w": 330,
+    "h": 60,
+    "n": 420,
+    "label": "trigger",
+    "value": "social science",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#d24b70dc6bd34f16a268c19bfbd4e608 > div.accordion-item > h2.accordion-heading",
+    "x": 15,
+    "y": 1933,
+    "w": 330,
+    "h": 60,
+    "n": 433,
+    "level": 2,
+    "text": "technology"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-10",
+    "x": 15,
+    "y": 1933,
+    "w": 330,
+    "h": 60,
+    "n": 434,
+    "text": "technology"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-item > h2.accordion-heading > div#d24b70dc6bd34f16a268c19bfbd4e608-10",
+    "x": 15,
+    "y": 1933,
+    "w": 330,
+    "h": 60,
+    "n": 434,
+    "label": "trigger",
+    "value": "technology",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > h2.card-header",
+    "x": 15,
+    "y": 2026,
+    "w": 330,
+    "h": 61,
+    "n": 447,
+    "level": 2,
+    "text": "find your program"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > select#degree-level",
+    "x": 35,
+    "y": 2109,
+    "w": 290,
+    "h": 41,
+    "n": 456,
+    "label": "select degree level",
+    "value": "select a degree level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > select#category",
+    "x": 35,
+    "y": 2170,
+    "w": 290,
+    "h": 41,
+    "n": 459,
+    "label": "select category",
+    "value": "all categories",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form.pf-widget > div.form-group > a.btn.btn-cta",
+    "x": 35,
+    "y": 2231,
+    "w": 290,
+    "h": 45,
+    "n": 461,
+    "text": "find program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 106,
+    "y": 2432,
+    "w": 147,
+    "h": 34,
+    "n": 467,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 93,
+    "y": 2466,
+    "w": 174,
+    "h": 34,
+    "n": 469,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 104,
+    "y": 2499,
+    "w": 153,
+    "h": 34,
+    "n": 471,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 76,
+    "y": 2533,
+    "w": 207,
+    "h": 34,
+    "n": 473,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 133,
+    "y": 2566,
+    "w": 95,
+    "h": 34,
+    "n": 476,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 115,
+    "y": 2600,
+    "w": 130,
+    "h": 34,
+    "n": 478,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 117,
+    "y": 2634,
+    "w": 125,
+    "h": 34,
+    "n": 480,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 139,
+    "y": 2667,
+    "w": 81,
+    "h": 34,
+    "n": 482,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 2734,
+    "w": 360,
+    "h": 27,
+    "n": 487,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > b",
+    "x": 34,
+    "y": 2763,
+    "w": 293,
+    "h": 22,
+    "n": 488,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 2788,
+    "w": 360,
+    "h": 27,
+    "n": 490,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 0,
+    "y": 2815,
+    "w": 360,
+    "h": 27,
+    "n": 491,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 125,
+    "y": 2874,
+    "w": 111,
+    "h": 34,
+    "n": 496,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 77,
+    "y": 2908,
+    "w": 206,
+    "h": 34,
+    "n": 498,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 133,
+    "y": 2942,
+    "w": 93,
+    "h": 34,
+    "n": 500,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 113,
+    "y": 2975,
+    "w": 134,
+    "h": 34,
+    "n": 502,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 83,
+    "y": 3009,
+    "w": 194,
+    "h": 34,
+    "n": 504,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 72,
+    "y": 3042,
+    "w": 217,
+    "h": 34,
+    "n": 506,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 34,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "n": 510,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 94,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "n": 513,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 154,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "n": 516,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 214,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "n": 519,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 274,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "n": 522,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 3,
+    "textNodes": 52,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/program-finder/minors",
+  "at": "2026-12-16T19:09:14.377Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3142,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.container.header-top > a.brand",
+    "x": 15,
+    "y": 3,
+    "w": 83,
+    "h": 43,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > a.brand > img.brand-mobile",
+    "x": 15,
+    "y": 13,
+    "w": 90,
+    "h": 27,
+    "text": "southern new hampshire university",
+    "file": "media_1c06848594a241c9d3d37935666eb48db9"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 106,
+    "y": 5,
+    "w": 63,
+    "h": 40,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 168,
+    "y": 5,
+    "w": 54,
+    "h": 40,
+    "text": "apply now",
+    "href": "/program-finder/minors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 222,
+    "y": 5,
+    "w": 68,
+    "h": 40,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.mega-menu > div.container > button.nav-toggle",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "text": "| | |"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.mega-menu > div.container > button.nav-toggle",
+    "x": 304,
+    "y": 0,
+    "w": 44,
+    "h": 44,
+    "label": "trigger",
+    "value": "| | |",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 211,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "label": "trigger",
+    "value": "virtual assistant",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-media > picture > img",
+    "x": 15,
+    "y": 66,
+    "w": 330,
+    "h": 126,
+    "text": "a student sitting at a couch in a study hall while talking t",
+    "file": "media_1cba2d7e7919f1eec01c3d2bb3a8d83458"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-heading > h1#academic-minors",
+    "x": 35,
+    "y": 229,
+    "w": 290,
+    "h": 38,
+    "level": 1,
+    "text": "academic minors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.accent",
+    "x": 35,
+    "y": 283,
+    "w": 290,
+    "h": 45,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.accent",
+    "x": 35,
+    "y": 344,
+    "w": 290,
+    "h": 45,
+    "text": "apply now",
+    "href": "/admission/apply-now/application"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.hero-container > div.default-content-wrapper > h2#enhance-your-major-choose-a-minor",
+    "x": 15,
+    "y": 441,
+    "w": 330,
+    "h": 72,
+    "level": 2,
+    "text": "enhance your major. choose a minor."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.hero-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 529,
+    "w": 330,
+    "h": 190,
+    "text": "If you’re looking to focus your degree, broaden your career path or just explore"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.hero-container > div.default-content-wrapper > h2#why-choose-a-minor",
+    "x": 15,
+    "y": 736,
+    "w": 330,
+    "h": 36,
+    "level": 2,
+    "text": "why choose a minor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 788,
+    "w": 290,
+    "h": 24,
+    "text": "Follow your passion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 820,
+    "w": 290,
+    "h": 24,
+    "text": "Specialize your skillset"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > ul > li",
+    "x": 55,
+    "y": 852,
+    "w": 290,
+    "h": 24,
+    "text": "Expand your expertise"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 175,
+    "y": 912,
+    "w": 150,
+    "h": 150,
+    "text": "matt dipirro, associate dean at snhu",
+    "file": "media_19caecf0820da7115abf3dd2ad32523d71"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > h3#what-snhu-faculty-are-saying",
+    "x": 35,
+    "y": 912,
+    "w": 290,
+    "h": 101,
+    "level": 3,
+    "text": "what snhu faculty are saying"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-card > div.feature-body > p",
+    "x": 35,
+    "y": 1021,
+    "w": 290,
+    "h": 136,
+    "text": "\"For its lean size, a minor can do a lot for you… [It shows employers you can] p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > em > strong",
+    "x": 35,
+    "y": 1174,
+    "w": 229,
+    "h": 22,
+    "text": "– Matt DiPirro, Associate Dean"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.hero-container > div.default-content-wrapper > h2#diversify-your-degree",
+    "x": 15,
+    "y": 1236,
+    "w": 330,
+    "h": 36,
+    "level": 2,
+    "text": "diversify your degree"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.hero-container > div.default-content-wrapper > p",
+    "x": 15,
+    "y": 1288,
+    "w": 330,
+    "h": 27,
+    "text": "Explore over 25+ online minors at SNHU"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#accounting--finance",
+    "x": 35,
+    "y": 1348,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "accounting & finance"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#accounting--finance > span#accordion-1-0-t",
+    "x": 35,
+    "y": 1350,
+    "w": 172,
+    "h": 22,
+    "text": "accounting & finance"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#accounting--finance > span#accordion-1-0-t",
+    "x": 35,
+    "y": 1350,
+    "w": 172,
+    "h": 22,
+    "label": "trigger",
+    "value": "accounting & finance",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#art--design",
+    "x": 35,
+    "y": 1408,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "art & design"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#art--design > span#accordion-1-1-t",
+    "x": 35,
+    "y": 1410,
+    "w": 99,
+    "h": 22,
+    "text": "art & design"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#art--design > span#accordion-1-1-t",
+    "x": 35,
+    "y": 1410,
+    "w": 99,
+    "h": 22,
+    "label": "trigger",
+    "value": "art & design",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#business",
+    "x": 35,
+    "y": 1468,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "business"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#business > span#accordion-1-2-t",
+    "x": 35,
+    "y": 1470,
+    "w": 70,
+    "h": 22,
+    "text": "business"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#business > span#accordion-1-2-t",
+    "x": 35,
+    "y": 1470,
+    "w": 70,
+    "h": 22,
+    "label": "trigger",
+    "value": "business",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#communication--writing",
+    "x": 35,
+    "y": 1528,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "communication & writing"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#communication--writing > span#accordion-1-3-t",
+    "x": 35,
+    "y": 1530,
+    "w": 207,
+    "h": 22,
+    "text": "communication & writing"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#communication--writing > span#accordion-1-3-t",
+    "x": 35,
+    "y": 1530,
+    "w": 207,
+    "h": 22,
+    "label": "trigger",
+    "value": "communication & writing",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#criminal-justice",
+    "x": 35,
+    "y": 1589,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "criminal justice"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#criminal-justice > span#accordion-1-4-t",
+    "x": 35,
+    "y": 1591,
+    "w": 125,
+    "h": 22,
+    "text": "criminal justice"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#criminal-justice > span#accordion-1-4-t",
+    "x": 35,
+    "y": 1591,
+    "w": 125,
+    "h": 22,
+    "label": "trigger",
+    "value": "criminal justice",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#history--culture",
+    "x": 35,
+    "y": 1649,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "history & culture"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#history--culture > span#accordion-1-5-t",
+    "x": 35,
+    "y": 1651,
+    "w": 138,
+    "h": 22,
+    "text": "history & culture"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#history--culture > span#accordion-1-5-t",
+    "x": 35,
+    "y": 1651,
+    "w": 138,
+    "h": 22,
+    "label": "trigger",
+    "value": "history & culture",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#literature--philosophy",
+    "x": 35,
+    "y": 1709,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "literature & philosophy"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#literature--philosophy > span#accordion-1-6-t",
+    "x": 35,
+    "y": 1711,
+    "w": 190,
+    "h": 22,
+    "text": "literature & philosophy"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#literature--philosophy > span#accordion-1-6-t",
+    "x": 35,
+    "y": 1711,
+    "w": 190,
+    "h": 22,
+    "label": "trigger",
+    "value": "literature & philosophy",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#math--science",
+    "x": 35,
+    "y": 1769,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "math & science"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#math--science > span#accordion-1-7-t",
+    "x": 35,
+    "y": 1771,
+    "w": 122,
+    "h": 22,
+    "text": "math & science"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#math--science > span#accordion-1-7-t",
+    "x": 35,
+    "y": 1771,
+    "w": 122,
+    "h": 22,
+    "label": "trigger",
+    "value": "math & science",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#psychology",
+    "x": 35,
+    "y": 1829,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "psychology"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#psychology > span#accordion-1-8-t",
+    "x": 35,
+    "y": 1831,
+    "w": 89,
+    "h": 22,
+    "text": "psychology"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#psychology > span#accordion-1-8-t",
+    "x": 35,
+    "y": 1831,
+    "w": 89,
+    "h": 22,
+    "label": "trigger",
+    "value": "psychology",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#social-science",
+    "x": 35,
+    "y": 1890,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "social science"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#social-science > span#accordion-1-9-t",
+    "x": 35,
+    "y": 1892,
+    "w": 110,
+    "h": 22,
+    "text": "social science"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#social-science > span#accordion-1-9-t",
+    "x": 35,
+    "y": 1892,
+    "w": 110,
+    "h": 22,
+    "label": "trigger",
+    "value": "social science",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-items > div.accordion-trigger > h2#technology",
+    "x": 35,
+    "y": 1950,
+    "w": 290,
+    "h": 27,
+    "level": 2,
+    "text": "technology"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#technology > span#accordion-1-10-t",
+    "x": 35,
+    "y": 1952,
+    "w": 91,
+    "h": 22,
+    "text": "technology"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion-trigger > h2#technology > span#accordion-1-10-t",
+    "x": 35,
+    "y": 1952,
+    "w": 91,
+    "h": 22,
+    "label": "trigger",
+    "value": "technology",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder.block > div.finder-head > h2#find-your-program",
+    "x": 15,
+    "y": 2026,
+    "w": 330,
+    "h": 61,
+    "level": 2,
+    "text": "find your program"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-form > div.finder-field > select#finder-1-1",
+    "x": 35,
+    "y": 2109,
+    "w": 290,
+    "h": 41,
+    "label": "select degree level",
+    "value": "select a degree level",
+    "via": "select"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-form > div.finder-field > select#finder-1-2",
+    "x": 35,
+    "y": 2170,
+    "w": 290,
+    "h": 41,
+    "label": "select category",
+    "value": "all categories",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.finder-field.finder-cta > p.button-wrapper > a.button.accent",
+    "x": 35,
+    "y": 2231,
+    "w": 290,
+    "h": 45,
+    "text": "find program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 106,
+    "y": 2432,
+    "w": 147,
+    "h": 34,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 93,
+    "y": 2466,
+    "w": 174,
+    "h": 34,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 104,
+    "y": 2500,
+    "w": 153,
+    "h": 34,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 76,
+    "y": 2533,
+    "w": 207,
+    "h": 34,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 133,
+    "y": 2567,
+    "w": 95,
+    "h": 34,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 115,
+    "y": 2600,
+    "w": 130,
+    "h": 34,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 117,
+    "y": 2634,
+    "w": 125,
+    "h": 34,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 139,
+    "y": 2667,
+    "w": 81,
+    "h": 34,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 2734,
+    "w": 360,
+    "h": 27,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > strong",
+    "x": 34,
+    "y": 2763,
+    "w": 293,
+    "h": 22,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 2788,
+    "w": 360,
+    "h": 27,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 0,
+    "y": 2816,
+    "w": 360,
+    "h": 27,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 125,
+    "y": 2875,
+    "w": 111,
+    "h": 34,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 77,
+    "y": 2908,
+    "w": 206,
+    "h": 34,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 133,
+    "y": 2942,
+    "w": 93,
+    "h": 34,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 113,
+    "y": 2975,
+    "w": 134,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 83,
+    "y": 3009,
+    "w": 194,
+    "h": 34,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 72,
+    "y": 3043,
+    "w": 217,
+    "h": 34,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 34,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 94,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 154,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 214,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 274,
+    "y": 3092,
+    "w": 52,
+    "h": 50,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 3,
+    "textNodes": 83,
+    "controls": 70,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "academic minors",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "enhance your major. choose a minor.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "why choose a minor",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "what snhu faculty are saying",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "diversify your degree",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "accounting & finance",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "art & design",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "business",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "communication & writing",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "criminal justice",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "history & culture",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "literature & philosophy",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "math & science",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "psychology",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "social science",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "technology",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "find your program",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 119,
+    "y": 10,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 131,
+    "y": 23,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 184,
+    "y": 10,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 187,
+    "y": 23,
+    "w": 27,
+    "h": 17
+   },
+   {
+    "x": 245,
+    "y": 10,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 258,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 250,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 35,
+    "y": 223,
+    "w": 211,
+    "h": 47
+   },
+   {
+    "x": 129,
+    "y": 294,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 355,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 436,
+    "w": 325,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 472,
+    "w": 95,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 531,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 558,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 586,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 613,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 640,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 667,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 694,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 731,
+    "w": 231,
+    "h": 45
+   },
+   {
+    "x": 55,
+    "y": 789,
+    "w": 148,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 821,
+    "w": 166,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 853,
+    "w": 167,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 908,
+    "w": 123,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 941,
+    "w": 120,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 975,
+    "w": 72,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1022,
+    "w": 138,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1049,
+    "w": 136,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1077,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1104,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1131,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1174,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1230,
+    "w": 246,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 1289,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1350,
+    "w": 172,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1410,
+    "w": 99,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1470,
+    "w": 70,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1530,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1590,
+    "w": 125,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1651,
+    "w": 138,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1711,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1771,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1831,
+    "w": 89,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1891,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1951,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2033,
+    "w": 215,
+    "h": 45
+   },
+   {
+    "x": 126,
+    "y": 2242,
+    "w": 107,
+    "h": 22
+   },
+   {
+    "x": 118,
+    "y": 2437,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 105,
+    "y": 2471,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 2505,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 2538,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 2572,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 127,
+    "y": 2605,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 2639,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 2672,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 115,
+    "y": 2736,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 2763,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 2790,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 2817,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 2880,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 2913,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 2947,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 2980,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 3014,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 84,
+    "y": 3047,
+    "w": 193,
+    "h": 22
+   }
+  ],
+  "eds": [
+   {
+    "x": 119,
+    "y": 10,
+    "w": 49,
+    "h": 17
+   },
+   {
+    "x": 131,
+    "y": 23,
+    "w": 24,
+    "h": 17
+   },
+   {
+    "x": 184,
+    "y": 10,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 187,
+    "y": 23,
+    "w": 27,
+    "h": 17
+   },
+   {
+    "x": 245,
+    "y": 10,
+    "w": 35,
+    "h": 17
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 258,
+    "y": 826,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 250,
+    "y": 842,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 35,
+    "y": 224,
+    "w": 211,
+    "h": 47
+   },
+   {
+    "x": 129,
+    "y": 294,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 355,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 436,
+    "w": 325,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 472,
+    "w": 95,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 531,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 559,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 586,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 613,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 640,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 667,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 695,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 731,
+    "w": 231,
+    "h": 45
+   },
+   {
+    "x": 55,
+    "y": 789,
+    "w": 148,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 821,
+    "w": 166,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 853,
+    "w": 167,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 908,
+    "w": 123,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 941,
+    "w": 120,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 975,
+    "w": 72,
+    "h": 41
+   },
+   {
+    "x": 35,
+    "y": 1023,
+    "w": 138,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1050,
+    "w": 136,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1077,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1104,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1131,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1174,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 15,
+    "y": 1231,
+    "w": 246,
+    "h": 45
+   },
+   {
+    "x": 15,
+    "y": 1290,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1350,
+    "w": 172,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1410,
+    "w": 99,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1470,
+    "w": 70,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1530,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1591,
+    "w": 125,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1651,
+    "w": 138,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1711,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1771,
+    "w": 122,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1831,
+    "w": 89,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1892,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 1952,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 2033,
+    "w": 215,
+    "h": 45
+   },
+   {
+    "x": 126,
+    "y": 2242,
+    "w": 107,
+    "h": 22
+   },
+   {
+    "x": 118,
+    "y": 2438,
+    "w": 123,
+    "h": 22
+   },
+   {
+    "x": 105,
+    "y": 2471,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 116,
+    "y": 2505,
+    "w": 129,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 2538,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 2572,
+    "w": 71,
+    "h": 22
+   },
+   {
+    "x": 127,
+    "y": 2605,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 129,
+    "y": 2639,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 151,
+    "y": 2673,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 115,
+    "y": 2736,
+    "w": 131,
+    "h": 22
+   },
+   {
+    "x": 34,
+    "y": 2763,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 2790,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 2818,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 2880,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 89,
+    "y": 2913,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 145,
+    "y": 2947,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 125,
+    "y": 2981,
+    "w": 110,
+    "h": 22
+   },
+   {
+    "x": 95,
+    "y": 3014,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 84,
+    "y": 3048,
+    "w": 193,
+    "h": 22
+   }
+  ]
+ }
+}

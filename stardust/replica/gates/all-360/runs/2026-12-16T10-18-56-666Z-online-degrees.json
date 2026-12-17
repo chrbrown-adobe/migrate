@@ -1,0 +1,2588 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-16T10:18:56.665Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "online-degrees",
+      "program-finder",
+      "online-degrees-associate",
+      "program-finder-minors",
+      "online-degrees-cybersecurity",
+      "online-degrees-masters",
+      "online-degrees-accelerated-degree-programs",
+      "online-degrees-graphic-design",
+      "online-degrees-business",
+      "online-degrees-social-sciences",
+      "online-degrees-computer-science",
+      "online-degrees-classes",
+      "online-degrees-certificates",
+      "online-degrees-stem",
+      "online-degrees-liberal-arts",
+      "online-degrees-math-and-science",
+      "online-degrees-education",
+      "online-degrees-technology-engineering",
+      "online-degrees-accounting-and-finance",
+      "online-degrees-psychology",
+      "online-degrees-criminal-justice",
+      "online-degrees-health"
+    ]
+  },
+  "totals": {
+    "pages": 22,
+    "pass": 15,
+    "pixelOnlyPass": 17,
+    "overridePass": 3,
+    "fail": 3,
+    "error": 4,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 3,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 5,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 5,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 4,
+    "passWithOverrides": 18
+  },
+  "rows": [
+    {
+      "slug": "online-degrees",
+      "path": "/online-degrees",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.63,
+      "textPct": 19.06,
+      "heightDelta": 108,
+      "originH": 19136,
+      "edsH": 19028,
+      "alignedPct": 2.99,
+      "alignedUsed": true,
+      "totalShift": 138,
+      "steps": [
+        {
+          "y": 330,
+          "shift": -7,
+          "cumulative": -7
+        },
+        {
+          "y": 697,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 956,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 1012,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 1360,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 1815,
+          "shift": -1,
+          "cumulative": -8
+        },
+        {
+          "y": 2269,
+          "shift": -2,
+          "cumulative": -10
+        },
+        {
+          "y": 3235,
+          "shift": -1,
+          "cumulative": -11
+        },
+        {
+          "y": 3317,
+          "shift": -1,
+          "cumulative": -12
+        },
+        {
+          "y": 3928,
+          "shift": -1,
+          "cumulative": -13
+        },
+        {
+          "y": 4463,
+          "shift": -1,
+          "cumulative": -14
+        },
+        {
+          "y": 5187,
+          "shift": -2,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 191,
+      "offsetTolerance": 956,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 3"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 4,
+      "unitsRecorded": null,
+      "units": {
+        "units": 25,
+        "within": 67,
+        "off": 0,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "video cards cover-only (units missing = the source's YouTube iframes): the source's three video cards embed iframe.ytiframe players; the delivery keeps each card's cover image only — a player link inside a block cell is auto-blocked by the pipeline into a full-width video (deviation logged with b34d4c5). unit rows read missing 3 (the iframes); every other unit row within 4 px (off 0, hidden 0). pixel aligned 2.99 % (unaligned 19.63 %), 37 offset steps 138 px, Δh 108 of 19028; content MISSING 0 / HIDDEN 0, clipped 0",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.5%",
+        "2500-3000:15.6%",
+        "3000-3500:17%",
+        "3500-4000:17.8%",
+        "4000-4500:20%",
+        "4500-5000:20%",
+        "5000-5500:22.5%",
+        "5500-6000:23.1%",
+        "6000-6500:16.1%",
+        "6500-7000:23%",
+        "7000-7500:23.4%",
+        "7500-8000:16.8%",
+        "8000-8500:17.7%",
+        "11500-12000:27%",
+        "12000-12500:28.6%",
+        "13000-13500:16.6%",
+        "14000-14500:16.6%",
+        "16000-16500:60.1%",
+        "16500-17000:63.5%",
+        "17000-17500:51.8%",
+        "17500-18000:32.8%",
+        "18000-18500:23.8%",
+        "19000-19028:88.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-accelerated-degree-programs",
+      "path": "/online-degrees/accelerated-degree-programs",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.85,
+      "textPct": 14.7,
+      "heightDelta": -16,
+      "originH": 6837,
+      "edsH": 6853,
+      "alignedPct": 1.01,
+      "alignedUsed": true,
+      "totalShift": 22,
+      "steps": [
+        {
+          "y": 446,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 2149,
+          "shift": -1,
+          "cumulative": 5
+        },
+        {
+          "y": 2267,
+          "shift": 1,
+          "cumulative": 6
+        },
+        {
+          "y": 4240,
+          "shift": 4,
+          "cumulative": 10
+        },
+        {
+          "y": 4267,
+          "shift": 5,
+          "cumulative": 15
+        },
+        {
+          "y": 4361,
+          "shift": -1,
+          "cumulative": 14
+        },
+        {
+          "y": 5514,
+          "shift": -1,
+          "cumulative": 13
+        },
+        {
+          "y": 5672,
+          "shift": 1,
+          "cumulative": 14
+        },
+        {
+          "y": 5880,
+          "shift": 2,
+          "cumulative": 16
+        }
+      ],
+      "offsetBound": 68,
+      "offsetTolerance": 341,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 14,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-accelerated-degree-programs",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5500-6000:20.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-accounting-and-finance",
+      "path": "/online-degrees/accounting-and-finance",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.26,
+      "textPct": 14.08,
+      "heightDelta": 16,
+      "originH": 5078,
+      "edsH": 5062,
+      "alignedPct": 1.1,
+      "alignedUsed": true,
+      "totalShift": 16,
+      "steps": [
+        {
+          "y": 1260,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1357,
+          "shift": -3,
+          "cumulative": -4
+        },
+        {
+          "y": 1965,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 2493,
+          "shift": -4,
+          "cumulative": -12
+        },
+        {
+          "y": 2693,
+          "shift": -4,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 51,
+      "offsetTolerance": 253,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-accounting-and-finance",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:15.1%",
+        "5000-5062:27.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-associate",
+      "path": "/online-degrees/associate",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.81,
+      "textPct": 14.27,
+      "heightDelta": 55,
+      "originH": 15826,
+      "edsH": 15771,
+      "alignedPct": 1.49,
+      "alignedUsed": true,
+      "totalShift": 83,
+      "steps": [
+        {
+          "y": 880,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1451,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 1953,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 2639,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 3386,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 3915,
+          "shift": -1,
+          "cumulative": -4
+        },
+        {
+          "y": 4443,
+          "shift": -1,
+          "cumulative": -5
+        },
+        {
+          "y": 4945,
+          "shift": -1,
+          "cumulative": -6
+        },
+        {
+          "y": 5657,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 8090,
+          "shift": -16,
+          "cumulative": -23
+        },
+        {
+          "y": 8783,
+          "shift": -31,
+          "cumulative": -54
+        },
+        {
+          "y": 9042,
+          "shift": -1,
+          "cumulative": -55
+        }
+      ],
+      "offsetBound": 158,
+      "offsetTolerance": 791,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 3 hidden 0 missing 0"
+      ],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 55,
+        "off": 3,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "reason": "inline-span vs paragraph granularity (as online-degrees-bachelors): the source writes each quote's degree line as an inline <span> after the name's <br>, which DA cannot carry — the served degree line is the same text in the name's paragraph, so the measured box is the paragraph (2 lines) against the span (1 line); text verbatim, same lines. units off 3 (the three degree lines only), pixel aligned 1.49 % (unaligned 13.81 %), Δh 55; content 0/0, clipped 0",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-associate",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "8500-9000:28.2%",
+        "9500-10000:42.5%",
+        "12000-12500:19.1%",
+        "12500-13000:33.7%",
+        "13000-13500:36.8%",
+        "13500-14000:38.2%",
+        "14500-15000:41.9%",
+        "15500-15771:21.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-business",
+      "path": "/online-degrees/business",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.78,
+      "textPct": 16.88,
+      "heightDelta": 17,
+      "originH": 14281,
+      "edsH": 14264,
+      "alignedPct": 0.91,
+      "alignedUsed": true,
+      "totalShift": 27,
+      "steps": [
+        {
+          "y": 1012,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1711,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 1991,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 4824,
+          "shift": 1,
+          "cumulative": -3
+        },
+        {
+          "y": 4922,
+          "shift": -2,
+          "cumulative": -5
+        },
+        {
+          "y": 4982,
+          "shift": -3,
+          "cumulative": -8
+        },
+        {
+          "y": 7480,
+          "shift": -1,
+          "cumulative": -9
+        },
+        {
+          "y": 7540,
+          "shift": -2,
+          "cumulative": -11
+        },
+        {
+          "y": 7579,
+          "shift": -1,
+          "cumulative": -12
+        },
+        {
+          "y": 7860,
+          "shift": -1,
+          "cumulative": -13
+        },
+        {
+          "y": 7920,
+          "shift": -2,
+          "cumulative": -15
+        },
+        {
+          "y": 7959,
+          "shift": -1,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 143,
+      "offsetTolerance": 714,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 16,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-business",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "9000-9500:17.1%",
+        "10000-10500:16.5%",
+        "10500-11000:17%",
+        "13000-13500:16%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-certificates",
+      "path": "/online-degrees/certificates",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.52,
+      "textPct": 12.24,
+      "heightDelta": 4,
+      "originH": 11203,
+      "edsH": 11199,
+      "alignedPct": 0.17,
+      "alignedUsed": true,
+      "totalShift": 6,
+      "steps": [
+        {
+          "y": 365,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2509,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 11202,
+          "shift": -1,
+          "cumulative": -4
+        }
+      ],
+      "offsetBound": 112,
+      "offsetTolerance": 560,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 19,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-certificates",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-classes",
+      "path": "/online-degrees/classes",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.49,
+      "textPct": 17.75,
+      "heightDelta": 76,
+      "originH": 8960,
+      "edsH": 8884,
+      "alignedPct": 2.44,
+      "alignedUsed": true,
+      "totalShift": 120,
+      "steps": [
+        {
+          "y": 432,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 671,
+          "shift": 1,
+          "cumulative": -8
+        },
+        {
+          "y": 724,
+          "shift": -1,
+          "cumulative": -9
+        },
+        {
+          "y": 874,
+          "shift": 1,
+          "cumulative": -8
+        },
+        {
+          "y": 997,
+          "shift": -2,
+          "cumulative": -10
+        },
+        {
+          "y": 1272,
+          "shift": -2,
+          "cumulative": -12
+        },
+        {
+          "y": 1303,
+          "shift": 1,
+          "cumulative": -11
+        },
+        {
+          "y": 1520,
+          "shift": -2,
+          "cumulative": -13
+        },
+        {
+          "y": 1825,
+          "shift": 1,
+          "cumulative": -12
+        },
+        {
+          "y": 2240,
+          "shift": -1,
+          "cumulative": -13
+        },
+        {
+          "y": 2763,
+          "shift": -1,
+          "cumulative": -14
+        },
+        {
+          "y": 2828,
+          "shift": 1,
+          "cumulative": -13
+        }
+      ],
+      "offsetBound": 90,
+      "offsetTolerance": 448,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 120px total, largest step 16px (strict bound 90px, tolerance 448px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 2,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 11,
+        "within": 18,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-classes",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:22.2%",
+        "2500-3000:22.7%",
+        "3000-3500:18.8%",
+        "3500-4000:24.8%",
+        "4000-4500:17%",
+        "7000-7500:15.6%",
+        "7500-8000:20.8%",
+        "8500-8884:16.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-computer-science",
+      "path": "/online-degrees/computer-science",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-computer-science/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 5,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-computer-science/reference-unstable.json)"
+    },
+    {
+      "slug": "online-degrees-criminal-justice",
+      "path": "/online-degrees/criminal-justice",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.62,
+      "textPct": 15.17,
+      "heightDelta": 16,
+      "originH": 6617,
+      "edsH": 6601,
+      "alignedPct": 0.71,
+      "alignedUsed": true,
+      "totalShift": 18,
+      "steps": [
+        {
+          "y": 427,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1037,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 1685,
+          "shift": -4,
+          "cumulative": -7
+        },
+        {
+          "y": 2005,
+          "shift": -4,
+          "cumulative": -11
+        },
+        {
+          "y": 2144,
+          "shift": -4,
+          "cumulative": -15
+        },
+        {
+          "y": 6616,
+          "shift": -1,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 66,
+      "offsetTolerance": 330,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-criminal-justice",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:15.3%",
+        "2500-3000:18.6%",
+        "4000-4500:19.6%",
+        "6500-6601:20.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-cybersecurity",
+      "path": "/online-degrees/cybersecurity",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.15,
+      "textPct": 9.36,
+      "heightDelta": 0,
+      "originH": 8728,
+      "edsH": 8728,
+      "alignedPct": 1.6,
+      "alignedUsed": true,
+      "totalShift": 86,
+      "steps": [
+        {
+          "y": 1183,
+          "shift": 7,
+          "cumulative": 7
+        },
+        {
+          "y": 1647,
+          "shift": 7,
+          "cumulative": 14
+        },
+        {
+          "y": 2139,
+          "shift": 7,
+          "cumulative": 21
+        },
+        {
+          "y": 2192,
+          "shift": -1,
+          "cumulative": 20
+        },
+        {
+          "y": 2264,
+          "shift": 1,
+          "cumulative": 21
+        },
+        {
+          "y": 2344,
+          "shift": -1,
+          "cumulative": 20
+        },
+        {
+          "y": 2400,
+          "shift": 1,
+          "cumulative": 21
+        },
+        {
+          "y": 2658,
+          "shift": 7,
+          "cumulative": 28
+        },
+        {
+          "y": 2711,
+          "shift": -1,
+          "cumulative": 27
+        },
+        {
+          "y": 2810,
+          "shift": 1,
+          "cumulative": 28
+        },
+        {
+          "y": 2890,
+          "shift": -1,
+          "cumulative": 27
+        },
+        {
+          "y": 3141,
+          "shift": 1,
+          "cumulative": 28
+        }
+      ],
+      "offsetBound": 87,
+      "offsetTolerance": 436,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-cybersecurity",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:16.3%",
+        "4000-4500:19%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-education",
+      "path": "/online-degrees/education",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.41,
+      "textPct": 14.56,
+      "heightDelta": 8,
+      "originH": 3469,
+      "edsH": 3461,
+      "alignedPct": 0.67,
+      "alignedUsed": true,
+      "totalShift": 10,
+      "steps": [
+        {
+          "y": 126,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1013,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 1628,
+          "shift": -4,
+          "cumulative": -7
+        },
+        {
+          "y": 3468,
+          "shift": -1,
+          "cumulative": -8
+        }
+      ],
+      "offsetBound": 35,
+      "offsetTolerance": 173,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-education",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-graphic-design",
+      "path": "/online-degrees/graphic-design",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.01,
+      "textPct": 13.74,
+      "heightDelta": 23,
+      "originH": 7629,
+      "edsH": 7606,
+      "alignedPct": 0.84,
+      "alignedUsed": true,
+      "totalShift": 27,
+      "steps": [
+        {
+          "y": 427,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2029,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 2590,
+          "shift": -4,
+          "cumulative": -7
+        },
+        {
+          "y": 2789,
+          "shift": -4,
+          "cumulative": -11
+        },
+        {
+          "y": 3217,
+          "shift": -12,
+          "cumulative": -23
+        },
+        {
+          "y": 5155,
+          "shift": 1,
+          "cumulative": -22
+        },
+        {
+          "y": 5576,
+          "shift": -1,
+          "cumulative": -23
+        }
+      ],
+      "offsetBound": 76,
+      "offsetTolerance": 381,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 16,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-graphic-design",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:31.6%",
+        "4500-5000:28.4%",
+        "5000-5500:25.9%",
+        "6500-7000:17.5%",
+        "7500-7606:26.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-health",
+      "path": "/online-degrees/health",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.75,
+      "textPct": 15.07,
+      "heightDelta": 24,
+      "originH": 8552,
+      "edsH": 8528,
+      "alignedPct": 1.02,
+      "alignedUsed": true,
+      "totalShift": 30,
+      "steps": [
+        {
+          "y": 1644,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 2532,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 2723,
+          "shift": 1,
+          "cumulative": -7
+        },
+        {
+          "y": 2782,
+          "shift": -1,
+          "cumulative": -8
+        },
+        {
+          "y": 3448,
+          "shift": -4,
+          "cumulative": -12
+        },
+        {
+          "y": 4743,
+          "shift": -12,
+          "cumulative": -24
+        },
+        {
+          "y": 5280,
+          "shift": 1,
+          "cumulative": -23
+        },
+        {
+          "y": 5333,
+          "shift": -1,
+          "cumulative": -24
+        },
+        {
+          "y": 5642,
+          "shift": 1,
+          "cumulative": -23
+        },
+        {
+          "y": 5789,
+          "shift": -1,
+          "cumulative": -24
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 427,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 9,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-health",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:21.7%",
+        "6000-6500:23.2%",
+        "7000-7500:15.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-liberal-arts",
+      "path": "/online-degrees/liberal-arts",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.33,
+      "textPct": 14,
+      "heightDelta": 13,
+      "originH": 4912,
+      "edsH": 4899,
+      "alignedPct": 0.93,
+      "alignedUsed": true,
+      "totalShift": 13,
+      "steps": [
+        {
+          "y": 1065,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1125,
+          "shift": -2,
+          "cumulative": -3
+        },
+        {
+          "y": 1164,
+          "shift": -1,
+          "cumulative": -4
+        },
+        {
+          "y": 2345,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 3294,
+          "shift": -4,
+          "cumulative": -12
+        },
+        {
+          "y": 4911,
+          "shift": -1,
+          "cumulative": -13
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 245,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 5,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-liberal-arts",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-masters",
+      "path": "/online-degrees/masters",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.37,
+      "textPct": 7.1,
+      "heightDelta": 16,
+      "originH": 19767,
+      "edsH": 19751,
+      "alignedPct": 1.15,
+      "alignedUsed": true,
+      "totalShift": 46,
+      "steps": [
+        {
+          "y": 1315,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 1524,
+          "shift": -2,
+          "cumulative": 0
+        },
+        {
+          "y": 1584,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 8790,
+          "shift": 2,
+          "cumulative": 0
+        },
+        {
+          "y": 9695,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 9748,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 10330,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 10383,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 10965,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 11018,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 11432,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 11485,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 198,
+      "offsetTolerance": 988,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "OpenSansFallback",
+          "side": "origin"
+        },
+        {
+          "family": "OswaldFallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:OpenSansFallback",
+        "font-dead-on-source:OswaldFallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-masters",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "18500-19000:17.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-math-and-science",
+      "path": "/online-degrees/math-and-science",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-math-and-science/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-math-and-science/reference-unstable.json)"
+    },
+    {
+      "slug": "online-degrees-psychology",
+      "path": "/online-degrees/psychology",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.74,
+      "textPct": 14.25,
+      "heightDelta": 19,
+      "originH": 6490,
+      "edsH": 6471,
+      "alignedPct": 0.63,
+      "alignedUsed": true,
+      "totalShift": 21,
+      "steps": [
+        {
+          "y": 389,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1148,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 1763,
+          "shift": -4,
+          "cumulative": -7
+        },
+        {
+          "y": 2669,
+          "shift": -12,
+          "cumulative": -19
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 324,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 16,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-psychology",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:25.7%",
+        "4000-4500:27.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-social-sciences",
+      "path": "/online-degrees/social-sciences",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.51,
+      "textPct": 17.49,
+      "heightDelta": 12,
+      "originH": 6070,
+      "edsH": 6058,
+      "alignedPct": 0.92,
+      "alignedUsed": true,
+      "totalShift": 14,
+      "steps": [
+        {
+          "y": 482,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1064,
+          "shift": -4,
+          "cumulative": -3
+        },
+        {
+          "y": 3211,
+          "shift": -4,
+          "cumulative": -7
+        },
+        {
+          "y": 4154,
+          "shift": -4,
+          "cumulative": -11
+        },
+        {
+          "y": 6069,
+          "shift": -1,
+          "cumulative": -12
+        }
+      ],
+      "offsetBound": 61,
+      "offsetTolerance": 303,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 7,
+        "within": 7,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/online-degrees-social-sciences",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "6000-6058:23%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-stem",
+      "path": "/online-degrees/stem",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-stem/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-stem/reference-unstable.json)"
+    },
+    {
+      "slug": "online-degrees-technology-engineering",
+      "path": "/online-degrees/technology-engineering",
+      "template": "listing",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture"
+      ],
+      "unwaived": [
+        "capture"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-technology-engineering/reference-unstable.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: the captures' dead font faces differ (OpenSansFallback, OswaldFallback vs none) after priming; not frozen (stardust/replica/gates/all-360/online-degrees-technology-engineering/reference-unstable.json)"
+    },
+    {
+      "slug": "program-finder",
+      "path": "/program-finder",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.36,
+      "textPct": 15.53,
+      "heightDelta": -30326,
+      "originH": 1503,
+      "edsH": 31829,
+      "alignedPct": 11.36,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 11.36% > 10%",
+        "Δh -30326px > 5% of 1503",
+        "units off 3 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 2,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 291,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 0,
+        "off": 3,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "PASS",
+        "waives": [
+          "pixel",
+          "height",
+          "units"
+        ],
+        "reason": "source renders another control below lg: at 360 www.snhu.edu/program-finder is a client-rendered mobile finder (Location radios in a fieldset, Degree Level and Categories selects, 'Update Results' button) whose results panel opens EMPTY ('No results – please make a different selection'; page 1503 px). The served page keeps the desktop filter groups and the full program table at every width (31829 px): content superset — content MISSING 0 / HIDDEN 0, clipped 0. Measured twice (06:06Z, 09:2xZ): pixel 11.36 % (unaligned, no alignment), Δh -30326, units off 3 (trigger title boxes 290 vs 240–256 px wide). Rebuilding the mobile control is a re-prototype of the tool (main-agent decision, flagged in the report); 1440 passes on pixel (0.31 %)."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/program-finder",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-1503:64.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "program-finder-minors",
+      "path": "/program-finder/minors",
+      "template": "listing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.45,
+      "textPct": 1.4,
+      "heightDelta": 0,
+      "originH": 3142,
+      "edsH": 3142,
+      "alignedPct": 0.41,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 130,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 281,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 31,
+      "offsetTolerance": 157,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 8,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/program-finder-minors",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

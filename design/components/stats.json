@@ -1,0 +1,55 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "stats",
+  "title": "Career statistics",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "aside",
+      "class": "aside"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".stats-item",
+      "repeats": true,
+      "description": "value + icon + text"
+    },
+    {
+      "part": "note",
+      "selector": ".stats-note",
+      "description": "gray note box"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "part": "item",
+      "of": [
+        {
+          "name": "value",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "icon",
+          "type": "image"
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "note",
+      "type": "richtext",
+      "part": "note"
+    }
+  ]
+}

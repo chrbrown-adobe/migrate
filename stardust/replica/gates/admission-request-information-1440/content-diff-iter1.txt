@@ -1,0 +1,38 @@
+
+Content diff @ 1440px (profile "generic", roots: #main-content, header, footer)
+source side: the live snapshot stardust/replica/gates/admission-request-information-1440/live-snapshot.json (frozen 2026-12-15T20:59:03.884Z) — no live navigation
+root "#main-content"
+  source: 903 text nodes — 0 headings, 0 eyebrows, 1 CTAs, 902 body; 0 img
+  build: 888 text nodes — 1 headings, 0 eyebrows, 1 CTAs, 886 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 7
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+  accepted (invisible, nothing lost): 1 ROLE UPGRADE body → heading — "Get info about SNHU!"
+root "header"
+  source: 2 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 0 body; 2 img
+  build: 2 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 0 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 16 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 1 · accepted 🟢 1 (owner 0, auto 1) · advisory 15
+  🟠 FONT FORK [#main-content]: 1 matched line(s) render a DIFFERENT face: body "Previous College Experience": source Oswald vs build OpenSans (21%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING BODY [#main-content]: source body "[{"ExperienceAchievement":{"Text":"AA Digital Ph"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "All Subjects"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":"inqAppInternationalStudent-{5261627F-ED2"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":null,"IsSelected":false,"DataOther":null,"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":"inqAppCollegeCredits-{282486EE-3CB8-4E38"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":"inqAppRegisteredNurse-{4E0A5CF1-3C43-471"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":"reqRegMastersNurse-{4E0A5CF1-3C43-4713-A"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":"reqRegCertNurse-{4E0A5CF1-3C43-4713-A36A"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":null,"IsSelected":false,"DataOther":null,"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":null,"IsSelected":false,"DataOther":null,"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":"inqAppRdoMilitary-{922DD26E-41DD-4E8E-BC"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":null,"IsSelected":false,"DataOther":"","T"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"ID":null,"IsSelected":false,"DataOther":"","T"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#main-content]: source body "[{"Country":"India","State":"","CEEBCode":"99119"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING SR-ONLY TEXT [#main-content]: source body "/er/thank-you" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).

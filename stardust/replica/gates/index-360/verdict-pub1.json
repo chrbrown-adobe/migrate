@@ -1,0 +1,112 @@
+{
+  "round": "pub1",
+  "width": 360,
+  "stage": "published",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/index-360/diff-pub1.png",
+    "json": "stardust/replica/gates/index-360/pixel-pub1.json",
+    "pct": 18.8,
+    "alignedPct": 1.11,
+    "alignedUsed": true,
+    "totalShift": 40,
+    "steps": [
+      {
+        "y": 2987,
+        "shift": -16,
+        "cumulative": -16
+      },
+      {
+        "y": 3482,
+        "shift": -16,
+        "cumulative": -32
+      },
+      {
+        "y": 8016,
+        "shift": -1,
+        "cumulative": -33
+      },
+      {
+        "y": 8127,
+        "shift": 1,
+        "cumulative": -32
+      },
+      {
+        "y": 8330,
+        "shift": -1,
+        "cumulative": -33
+      },
+      {
+        "y": 8406,
+        "shift": 1,
+        "cumulative": -32
+      },
+      {
+        "y": 8890,
+        "shift": -1,
+        "cumulative": -33
+      },
+      {
+        "y": 9003,
+        "shift": 1,
+        "cumulative": -32
+      },
+      {
+        "y": 10043,
+        "shift": -1,
+        "cumulative": -33
+      },
+      {
+        "y": 10377,
+        "shift": 1,
+        "cumulative": -32
+      }
+    ],
+    "offsetBound": 117,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T16:55:38.232Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/content-diff-pub1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/visual-diff-pub1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/chrome-parity-pub1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/clip-pub1.txt"
+    },
+    "content-presence": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/index-360/content-presence-pub1.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/index-360/units-pub1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/index-360/live-snapshot.json",
+    "capturedAt": "2026-12-15T16:55:30.627Z",
+    "contentHash": "sha256:37e34f903e8575c7f45e5fa409e74d1ab253efa8bf2b6d73c30acf87b4f05ead"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T18:29:43.482Z"
+}

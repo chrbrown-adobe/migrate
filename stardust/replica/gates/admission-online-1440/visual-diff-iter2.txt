@@ -1,0 +1,687 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/admission-online-1440/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/admission-online-1440/live-snapshot.json (frozen 2026-12-15T20:42:52.868Z) — no live navigation; proto-full.png = stardust/replica/gates/admission-online-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4855,
+  "textLen": 6035,
+  "images": [
+   {
+    "src": "snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "online-admission-full-width-masthead.png?h=500&iar=0&w=2000&hash=29199AD795765134A21193B08EFBA481",
+    "natural": "2000x500",
+    "rendered": "1440x400",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "clock-icon.png?h=292&w=288&sc_lang=en&hash=1C9EF5A138956E24A6FB9B87DC9F3D9C",
+    "natural": "288x292",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "call-sfs-icon.svg?h=125&w=125&hash=48A9070DC3BE4F620E425B3B691A0EF1",
+    "natural": "150x150",
+    "rendered": "125x125",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "would-recommend-snhu-stat-2025.svg?h=210&w=400&hash=09C4070E96C650F152568CDB65BA09E6",
+    "natural": "300x129",
+    "rendered": "344x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "corey-marrone-brizak.png?h=150&w=150&hash=EC9D9C9F817C309C4A130C315D02D84D",
+    "natural": "150x150",
+    "rendered": "150x150",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "james-stuart.jpg?h=220&w=220&hash=35BBC7A1818C65B609226680D1CC1805",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault.jpg",
+    "natural": "640x480",
+    "rendered": "825x464",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nick-martucci.jpg?h=220&w=220&hash=CAB70FBD1369FC823F55D65772394BCB",
+    "natural": "220x220",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Online Admission",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How to Apply in 2 (or 3) Easy St",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": ".st0{fill:#21376D;}\n\t.st1{fill:n",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": ".st0{fill:#0A3370;}\n\n\n\t\n\t\t\n\t\n\t\n\t",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "3. Transfer Your Credits",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Talk to Student Finance",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Choose Your Start Date",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Review GPA Requirements",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Transfer to SNHU",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What SNHU Students Are Saying",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The More You Transfer, The More ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "For an associate degree:",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "For a bachelor's degree:",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "For a master's degree:",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Applying as an International Stu",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Undergraduate Admission Requirem",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Graduate Admission Requirements",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Hear from real students why SNHU",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Can you apply for college online",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do I ever need to travel to NH?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What states are SNHU Students fr",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How long does it take to get acc",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is it hard to get into SNHU onli",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How do I get into SNHU online?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is an SNHU online degree respect",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do employers recognize SNHU?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do online degrees say online on ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Contact Us",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Find Your Program",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "row",
+    "width": 1140,
+    "left": 150
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5446,
+  "textLen": 7200,
+  "images": [
+   {
+    "src": "snhu-desktop-header-6283591f.svg",
+    "natural": "300x83",
+    "rendered": "220x61",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header-e97fa58f.svg",
+    "natural": "300x90",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "online-admission-full-width-masthead-a4fab566.png",
+    "natural": "2000x500",
+    "rendered": "1440x400",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "clock-icon-6b841521.png",
+    "natural": "288x292",
+    "rendered": "40x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "call-sfs-icon-1dcda1de.svg",
+    "natural": "150x150",
+    "rendered": "125x125",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "would-recommend-snhu-stat-2025-f69ec2e3.svg",
+    "natural": "300x129",
+    "rendered": "344x148",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "corey-marrone-brizak-bf84f57a.png",
+    "natural": "150x150",
+    "rendered": "150x150",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "james-stuart-098480f0.jpg",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sddefault-608b01bb.jpg",
+    "natural": "640x480",
+    "rendered": "825x464",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nick-martucci-ee949d76.jpg",
+    "natural": "220x220",
+    "rendered": "220x220",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Online Admission",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How to Apply in 2 (or 3) Easy St",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "1. Apply Online",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2. Confirm Details",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "3. Transfer Your Credits",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Talk to Student Finance",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Choose Your Start Date",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Review GPA Requirements",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Transfer to SNHU",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What SNHU Students Are Saying",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The More You Transfer, The More ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "For an associate degree:",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "For a bachelor's degree:",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "For a master's degree:",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Applying as an International Stu",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Undergraduate Admission Requirem",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Graduate Admission Requirements",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Hear from real students why SNHU",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Frequently Asked Questions",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Can you apply for college online",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do I ever need to travel to NH?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What states are SNHU Students fr",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How long does it take to get acc",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is it hard to get into SNHU onli",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How do I get into SNHU online?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Is an SNHU online degree respect",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do employers recognize SNHU?",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Do online degrees say online on ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "16px",
+    "family": "OpenSans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Contact Us",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Find Your Program",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "22px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "static__layout",
+    "width": 1140,
+    "left": 150
+   }
+  ]
+ }
+}

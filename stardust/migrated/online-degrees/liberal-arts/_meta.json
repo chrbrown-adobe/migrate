@@ -1,0 +1,344 @@
+{
+  "slug": "online-degrees-liberal-arts",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "programs",
+    "accordion",
+    "finder"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Liberal Arts Degrees Online Programs | SNHU",
+    "description": "Hone your talents and gain high-demand skills by earning one of SNHU's Liberal Arts Degrees online including Communication, English and History.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Liberal Arts Degrees Online Programs | SNHU",
+    "description": "Hone your talents and gain high-demand skills by earning one of SNHU's Liberal Arts Degrees online including Communication, English and History.",
+    "url": "https://www.snhu.edu/online-degrees/liberal-arts"
+  },
+  "migratedAt": "2026-12-16T02:40:46Z",
+  "designSha": "fba6f7b467c6",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9b77d84c23ca",
+  "sourceProposedSha": "602ccd8e7921",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors",
+  "archetypeSha": "4390a54f6af8",
+  "variants": [
+    "breadcrumb wide"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/listing-2.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/listing/online-degrees-liberal-arts.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5",
+    "content-fidelity": "verbatim from stardust/current/pages/online-degrees-liberal-arts.html via build-listing.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 12,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication/public-relations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-general-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mfa-in-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/aa-in-liberal-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/career/what-are-soft-skills",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/newsroom/education/difference-between-bachelor-of-arts-and-bachelor-of-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "online-degrees/liberal-arts/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "online-degrees/liberal-arts/_meta.json",
+  "driverVersion": "1"
+}

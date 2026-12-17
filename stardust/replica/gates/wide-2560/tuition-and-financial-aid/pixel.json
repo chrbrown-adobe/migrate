@@ -1,0 +1,187 @@
+{
+  "a": "stardust/replica/gates/wide-2560/tuition-and-financial-aid/origin.png",
+  "b": "stardust/replica/gates/wide-2560/tuition-and-financial-aid/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2692,
+    "mode": "overlap"
+  },
+  "heightDelta": 13,
+  "differingPixels": 171132,
+  "pct": 2.48,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/tuition-and-financial-aid/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.4
+    },
+    {
+      "y0": 2500,
+      "y1": 2692,
+      "pct": 8.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.49,
+    "differingPixels": 103141,
+    "compared": {
+      "width": 2560,
+      "height": 2705,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 914,
+        "shift": -12,
+        "cumulative": -12
+      },
+      {
+        "y": 2704,
+        "shift": -1,
+        "cumulative": -13
+      }
+    ],
+    "maxOffset": 13,
+    "totalShift": 13,
+    "insertedRows": 0,
+    "deletedRows": 13,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.3,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2500,
+        "y1": 2705,
+        "pct": 0.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/tuition-and-financial-aid/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 27,
+    "totalShift": 13,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/tuition-and-financial-aid",
+      "source": "https://www.snhu.edu/tuition-and-financial-aid",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "18ccb8a484aa9af8",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "d6d0d09027b38db2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "e891bff2d31a2c81",
+      "instruments": "5014c7b0f991df80",
+      "page content": "a6cd1f11eb3f6cd2",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block contact": "d0ed3e6323fb3d30",
+      "block deck": "0ea7693c4ae15ceb",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block text-card": "d1aec01d7d4e2818"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 117,
+          "controls": 71,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 11,
+          "within": 11,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T22:12:02.842Z"
+  }
+}

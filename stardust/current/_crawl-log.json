@@ -1,0 +1,3885 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 100,
+    "selection": "pages",
+    "source": "pages",
+    "max": 25,
+    "concurrency": 4
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://www.snhu.edu/stardust-404-fea6565e",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 100,
+    "pagesWithSameSiteData": 100,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "dev.visualwebsiteoptimizer.com",
+        "path": "/j.php",
+        "query": [
+          "a",
+          "u",
+          "vn",
+          "x"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/javascript",
+        "sameSite": false,
+        "example": "https://dev.visualwebsiteoptimizer.com/j.php",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dev.visualwebsiteoptimizer.com",
+        "path": "/cdn/edrv/worker-ba6c906084528f22536afa70eed4ebdd.br.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://dev.visualwebsiteoptimizer.com/cdn/edrv/worker-ba6c906084528f22536afa70eed4ebdd.br.js",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dev.visualwebsiteoptimizer.com",
+        "path": "/cdn/edrv/va_gq-abc245ac07d2ef5af5ca1a4b5b94a9ac.br.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-abc245ac07d2ef5af5ca1a4b5b94a9ac.br.js",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dev.visualwebsiteoptimizer.com",
+        "path": "/cdn/edrv/nc-0d79264aefb33d0f64a501ffa0fd8f33.br.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://dev.visualwebsiteoptimizer.com/cdn/edrv/nc-0d79264aefb33d0f64a501ffa0fd8f33.br.js",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.go-mpulse.net",
+        "path": "/api/config.json",
+        "query": [
+          "acao",
+          "ak.ai",
+          "bcn",
+          "d",
+          "key",
+          "plugins",
+          "si",
+          "sl",
+          "t",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://c.go-mpulse.net/api/config.json",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "tagging.snhu.edu",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "dl",
+          "dma",
+          "dr",
+          "dt",
+          "ecid",
+          "en",
+          "ep.gtm_container_id",
+          "ep.gtm_container_version",
+          "ep.scroll_to_text",
+          "frm",
+          "gaf",
+          "gap.sstd",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "richsstsse",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "sst.gch",
+          "sst.lpc",
+          "sst.navt",
+          "sst.sw_exp",
+          "sst.tft",
+          "sst.ude",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "up.ga4_client_id",
+          "ur",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://tagging.snhu.edu/g/collect",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dev.visualwebsiteoptimizer.com",
+        "path": "/cdn/analysis/4.0/opaEv_ng-4f4f857f1cc3f2cad607e9a9ce5bbd07br.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/opaEv_ng-4f4f857f1cc3f2cad607e9a9ce5bbd07br.js",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "_is_sw",
+          "_tu",
+          "auid",
+          "bg",
+          "cv",
+          "dma",
+          "fmt",
+          "fst",
+          "gap.sstd",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/946277426/",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "dev.visualwebsiteoptimizer.com",
+        "path": "/cdn/analysis/4.0/worker-70faafffa0475802f5ee03ca5ff74179br.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://dev.visualwebsiteoptimizer.com/cdn/analysis/4.0/worker-70faafffa0475802f5ee03ca5ff74179br.js",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/amzn.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "sameSite": false,
+        "example": "https://c.amazon-adsystem.com/aat/amzn.js",
+        "pages": 99,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/allowlist/allowlist.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+        "pages": 99,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/user/",
+        "query": [
+          "cb",
+          "dep",
+          "tid"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/user/",
+        "pages": 99,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ct.pinterest.com",
+        "path": "/v3/",
+        "query": [
+          "ad",
+          "cb",
+          "event",
+          "tid"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/v3/",
+        "pages": 99,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.schemaapp.com",
+        "path": "/highlighter/prod/SouthernNewHampshireUniversity/v2/aHR0cHM6Ly93d3cuc25odS5lZHU",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.schemaapp.com/highlighter/prod/SouthernNewHampshireUniversity/v2/aHR0cHM6Ly93d3cuc25odS5lZHU",
+        "pages": 98,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s.amazon-adsystem.com",
+        "path": "/iu3",
+        "query": [
+          "asi",
+          "asioo",
+          "event",
+          "eventSource",
+          "pid",
+          "ts",
+          "uuid"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://s.amazon-adsystem.com/iu3",
+        "pages": 96,
+        "examples": [
+          "tuition-and-financial-aid",
+          "about-us",
+          "consumer-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvI0NvbGxlZ2VPclVuaXZlcnNpdHk",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvI0NvbGxlZ2VPclVuaXZlcnNpdHk",
+        "pages": 79,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "about-us"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.schemaapp.com",
+        "path": "/markup/entities",
+        "query": [
+          "highlight_config",
+          "highlight_id",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.schemaapp.com/markup/entities",
+        "pages": 78,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "about-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "a6.pinterest.com",
+        "path": "/pcv/v1/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://a6.pinterest.com/pcv/v1/",
+        "pages": 51,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "unify-snhu.my.salesforce-scrt.com",
+        "path": "/embeddedservice/v1/businesshours",
+        "query": [
+          "esConfigName",
+          "orgId"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://unify-snhu.my.salesforce-scrt.com/embeddedservice/v1/businesshours",
+        "pages": 50,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "admission"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "unify-snhu.my.salesforce-scrt.com",
+        "path": "/embeddedservice/v1/embedded-service-config",
+        "query": [
+          "esConfigName",
+          "language",
+          "orgId"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://unify-snhu.my.salesforce-scrt.com/embeddedservice/v1/embedded-service-config",
+        "pages": 50,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "admission"
+        ]
+      },
+      {
+        "method": "HEAD",
+        "host": "unify-snhu.my.site.com",
+        "path": "/ESWWebChat1765360908085/",
+        "query": [
+          "lwc.mode",
+          "lwr.linkHeaders"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://unify-snhu.my.site.com/ESWWebChat1765360908085/",
+        "pages": 50,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "admission"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_et",
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dr",
+          "dt",
+          "en",
+          "ep.content_group",
+          "ep.gtm_container_id",
+          "ep.gtm_container_version",
+          "ep.online_degrees_section",
+          "ep.personalization_campaign",
+          "ep.program_page_group",
+          "ep.scroll_to_text",
+          "ep.sitecore_version",
+          "ep.template",
+          "ep.vendor_unique_id",
+          "frm",
+          "gaf",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "tt",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "up.bot_category",
+          "up.cro_test_id",
+          "up.ga4_client_id",
+          "up.international_student",
+          "up.is_student_staff",
+          "up.military_affiliation",
+          "up.military_branch",
+          "up.military_status",
+          "up.quality",
+          "up.sitecore_version",
+          "up.user_time_zone",
+          "up.zip_code",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 42,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "admission"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "googleads.g.doubleclick.net",
+        "path": "/pagead/id",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://googleads.g.doubleclick.net/pagead/id",
+        "pages": 41,
+        "examples": [
+          "student-experience",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.schemaapp.com",
+        "path": "/markup/markup",
+        "query": [
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.schemaapp.com/markup/markup",
+        "pages": 41,
+        "examples": [
+          "online-degrees",
+          "admission-transferring-credits",
+          "student-experience-graduation"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dr",
+          "dt",
+          "frm",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "tt",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/g/collect",
+        "pages": 40,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "consumer-information"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "dchdgwbax97gd.cloudfront.net",
+        "path": "/p",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://dchdgwbax97gd.cloudfront.net/p",
+        "pages": 30,
+        "examples": [
+          "program-finder",
+          "online-degrees-masters",
+          "online-degrees-business"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 27,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.youtube.com",
+        "path": "/youtubei/v1/log_event",
+        "query": [
+          "alt"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.youtube.com/youtubei/v1/log_event",
+        "pages": 22,
+        "examples": [
+          "index",
+          "online-degrees",
+          "admission-transferring-credits"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.schemaapp.com",
+        "path": "/pagecount",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.schemaapp.com/pagecount",
+        "pages": 18,
+        "examples": [
+          "admission",
+          "online-degrees-bachelors",
+          "online-degrees-business"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvI1Byb3BlcnR5VmFsdWU",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvI1Byb3BlcnR5VmFsdWU",
+        "pages": 16,
+        "examples": [
+          "online-degrees-masters-ms-in-organizational-leadership",
+          "online-degrees-masters-med-in-curriculum-and-instruction",
+          "online-degrees-bachelors-bs-in-health-science"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "jnn-pa.googleapis.com",
+        "path": "/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "sameSite": false,
+        "example": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+        "pages": 15,
+        "examples": [
+          "index",
+          "online-degrees-associate",
+          "student-experience-military-student-experience"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ct.pinterest.com",
+        "path": "/stats/",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ct.pinterest.com/stats/",
+        "pages": 12,
+        "examples": [
+          "online-degrees-professional-development",
+          "tuition-and-financial-aid-online",
+          "online-degrees-accelerated-degree-programs"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "tr.snapchat.com",
+        "path": "/p",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://tr.snapchat.com/p",
+        "pages": 10,
+        "examples": [
+          "program-finder",
+          "online-degrees-masters",
+          "online-degrees-business"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.gstatic.com",
+        "path": "/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://www.gstatic.com/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+        "pages": 6,
+        "examples": [
+          "admission-transferring-credits",
+          "student-experience-graduation",
+          "online-degrees-associate"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.youtube.com",
+        "path": "/embed/establish_zw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://www.youtube.com/embed/establish_zw",
+        "pages": 5,
+        "examples": [
+          "online-degrees-masters",
+          "about-us-diversity-and-inclusion",
+          "online-degrees-certificates"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "trial-eum-clientnsv4-s.akamaihd.net",
+        "path": "/eum/getdns.txt",
+        "query": [
+          "c"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://trial-eum-clientnsv4-s.akamaihd.net/eum/getdns.txt",
+        "pages": 4,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "trial-eum-clienttons-s.akamaihd.net",
+        "path": "/eum/getdns.txt",
+        "query": [
+          "c"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://trial-eum-clienttons-s.akamaihd.net/eum/getdns.txt",
+        "pages": 4,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ace99de3.akstat.io",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ace99de3.akstat.io/",
+        "pages": 4,
+        "examples": [
+          "admission-transferring-credits",
+          "online-degrees-health",
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.snhu.edu",
+        "path": "/_sec/verify",
+        "query": [
+          "provider"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.snhu.edu/_sec/verify",
+        "pages": 2,
+        "examples": [
+          "admission-request-information",
+          "about-us-partnerships"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fie3vqlwyagsqjqacqdc4aaamjvsc2d5-pb0i82-fc059a3e3-clienttons-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://fie3vqlwyagsqjqacqdc4aaamjvsc2d5-pb0i82-fc059a3e3-clienttons-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "privacy-policy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "naoj2zqximqwg2zbnb6q-pb0i82-d84e83092-clientnsv4-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://naoj2zqximqwg2zbnb6q-pb0i82-d84e83092-clientnsv4-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "privacy-policy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJpdmFjeS1wb2xpY3k",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJpdmFjeS1wb2xpY3k",
+        "pages": 1,
+        "examples": [
+          "privacy-policy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUv",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUv",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fie3vqlw4agsqjqacqdc4aaamjvsc2ef-pl7phx-a76dc4d9b-clienttons-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://fie3vqlw4agsqjqacqdc4aaamjvsc2ef-pl7phx-a76dc4d9b-clienttons-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "naoj2zqximqwg2zbnccq-pl7phx-a6c05c68c-clientnsv4-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://naoj2zqximqwg2zbnccq-pl7phx-a6c05c68c-clientnsv4-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fie3vrldr4jemjqacqdc4aaamjvsc2eg-p56ibh-ddebe9b79-clienttons-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://fie3vrldr4jemjqacqdc4aaamjvsc2eg-p56ibh-ddebe9b79-clienttons-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "naoj2zqximqv62zbncda-p56ibh-5fdb191b0-clientnsv4-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://naoj2zqximqv62zbncda-p56ibh-5fdb191b0-clientnsv4-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXM",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXM",
+        "pages": 1,
+        "examples": [
+          "online-degrees"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvdHVpdGlvbi1hbmQtZmluYW5jaWFsLWFpZA",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvdHVpdGlvbi1hbmQtZmluYW5jaWFsLWFpZA",
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fie3vqlw4agsqjqacqdc4aaamjvsc2es-px6r0e-d3c2acebc-clienttons-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://fie3vqlw4agsqjqacqdc4aaamjvsc2es-px6r0e-d3c2acebc-clienttons-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "naoj2zqximqv62zbncja-px6r0e-6a2bbe737-clientnsv4-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://naoj2zqximqv62zbncja-px6r0e-6a2bbe737-clientnsv4-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXM",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXM",
+        "pages": 1,
+        "examples": [
+          "about-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24",
+        "pages": 1,
+        "examples": [
+          "consumer-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9u",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9u",
+        "pages": 1,
+        "examples": [
+          "admission"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vaGF6aW5nLXRyYW5zcGFyZW5jeS1yZXBvcnRz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vaGF6aW5nLXRyYW5zcGFyZW5jeS1yZXBvcnRz",
+        "pages": 1,
+        "examples": [
+          "consumer-information-hazing-transparency-reports"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJvZ3JhbS1maW5kZXI",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJvZ3JhbS1maW5kZXI",
+        "pages": 1,
+        "examples": [
+          "program-finder"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL3RyYW5zZmVycmluZy1jcmVkaXRz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL3RyYW5zZmVycmluZy1jcmVkaXRz",
+        "pages": 1,
+        "examples": [
+          "admission-transferring-credits"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvcHJvZmVzc2lvbmFsLWRldmVsb3BtZW50",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvcHJvZmVzc2lvbmFsLWRldmVsb3BtZW50",
+        "pages": 1,
+        "examples": [
+          "online-degrees-professional-development"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL2dyYWR1YXRpb24",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL2dyYWR1YXRpb24",
+        "pages": 1,
+        "examples": [
+          "student-experience-graduation"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYXNzb2NpYXRl",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYXNzb2NpYXRl",
+        "pages": 1,
+        "examples": [
+          "online-degrees-associate"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJvZ3JhbS1maW5kZXIvbWlub3Jz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJvZ3JhbS1maW5kZXIvbWlub3Jz",
+        "pages": 1,
+        "examples": [
+          "program-finder-minors"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL21pbGl0YXJ5LXN0dWRlbnQtZXhwZXJpZW5jZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL21pbGl0YXJ5LXN0dWRlbnQtZXhwZXJpZW5jZQ",
+        "pages": 1,
+        "examples": [
+          "student-experience-military-student-experience"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vZHJ1Zy1hbmQtYWxjb2hvbC1wb2xpY3k",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vZHJ1Zy1hbmQtYWxjb2hvbC1wb2xpY3k",
+        "pages": 1,
+        "examples": [
+          "consumer-information-drug-and-alcohol-policy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY3liZXJzZWN1cml0eQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY3liZXJzZWN1cml0eQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-cybersecurity"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWFzdGVycw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWFzdGVycw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-masters"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvdHVpdGlvbi1hbmQtZmluYW5jaWFsLWFpZC9vbmxpbmU",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvdHVpdGlvbi1hbmQtZmluYW5jaWFsLWFpZC9vbmxpbmU",
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid-online"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYWNjZWxlcmF0ZWQtZGVncmVlLXByb2dyYW1z",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYWNjZWxlcmF0ZWQtZGVncmVlLXByb2dyYW1z",
+        "pages": 1,
+        "examples": [
+          "online-degrees-accelerated-degree-programs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvZ3JhcGhpYy1kZXNpZ24",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvZ3JhcGhpYy1kZXNpZ24",
+        "pages": 1,
+        "examples": [
+          "online-degrees-graphic-design"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL3RlY2huaWNhbC1yZXF1aXJlbWVudHM",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL3RlY2huaWNhbC1yZXF1aXJlbWVudHM",
+        "pages": 1,
+        "examples": [
+          "admission-technical-requirements"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvYWNjcmVkaXRhdGlvbnM",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvYWNjcmVkaXRhdGlvbnM",
+        "pages": 1,
+        "examples": [
+          "about-us-accreditations"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYmFjaGVsb3Jz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYmFjaGVsb3Jz",
+        "pages": 1,
+        "examples": [
+          "online-degrees-bachelors"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vdGl0bGUtaXgtc2V4dWFsLW1pc2NvbmR1Y3Q",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vdGl0bGUtaXgtc2V4dWFsLW1pc2NvbmR1Y3Q",
+        "pages": 1,
+        "examples": [
+          "consumer-information-title-ix-sexual-misconduct"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvbmV3c3Jvb20",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvbmV3c3Jvb20",
+        "pages": 1,
+        "examples": [
+          "about-us-newsroom"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vZmluYW5jaWFsLWFpZC1vZmZlci10ZXJtcy1hbmQtY29uZGl0aW9ucw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vZmluYW5jaWFsLWFpZC1vZmZlci10ZXJtcy1hbmQtY29uZGl0aW9ucw",
+        "pages": 1,
+        "examples": [
+          "consumer-information-financial-aid-offer-terms-and-conditions"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc3RhdGUtYXV0aG9yaXphdGlvbnM",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc3RhdGUtYXV0aG9yaXphdGlvbnM",
+        "pages": 1,
+        "examples": [
+          "consumer-information-state-authorizations"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvY29udGFjdC11cw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvY29udGFjdC11cw",
+        "pages": 1,
+        "examples": [
+          "about-us-contact-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvc29jaWFsLWltcGFjdA",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvc29jaWFsLWltcGFjdA",
+        "pages": 1,
+        "examples": [
+          "about-us-social-impact"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYnVzaW5lc3M",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYnVzaW5lc3M",
+        "pages": 1,
+        "examples": [
+          "online-degrees-business"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJpdmFjeS1wb2xpY3kvY29tbXVuaWNhdGlvbi1wcmVmZXJlbmNlcw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvcHJpdmFjeS1wb2xpY3kvY29tbXVuaWNhdGlvbi1wcmVmZXJlbmNlcw",
+        "pages": 1,
+        "examples": [
+          "privacy-policy-communication-preferences"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvZGl2ZXJzaXR5LWFuZC1pbmNsdXNpb24",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvZGl2ZXJzaXR5LWFuZC1pbmNsdXNpb24",
+        "pages": 1,
+        "examples": [
+          "about-us-diversity-and-inclusion"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvc29jaWFsLXNjaWVuY2Vz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvc29jaWFsLXNjaWVuY2Vz",
+        "pages": 1,
+        "examples": [
+          "online-degrees-social-sciences"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvZmFxcw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvZmFxcw",
+        "pages": 1,
+        "examples": [
+          "about-us-faqs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY29tcHV0ZXItc2NpZW5jZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY29tcHV0ZXItc2NpZW5jZQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-computer-science"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvYWktYXQtc25odQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvYWktYXQtc25odQ",
+        "pages": 1,
+        "examples": [
+          "about-us-ai-at-snhu"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "linkapi.snhu.edu",
+        "path": "/sdk/v1/worker.1958c46b71100120.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "sameSite": true,
+        "example": "https://linkapi.snhu.edu/sdk/v1/worker.1958c46b71100120.js",
+        "pages": 1,
+        "examples": [
+          "admission-request-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "linkapi.snhu.edu",
+        "path": "/api/session",
+        "query": [
+          "q"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://linkapi.snhu.edu/api/session",
+        "pages": 1,
+        "examples": [
+          "admission-request-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "linkapi.snhu.edu",
+        "path": "/events/IslA/lbyOQM/35Y",
+        "query": [
+          "q"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://linkapi.snhu.edu/events/IslA/lbyOQM/35Y",
+        "pages": 1,
+        "examples": [
+          "admission-request-information"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "linkapi.snhu.edu",
+        "path": "/events",
+        "query": [
+          "ci",
+          "q"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://linkapi.snhu.edu/events",
+        "pages": 1,
+        "examples": [
+          "admission-request-information"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "linkapi.snhu.edu",
+        "path": "/api/session/1797351720734.9N82DN.PA",
+        "query": [
+          "q"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": true,
+        "example": "https://linkapi.snhu.edu/api/session/1797351720734.9N82DN.PA",
+        "pages": 1,
+        "examples": [
+          "admission-request-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc2VjdXJpdHktcmVwb3J0cy1qZWFubmUtY2xlcnk",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc2VjdXJpdHktcmVwb3J0cy1qZWFubmUtY2xlcnk",
+        "pages": 1,
+        "examples": [
+          "consumer-information-security-reports-jeanne-clery"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL2NhcmVlcg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL2NhcmVlcg",
+        "pages": 1,
+        "examples": [
+          "student-experience-career"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc2V4dWFsLWFzc2F1bHQtdmljdGltcy1zZXJ2aWNlcw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc2V4dWFsLWFzc2F1bHQtdmljdGltcy1zZXJ2aWNlcw",
+        "pages": 1,
+        "examples": [
+          "consumer-information-sexual-assault-victims-services"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvc3RlbQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvc3RlbQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-stem"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vbm9uLWRpc2NyaW1pbmF0aW9uLWVxdWFsLWFjY2Vzcy1hbmQtZXF1YWwtb3Bwb3J0dW5pdHktc3RhdGVtZW50",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vbm9uLWRpc2NyaW1pbmF0aW9uLWVxdWFsLWFjY2Vzcy1hbmQtZXF1YWwtb3Bwb3J0dW5pdHktc3RhdGVtZW50",
+        "pages": 1,
+        "examples": [
+          "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbGliZXJhbC1hcnRz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbGliZXJhbC1hcnRz",
+        "pages": 1,
+        "examples": [
+          "online-degrees-liberal-arts"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2VydGlmaWNhdGVz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2VydGlmaWNhdGVz",
+        "pages": 1,
+        "examples": [
+          "online-degrees-certificates"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWF0aC1hbmQtc2NpZW5jZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWF0aC1hbmQtc2NpZW5jZQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-math-and-science"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvZWR1Y2F0aW9u",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvZWR1Y2F0aW9u",
+        "pages": 1,
+        "examples": [
+          "online-degrees-education"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvdGVjaG5vbG9neS1lbmdpbmVlcmluZw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvdGVjaG5vbG9neS1lbmdpbmVlcmluZw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-technology-engineering"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYWNjb3VudGluZy1hbmQtZmluYW5jZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYWNjb3VudGluZy1hbmQtZmluYW5jZQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-accounting-and-finance"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvcHN5Y2hvbG9neQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvcHN5Y2hvbG9neQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-psychology"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY3JpbWluYWwtanVzdGljZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY3JpbWluYWwtanVzdGljZQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-criminal-justice"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc2V4dWFsLW9mZmVuZGVyLXJlZ2lzdHJ5LWluZm9ybWF0aW9u",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc2V4dWFsLW9mZmVuZGVyLXJlZ2lzdHJ5LWluZm9ybWF0aW9u",
+        "pages": 1,
+        "examples": [
+          "consumer-information-sexual-offender-registry-information"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvaGVhbHRo",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvaGVhbHRo",
+        "pages": 1,
+        "examples": [
+          "online-degrees-health"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vY2FtcHVzLWNvbXBsYWludC1wcm9jZXNz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vY2FtcHVzLWNvbXBsYWludC1wcm9jZXNz",
+        "pages": 1,
+        "examples": [
+          "consumer-information-campus-complaint-process"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvY2FyZXMtYWN0",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvY2FyZXMtYWN0",
+        "pages": 1,
+        "examples": [
+          "about-us-cares-act"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL29ubGluZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL29ubGluZQ",
+        "pages": 1,
+        "examples": [
+          "admission-online"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/featureflags",
+        "query": [
+          "includeSuperAdminFlags"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/featureflags",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/systemsettings/uiTextReplacements",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/systemsettings/uiTextReplacements",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/systemsettings/theme",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/systemsettings/theme",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/public/catalogs/{hash}",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/public/catalogs/69e917a2592741290eff3c61",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/schema/{hash}/courses",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/schema/69e917a2592741290eff3c61/courses",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/schema/{hash}/experiences",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/schema/69e917a2592741290eff3c61/experiences",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/schema/{hash}/programs",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/schema/69e917a2592741290eff3c61/programs",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/schema/{hash}/policies",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/schema/69e917a2592741290eff3c61/policies",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/schema/{hash}/specializations",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/schema/69e917a2592741290eff3c61/specializations",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "snhu.kuali.co",
+        "path": "/api/v1/catalog/content/{hash}",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://snhu.kuali.co/api/v1/catalog/content/69e917a3551397d1a6975584",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL2FjYWRlbWljLWNhdGFsb2dz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL2FjYWRlbWljLWNhdGFsb2dz",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvZmFjdWx0eS1hdC1zbmh1",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvZmFjdWx0eS1hdC1zbmh1",
+        "pages": 1,
+        "examples": [
+          "about-us-faculty-at-snhu"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vd2l0aGRyYXdhbC1wb2xpY3k",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vd2l0aGRyYXdhbC1wb2xpY3k",
+        "pages": 1,
+        "examples": [
+          "consumer-information-withdrawal-policy"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc3RhdGUtZGlzdGFuY2UtZWR1Y2F0aW9uLWNvbXBsYWludC1wcm9jZXNz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvY29uc3VtZXItaW5mb3JtYXRpb24vc3RhdGUtZGlzdGFuY2UtZWR1Y2F0aW9uLWNvbXBsYWludC1wcm9jZXNz",
+        "pages": 1,
+        "examples": [
+          "consumer-information-state-distance-education-complaint-process"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvd2h5LXNuaHU",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvd2h5LXNuaHU",
+        "pages": 1,
+        "examples": [
+          "about-us-why-snhu"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvdHVpdGlvbi1hbmQtZmluYW5jaWFsLWFpZC9wYXlpbmctZm9yLWNvbGxlZ2U",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvdHVpdGlvbi1hbmQtZmluYW5jaWFsLWFpZC9wYXlpbmctZm9yLWNvbGxlZ2U",
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid-paying-for-college"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvYWNjZXNzaWJpbGl0eQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvYWNjZXNzaWJpbGl0eQ",
+        "pages": 1,
+        "examples": [
+          "about-us-accessibility"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvcGFydG5lcnNoaXBz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvcGFydG5lcnNoaXBz",
+        "pages": 1,
+        "examples": [
+          "about-us-partnerships"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL2FwcGx5LW5vdw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL2FwcGx5LW5vdw",
+        "pages": 1,
+        "examples": [
+          "admission-apply-now"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvdW5pdmVyc2l0eS1zdG9yZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvdW5pdmVyc2l0eS1zdG9yZQ",
+        "pages": 1,
+        "examples": [
+          "about-us-university-store"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvbWVkaWEtbGlicmFyeQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvbWVkaWEtbGlicmFyeQ",
+        "pages": 1,
+        "examples": [
+          "about-us-media-library"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL2FjYWRlbWljLWNhbGVuZGFycw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL2FjYWRlbWljLWNhbGVuZGFycw",
+        "pages": 1,
+        "examples": [
+          "admission-academic-calendars"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWFzdGVycy9tcy1pbi1vcmdhbml6YXRpb25hbC1sZWFkZXJzaGlw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWFzdGVycy9tcy1pbi1vcmdhbml6YXRpb25hbC1sZWFkZXJzaGlw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-masters-ms-in-organizational-leadership"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvbGVhZGVyc2hpcC1hbmQtaGlzdG9yeQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvbGVhZGVyc2hpcC1hbmQtaGlzdG9yeQ",
+        "pages": 1,
+        "examples": [
+          "about-us-leadership-and-history"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL2dyYWR1YXRpb24vZXZlbnQtc2NoZWR1bGU",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvc3R1ZGVudC1leHBlcmllbmNlL2dyYWR1YXRpb24vZXZlbnQtc2NoZWR1bGU",
+        "pages": 1,
+        "examples": [
+          "student-experience-graduation-event-schedule"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWFzdGVycy9tZWQtaW4tY3VycmljdWx1bS1hbmQtaW5zdHJ1Y3Rpb24",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvbWFzdGVycy9tZWQtaW4tY3VycmljdWx1bS1hbmQtaW5zdHJ1Y3Rpb24",
+        "pages": 1,
+        "examples": [
+          "online-degrees-masters-med-in-curriculum-and-instruction"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYmFjaGVsb3JzL2JzLWluLWhlYWx0aC1zY2llbmNl",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYmFjaGVsb3JzL2JzLWluLWhlYWx0aC1zY2llbmNl",
+        "pages": 1,
+        "examples": [
+          "online-degrees-bachelors-bs-in-health-science"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYmFjaGVsb3JzL2JzLWluLWJ1c2luZXNzLWFkbWluaXN0cmF0aW9u",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvYmFjaGVsb3JzL2JzLWluLWJ1c2luZXNzLWFkbWluaXN0cmF0aW9u",
+        "pages": 1,
+        "examples": [
+          "online-degrees-bachelors-bs-in-business-administration"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL3RyYW5zZmVycmluZy1jcmVkaXRzL2ZpbmlzaC15b3VyLWRlZ3JlZQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWRtaXNzaW9uL3RyYW5zZmVycmluZy1jcmVkaXRzL2ZpbmlzaC15b3VyLWRlZ3JlZQ",
+        "pages": 1,
+        "examples": [
+          "admission-transferring-credits-finish-your-degree"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvc29jaWFsLWltcGFjdC9jb21tdW5pdHktcGFydG5lcnNoaXBz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvYWJvdXQtdXMvc29jaWFsLWltcGFjdC9jb21tdW5pdHktcGFydG5lcnNoaXBz",
+        "pages": 1,
+        "examples": [
+          "about-us-social-impact-community-partnerships"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9mdW5kYW1lbnRhbHMtb2YtaW5mb3JtYXRpb24tdGVjaG5vbG9neQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9mdW5kYW1lbnRhbHMtb2YtaW5mb3JtYXRpb24tdGVjaG5vbG9neQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-fundamentals-of-information-technology"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy90aGUtaGVhcnQtb2YtbWF0aGVtYXRpY3M",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy90aGUtaGVhcnQtb2YtbWF0aGVtYXRpY3M",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-the-heart-of-mathematics"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9yb2xlLW9mLWRhdGEtYW5hbHlzaXMtaW4tb3JnYW5pemF0aW9ucw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9yb2xlLW9mLWRhdGEtYW5hbHlzaXMtaW4tb3JnYW5pemF0aW9ucw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-role-of-data-analysis-in-organizations"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9jeWJlci1zZWN1cml0eS1mb3VuZGF0aW9ucw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9jeWJlci1zZWN1cml0eS1mb3VuZGF0aW9ucw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-cyber-security-foundations"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tcHN5Y2hvbG9neQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tcHN5Y2hvbG9neQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-introduction-to-psychology"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tY29tbXVuaWNhdGlvbg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tY29tbXVuaWNhdGlvbg",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-introduction-to-communication"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9mdW5kYW1lbnRhbHMtb2YtZGVzaWdu",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9mdW5kYW1lbnRhbHMtb2YtZGVzaWdu",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-fundamentals-of-design"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9odW1hbi1yZXNvdXJjZS1mdW5jdGlvbnM",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9odW1hbi1yZXNvdXJjZS1mdW5jdGlvbnM",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-human-resource-functions"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9lbnRyZXByZW5ldXJzaGlw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9lbnRyZXByZW5ldXJzaGlw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-entrepreneurship"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9kaWdpdGFsLW1hcmtldGluZw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9kaWdpdGFsLW1hcmtldGluZw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-digital-marketing"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9wcm9qZWN0LW1hbmFnZW1lbnQ",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9wcm9qZWN0LW1hbmFnZW1lbnQ",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-project-management"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tY3JlYXRpdmUtd3JpdGluZw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tY3JlYXRpdmUtd3JpdGluZw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-introduction-to-creative-writing"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9tZWRpY2FsLXRlcm1pbm9sb2d5",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9tZWRpY2FsLXRlcm1pbm9sb2d5",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-medical-terminology"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tc2NyaXB0aW5n",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3Rpb24tdG8tc2NyaXB0aW5n",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-introduction-to-scripting"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3RvcnktZHJhd2luZw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9pbnRyb2R1Y3RvcnktZHJhd2luZw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-introductory-drawing"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9mb3VuZGF0aW9ucy1pbi1zb2Z0d2FyZS1kZXZlbG9wbWVudA",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9mb3VuZGF0aW9ucy1pbi1zb2Z0d2FyZS1kZXZlbG9wbWVudA",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-foundations-in-software-development"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9tYW5hZ2luZy1hbmQtbGVhZGluZy1pbi1idXNpbmVzcw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9tYW5hZ2luZy1hbmQtbGVhZGluZy1pbi1idXNpbmVzcw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-managing-and-leading-in-business"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9maW5hbmNpYWwtYWNjb3VudGluZw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9maW5hbmNpYWwtYWNjb3VudGluZw",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-financial-accounting"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9lbmVyZ3ktYW5kLXNvY2lldHk",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9lbmVyZ3ktYW5kLXNvY2lldHk",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-energy-and-society"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9hcHBsaWVkLXN0YXRpc3RpY3M",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9hcHBsaWVkLXN0YXRpc3RpY3M",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-applied-statistics"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9oZWFsdGhjYXJlLXN0YXRpc3RpY3M",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9oZWFsdGhjYXJlLXN0YXRpc3RpY3M",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-healthcare-statistics"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.schemaapp.com",
+        "path": "/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9haS10cmFpbmluZy1jb3Vyc2U",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.schemaapp.com/SouthernNewHampshireUniversity/aHR0cHM6Ly93d3cuc25odS5lZHUvb25saW5lLWRlZ3JlZXMvY2xhc3Nlcy9haS10cmFpbmluZy1jb3Vyc2U",
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-ai-training-course"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "dev.visualwebsiteoptimizer.com",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "s.go-mpulse.net",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "c.amazon-adsystem.com",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "s.pinimg.com",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "cdn.schemaapp.com",
+        "pages": 99,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "sc-static.net",
+        "pages": 99,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "collector-4113.tvsquared.com",
+        "pages": 99,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "cti.w55c.net",
+        "pages": 99,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 99,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "ct.pinterest.com",
+        "pages": 99,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 98,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "tr.snapchat.com",
+        "pages": 98,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "cdn.botframework.com",
+        "pages": 97,
+        "examples": [
+          "privacy-policy",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "unify-snhu.my.site.com",
+        "pages": 50,
+        "examples": [
+          "online-degrees",
+          "tuition-and-financial-aid",
+          "admission"
+        ]
+      },
+      {
+        "host": "www.youtube.com",
+        "pages": 43,
+        "examples": [
+          "student-experience",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "static.doubleclick.net",
+        "pages": 41,
+        "examples": [
+          "student-experience",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "www.google.com",
+        "pages": 38,
+        "examples": [
+          "student-experience",
+          "index",
+          "online-degrees"
+        ]
+      },
+      {
+        "host": "snhu.kuali.co",
+        "pages": 1,
+        "examples": [
+          "admission-academic-catalogs"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 100,
+        "examples": [
+          "student-experience",
+          "privacy-policy",
+          "index"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.snhu.edu/student-experience",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "student-experience"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/tuition-and-financial-aid",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/about-us",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "about-us"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/admission",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "admission"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/professional-development",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-professional-development"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/associate",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-associate"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/program-finder/minors",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "program-finder-minors"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/api/Forms/Submit/%7BEAE0799C-0AAF-472A-9C0A-99E1B97941A5%7D",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "sideInqFirstName",
+          "sideInqLastName",
+          "sideInqPhone",
+          "sideInqEmail",
+          "sideInqCountry",
+          "sideInqState",
+          "sideInqRegion",
+          "sideInqModality",
+          "sideInqDegree",
+          "sideInqCategories",
+          "sideInqExperienceAchievement",
+          "sideInqAttemptedCredits"
+        ],
+        "pages": 1,
+        "examples": [
+          "student-experience-military-student-experience"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/student-experience/military-student-experience",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "student-experience-military-student-experience"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/cybersecurity",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-cybersecurity"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/masters",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-masters"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/tuition-and-financial-aid/online",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "tuition-and-financial-aid-online"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/accelerated-degree-programs",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-accelerated-degree-programs"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/graphic-design",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-graphic-design"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/bachelors",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-bachelors"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/business",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-business"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/social-sciences",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-social-sciences"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/computer-science",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-computer-science"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/api/Forms/Submit/%7B5BAC73E6-27EB-4683-87B1-DFF778D4E0EE%7D",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "sideInqFirstName",
+          "sideInqLastName",
+          "sideInqPhone",
+          "sideInqEmail",
+          "sideInqCountry",
+          "sideInqState",
+          "sideInqRegion",
+          "sideInqModality",
+          "sideInqDegree",
+          "sideInqCategories",
+          "sideInqExperienceAchievement",
+          "sideInqAttemptedCredits"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/api/Forms/Submit/%7BA9B205C7-4CD8-40B1-88A8-FA2A4F01B5A1%7D",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "inqAppModality",
+          "inqAppProgramGroup",
+          "inqAppCategory",
+          "inqAppExpAchievement",
+          "inqAppInternationalStudent",
+          "inqAppCitizenshipCountry",
+          "inqAppCollegeCredits",
+          "inqAppTerms",
+          "inqAppRegisteredNurse",
+          "reqRegMastersNurse",
+          "reqRegCertNurse",
+          "inqAppFirstname"
+        ],
+        "pages": 1,
+        "examples": [
+          "admission-request-information"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/student-experience/career",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "student-experience-career"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/liberal-arts",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-liberal-arts"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/certificates",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-certificates"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/math-and-science",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-math-and-science"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/education",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-education"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/technology-engineering",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-technology-engineering"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/accounting-and-finance",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-accounting-and-finance"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/psychology",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-psychology"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/criminal-justice",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-criminal-justice"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/online-degrees/health",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-health"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/admission/online",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "admission-online"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/about-us/why-snhu",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "about-us-why-snhu"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/admission/transferring-credits/finish-your-degree",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "degree-level",
+          "category"
+        ],
+        "pages": 1,
+        "examples": [
+          "admission-transferring-credits-finish-your-degree"
+        ]
+      },
+      {
+        "action": "https://www.snhu.edu/api/Forms/Submit/%7B9F311588-EA7E-4CBF-BE0E-1B1BABF346B9%7D",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "sideInqFirstName",
+          "sideInqLastName",
+          "sideInqPhone",
+          "sideInqEmail",
+          "sideInqCountry",
+          "sideInqState",
+          "sideInqRegion",
+          "sideInqModality",
+          "sideInqDegree",
+          "sideInqCategories",
+          "sideInqExperienceAchievement",
+          "sideInqAttemptedCredits"
+        ],
+        "pages": 1,
+        "examples": [
+          "online-degrees-classes-ai-training-course"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-15T16:25:58.217Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 4
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.snhu.edu/stardust-404-fea6565e",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "student-experience",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "privacy-policy",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees",
+      "verdict": "ok",
+      "notes": "large blank area in the testimonials / 3-column block below it — likely lazy image not loaded at capture; record otherwise matches"
+    },
+    {
+      "slug": "tuition-and-financial-aid",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "program-finder",
+      "verdict": "suspect",
+      "notes": "full-page screenshot (20261px) paints the sticky header mid-page and leaves ~1.3k px blank below the footer; record content (H1, program table, 4 headings) matches the pixels. Re-captured at wait slow in a fresh browser: identical. Headed Chrome not available in this environment; screenshot unreliable, record usable."
+    },
+    {
+      "slug": "consumer-information-hazing-transparency-reports",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-transferring-credits",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-professional-development",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "student-experience-graduation",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-associate",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "program-finder-minors",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "student-experience-military-student-experience",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-drug-and-alcohol-policy",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-cybersecurity",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-masters",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "tuition-and-financial-aid-online",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-accelerated-degree-programs",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-graphic-design",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-technical-requirements",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-accreditations",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-newsroom",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-bachelors",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-title-ix-sexual-misconduct",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-financial-aid-offer-terms-and-conditions",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-state-authorizations",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-contact-us",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-social-impact",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-business",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "privacy-policy-communication-preferences",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-diversity-and-inclusion",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-social-sciences",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-faqs",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-computer-science",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-ai-at-snhu",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-request-information",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "student-experience-career",
+      "verdict": "ok",
+      "notes": "video embed renders as a black box (YouTube placeholder)"
+    },
+    {
+      "slug": "consumer-information-security-reports-jeanne-clery",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-sexual-assault-victims-services",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-non-discrimination-equal-access-and-equal-opportunity-statement",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-certificates",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-stem",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-liberal-arts",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-math-and-science",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-education",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-technology-engineering",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-accounting-and-finance",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-psychology",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-criminal-justice",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-health",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-sexual-offender-registry-information",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-campus-complaint-process",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-online",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-cares-act",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-academic-catalogs",
+      "verdict": "suspect",
+      "notes": "hash-routed catalog app (#/home): a large \"Academic Catalog Fall 2026\" cover is an inline data:image <img> that media.imgs does not list (heroImg none). Re-captured at wait slow in a fresh browser: identical. Treat media list as incomplete."
+    },
+    {
+      "slug": "about-us-faculty-at-snhu",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-withdrawal-policy",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "consumer-information-state-distance-education-complaint-process",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-why-snhu",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "tuition-and-financial-aid-paying-for-college",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-accessibility",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-apply-now",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-partnerships",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-university-store",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-media-library",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-academic-calendars",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-leadership-and-history",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-masters-ms-in-organizational-leadership",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "student-experience-graduation-event-schedule",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-masters-med-in-curriculum-and-instruction",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-business-administration",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-bachelors-bs-in-health-science",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "admission-transferring-credits-finish-your-degree",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "about-us-social-impact-community-partnerships",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-the-heart-of-mathematics",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-information-technology",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-role-of-data-analysis-in-organizations",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-cyber-security-foundations",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-psychology",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-communication",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-fundamentals-of-design",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-human-resource-functions",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-entrepreneurship",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-digital-marketing",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-project-management",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-creative-writing",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-medical-terminology",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-introductory-drawing",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-introduction-to-scripting",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-foundations-in-software-development",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-managing-and-leading-in-business",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-financial-accounting",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-energy-and-society",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-applied-statistics",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-healthcare-statistics",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    },
+    {
+      "slug": "online-degrees-classes-ai-training-course",
+      "verdict": "ok",
+      "notes": "H1, masthead and logo match the record"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "round": "pub2",
+  "width": 360,
+  "stage": "published",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/diff-pub2.png",
+    "json": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/pixel-pub2.json",
+    "pct": 9.67,
+    "alignedPct": 2.16,
+    "alignedUsed": true,
+    "totalShift": 34,
+    "steps": [
+      {
+        "y": 6003,
+        "shift": 16,
+        "cumulative": 16
+      },
+      {
+        "y": 12117,
+        "shift": -1,
+        "cumulative": 15
+      },
+      {
+        "y": 18421,
+        "shift": -16,
+        "cumulative": -1
+      },
+      {
+        "y": 20627,
+        "shift": -1,
+        "cumulative": -2
+      }
+    ],
+    "offsetBound": 206,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T19:22:38.197Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/content-diff-pub2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/visual-diff-pub2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/chrome-parity-pub2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/clip-pub2.txt"
+    },
+    "content-presence": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/content-presence-pub2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/units-pub2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-360/live-snapshot.json",
+    "capturedAt": "2026-12-15T19:22:27.662Z",
+    "contentHash": "sha256:03f627afacac619e15d048c7092e6b09119ef2374a5547f42a86e611883e6a19"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T22:48:19.074Z"
+}

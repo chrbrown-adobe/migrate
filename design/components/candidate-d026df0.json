@@ -1,0 +1,32 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-d026df0",
+  "title": "Candidate d026df0",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "cards",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "card-image",
+      "type": "image"
+    },
+    {
+      "name": "card-title",
+      "type": "text"
+    },
+    {
+      "name": "card-body",
+      "type": "richtext"
+    },
+    {
+      "name": "card-link",
+      "type": "link"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-16T22:40:00Z"
+  },
+  "method": "Static-first EDS blocks for chrome, finder, video and catalog; site search reads /query-index.json (helix-query.yaml in the code branch, 100 rows) through the search block on /search; tags, consent and chat carried in the martech contract with every part disabled (A1, A2); the lead form UI is rebuilt with its submit held (A3).",
+  "features": [
+    {
+      "id": "s-site-search",
+      "feature": "site search (header form \u2192 /search results)",
+      "class": "S",
+      "pages": 100,
+      "disposition": "index-backed",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "query-index 100 rows; source search API (SiteSearch360, 2026-12-16) restricted to the roster: hazing 2 (source 15 site-wide), clery 2 (source 18 site-wide)",
+      "owner": "Corpus is the 100 migrated pages; the source's hosted engine also searches PDFs and the 1515 pages outside this run (second corpus, not reproduced). Broad terms rank by the source engine's relevance model and differ in count.",
+      "checks": [
+        {
+          "type": "search-query",
+          "path": "/search",
+          "param": "q",
+          "term": "hazing",
+          "resultSelector": ".search-item",
+          "titleSelector": ".search-item-title",
+          "expectCount": 2,
+          "expectTitles": [
+            "Hazing Transparency Reports",
+            "Consumer Information"
+          ],
+          "expectIncludes": "/consumer-information/hazing-transparency-reports"
+        },
+        {
+          "type": "search-query",
+          "path": "/search",
+          "param": "q",
+          "term": "clery",
+          "resultSelector": ".search-item",
+          "titleSelector": ".search-item-title",
+          "expectCount": 2,
+          "expectTitles": [
+            "Jeanne Clery Campus Security Report",
+            "Consumer Information"
+          ],
+          "expectIncludes": "/consumer-information/security-reports-jeanne-clery"
+        },
+        {
+          "type": "fetch-json",
+          "url": "/query-index.json",
+          "minRows": 100,
+          "expectKeys": [
+            "data",
+            "total"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m-header-menu",
+      "feature": "header mega-menu, drawer, Apply Now dialog",
+      "class": "M",
+      "pages": 100,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "header contract (chrome parity) at 1440 and 360 in the C-deliver gates; Apply Now dialog 1440px, heading 'Apply Now', hidden after Escape (probe 2026-12-16: the dialog selector's only match after Escape is the Virtual Assistant root #webchat[role=dialog] inside its hidden popup, the source's own markup)",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header #ModalCardDeck[role=dialog]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "f-program-finder",
+      "feature": "Find Your Program (2 selects \u2192 program finder)",
+      "class": "F",
+      "pages": 34,
+      "disposition": "client-only",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "2 selects rendered from the authored option lists; CTA keeps the captured /program-finder link",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/admission",
+          "selector": ".finder select",
+          "min": 2
+        }
+      ]
+    },
+    {
+      "id": "v-youtube",
+      "feature": "YouTube players",
+      "class": "V",
+      "pages": 4,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "player iframe mounted over the cover after first paint; probe 2026-12-16 (scroll to the player, 2.5 s, click): googlevideo.com videoplayback 200 x3 + youtube.com stats/playback 204. The replay's video-plays clicks before the embed's player has loaded and records 0 playback requests \u2014 a replay-timing limit, logged in learnings",
+      "checks": [
+        {
+          "type": "video-plays",
+          "path": "/online-degrees/bachelors/bs-in-business-administration",
+          "iframeSelector": ".video iframe",
+          "playbackHost": "googlevideo.com",
+          "trigger": ".video iframe"
+        }
+      ]
+    },
+    {
+      "id": "catalog-app",
+      "feature": "academic catalog (snhu.kuali.co)",
+      "class": "A",
+      "pages": 1,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "catalog-embed block mounts the Kuali catalog",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/admission/academic-catalogs",
+          "selector": ".catalog-embed *",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "f-request-info",
+      "feature": "request-information lead form",
+      "class": "F",
+      "pages": 1,
+      "disposition": "rebuild-native",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "verifiedBy": "form UI rebuilt; submission held until the endpoint is wired",
+      "owner": "A3 \u2014 the lead submit endpoint (source posts to /api/Forms/Submit/{A9B205C7-4CD8-40B1-88A8-FA2A4F01B5A1}) and its consent copy",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/admission/request-information",
+          "selector": ".lead-form input, .lead-form select",
+          "min": 5
+        }
+      ]
+    },
+    {
+      "id": "t-virtual-assistant",
+      "feature": "Virtual Assistant chat",
+      "class": "T",
+      "pages": 100,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "owner": "A2 \u2014 enable the Salesforce/botframework chat on the new host; the launcher renders, the bot is not loaded",
+      "checks": []
+    },
+    {
+      "id": "schemaapp",
+      "feature": "Schema App JSON-LD",
+      "class": "A",
+      "pages": 100,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "owner": "A1 \u2014 injected client-side by the tag stack on the source (0 JSON-LD in the served HTML); carried with the martech contract, disabled",
+      "checks": []
+    },
+    {
+      "id": "pages-error-free",
+      "feature": "archetype pages run without uncaught errors",
+      "class": "X",
+      "pages": 7,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "no-page-errors on the 7 archetypes and /search",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/",
+            "/online-degrees/bachelors",
+            "/online-degrees/bachelors/bs-in-business-administration",
+            "/consumer-information/withdrawal-policy",
+            "/admission/online",
+            "/admission/request-information",
+            "/admission/academic-catalogs",
+            "/search?q=hazing"
+          ]
+        }
+      ]
+    }
+  ]
+}

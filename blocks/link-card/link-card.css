@@ -1,0 +1,76 @@
+/* link card (classic template sidebar): lifted from the gated article prototype
+   stardust/prototypes/consumer-information-withdrawal-policy.css (.related) */
+.link-card {
+  margin: 1rem 0;
+  background-color: var(--gray);
+}
+
+.link-card .link-card-head {
+  padding: 12px 20px;
+  background-color: var(--gray);
+  border-bottom: 1px solid rgb(0 0 0 / 12.5%);
+}
+
+.link-card .link-card-head :is(h2, h3) {
+  margin: 0;
+  font-size: 1.875rem;
+  overflow-wrap: break-word;
+}
+
+.link-card .link-card-body {
+  padding: 12px 20px 20px;
+}
+
+/* every item keeps .5rem below; the list's negative margin leaves the source's .25rem after the last */
+.link-card .link-card-body ul {
+  margin: 0 0 -0.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.link-card .link-card-body li {
+  padding-bottom: 0.5rem;
+}
+
+.link-card .link-card-body a:any-link {
+  text-decoration: none;
+}
+
+.link-card .link-card-body a:hover {
+  color: #2066a2;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+}
+
+@media (width >= 992px) {
+  .link-card .link-card-head {
+    padding: 10px 20px;
+  }
+
+  .link-card .link-card-head :is(h2, h3) {
+    font-size: 1.375rem;
+  }
+}
+
+/* article-scoped overrides of the listing cluster's deck (its block; request filed in
+   stardust/rollout/foundation-requests.md): on article pages a linked minimal-card title is an
+   h2 — it reads as the bold body link the deck draws for an h3 (16px/27px) — and a card without
+   media takes no media column (academic calendars) */
+main .deck.cards.minimal .deck-card-body h2:has(a) {
+  margin: -2px 0 7px;
+  line-height: 27px;
+}
+
+main .deck.cards.minimal .deck-card-body h2 a:any-link {
+  display: block;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+@media (width >= 992px) {
+  main .deck.cards.cols-1.minimal .deck-card:not(:has(.deck-card-media)) .deck-card-body {
+    padding-left: 0;
+  }
+}

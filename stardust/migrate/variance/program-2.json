@@ -1,0 +1,1868 @@
+{
+  "archetype": "https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "title": "main>div:first-child",
+    "masthead": ".masthead-minimal",
+    "innernav": "nav.inner-navbar",
+    "vtabs": ".vertical-tabs-wrapper",
+    "costs": ".course-costs",
+    "accordion": ".accordion-trigger",
+    "card": ".card-deck"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "title": {
+        "sel": "main>div:first-child",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1440,
+            "h": 182
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "0px 0px 68px 0px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+      },
+      "masthead": {
+        "sel": ".masthead-minimal",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1440,
+            "h": 598
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "0px 0px 0px 0px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": {
+            "w": 1440,
+            "h": 598
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Cost per credit $354 Total courses 40 Term length 8 weeks Ap"
+      },
+      "innernav": {
+        "sel": "nav.inner-navbar",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1440,
+            "h": 58
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(245, 245, 245)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "0px 0px 0px 0px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Overview Courses & Curriculum Online Experience How To Apply"
+      },
+      "vtabs": {
+        "sel": ".vertical-tabs-wrapper",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 1140,
+            "h": 898
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "0px 0px 0px 0px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 2,
+        "text": "Degree Courses General Education Hardware & Software Require"
+      },
+      "costs": {
+        "sel": ".course-costs",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 540,
+            "h": 357
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "0px 0px 16px 0px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Student Cost per credit Cost per course Cost for 120-credit "
+      },
+      "accordion": {
+        "sel": ".accordion-trigger",
+        "count": 32,
+        "first": {
+          "rect": {
+            "w": 1110,
+            "h": 60
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "16px 42px 16px 16px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Accounting"
+      },
+      "card": {
+        "sel": ".card-deck",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 570,
+            "h": 212
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.72)",
+          "padding": "0px 0px 0px 0px",
+          "font": "inter 16px/27.2px 400",
+          "borderRadius": "0px",
+          "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 2,
+        "text": "What to expect: 8-week terms .cls-1 { fill: #21386e; } Learn"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/fundamentals-of-design",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 6 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 6,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Can I learn graphic design online?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/human-resource-functions",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 5 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 5,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "What course is best for HR?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/entrepreneurship",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 5 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 5,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Which course is best for entrepreneurship?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/digital-marketing",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 8 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 8,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Can I take a digital marketing course online?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Upskill for Your Career SNHU courses focus on real-world, ca"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/project-management",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "What is the best course for project management?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/introduction-to-creative-writing",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 7 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 7,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "What are the 4 types of creative writing?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/medical-terminology",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 5 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 5,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Can I learn medical terminology online?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.snhu.edu/online-degrees/classes/introductory-drawing",
+      "findings": [
+        {
+          "kind": "COUNT",
+          "probe": "vtabs",
+          "msg": "2 → 1 matches"
+        },
+        {
+          "kind": "CLUSTERS",
+          "probe": "vtabs",
+          "msg": "2 → 1 distinct style families among matches (a second visual family = a variant class)"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "vtabs",
+          "msg": "rect{h 898 → 665}; image null → [object Object]"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "costs",
+          "msg": "rect{w 540 → 1110, h 357 → 136}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "accordion",
+          "msg": "32 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "accordion",
+          "msg": "rect{w 1110 → 730}"
+        },
+        {
+          "kind": "COUNT",
+          "probe": "card",
+          "msg": "2 → 3 matches"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "card",
+          "msg": "rect{w 570 → 1140, h 212 → 258}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "title": {
+            "sel": "main>div:first-child",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 182
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 68px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h1 inter 48.83px/61.0375px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "function initEmbeddedMessaging() { try { embeddedservice_boo"
+          },
+          "masthead": {
+            "sel": ".masthead-minimal",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 598
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": {
+                "w": 1440,
+                "h": 598
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Course cost $1,062 Learning style 100% online Term length 8 "
+          },
+          "innernav": {
+            "sel": "nav.inner-navbar",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 58
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(245, 245, 245)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Why SNHU? Course Overview Curriculum Online Experience Tuiti"
+          },
+          "vtabs": {
+            "sel": ".vertical-tabs-wrapper",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 665
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 31.25px/39.0625px 640 rgb(0, 36, 78)",
+              "image": {
+                "w": 765,
+                "h": 430
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Online Classroom Student Support Admission Requirements Abou"
+          },
+          "costs": {
+            "sel": ".course-costs",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1110,
+                "h": 136
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 16px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Student Cost per credit Cost per course Credits Earned Onlin"
+          },
+          "accordion": {
+            "sel": ".accordion-trigger",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 730,
+                "h": 60
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "16px 42px 16px 16px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Is it possible to learn art online?"
+          },
+          "card": {
+            "sel": ".card-deck",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 1140,
+                "h": 258
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(0, 0, 0, 0.72)",
+              "padding": "0px 0px 0px 0px",
+              "font": "inter 16px/27.2px 400",
+              "borderRadius": "0px",
+              "heading": "h3 inter 16px/20px 640 rgb(0, 36, 78)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 2,
+            "text": "Finish in Just 8 Weeks Not only is a single course low-commi"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 8,
+    "varying": 8,
+    "probesVarying": [
+      "vtabs",
+      "costs",
+      "accordion",
+      "card"
+    ]
+  }
+}

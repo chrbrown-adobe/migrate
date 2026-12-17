@@ -1,0 +1,1876 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T18:11:20.185Z",
+  "tol": 4,
+  "n": 11,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/admission/transferring-credits",
+  "at": "2026-12-16T13:37:18.203Z",
+  "docH": 9371
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/admission/transferring-credits",
+  "at": "2026-12-16T18:11:20.001Z",
+  "docH": 9444
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .col-lg-4 > .card--color-block=:is(.panels.cols-3 .panel, .deck.cards.cols-3.gray .deck-card)",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck-grid > div.deck-cell > div.deck-card"
+     },
+     "rows": [
+      {
+       "key": "image:a student working on her laptop",
+       "role": "image",
+       "text": "a student working on her laptop",
+       "edsText": "a student working on her laptop",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 188
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 188,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:community colleges",
+       "role": "heading",
+       "text": "community colleges",
+       "edsText": "community colleges",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 200,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 200,
+        "w": 290,
+        "h": 34,
+        "sel": "h3#community-colleges",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:so you've earned an associate degree. le",
+       "role": "text",
+       "text": "so you've earned an associate degree. let's get you to your ",
+       "edsText": "so you've earned an associate degree. let's get you to your ",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 242,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 241,
+        "w": 290,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:help me transfer",
+       "role": "link",
+       "text": "help me transfer",
+       "edsText": "help me transfer",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 308,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 307,
+        "w": 290,
+        "h": 45,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2400,
+       "w": 330,
+       "h": 373
+      },
+      "eds": {
+       "x": 15,
+       "y": 2468,
+       "w": 330,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 68,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck-grid > div.deck-cell > div.deck-card"
+     },
+     "rows": [
+      {
+       "key": "image:a student walking to class holding a gre",
+       "role": "image",
+       "text": "a student walking to class holding a green folder",
+       "edsText": "a student walking to class holding a green folder",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 188
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 188,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:credit for prior learning",
+       "role": "heading",
+       "text": "credit for prior learning",
+       "edsText": "credit for prior learning",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 200,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 200,
+        "w": 290,
+        "h": 34,
+        "sel": "h3#credit-for-prior-learning",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:those certs, exams and training you've c",
+       "role": "text",
+       "text": "those certs, exams and training you've completed? we'll give",
+       "edsText": "those certs, exams and training you've completed? we'll give",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 242,
+        "w": 290,
+        "h": 82
+       },
+       "eds": {
+        "x": 20,
+        "y": 241,
+        "w": 290,
+        "h": 82,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:check the list",
+       "role": "link",
+       "text": "check the list",
+       "edsText": "check the list",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 335,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 334,
+        "w": 290,
+        "h": 45,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 2805,
+       "w": 330,
+       "h": 400
+      },
+      "eds": {
+       "x": 15,
+       "y": 2872,
+       "w": 330,
+       "h": 399
+      },
+      "dx": 0,
+      "dy": 67,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.deck-grid > div.deck-cell > div.deck-card"
+     },
+     "rows": [
+      {
+       "key": "image:a memeber on the military using a laptop",
+       "role": "image",
+       "text": "a memeber on the military using a laptop with the snhu logo",
+       "edsText": "a memeber on the military using a laptop with the snhu logo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 188
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 330,
+        "h": 188,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "heading:military credit",
+       "role": "heading",
+       "text": "military credit",
+       "edsText": "military credit",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 200,
+        "w": 290,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 200,
+        "w": 290,
+        "h": 34,
+        "sel": "h3#military-credit",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/500",
+        "eds": "28/34/500"
+       }
+      },
+      {
+       "key": "text:you've developed skills — and that's def",
+       "role": "text",
+       "text": "you've developed skills — and that's definitely worth credit",
+       "edsText": "you've developed skills — and that's definitely worth credit",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 242,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 241,
+        "w": 290,
+        "h": 54,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:work with our team",
+       "role": "link",
+       "text": "work with our team",
+       "edsText": "work with our team",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 308,
+        "w": 290,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 307,
+        "w": 290,
+        "h": 45,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/19/700",
+        "eds": "16/19/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 3237,
+       "w": 330,
+       "h": 373
+      },
+      "eds": {
+       "x": 15,
+       "y": 3303,
+       "w": 330,
+       "h": 372
+      },
+      "dx": 0,
+      "dy": 66,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "text:potential savings for an associate degre",
+       "role": "text",
+       "text": "potential savings for an associate degree:",
+       "edsText": "potential savings for an associate degree:",
+       "byPosition": false,
+       "origin": {
+        "x": 22,
+        "y": 17,
+        "w": 286,
+        "h": 63
+       },
+       "eds": {
+        "x": 22,
+        "y": 17,
+        "w": 286,
+        "h": 63,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "text:$15,930",
+       "role": "text",
+       "text": "$15,930",
+       "edsText": "$15,930",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 82,
+        "w": 94,
+        "h": 45
+       },
+       "eds": {
+        "x": 118,
+        "y": 82,
+        "w": 94,
+        "h": 45,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/45/500",
+        "eds": "30/45/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4251,
+       "w": 330,
+       "h": 147
+      },
+      "eds": {
+       "x": 15,
+       "y": 4324,
+       "w": 330,
+       "h": 147
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "text:potential savings for a bachelor's degre",
+       "role": "text",
+       "text": "potential savings for a bachelor's degree:",
+       "edsText": "potential savings for a bachelor's degree:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 17,
+        "w": 282,
+        "h": 63
+       },
+       "eds": {
+        "x": 24,
+        "y": 17,
+        "w": 282,
+        "h": 63,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "text:$31,860",
+       "role": "text",
+       "text": "$31,860",
+       "edsText": "$31,860",
+       "byPosition": false,
+       "origin": {
+        "x": 118,
+        "y": 82,
+        "w": 95,
+        "h": 45
+       },
+       "eds": {
+        "x": 118,
+        "y": 82,
+        "w": 95,
+        "h": 45,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/45/500",
+        "eds": "30/45/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4430,
+       "w": 330,
+       "h": 147
+      },
+      "eds": {
+       "x": 15,
+       "y": 4504,
+       "w": 330,
+       "h": 147
+      },
+      "dx": 0,
+      "dy": 74,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.my-3"
+     },
+     "eds": {
+      "path": "div.panels-grid > div.panels-cell > div.panel"
+     },
+     "rows": [
+      {
+       "key": "text:potential savings for a master's degree:",
+       "role": "text",
+       "text": "potential savings for a master's degree:",
+       "edsText": "potential savings for a master's degree:",
+       "byPosition": false,
+       "origin": {
+        "x": 31,
+        "y": 17,
+        "w": 267,
+        "h": 63
+       },
+       "eds": {
+        "x": 31,
+        "y": 17,
+        "w": 267,
+        "h": 63,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "text:$7,908",
+       "role": "text",
+       "text": "$7,908",
+       "edsText": "$7,908",
+       "byPosition": false,
+       "origin": {
+        "x": 125,
+        "y": 82,
+        "w": 80,
+        "h": 45
+       },
+       "eds": {
+        "x": 125,
+        "y": 82,
+        "w": 80,
+        "h": 45,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "30/45/500",
+        "eds": "30/45/500"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 4610,
+       "w": 330,
+       "h": 147
+      },
+      "eds": {
+       "x": 15,
+       "y": 4683,
+       "w": 330,
+       "h": 147
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-item .accordion-trigger=.accordion.classic .accordion-trigger",
+   "family": null,
+   "required": true,
+   "originMatches": 11,
+   "edsMatches": 11,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how many credits will transfer?",
+       "role": "text",
+       "text": "how many credits will transfer?",
+       "edsText": "how many credits will transfer?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#how-many-credits-will-transfer",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "how many credits will transfer?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 254,
+       "h": 22,
+       "absY": 6824,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how many credits will transfer?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6733,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 6806,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:what is a transfer credit evaluation?",
+       "role": "text",
+       "text": "what is a transfer credit evaluation?",
+       "edsText": "what is a transfer credit evaluation?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#what-is-a-transfer-credit-evaluation",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-1-t",
+       "text": "what is a transfer credit evaluation?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 194,
+       "h": 49,
+       "absY": 6884,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is a transfer credit evaluation?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6793,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6866,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-2"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how much money will transferring save me",
+       "role": "text",
+       "text": "how much money will transferring save me?",
+       "edsText": "how much money will transferring save me?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#how-much-money-will-transferring-save-me",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-2-t",
+       "text": "how much money will transferring save me?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 176,
+       "h": 49,
+       "absY": 6972,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how much money will transferring save me"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6881,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 6954,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-3"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do college credits expire?",
+       "role": "text",
+       "text": "do college credits expire?",
+       "edsText": "do college credits expire?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#do-college-credits-expire",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-3-t",
+       "text": "do college credits expire?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 203,
+       "h": 22,
+       "absY": 7059,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do college credits expire?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 6968,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7041,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-4"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do transfer credits count toward gpa?",
+       "role": "text",
+       "text": "do transfer credits count toward gpa?",
+       "edsText": "do transfer credits count toward gpa?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#do-transfer-credits-count-toward-gpa",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-4-t",
+       "text": "do transfer credits count toward gpa?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 262,
+       "h": 49,
+       "absY": 7119,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do transfer credits count toward gpa?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7028,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7101,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-5"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can i transfer credits to an online coll",
+       "role": "text",
+       "text": "can i transfer credits to an online college from a campus?",
+       "edsText": "can i transfer credits to an online college from a campus?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#can-i-transfer-credits-to-an-online-college-from-a-campus",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-5-t",
+       "text": "can i transfer credits to an online college from a campus?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 241,
+       "h": 49,
+       "absY": 7207,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can i transfer credits to an online coll"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7115,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7189,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 74,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-6"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can i still graduate with honors from sn",
+       "role": "text",
+       "text": "can i still graduate with honors from snhu?",
+       "edsText": "can i still graduate with honors from snhu?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#can-i-still-graduate-with-honors-from-snhu",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-6-t",
+       "text": "can i still graduate with honors from snhu?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 251,
+       "h": 49,
+       "absY": 7294,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can i still graduate with honors from sn"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7203,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7276,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-7"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:is transferring colleges a good idea?",
+       "role": "text",
+       "text": "is transferring colleges a good idea?",
+       "edsText": "is transferring colleges a good idea?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#is-transferring-colleges-a-good-idea",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-7-t",
+       "text": "is transferring colleges a good idea?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 239,
+       "h": 49,
+       "absY": 7381,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:is transferring colleges a good idea?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7290,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7363,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-8"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:how much time will transferring save me?",
+       "role": "text",
+       "text": "how much time will transferring save me?",
+       "edsText": "how much time will transferring save me?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 54,
+        "sel": "h3#how-much-time-will-transferring-save-me",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-8-t",
+       "text": "how much time will transferring save me?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 260,
+       "h": 49,
+       "absY": 7469,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how much time will transferring save me?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7378,
+       "w": 330,
+       "h": 87
+      },
+      "eds": {
+       "x": 15,
+       "y": 7451,
+       "w": 330,
+       "h": 87
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 9,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#883e9ba4508b46698d22f9f44c68a83a-9"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:why should i transfer to snhu?",
+       "role": "text",
+       "text": "why should i transfer to snhu?",
+       "edsText": "why should i transfer to snhu?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#why-should-i-transfer-to-snhu",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-9-t",
+       "text": "why should i transfer to snhu?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 251,
+       "h": 22,
+       "absY": 7556,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:why should i transfer to snhu?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7465,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7538,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 10,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#352a360ebe054155a7df468a0bf19f2d-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:sources & citations (1)",
+       "role": "text",
+       "text": "sources & citations (1)",
+       "edsText": "sources & citations (1)",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 290,
+        "h": 27,
+        "sel": "h3#sources--citations-1",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-0-t",
+       "text": "sources & citations (1)",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 178,
+       "h": 22,
+       "absY": 7685,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:sources & citations (1)"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 15,
+       "y": 7594,
+       "w": 330,
+       "h": 60
+      },
+      "eds": {
+       "x": 15,
+       "y": 7667,
+       "w": 330,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": 73,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 17,
+  "within": 29,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

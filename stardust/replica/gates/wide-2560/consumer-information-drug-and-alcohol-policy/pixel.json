@@ -1,0 +1,275 @@
+{
+  "a": "stardust/replica/gates/wide-2560/consumer-information-drug-and-alcohol-policy/origin.png",
+  "b": "stardust/replica/gates/wide-2560/consumer-information-drug-and-alcohol-policy/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 6283,
+    "mode": "overlap"
+  },
+  "heightDelta": -34,
+  "differingPixels": 457313,
+  "pct": 2.84,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/consumer-information-drug-and-alcohol-policy/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6283,
+      "pct": 13.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.11,
+    "differingPixels": 179795,
+    "compared": {
+      "width": 2560,
+      "height": 6318,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1278,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 1618,
+        "shift": 16,
+        "cumulative": 18
+      },
+      {
+        "y": 1830,
+        "shift": -1,
+        "cumulative": 17
+      },
+      {
+        "y": 2126,
+        "shift": 1,
+        "cumulative": 18
+      },
+      {
+        "y": 4105,
+        "shift": 16,
+        "cumulative": 34
+      }
+    ],
+    "maxOffset": 34,
+    "totalShift": 36,
+    "insertedRows": 35,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.1,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.8,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.6,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6283,
+        "pct": 0,
+        "unaligned": 13.2
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/consumer-information-drug-and-alcohol-policy/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 63,
+    "totalShift": 36,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/drug-and-alcohol-policy",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.page/consumer-information/drug-and-alcohol-policy",
+      "source": "https://www.snhu.edu/consumer-information/drug-and-alcohol-policy",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7d4307e16c41e02c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "288eee6a89cb884f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "cfe07b3ec0dcaff4",
+      "instruments": "5014c7b0f991df80",
+      "page content": "9c7d7c8ee0b7af81",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block link-card": "e7d4c274f4f7550c"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 136,
+          "controls": 44,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 8,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T20:10:41.581Z"
+  }
+}

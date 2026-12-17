@@ -1,0 +1,176 @@
+/* SNHU replica — shared layer for the "classic" SNHU template family (OpenSans + Oswald). Loaded after canon.css and
+   before the page CSS by every classic-template archetype (listing: online-degrees-bachelors, article:
+   consumer-information-*). Moved verbatim out of online-degrees-bachelors.css when the article archetype landed. */
+
+/* ---------------------------------------------------------------------------------------------------------------
+   "classic" template family (OpenSans + Oswald, text rgba(0,0,0,.55)): the live listing page and its chrome run the
+   older SNHU template. The canon header/footer markup is unchanged; this block re-themes it. Back-port candidate:
+   every later archetype on the classic template reuses this block (body.tpl-classic).
+   --------------------------------------------------------------------------------------------------------------- */
+@font-face { font-family: OpenSans; font-display: swap; src: url(assets/fonts/open-sans-v18-latin-regular.woff2) format('woff2'); }
+@font-face { font-family: OpenSans; font-weight: 700; font-display: swap; src: url(assets/fonts/open-sans-v18-latin-700.woff2) format('woff2'); }
+@font-face { font-family: OpenSans; font-style: italic; font-display: swap; src: url(assets/fonts/open-sans-v18-latin-italic.woff2) format('woff2'); }
+@font-face { font-family: OpenSans; font-weight: 700; font-style: italic; font-display: swap; src: url(assets/fonts/open-sans-v18-latin-700italic.woff2) format('woff2'); }
+@font-face { font-family: Oswald; font-weight: 400; font-display: swap; src: url(assets/fonts/oswald-v36-latin-regular.woff2) format('woff2'); }
+@font-face { font-family: Oswald; font-weight: 500; font-display: swap; src: url(assets/fonts/oswald-v36-latin-500.woff2) format('woff2'); }
+@font-face { font-family: Oswald; font-weight: 600; font-display: swap; src: url(assets/fonts/oswald-v36-latin-600.woff2) format('woff2'); }
+@font-face { font-family: Oswald; font-weight: 700; font-display: swap; src: url(assets/fonts/oswald-v36-latin-700.woff2) format('woff2'); }
+
+.tpl-classic {
+  --font: OpenSans, Arimo, sans-serif;
+  --font-head: Oswald, sans-serif;
+  --text: rgba(0, 0, 0, 0.55);
+  --heading: #0a3370;
+  color: var(--text);
+}
+:where(.tpl-classic) :is(h1, h2, h3, h4) {
+  font-family: var(--font-head);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--heading);
+}
+:where(.tpl-classic) h1 { font-size: 2rem; }
+:where(.tpl-classic) h2 { font-size: 1.875rem; }
+:where(.tpl-classic) h3 { font-size: 1.75rem; }
+:where(.tpl-classic) ul { list-style-type: square; }
+.tpl-classic .btn { font-weight: 700; }
+
+/* chrome on the classic template */
+.tpl-classic .skip-link, .tpl-classic .utility a { font-weight: 700; }
+.tpl-classic .nav-toggle { font-size: 20px; }
+.tpl-classic .dropdown__heading { font-family: var(--font-head); }
+@media (max-width: 991.98px) {
+  /* the source's .navbar.logo .navbar-brand box: margins .2rem/.25rem, padding .2875rem, line-height 1.7 at 1.25rem
+     (the logo sits at y 13.7, not 13 — chrome-parity ICON line, 360 iter3) */
+  .tpl-classic .brand { margin: 0.2rem 0 0.25rem; padding: 0.2875rem 0; font-size: 1.25rem; line-height: 1.7; }
+  .tpl-classic .utility li { min-width: auto; }
+}
+@media (min-width: 992px) {
+  .tpl-classic .nav-item > .nav-link { font-family: var(--font-head); font-weight: 700; }
+}
+.tpl-classic .site-footer { margin-top: 100px; }
+.tpl-classic .signature b { color: var(--text); }
+.tpl-classic .social-links a { font-size: 20px; line-height: 34px; }
+@media (min-width: 992px) {
+  .tpl-classic .social-links a { margin: 0 0.5rem; }
+}
+
+/* ---------------------------------------------------------------------------------------------------------------
+   classic-template modules shared by the listing and article archetypes
+   --------------------------------------------------------------------------------------------------------------- */
+/* breadcrumb */
+.breadcrumb { margin-top: 1rem; font-size: 0.875rem; line-height: 1.7; }
+.breadcrumb ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+.breadcrumb a { display: inline-block; font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; }
+/* copy blocks */
+.copy { margin: 1rem 0; }
+.copy h2, .copy h3 { margin: 0 0 1rem; }
+.copy ul, .copy ol { margin: 0 0 1rem; padding-left: 40px; }
+.copy li { margin-bottom: 0.5rem; line-height: 1.5; overflow-wrap: break-word; }
+.copy--gray { padding: 20px; background-color: var(--gray); }
+.copy::after { content: ''; display: block; clear: both; }
+.copy .align-left, .copy .align-right { display: block; margin: 0 auto 1rem; }
+@media (min-width: 768px) {
+  .copy .align-left { float: left; margin: 4px 20px 20px 4px; }
+  .copy .align-right { float: right; margin: 4px 4px 20px 20px; }
+}
+
+/* ---------------------------------------------------------------------------------------------------------------
+   classic-template modules shared by the listing and static archetypes (moved verbatim out of
+   online-degrees-bachelors.css when the static archetype admission-online landed; listing re-verified pixel-identical)
+   --------------------------------------------------------------------------------------------------------------- */
+/* feature card (media + text, or text only) */
+.feature { display: flex; flex-direction: column; margin: 1rem 0; }
+.feature__media { padding-bottom: 12px; }
+.feature__media img { display: block; width: 100%; }
+.feature__body h2 { margin-bottom: 0.5rem; }
+.feature__body ul { margin: 0 0 1rem; padding-left: 40px; }
+.feature__body p:last-child { margin-bottom: 0; }
+.feature--text .feature__body { padding-left: 0; }
+@media (min-width: 992px) {
+  .feature { flex-direction: row; }
+  .feature__media { flex: 0 0 41.6667%; max-width: 41.6667%; padding-bottom: 0; }
+  .feature__body { flex: 1 1 0; padding-left: 20px; }
+}
+
+/* card decks */
+.deck__head { display: flex; padding: 1rem 0 0; }
+.deck__head h2 { margin-bottom: 0.15rem; }
+.deck__grid { display: flex; flex-wrap: wrap; }
+.deck__cell { display: flex; flex: 0 0 100%; max-width: 100%; }
+.deck__cell > * { flex: 1 0 auto; max-width: 100%; margin: 1rem 0; }
+.deck__foot { padding: 0 0 1rem; }
+@media (min-width: 576px) {
+  .deck { margin: 0 -15px; }
+  .deck__head { padding: 1rem 15px 0; }
+  .deck__cell > * { max-width: calc(100% - 30px); margin: 1rem 15px; }
+  .deck__foot { padding: 0 15px 1rem; }
+}
+@media (min-width: 992px) {
+  .deck--areas .deck__cell { flex-basis: 50%; max-width: 50%; }
+  .deck--tiles .deck__cell, .deck--articles .deck__cell { flex-basis: 33.3333%; max-width: 33.3333%; }
+  .deck--logos .deck__cell { flex-basis: 25%; max-width: 25%; }
+}
+
+/* FAQ / references accordion */
+.faq { margin: 1rem 0; }
+.faq > h2 { margin-bottom: 1rem; }
+.faq__list { border-top: 1px solid rgba(0, 0, 0, 0.07); }
+.faq__item:nth-of-type(odd) { background-color: rgba(239, 239, 239, 0.25); }
+.faq__heading { margin: 0; font-family: var(--font); font-size: 1rem; font-weight: 400; line-height: 1.7; }
+.faq__trigger {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: var(--heading);
+  cursor: pointer;
+}
+.faq__trigger:hover { background-color: var(--gray); transition: all 0.1s ease; }
+.faq__trigger[aria-expanded='true'] { background-color: var(--gray); }
+.faq__title { display: flex; justify-content: space-between; align-items: center; font-weight: 700; color: var(--text); }
+.faq__icon { position: relative; padding-left: 1.5rem; }
+.faq__icon::before, .faq__icon::after { content: ''; position: absolute; right: 0; display: block; width: 13px; height: 3px; background-color: var(--brightblue); }
+.faq__icon::after { transform: rotate(-90deg); }
+.faq__trigger[aria-expanded='true'] .faq__icon::after { transform: rotate(0); }
+.faq__panel { padding: 1em 1.5em; background-color: var(--gray); border-bottom: 1px solid rgba(0, 0, 0, 0.07); }
+.faq__panel > .copy { margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .faq__trigger:hover { transition: none; }
+}
+
+/* aside: program finder + contact */
+.finder { margin: 1rem 0; background-color: #fff; }
+.finder__title { margin: 0; padding: 12px 20px; font-size: 1.875rem; color: #fff; background-color: var(--blue); border-bottom: 1px solid rgba(0, 0, 0, 0.125); }
+.finder__body { padding: 12px 20px 20px; box-shadow: inset 1px 0 0 0 rgba(0, 0, 0, 0.07), inset -1px -1px 0 0 rgba(0, 0, 0, 0.07); }
+.finder__form { padding-top: 10px; }
+.finder__field { position: relative; margin-bottom: 20px; }
+.finder__field--cta { margin-bottom: 4px; }
+.finder__select {
+  display: inline-block;
+  width: 100%;
+  height: calc(1.7em + 0.75rem + 2px);
+  padding: 6px 32px 6px 16px;
+  font: 400 1rem/1.7 var(--font);
+  color: var(--text);
+  vertical-align: middle;
+  background: #fff url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3e%3cpath fill='rgba(0, 0, 0, 0.55)' d='M2 0L0 2h4zm0 5L0 3h4z'/%3e%3c/svg%3e") no-repeat right 1rem center / 8px 10px;
+  border: 1px solid #c3c6ca;
+  border-radius: 3px;
+  appearance: none;
+}
+.contact { margin: 1rem 0; box-shadow: inset 1px 0 0 0 rgba(0, 0, 0, 0.07), inset -1px -1px 0 0 rgba(0, 0, 0, 0.07); }
+.contact__head { display: flex; padding: 12px 20px; background-color: var(--blue); }
+.contact__head h2 { margin: 0; font-size: 1.875rem; color: #fff; }
+.contact__body { padding: 20px; }
+.contact address { margin: 0 0 4px; font-style: normal; }
+.contact__label { font-weight: 700; }
+@media (min-width: 992px) {
+  .finder__title { padding: 10px 20px; font-size: 1.375rem; }
+  .contact__head h2 { font-size: 1.375rem; }
+}

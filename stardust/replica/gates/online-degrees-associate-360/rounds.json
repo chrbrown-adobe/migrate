@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T06-06-46-342Z",
+          "at": "2026-12-16T07:03:51.570Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T10-03-32-220Z",
+          "at": "2026-12-16T10:18:56.664Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T17-53-21-292Z",
+          "at": "2026-12-16T19:12:53.176Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "units off 3 = inline-span vs paragraph granularity of the quote degree lines (DA carries no span); pixel aligned 1.49 %, Δh 55, content 0/0",
+          "at": "2026-12-16T08:39:26.500Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

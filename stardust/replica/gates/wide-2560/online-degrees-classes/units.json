@@ -1,0 +1,1226 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T20:42:50.177Z",
+  "tol": 4,
+  "n": 8,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/online-degrees/classes",
+  "at": "2026-12-16T20:42:29.713Z",
+  "docH": 4642
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/classes",
+  "at": "2026-12-16T20:42:50.065Z",
+  "docH": 4608
+ },
+ "results": [
+  {
+   "sel": ".card-deck-body .col-lg-4 > .card-minimal=.deck:is(.tiles, .cards.cols-3.minimal) .deck-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.deck-grid > div.deck-cell > div.deck-card"
+     },
+     "rows": [
+      {
+       "key": "heading:catch up or get ahead",
+       "role": "heading",
+       "text": "catch up or get ahead",
+       "edsText": "catch up or get ahead",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 126
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 126,
+        "sel": "h3#icon-catch-up-or-get-ahead-catch-up-or-get-ahead",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "image:svg#Layer_1#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 77,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 77,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "text:by taking transfer-friendly online cours",
+       "role": "text",
+       "text": "by taking transfer-friendly online courses now, you may be a",
+       "edsText": "by taking transfer-friendly online courses now, you may be a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 134,
+        "w": 255,
+        "h": 136
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 255,
+        "h": 136,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 701,
+       "w": 255,
+       "h": 270
+      },
+      "eds": {
+       "x": 725,
+       "y": 701,
+       "w": 255,
+       "h": 269
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.deck-grid > div.deck-cell > div.deck-card"
+     },
+     "rows": [
+      {
+       "key": "heading:transfer your credits",
+       "role": "heading",
+       "text": "transfer your credits",
+       "edsText": "transfer your credits",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 126
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 126,
+        "sel": "h3#icon-transfer-your-credits-transfer-your-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 77,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 77,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "text:credits you earn can transfer to snhu de",
+       "role": "text",
+       "text": "credits you earn can transfer to snhu degree programs or to ",
+       "edsText": "credits you earn can transfer to snhu degree programs or to ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 134,
+        "w": 255,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 255,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "link:depending on their transfer policy",
+       "role": "link",
+       "text": "depending on their transfer policy",
+       "edsText": "depending on their transfer policy",
+       "byPosition": false,
+       "origin": {
+        "x": 45,
+        "y": 191,
+        "w": 209,
+        "h": 49
+       },
+       "eds": {
+        "x": 45,
+        "y": 189,
+        "w": 209,
+        "h": 49,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1010,
+       "y": 701,
+       "w": 255,
+       "h": 270
+      },
+      "eds": {
+       "x": 1010,
+       "y": 701,
+       "w": 255,
+       "h": 269
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.card-deck-body.row > div.col-12.col-lg-4 > div.card.control"
+     },
+     "eds": {
+      "path": "div.deck-grid > div.deck-cell > div.deck-card"
+     },
+     "rows": [
+      {
+       "key": "heading:upskill for career moves",
+       "role": "heading",
+       "text": "upskill for career moves",
+       "edsText": "upskill for career moves",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 126
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 255,
+        "h": 126,
+        "sel": "h3#icon-upskill-for-career-moves-upskill-for-career-moves",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "image:svg#a#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 77,
+        "y": 0,
+        "w": 100,
+        "h": 100
+       },
+       "eds": {
+        "x": 77,
+        "y": 0,
+        "w": 100,
+        "h": 100,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/500",
+        "eds": "22/26/500"
+       }
+      },
+      {
+       "key": "text:for moving up the ladder or changing fie",
+       "role": "text",
+       "text": "for moving up the ladder or changing fields entirely, new sk",
+       "edsText": "for moving up the ladder or changing fields entirely, new sk",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 134,
+        "w": 255,
+        "h": 109
+       },
+       "eds": {
+        "x": 0,
+        "y": 133,
+        "w": 255,
+        "h": 109,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/400",
+        "eds": "16/27/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1295,
+       "y": 701,
+       "w": 255,
+       "h": 270
+      },
+      "eds": {
+       "x": 1295,
+       "y": 701,
+       "w": 255,
+       "h": 269
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": -1
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".accordion-item .accordion-trigger=:is(.accordion.classic .accordion-trigger, .program-finder .program-finder-trigger)",
+   "family": null,
+   "required": true,
+   "originMatches": 12,
+   "edsMatches": 12,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#daf38a936577400ebaf716a401db4fb0-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:view business courses",
+       "role": "text",
+       "text": "view business courses",
+       "edsText": "view business courses",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#view-business-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-1-0-t",
+       "text": "view business courses",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 177,
+       "h": 22,
+       "absY": 1428,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:view business courses"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 1412,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 1410,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#245a2467282a4423809311241b7b8270-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:view game development and graphic design",
+       "role": "text",
+       "text": "view game development and graphic design courses",
+       "edsText": "view game development and graphic design courses",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#view-game-development-and-graphic-design-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-2-0-t",
+       "text": "view game development and graphic design courses",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 416,
+       "h": 22,
+       "absY": 1713,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:view game development and graphic design"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 1697,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 1695,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#471682815a5c4435abbda9b4a8536745-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:view healthcare courses",
+       "role": "text",
+       "text": "view healthcare courses",
+       "edsText": "view healthcare courses",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#view-healthcare-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-3-0-t",
+       "text": "view healthcare courses",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 195,
+       "h": 22,
+       "absY": 1999,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:view healthcare courses"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 1982,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 1981,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#2beb3cdfb3e541098bb0d0dc549f7b1b-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:view liberal arts courses",
+       "role": "text",
+       "text": "view liberal arts courses",
+       "edsText": "view liberal arts courses",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#view-liberal-arts-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-4-0-t",
+       "text": "view liberal arts courses",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 195,
+       "h": 22,
+       "absY": 2284,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:view liberal arts courses"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2267,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2266,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#36074c765c504fc1853b5d3494bfdcfa-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:view social sciences courses",
+       "role": "text",
+       "text": "view social sciences courses",
+       "edsText": "view social sciences courses",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#view-social-sciences-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-5-0-t",
+       "text": "view social sciences courses",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 224,
+       "h": 22,
+       "absY": 2569,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:view social sciences courses"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2552,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2551,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.accordion-item > h2.accordion-heading > div#fa993b114ecd4939b9e9e3034bb34075-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:view stem courses",
+       "role": "text",
+       "text": "view stem courses",
+       "edsText": "view stem courses",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h2#view-stem-courses",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-6-0-t",
+       "text": "view stem courses",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 150,
+       "h": 22,
+       "absY": 2854,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:view stem courses"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2838,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 2836,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-0"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:can individual online courses get you a ",
+       "role": "text",
+       "text": "can individual online courses get you a job?",
+       "edsText": "can individual online courses get you a job?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#can-individual-online-courses-get-you-a-job",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-7-0-t",
+       "text": "can individual online courses get you a job?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 348,
+       "h": 22,
+       "absY": 3847,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can individual online courses get you a "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 3862,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 3829,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -33,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "div.accordion-item > h3.accordion-heading > div#a0dff57e682b48d4a577417784c921e0-1"
+     },
+     "eds": {
+      "path": "div.accordion.classic > div.accordion-items > div.accordion-trigger"
+     },
+     "rows": [
+      {
+       "key": "text:do individual online courses count as co",
+       "role": "text",
+       "text": "do individual online courses count as college credits?",
+       "edsText": "do individual online courses count as college credits?",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27
+       },
+       "eds": {
+        "x": 20,
+        "y": 16,
+        "w": 785,
+        "h": 27,
+        "sel": "h3#do-individual-online-courses-count-as-college-credits",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/27/700",
+        "eds": "16/27/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "span",
+       "sel": "span#accordion-7-1-t",
+       "text": "do individual online courses count as college credits?",
+       "boxed": false,
+       "x": 20,
+       "y": 18,
+       "w": 424,
+       "h": 22,
+       "absY": 3907,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "700",
+       "color": "rgba(0, 0, 0, 0.55)",
+       "bg": null,
+       "position": "static",
+       "key": "button:do individual online courses count as co"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 3922,
+       "w": 825,
+       "h": 60
+      },
+      "eds": {
+       "x": 725,
+       "y": 3889,
+       "w": 825,
+       "h": 60
+      },
+      "dx": 0,
+      "dy": -33,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 18,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "choice-deck",
+  "title": "Choice deck",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".choice-deck-head",
+      "description": "gray title bar, 12px 20px, 1px inset rule, heading centred"
+    },
+    {
+      "part": "cards",
+      "selector": ".choice-deck-cards",
+      "description": "gray card row: one per row below 992px, three across from 992px"
+    },
+    {
+      "part": "card",
+      "selector": ".choice-deck-card",
+      "description": "20px padded card: heading, text, one primary CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "head",
+      "required": false,
+      "description": "first row, headings only"
+    },
+    {
+      "name": "cards",
+      "type": "richtext",
+      "part": "card",
+      "required": true,
+      "description": "one row per card: heading, text paragraph, CTA as a bold link paragraph"
+    }
+  ]
+}

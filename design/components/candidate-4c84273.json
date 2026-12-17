@@ -1,0 +1,28 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-4c84273",
+  "title": "Candidate 4c84273",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "cards",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "card-media",
+      "type": "image"
+    },
+    {
+      "name": "card-title",
+      "type": "text"
+    },
+    {
+      "name": "card-body",
+      "type": "richtext"
+    }
+  ]
+}

@@ -1,0 +1,2310 @@
+{
+  "slug": "program-finder",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "online-degrees-bachelors",
+  "modules": [
+    "program-finder-tool"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "container"
+  ],
+  "canonShas": {
+    "header": "a06514383a9b",
+    "footer": "01fbc7cc8b40",
+    "css": "4687ba7c1c4c"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "dynamic-feature",
+      "feature": "f-program-finder",
+      "disposition": "client-only",
+      "render": "filter groups and the results table verbatim; rows carry data-locs/levels/cats from the page own program data (576 KB JSON blob dropped as data, not content); listing-siblings.js filters client-side, links navigate to the captured program URLs",
+      "designDebt": "stardust/replica/design-debt.json"
+    }
+  ],
+  "metadata": {
+    "title": "Program Finder | Degrees | SNHU",
+    "description": "Discover your dream degree in seconds by utilizing Southern New Hampshire University's exclusive and easy-to-use program finder tool.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Program Finder | Degrees | SNHU",
+    "description": "Discover your dream degree in seconds by utilizing Southern New Hampshire University's exclusive and easy-to-use program finder tool.",
+    "url": "https://www.snhu.edu/program-finder"
+  },
+  "migratedAt": "2026-12-16T02:46:29Z",
+  "designSha": "fba6f7b467c6",
+  "migrationJsonSha": "96a7158dbc34",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "df321fd8e091",
+  "sourceProposedSha": "771e6e315f62",
+  "fidelityTier": "sibling",
+  "archetypeSource": "online-degrees-bachelors",
+  "archetypeSha": "4390a54f6af8",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "stardust/migrate/variance/listing-3.json (sibling-variance vs archetype @1440; deltas → variants)",
+    "content-count": "stardust/migrate/content-diff/listing/program-finder.txt — Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 6",
+    "content-fidelity": "verbatim from stardust/current/pages/program-finder.html via build-listing.mjs sibling mode; content-diff @1440 Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 6"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 18,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/admission/apply-now/application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission/apply-now/international-application",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/professional-development#Professional Skills",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/health/nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/military-student-experience",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/technical-requirements",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/transferring-credits",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/academic-calendars",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/admission/apply-now",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/online",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/tuition-and-financial-aid/paying-for-college",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accreditations",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/newsroom",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/student-experience/graduation",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/leadership-and-history",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/social-impact",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faculty-at-snhu",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/partnerships",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/faqs",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting/forensic-accounting-and-fraud-examination",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting/forensic-accounting-and-fraud-examination",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-advanced-counterterrorism-and-homeland-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-advanced-counterterrorism-and-homeland-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-anthropology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-anthropology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-anthropology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-anthropology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-business-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-business-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/entrepreneurship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/entrepreneurship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/industrial-organizational-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/industrial-organizational-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/international",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/international",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/management-information-systems",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/management-information-systems",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/organizational-leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/organizational-leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/public-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-business-administration/public-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/business-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/business-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-clinical-mental-health-counseling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-clinical-mental-health-counseling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication/public-relations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-communication/public-relations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-communication",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-community-health-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-community-health-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-information-systems",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-information-systems",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/introduction-to-computer-programming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/introduction-to-computer-programming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-computer-science/software-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-computer-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice/criminology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice/criminology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice/homeland-security-and-counterterrorism",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice/homeland-security-and-counterterrorism",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice/police-administration-and-operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice/police-administration-and-operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-criminal-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/education-leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/education-leadership",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/online-teaching",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/online-teaching",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/special-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/med-in-curriculum-and-instruction/special-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security/generative-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security/generative-ai",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cybersecurity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cybersecurity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-cyber-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-data-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/aa-in-digital-photography",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/aa-in-digital-photography",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-digital-photography",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-digital-photography",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-dyslexia-studies-and-language-based-learning-disabilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-dyslexia-studies-and-language-based-learning-disabilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english-and-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-english-language-and-literature",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-english",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-environmental-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-family-nurse-practitioner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-family-nurse-practitioner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-finance/financial-planning",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-finance/financial-planning",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-forensic-accounting-and-fraud-examination",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-forensic-accounting-and-fraud-examination",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-game-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-general-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-general-studies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-geosciences",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-graphic-design-and-media-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-health-information-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-healthcare-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-patient-safety-and-quality",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-patient-safety-and-quality",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-patient-quality-and-safety",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-patient-quality-and-safety",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-higher-education-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-higher-education-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ma-in-history",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/human-resource-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-human-resources-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-human-resources-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services/substance-abuse",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-human-services/substance-abuse",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-information-technologies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-information-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-leadership-of-nonprofit-organizations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-leadership-of-nonprofit-organizations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/aa-in-liberal-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/aa-in-liberal-arts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/management-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/management-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/associate/as-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-marketing/digital-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-marketing/digital-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-marketing/social-media-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-marketing/social-media-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing/digital-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing/digital-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-accounting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-business-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-business-analytics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-engineering-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-engineering-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-entrepreneurship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-entrepreneurship",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-healthcare-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-healthcare-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-human-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-human-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-marketing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-music-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-music-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-operations-and-supply-chain-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-operations-and-supply-chain-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/mba-in-project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/public-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online/public-administration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mba-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mfa-in-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/mfa-in-creative-writing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-mathematics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-mathematics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-mathematics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-mathematics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-nursing/nursing-bs-advanced-pathway-rn-to-msn-option-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-nursing/nursing-bs-advanced-pathway-rn-to-msn-option-online",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-nurse-educator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing-nurse-educator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/nursing-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/nursing-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-operations-and-supply-chain-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-operations-and-supply-chain-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-operations-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-operations-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-operations-management/logistics-and-transportation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-operations-management/logistics-and-transportation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-operations-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-operations-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-organizational-leadership/construction",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-organizational-leadership/construction",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-political-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-political-science",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-nursing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-project-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology/child-and-adolescent-development",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology/child-and-adolescent-development",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology/forensic-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology/forensic-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology/mental-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-psychology/mental-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/child-and-adolescent-development-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/child-and-adolescent-development-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/forensic-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/forensic-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/industrial-organizational-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-psychology/industrial-organizational-psychology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-public-health",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-six-sigma-black-belt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/graduate-six-sigma-black-belt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-sociology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-sociology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-sociology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/ba-in-sociology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-sport-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-sport-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-sport-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/masters/ms-in-sport-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/certificates/cpa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-technical-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/online-degrees/bachelors/bs-in-technical-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "undefined",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/about-us/university-store",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/contact-us",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/consumer-information",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/sitemap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/privacy-policy",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/about-us/accessibility",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/privacy-policy/sms-terms-and-conditions",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "program-finder/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "program-finder/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,40 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/online-degrees/stem",
+  "width": 2560,
+  "vh": 900,
+  "height": 5940,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 7,
+    "chains": 5,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/online-degrees-stem/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T21:51:16.272Z",
+    "contentHash": "sha256:48b5cfd95616f84dda09ee7fea362060194cfcd57c4c4609bf7f0f8ac6f15574"
+  },
+  "at": "2026-12-16T21:51:20.133Z"
+}

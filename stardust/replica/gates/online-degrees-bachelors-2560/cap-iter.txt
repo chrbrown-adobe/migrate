@@ -1,0 +1,17 @@
+cap-probe  base 1440 → probe 2560 (from stardust/first-page/sizing.json)
+live   https://www.snhu.edu/online-degrees/bachelors
+  shell     1140px  max-width #main-content > div.container  (tier 1, holds 100% of the text)
+  content    855px  fixed     #main-content > div.container > div.row > div.col-12.col-lg-9  (tier 3, holds 96% of the text)
+  modules  2 sections: capped 825 ×1, 285 ×1 · full-bleed ×0
+  contentMaxWidth 855px (content) · shellMaxWidth 1140px · root #main-content
+build  http://localhost:8791/online-degrees-bachelors-proposed.html
+  shell     1140px  max-width #main-content > div.container  (tier 1, holds 100% of the text)
+  content    855px  fixed     #main-content > div.container > div.listing__layout > div.listing__content  (tier 3, holds 96% of the text)
+  modules  2 sections: capped 825 ×1, 285 ×1 · full-bleed ×0
+  contentMaxWidth 855px (content) · shellMaxWidth 1140px · root #main-content
+rows
+  ✓ wrapper cap: live 855px = build 855px (±20)
+  ⚠ outer shell: live 1140px (#main-content > div.container) encloses the 855px wrapper cap — informational, no content bound of its own
+  ✓ module 1/2: 825px = 825px
+  ✓ module 2/2: 285px = 285px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/online-degrees-bachelors-2560/cap-iter.json)

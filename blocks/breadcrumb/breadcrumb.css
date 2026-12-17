@@ -1,0 +1,34 @@
+/* breadcrumb (classic template): lifted from stardust/prototypes/classic.css */
+.breadcrumb {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.breadcrumb :is(ol, ul) {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb a:any-link {
+  display: inline-block;
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+/* a trail of more than one link (static siblings): the source's thin chevron between items
+   (13px after the link, 15px before the next, grey) */
+.breadcrumb li + li::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 15px 0 13px;
+  border-top: 1px solid #6c757d;
+  border-right: 1px solid #6c757d;
+  transform: rotate(45deg);
+}

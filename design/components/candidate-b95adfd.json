@@ -1,0 +1,20 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-b95adfd",
+  "title": "Candidate b95adfd",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "filters",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "submit",
+      "type": "link"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "feature",
+  "title": "Feature card",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "bleed",
+      "class": "bleed"
+    },
+    {
+      "name": "boxed",
+      "class": "boxed"
+    },
+    {
+      "name": "teaser",
+      "class": "teaser",
+      "description": "static why-snhu: teaser card media at 5/12 less 15px, copy 24px from it"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".feature-head",
+      "description": "optional heading above the card (bleed)"
+    },
+    {
+      "part": "media",
+      "selector": ".feature-media",
+      "description": "picture or the player taken from after the block (5/12 from 992px)"
+    },
+    {
+      "part": "body",
+      "selector": ".feature-body",
+      "description": "heading, copy, list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "media",
+      "type": "image",
+      "part": "media",
+      "description": "a picture, or empty: the player authored right after the block fills it"
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "body",
+      "required": true
+    }
+  ]
+}

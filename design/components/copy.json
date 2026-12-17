@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "copy",
+  "title": "Copy with floated portraits",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "left",
+      "class": "left"
+    },
+    {
+      "name": "right",
+      "class": "right"
+    },
+    {
+      "name": "gap",
+      "class": "gap",
+      "description": "static diversity-and-inclusion: the floated image keeps 50px from the copy (source inline margin)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "body",
+      "selector": ".copy-body",
+      "description": "the copy run (headings, paragraphs, lists) with its clearfix"
+    },
+    {
+      "part": "portrait",
+      "selector": "p img",
+      "repeats": true,
+      "description": "an image opening a paragraph, floated to the variant side from 768px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "body",
+      "required": true,
+      "description": "one cell: the copy run; an image opening a paragraph floats"
+    }
+  ]
+}

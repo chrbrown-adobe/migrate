@@ -1,0 +1,131 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-16T22:29:43.332Z",
+  "origin": "https://main--e6d01cfb--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "site search (header form → /search results)",
+   "id": "s-site-search",
+   "class": "S",
+   "status": "done",
+   "type": "search-query",
+   "pass": true,
+   "detail": "2 results (source 2) · first: hazing transparency reports · matches the source",
+   "thirdParty": "",
+   "ms": 2567,
+   "environmentLimit": null
+  },
+  {
+   "feature": "site search (header form → /search results)",
+   "id": "s-site-search",
+   "class": "S",
+   "status": "done",
+   "type": "search-query",
+   "pass": true,
+   "detail": "2 results (source 2) · first: jeanne clery campus security report · matches the source",
+   "thirdParty": "",
+   "ms": 2145,
+   "environmentLimit": null
+  },
+  {
+   "feature": "site search (header form → /search results)",
+   "id": "s-site-search",
+   "class": "S",
+   "status": "done",
+   "type": "fetch-json",
+   "pass": true,
+   "detail": "200 · 100 rows · keys columns,data,offset,limit,total,:type",
+   "thirdParty": "",
+   "ms": 4516,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega-menu, drawer, Apply Now dialog",
+   "id": "m-header-menu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header #ModalCardDeck[role=dialog] (min 1)",
+   "thirdParty": "www.youtube.com:200×24 fonts.gstatic.com:200×4 static.doubleclick.net:200×4 www.google.com:200×4 googleads.g.doubleclick.net:302×4 i.ytimg.com:200×4 googleads.g.doubleclick.net:200×4 www.youtube.com:204×4 jnn-pa.googleapis.com:200×4",
+   "ms": 4296,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Find Your Program (2 selects → program finder)",
+   "id": "f-program-finder",
+   "class": "F",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "2 × .finder select (min 2)",
+   "thirdParty": "",
+   "ms": 2166,
+   "environmentLimit": null
+  },
+  {
+   "feature": "YouTube players",
+   "id": "v-youtube",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": false,
+   "detail": "iframe/video: true · no <video> · playback requests 0 (none ok) · no playback request to googlevideo.com with status < 400 (0 seen)",
+   "thirdParty": "www.youtube.com:200×30 fonts.gstatic.com:200×3 static.doubleclick.net:200×3 googleads.g.doubleclick.net:302×3 www.google.com:200×3 googleads.g.doubleclick.net:200×3 i.ytimg.com:200×3 m.youtube.com:200×2 www.youtube.com:204×4 jnn-pa.googleapis.com:200×3 www.gstatic.com:200×1 yt3.ggpht.com:200×1",
+   "ms": 8146,
+   "environmentLimit": null
+  },
+  {
+   "feature": "academic catalog (snhu.kuali.co)",
+   "id": "catalog-app",
+   "class": "A",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "88 × .catalog-embed * (min 1)",
+   "thirdParty": "snhu.kuali.co:200×13 fonts.googleapis.com:200×2 fonts.gstatic.com:200×2",
+   "ms": 3285,
+   "environmentLimit": null
+  },
+  {
+   "feature": "request-information lead form",
+   "id": "f-request-info",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "33 × .lead-form input, .lead-form select (min 5)",
+   "thirdParty": "",
+   "ms": 2099,
+   "environmentLimit": null
+  },
+  {
+   "feature": "archetype pages run without uncaught errors",
+   "id": "pages-error-free",
+   "class": "X",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 8 page(s)",
+   "thirdParty": "",
+   "ms": 24572,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (1 gated · 1 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6243,
+   "environmentLimit": null
+  }
+ ]
+}

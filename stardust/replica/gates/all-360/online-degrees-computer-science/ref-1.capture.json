@@ -1,0 +1,43 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/online-degrees/computer-science",
+  "width": 360,
+  "vh": 900,
+  "height": 6464,
+  "chunks": 8,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "OpenSansFallback",
+    "OswaldFallback"
+  ],
+  "deadFaces": [
+    "opensansfallback|400|normal",
+    "oswaldfallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 16,
+    "intervals": 8,
+    "chains": 8,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      10000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-360/online-degrees-computer-science/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T18:34:25.497Z",
+    "contentHash": "sha256:1629bce291114364487549381e6a45984a3534ec72b69b063db0022fd6905dba"
+  },
+  "at": "2026-12-16T18:34:28.519Z"
+}

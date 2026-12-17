@@ -1,0 +1,72 @@
+{
+  "round": "pub3",
+  "width": 1440,
+  "stage": "published",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/diff-pub3.png",
+    "json": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/pixel-pub3.json",
+    "pct": 1.81,
+    "alignedPct": 0.08,
+    "alignedUsed": true,
+    "totalShift": 6,
+    "steps": [
+      {
+        "y": 7719,
+        "shift": -5,
+        "cumulative": -5
+      },
+      {
+        "y": 12333,
+        "shift": -1,
+        "cumulative": -6
+      }
+    ],
+    "offsetBound": 123,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-15T19:17:11.788Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/content-diff-pub3.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/visual-diff-pub3.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/chrome-parity-pub3.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/clip-pub3.txt"
+    },
+    "content-presence": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/content-presence-pub3.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/units-pub3.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-1440/live-snapshot.json",
+    "capturedAt": "2026-12-15T19:17:01.033Z",
+    "contentHash": "sha256:8f6d1be55140317c70cd4d7db1e048b68979a65d51f10269af5bc4e25a84f200"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-15T22:44:57.497Z"
+}

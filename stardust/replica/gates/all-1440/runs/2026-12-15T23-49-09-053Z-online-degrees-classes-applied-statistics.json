@@ -1,0 +1,307 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-15T23:49:09.052Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.snhu.edu",
+    "eds": "https://main--e6d01cfb--aemcoder.aem.page",
+    "edsHostOverride": "https://main--e6d01cfb--aemcoder.aem.page",
+    "only": [
+      "online-degrees-classes-applied-statistics",
+      "online-degrees-masters-ms-in-organizational-leadership"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 2,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "online-degrees-classes-applied-statistics",
+      "path": "/online-degrees/classes/applied-statistics",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.51,
+      "textPct": 17.57,
+      "heightDelta": -83,
+      "originH": 6891,
+      "edsH": 6974,
+      "alignedPct": 3.21,
+      "alignedUsed": true,
+      "totalShift": 221,
+      "steps": [
+        {
+          "y": 1498,
+          "shift": -68,
+          "cumulative": -68
+        },
+        {
+          "y": 4206,
+          "shift": 16,
+          "cumulative": -52
+        },
+        {
+          "y": 5230,
+          "shift": 68,
+          "cumulative": 16
+        },
+        {
+          "y": 6037,
+          "shift": 68,
+          "cumulative": 84
+        },
+        {
+          "y": 6890,
+          "shift": -1,
+          "cumulative": 83
+        }
+      ],
+      "offsetBound": 69,
+      "offsetTolerance": 344,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "font-dead-on-source:Inter-fallback",
+        "offsets within the roster tolerance: 221px total, largest step 68px (strict bound 69px, tolerance 344px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 13,
+        "within": 37,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-classes-applied-statistics",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:33.6%",
+        "3000-3500:18.8%",
+        "3500-4000:28.2%",
+        "6000-6500:45%",
+        "6500-6891:39.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "online-degrees-masters-ms-in-organizational-leadership",
+      "path": "/online-degrees/masters/ms-in-organizational-leadership",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.09,
+      "textPct": 17.53,
+      "heightDelta": -240,
+      "originH": 11311,
+      "edsH": 11551,
+      "alignedPct": 4.12,
+      "alignedUsed": true,
+      "totalShift": 256,
+      "steps": [
+        {
+          "y": 4767,
+          "shift": 245,
+          "cumulative": 245
+        },
+        {
+          "y": 6292,
+          "shift": 1,
+          "cumulative": 246
+        },
+        {
+          "y": 6726,
+          "shift": -5,
+          "cumulative": 241
+        },
+        {
+          "y": 9298,
+          "shift": -1,
+          "cumulative": 240
+        },
+        {
+          "y": 9420,
+          "shift": 1,
+          "cumulative": 241
+        },
+        {
+          "y": 9801,
+          "shift": -1,
+          "cumulative": 240
+        },
+        {
+          "y": 10465,
+          "shift": 1,
+          "cumulative": 241
+        },
+        {
+          "y": 11243,
+          "shift": -1,
+          "cumulative": 240
+        }
+      ],
+      "offsetBound": 113,
+      "offsetTolerance": 565,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": true,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        {
+          "family": "Inter-fallback",
+          "side": "origin"
+        }
+      ],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 8 step(s), 256px total — +245px at y=4767, +1px at y=6292, −5px at y=6726, −1px at y=9298, +1px at y=9420, −1px at y=9801, … 2 more (bound 113px) — one step of 245px, over 200px (roster tolerance 565px)"
+      ],
+      "notes": [
+        "font-dead-on-source:Inter-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 4,
+      "unitsRecorded": null,
+      "units": {
+        "units": 22,
+        "within": 30,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/online-degrees-masters-ms-in-organizational-leadership",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:22.9%",
+        "8500-9000:51.6%",
+        "9000-9500:51.1%",
+        "9500-10000:22.6%",
+        "10000-10500:59.6%",
+        "10500-11000:37.6%",
+        "11000-11311:89.7%"
+      ],
+      "error": null
+    }
+  ]
+}

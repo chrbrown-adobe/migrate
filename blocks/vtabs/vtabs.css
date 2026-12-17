@@ -1,0 +1,305 @@
+/* vertical tabs (desktop) / stacked toggles (phones) — program template */
+main > .section > div + .vtabs-wrapper {
+  margin-top: var(--space-4);
+}
+
+
+/* stylelint-disable no-descending-specificity */
+.vtabs {
+  margin: 0 calc(-1 * var(--gutter));
+}
+
+.vtabs .vtabs-nav {
+  display: none;
+}
+
+.vtabs .vtabs-toggle {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 1rem 1rem 1rem 1.625rem;
+  border-bottom: 1px solid var(--blue);
+  background-color: rgb(10 51 112 / 20%);
+  font: 400 1.25rem/1.25 var(--font);
+  color: var(--blue);
+  text-align: left;
+  cursor: pointer;
+}
+
+.vtabs .vtabs-toggle p {
+  margin: 0;
+}
+
+.vtabs .vtabs-toggle::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 1.25rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-top: -0.6rem;
+  border-right: 2px solid var(--blue);
+  border-bottom: 2px solid var(--blue);
+  rotate: 45deg;
+}
+
+.vtabs .vtabs-toggle[aria-expanded='true'] {
+  border-bottom: 0;
+  background-color: var(--blue);
+  color: #fff;
+  font-weight: 640;
+}
+
+.vtabs .vtabs-toggle[aria-expanded='true']::after {
+  margin-top: -0.2rem;
+  border-color: #fff;
+  rotate: 225deg;
+}
+
+.vtabs .vtabs-pane {
+  padding: 2.625rem 1.625rem;
+}
+
+.vtabs .vtabs-pane::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.vtabs .vtabs-pane h4 {
+  font-size: var(--fs-display-4);
+}
+
+.vtabs .vtabs-pane h5 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--inkblue);
+}
+
+.vtabs .vtabs-pane li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.vtabs .vtabs-pane p,
+.vtabs .vtabs-pane li {
+  overflow-wrap: break-word;
+}
+
+main > .section:not(.ink) .vtabs strong {
+  color: var(--text-strong);
+}
+
+/* check-mark lists: an item opening with the check icon */
+.vtabs ul:has(.icon-check) {
+  margin: 0 0 1rem;
+  padding-left: 3.25rem;
+  list-style: none;
+}
+
+.vtabs ul:has(.icon-check) li {
+  position: relative;
+  clear: left;
+}
+
+.vtabs li .icon-check {
+  position: absolute;
+  top: 0.281rem;
+  left: -1.75rem;
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.vtabs li .icon-check img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* a portrait floated beside the copy */
+.vtabs .vtabs-figure img {
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 8px;
+}
+
+.vtabs .vtabs-media {
+  margin-bottom: 1rem;
+}
+
+.vtabs .vtabs-media .video {
+  border-radius: 0;
+}
+
+/* course list: code + title rows that open a description */
+.vtabs .vtabs-courses {
+  margin-bottom: 1.625rem;
+}
+
+.vtabs .vtabs-course-trigger {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  padding: 1rem 2.625rem 1rem 1rem;
+  border-bottom: 1px solid rgb(0 0 0 / 72%);
+  font: 400 1rem/1.7 var(--font);
+  color: var(--text);
+  text-align: left;
+}
+
+.vtabs .vtabs-course-trigger[role='button'] {
+  cursor: pointer;
+}
+
+.vtabs .vtabs-course-trigger p {
+  margin: 0;
+}
+
+.vtabs .vtabs-course-code {
+  display: none;
+  flex: 0 0 18%;
+  font-weight: 700;
+}
+
+.vtabs .vtabs-course-trigger[role='button']::after {
+  content: ' ';
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-right: 2px solid rgb(0 0 0 / 72%);
+  border-bottom: 2px solid rgb(0 0 0 / 72%);
+  rotate: 45deg;
+}
+
+.vtabs .vtabs-course-trigger[role='button']:hover:not([aria-expanded='true']) {
+  border-bottom-color: var(--inkblue);
+  font-weight: 700;
+  color: var(--inkblue);
+}
+
+.vtabs .vtabs-course-trigger[aria-expanded='true'] {
+  border-bottom-color: transparent;
+  font-weight: 700;
+  color: var(--inkblue);
+}
+
+.vtabs .vtabs-course-trigger[aria-expanded='true']::after {
+  top: 1.4rem;
+  border-color: var(--inkblue);
+  rotate: 225deg;
+}
+
+.vtabs .vtabs-course-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  padding: 0 1.25rem;
+}
+
+.vtabs .vtabs-course-trigger[aria-expanded='true'] + .vtabs-course-panel {
+  grid-template-rows: 1fr;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--inkblue);
+}
+
+.vtabs .vtabs-course-inner {
+  overflow: hidden;
+}
+
+.vtabs .vtabs-course-inner > :last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .vtabs .vtabs-figure {
+    float: right;
+    margin: 4px 4px 20px 20px;
+  }
+
+  .vtabs .vtabs-figure img {
+    margin: 0;
+  }
+
+  .vtabs .vtabs-figure p {
+    margin: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .vtabs {
+    display: flex;
+  }
+
+  .vtabs .vtabs-nav {
+    display: block;
+    flex: 0 0 25%;
+    max-width: 25%;
+    padding: 0 15px;
+  }
+
+  .vtabs .vtabs-tab {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    border-left: 4px solid transparent;
+    font: 400 1.25rem/1.25 var(--font);
+    color: var(--inkblue);
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .vtabs .vtabs-tab p {
+    margin: 0;
+  }
+
+  .vtabs .vtabs-tab:hover,
+  .vtabs .vtabs-tab:focus {
+    border-left-color: rgb(11 88 159 / 50%);
+    color: var(--inkblue);
+    font-weight: 640;
+  }
+
+  .vtabs .vtabs-tab[aria-selected='true'] {
+    border-left-color: #0b589f;
+    background-color: rgb(11 88 159 / 8%);
+    font-weight: 640;
+  }
+
+  .vtabs .vtabs-panes {
+    flex: 1 1 0%;
+    padding: 0 15px;
+  }
+
+  .vtabs .vtabs-toggle {
+    display: none;
+  }
+
+  .vtabs .vtabs-pane {
+    padding: 0 30px;
+  }
+
+  .vtabs .vtabs-course-code {
+    display: block;
+  }
+}
+
+/* a portrait opening a paragraph of copy (featured faculty, bare or inside the name link): floated beside the
+   copy, as the source's align-right (picture is display: contents, so the img carries the float) */
+.vtabs :not(.vtabs-figure, .vtabs-media) > p > picture img,
+.vtabs p > a > picture img {
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 8px;
+}
+
+@media (width >= 768px) {
+  .vtabs :not(.vtabs-figure, .vtabs-media) > p > picture img,
+  .vtabs p > a > picture img {
+    float: right;
+    margin: 4px 4px 20px 20px;
+  }
+}

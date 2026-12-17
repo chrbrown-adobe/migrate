@@ -1,0 +1,339 @@
+{
+  "a": "stardust/replica/gates/all-360/online-degrees-computer-science/origin.png",
+  "b": "stardust/replica/gates/all-360/online-degrees-computer-science/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6464,
+    "mode": "overlap"
+  },
+  "heightDelta": -46,
+  "differingPixels": 293470,
+  "pct": 12.61,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/online-degrees-computer-science/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.42,
+  "textBoxes": 151,
+  "textPixels": 704923,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 15
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 24.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 23
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 16.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 16.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 19.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 16.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6464,
+      "pct": 13.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.73,
+    "differingPixels": 64389,
+    "compared": {
+      "width": 360,
+      "height": 6540,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 876,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1135,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1775,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 2035,
+        "shift": -4,
+        "cumulative": -8
+      },
+      {
+        "y": 2294,
+        "shift": -4,
+        "cumulative": -12
+      },
+      {
+        "y": 2833,
+        "shift": 73,
+        "cumulative": 61
+      },
+      {
+        "y": 3006,
+        "shift": 1,
+        "cumulative": 62
+      },
+      {
+        "y": 3854,
+        "shift": -16,
+        "cumulative": 46
+      },
+      {
+        "y": 4063,
+        "shift": -1,
+        "cumulative": 45
+      },
+      {
+        "y": 4213,
+        "shift": 1,
+        "cumulative": 46
+      }
+    ],
+    "maxOffset": 62,
+    "totalShift": 106,
+    "insertedRows": 76,
+    "deletedRows": 30,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.7,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.3,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.6,
+        "unaligned": 15
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 19.8,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 24.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.3,
+        "unaligned": 23
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.5,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.1,
+        "unaligned": 16.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6464,
+        "pct": 0.2,
+        "unaligned": 13.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/online-degrees-computer-science/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 106,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 106px total — +1px at y=876, −1px at y=1135, −4px at y=1775, −4px at y=2035, −4px at y=2294, +73px at y=2833, … 4 more (bound 65px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/computer-science",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/online-degrees/computer-science",
+      "source": "https://www.snhu.edu/online-degrees/computer-science",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "cd23ac418108f82c",
+      "options": "149dac18d8a406e4",
+      "reference": "74234e98afe7498f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "41507ad242060580",
+      "instruments": "5014c7b0f991df80",
+      "page content": "db308c7964875f62",
+      "shared code": "e01a88f195c9ab96",
+      "block accordion": "a8b0d0f10af486cf",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block copy": "cd87e314ca9ec8c8",
+      "block finder": "e3e5059b5b94de21",
+      "block hero": "8119051ba1a0d5d1",
+      "block programs": "af41b077a9582915"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 110,
+          "controls": 48,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 3,
+          "textNodes": 87,
+          "controls": 45,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 5,
+          "within": 5,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-16T19:20:16.318Z"
+  }
+}

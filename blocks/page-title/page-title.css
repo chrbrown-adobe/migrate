@@ -1,0 +1,62 @@
+/* page title: breadcrumb trail + two-line h1 (program template) */
+main > .section.page-title-container > div:first-child {
+  padding-top: 0;
+}
+
+.page-title .page-title-trail ul,
+.page-title .page-title-trail ol {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0.7rem 0;
+  font-size: 0.8rem;
+  line-height: 1.7;
+  list-style: none;
+}
+
+.page-title .page-title-trail li + li {
+  padding-left: 0.5rem;
+}
+
+.page-title .page-title-trail li + li::before {
+  content: '/';
+  display: inline-block;
+  box-sizing: content-box;
+  position: relative;
+  width: 0.6em;
+  height: 0.6em;
+  margin: 0 0.125rem 0 -0.125rem;
+  padding-right: 0.25rem;
+  color: #6c757d;
+}
+
+.page-title .page-title-trail a:any-link {
+  display: inline-block;
+  font-weight: 400;
+  color: var(--brightblue);
+  text-decoration: none;
+}
+
+.page-title h1 {
+  margin: 0 0 -1rem;
+  text-align: center;
+}
+
+.page-title h1 .page-title-main {
+  display: block;
+}
+
+.page-title h1 em {
+  display: block;
+  margin-top: 4px;
+  font-size: var(--fs-display-4);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+@media (width >= 992px) {
+  .page-title h1 {
+    margin-bottom: -1.625rem;
+  }
+}

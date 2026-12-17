@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "link-card",
+  "title": "Link card",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".link-card-head",
+      "description": "gray title bar with a bottom rule"
+    },
+    {
+      "part": "links",
+      "selector": ".link-card-body",
+      "description": "nav holding the unstyled link list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "required": true
+    },
+    {
+      "name": "links",
+      "type": "richtext",
+      "part": "links",
+      "required": true,
+      "description": "one list item per link"
+    }
+  ]
+}

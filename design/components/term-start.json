@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "term-start",
+  "title": "Term start",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "icon",
+      "selector": ".term-start-icon",
+      "description": "the clock icon, 40 px"
+    },
+    {
+      "part": "dates",
+      "selector": ".term-start-dates",
+      "description": "one item per start date (inline from 576px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "icon",
+      "type": "image",
+      "part": "icon",
+      "required": false
+    },
+    {
+      "name": "dates",
+      "type": "richtext",
+      "part": "dates",
+      "required": true,
+      "description": "one paragraph per date; the date in bold"
+    }
+  ]
+}

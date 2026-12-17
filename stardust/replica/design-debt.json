@@ -1,0 +1,114 @@
+{
+  "looks": [
+    {
+      "block": "program-finder-tool",
+      "class": "pf-tool",
+      "pages": [
+        "/program-finder"
+      ],
+      "reason": "the /program-finder tool page (filters 3/12 beside the results table 9/12, client-only per dynamic-features f-program-finder) is a one-page composition of the listing template; reproduced in the sibling render, no archetype contract look"
+    },
+    {
+      "block": "deck",
+      "class": "quotes inline cols-1 gray",
+      "pages": [
+        "/online-degrees/health",
+        "/about-us/diversity-and-inclusion"
+      ],
+      "reason": "one full-width gray student quote with the portrait floated in the copy; only this page carries the one-column gray variant (the two-across inline quotes are shared by business, graphic-design, psychology); also the static sibling /about-us/diversity-and-inclusion (render-static, three one-column gray quotes with the portrait in the copy) — two pages across listing and static, no longer one-page debt"
+    },
+    {
+      "block": "deck",
+      "class": "cards cols-1 minimal",
+      "pages": [
+        "/online-degrees/cybersecurity",
+        "/admission/academic-calendars"
+      ],
+      "reason": "certificate cards stacked one per row (image + h3 + list) inside a wrapper; one page; also the article sibling /admission/academic-calendars (render-article) — two pages across listing and article, no longer one-page debt"
+    },
+    {
+      "block": "deck",
+      "class": "cards cols-2 minimal",
+      "pages": [
+        "/online-degrees/classes",
+        "/about-us/accessibility"
+      ],
+      "reason": "two text-only term-start cards side by side; one page; also the article sibling /about-us/accessibility (render-article) — two pages across listing and article, no longer one-page debt"
+    },
+    {
+      "block": "carousel",
+      "class": "video",
+      "pages": [
+        "/about-us/media-library",
+        "/admission/transferring-credits",
+        "/tuition-and-financial-aid/paying-for-college",
+        "/admission/transferring-credits/finish-your-degree"
+      ],
+      "reason": "an 8-slide YouTube video carousel (one slide shown, round prev/next arrows over the player) in the article template; only the media library carries it (rendered in the sibling render, encoded as carousel (video): title row, one row per slide — cover + player link | caption); no archetype contract look; also three static siblings (render-static: 4-slide transferring-credits / paying-for-college carousels) — four pages across article and static, no longer one-page debt"
+    },
+    {
+      "block": "deck",
+      "class": "cards cols-3 center",
+      "pages": [
+        "/about-us/contact-us"
+      ],
+      "reason": "three bordered contact cards with centred copy (Give us a Call / text / email); the bordered cols-3 deck is shared with /about-us/faqs, the centred copy is this page only"
+    },
+    {
+      "block": "deck",
+      "class": "cards cols-1 minimal video",
+      "pages": [
+        "/student-experience"
+      ],
+      "reason": "one full-width video card (YouTube cover + caption) in a card group; only /student-experience (render-static); the listing's `cards cols-3 minimal video` is the shared video deck"
+    },
+    {
+      "block": "deck",
+      "class": "cards cols-2 minimal video",
+      "pages": [
+        "/student-experience"
+      ],
+      "reason": "two video cards side by side (Brightspace tour, weekly assignments); only /student-experience (render-static)"
+    },
+    {
+      "block": "deck",
+      "class": "stories cols-1",
+      "pages": [
+        "/student-experience/graduation"
+      ],
+      "reason": "single story card in a full-width row (graduate spotlight); the listing's three-across `stories` is the shared look; one page (render-static)"
+    },
+    {
+      "block": "deck",
+      "class": "cards cols-4 minimal",
+      "pages": [
+        "/about-us/social-impact"
+      ],
+      "reason": "four text-only stat cards across (Global Days of Service hours etc.); one page (render-static)"
+    },
+    {
+      "block": "masthead",
+      "class": "cover title subtitle",
+      "pages": [
+        "/student-experience/career"
+      ],
+      "reason": "cover masthead whose overlay h1 carries a second display line (\"Helping you get a return on your educational investment.\"); `masthead (cover, title)` is shared by graduation, why-snhu, event-schedule; the subtitle line is this page only (render-static)"
+    },
+    {
+      "block": "finder",
+      "class": "beside a gray panel",
+      "pages": [
+        "/admission/transferring-credits/finish-your-degree"
+      ],
+      "reason": "a gray card pair (card-group-gray, 6/6): the popular-programs link panel beside the program finder card; rendered and encoded as `panels (cols-2)` (one panel) followed by the `finder` block — the finder stacks below instead of sitting beside it (no form inside a deck/panels cell); one page (render-static), side-by-side layout left for the cluster unit"
+    },
+    {
+      "block": "deck",
+      "class": "quotes gray",
+      "pages": [
+        "/about-us/social-impact/community-partnerships"
+      ],
+      "reason": "three gray student quotes with a media column, three across; the listing's media quotes are white; one page (render-static)"
+    }
+  ]
+}

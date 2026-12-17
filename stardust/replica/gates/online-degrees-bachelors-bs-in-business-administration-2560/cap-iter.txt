@@ -1,0 +1,24 @@
+cap-probe  base 1440 → probe 2560 (from stardust/first-page/sizing.json)
+live   https://www.snhu.edu/online-degrees/bachelors/bs-in-business-administration
+  modules  14 sections: capped 1140 ×13 · full-bleed ×1
+  contentMaxWidth 1140px (module) · shellMaxWidth fluid · root #main-content
+build  http://localhost:8792/online-degrees-bachelors-bs-in-business-administration-proposed.html
+  modules  14 sections: capped 1140 ×13 · full-bleed ×1
+  contentMaxWidth 1140px (module) · shellMaxWidth fluid · root #main-content
+rows
+  ✓ content cap: live 1140px = build 1140px (±20, shared module cap)
+  ✓ module 1/14: 1140px = 1140px
+  ✓ module 2/14: 1140px = 1140px
+  ✓ module 3/14: full-bleed on both
+  ✓ module 4/14: 1140px = 1140px
+  ✓ module 5/14: 1140px = 1140px
+  ✓ module 6/14: 1140px = 1140px
+  ✓ module 7/14: 1140px = 1140px
+  ✓ module 8/14: 1140px = 1140px
+  ✓ module 9/14: 1140px = 1140px
+  ✓ module 10/14: 1140px = 1140px
+  ✓ module 11/14: 1140px = 1140px
+  ✓ module 12/14: 1140px = 1140px
+  ✓ module 13/14: 1140px = 1140px
+  ✓ module 14/14: 1140px = 1140px
+cap-probe: PASS at 2560 — 0 of 15 rows failed (evidence stardust/replica/gates/online-degrees-bachelors-bs-in-business-administration-2560/cap-iter.json)

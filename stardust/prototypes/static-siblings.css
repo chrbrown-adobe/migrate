@@ -1,0 +1,16 @@
+/* SNHU replica — static siblings (encoder input, build-static.mjs sibling mode; never a gated prototype).
+   Loaded after canon.css, classic.css, admission-online.css, the listing / article archetypes' css and the listing /
+   article siblings' module css (hero box, card decks, quotes, feature cards, media card, video carousel, related
+   links, inquiry). Adds only what the static siblings carry beyond those: the cover masthead whose overlay holds
+   the page title, and the layout of the shared modules inside the static column. */
+
+/* cover masthead with the page title over the image (masthead-c masthead-cover > .overlay > h1, centred) */
+.masthead--title { align-items: center; justify-content: center; }
+.masthead__overlay { position: relative; z-index: 1; padding: 1rem; text-align: center; }
+.masthead__title { margin: 0; color: #fff; }
+.masthead__main, .masthead__sub { display: block; }
+.masthead__sub { font-family: var(--font); font-size: 1.25rem; font-weight: 400; }
+
+/* shared modules inside the static column */
+.static__content .hero-box, .static__content .quotes, .static__content .media-card, .static__content .video-carousel { margin: 1rem 0; }
+.static__aside .feature, .static__aside .inquiry, .static__aside .aside-cta { margin: 1rem 0; }

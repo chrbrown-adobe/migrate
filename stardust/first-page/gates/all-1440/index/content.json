@@ -1,0 +1,7824 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-15T18:46:43.065Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/index-1440/live-snapshot.json",
+   "capturedAt": "2026-12-15T16:50:15.058Z",
+   "contentHash": "sha256:950bcb222e8e8cfae9e9a831426098e313a26b26983a499e267e9dc39cd106ff"
+  }
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/",
+  "at": "2026-12-15T16:50:15.058Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 8093,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-3.col-lg-4 > div.navbar.logo > a.navbar-brand",
+    "x": 165,
+    "y": 19,
+    "w": 220,
+    "h": 61,
+    "n": 8,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.navbar.logo > a.navbar-brand > img.desktopLogoImg",
+    "x": 165,
+    "y": 19,
+    "w": 220,
+    "h": 61,
+    "n": 9,
+    "text": "southern new hampshire university",
+    "file": "snhu-desktop-header"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 708,
+    "y": 30,
+    "w": 163,
+    "h": 42,
+    "n": 16,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 887,
+    "y": 30,
+    "w": 150,
+    "h": 42,
+    "n": 18,
+    "text": "apply now",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.d-flex > li > a.flex-shrink-1.btn",
+    "x": 1053,
+    "y": 30,
+    "w": 148,
+    "h": 42,
+    "n": 20,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-7.col-lg-8 > div.search-toggle-container > button.btn.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "n": 79,
+    "text": "search snhu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.col-7.col-lg-8 > div.search-toggle-container > button.btn.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "n": 79,
+    "label": "search snhu",
+    "value": "search snhu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 211,
+    "y": 108,
+    "w": 157,
+    "h": 27,
+    "n": 101,
+    "text": "academic programs",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 526,
+    "y": 108,
+    "w": 82,
+    "h": 27,
+    "n": 163,
+    "text": "admission",
+    "href": "/admission"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 759,
+    "y": 108,
+    "w": 172,
+    "h": 27,
+    "n": 191,
+    "text": "tuition & financial aid",
+    "href": "/tuition-and-financial-aid"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.navbar-nav > li.nav-menuItem.dropdown > a.nav-link.d-none",
+    "x": 1074,
+    "y": 108,
+    "w": 97,
+    "h": 27,
+    "n": 207,
+    "text": "about snhu",
+    "href": "/about-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header > div > button#open-ai-chat",
+    "x": 1291,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "n": 251,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container-fluid.position-relative > div.row > img.masthead-image.w-100",
+    "x": 0,
+    "y": 148,
+    "w": 1440,
+    "h": 603,
+    "n": 258,
+    "text": "a collage of snhu students",
+    "file": "deg-homepage-masthead"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-12.content-box > h1",
+    "x": 762,
+    "y": 316,
+    "w": 458,
+    "h": 122,
+    "n": 263,
+    "level": 1,
+    "text": "get your degree, your way"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col-12.content-box > div.my-spacing-1.display-5",
+    "x": 762,
+    "y": 454,
+    "w": 458,
+    "h": 50,
+    "n": 264,
+    "text": "As an on-campus and online university, we offer the flexibility you need to succ"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.row > a.btn.btn-cta",
+    "x": 762,
+    "y": 536,
+    "w": 221,
+    "h": 45,
+    "n": 268,
+    "text": "find a program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.row > a.btn.btn-outline-primary",
+    "x": 999,
+    "y": 536,
+    "w": 221,
+    "h": 47,
+    "n": 271,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 165,
+    "y": 835,
+    "w": 350,
+    "h": 152,
+    "n": 284,
+    "text": "icon of hands shaking and a briefcase",
+    "file": "homepage-icons-career-focused"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h2",
+    "x": 165,
+    "y": 999,
+    "w": 350,
+    "h": 39,
+    "n": 288,
+    "level": 2,
+    "text": "career-focused"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h2 > span.display-3",
+    "x": 227,
+    "y": 999,
+    "w": 226,
+    "h": 38,
+    "n": 289,
+    "text": "Career-focused"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 165,
+    "y": 1046,
+    "w": 350,
+    "h": 54,
+    "n": 290,
+    "text": "Gain real-world experience to help yourself stand out to future employers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 545,
+    "y": 835,
+    "w": 350,
+    "h": 152,
+    "n": 297,
+    "text": "icon of a thumbs up and money",
+    "file": "homepage-icons-affordable"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h2",
+    "x": 545,
+    "y": 999,
+    "w": 350,
+    "h": 39,
+    "n": 301,
+    "level": 2,
+    "text": "affordable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h2 > span.display-3",
+    "x": 645,
+    "y": 999,
+    "w": 150,
+    "h": 38,
+    "n": 302,
+    "text": "Affordable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 545,
+    "y": 1046,
+    "w": 350,
+    "h": 54,
+    "n": 303,
+    "text": "Enjoy some of the most affordable tuition rates in the nation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > div.card-media > img.card-img.img-background",
+    "x": 925,
+    "y": 835,
+    "w": 350,
+    "h": 152,
+    "n": 310,
+    "text": "icon of two arrows pointed in opposite directions",
+    "file": "homepage-icons-transfer-friendly"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h2",
+    "x": 925,
+    "y": 999,
+    "w": 350,
+    "h": 39,
+    "n": 314,
+    "level": 2,
+    "text": "transfer-friendly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h2 > span.display-3",
+    "x": 979,
+    "y": 999,
+    "w": 242,
+    "h": 38,
+    "n": 315,
+    "text": "Transfer-friendly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 925,
+    "y": 1046,
+    "w": 350,
+    "h": 54,
+    "n": 316,
+    "text": "Save time and money by transferring up to 90 academic, military or experiential "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-media > div.ytplaceholder.embed-responsive > img.ytcover",
+    "x": 165,
+    "y": 1252,
+    "w": 540,
+    "h": 304,
+    "n": 323,
+    "text": "learn anywhere. | snhu commercial :60 (12/30/24)",
+    "file": "video-thumbnail-jean"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 735,
+    "y": 1293,
+    "w": 540,
+    "h": 49,
+    "n": 332,
+    "level": 2,
+    "text": "pursue your dream job"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > div.card-text",
+    "x": 735,
+    "y": 1349,
+    "w": 540,
+    "h": 109,
+    "n": 333,
+    "text": "Our programs are constantly updated to match the demands of today's workforce, s"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > a.btn.btn-primary",
+    "x": 735,
+    "y": 1470,
+    "w": 207,
+    "h": 45,
+    "n": 337,
+    "text": "view all programs",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > div.my-3.contentCopy > h2",
+    "x": 165,
+    "y": 1692,
+    "w": 350,
+    "h": 98,
+    "n": 343,
+    "level": 2,
+    "text": "learn on your schedule"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > div.my-3.contentCopy > p",
+    "x": 165,
+    "y": 1805,
+    "w": 350,
+    "h": 109,
+    "n": 344,
+    "text": "With no set class times and multiple term starts per year, SNHU makes it easy to"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3",
+    "x": 545,
+    "y": 1708,
+    "w": 350,
+    "h": 39,
+    "n": 356,
+    "level": 3,
+    "text": "online term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h3 > span.main.text-goldenyellow",
+    "x": 592,
+    "y": 1708,
+    "w": 257,
+    "h": 38,
+    "n": 357,
+    "text": "Online term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 545,
+    "y": 1755,
+    "w": 350,
+    "h": 54,
+    "n": 358,
+    "text": "Undergraduate: Graduate:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.text-center > a.btn.btn-cta",
+    "x": 545,
+    "y": 1821,
+    "w": 350,
+    "h": 45,
+    "n": 365,
+    "text": "apply now",
+    "href": "/admission/apply-now/application"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h3",
+    "x": 925,
+    "y": 1708,
+    "w": 350,
+    "h": 39,
+    "n": 374,
+    "level": 3,
+    "text": "campus term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-text > h3 > span.main.text-goldenyellow",
+    "x": 958,
+    "y": 1708,
+    "w": 285,
+    "h": 38,
+    "n": 375,
+    "text": "Campus term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 925,
+    "y": 1755,
+    "w": 350,
+    "h": 54,
+    "n": 376,
+    "text": "Undergraduate and graduate:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.text-center > a.btn.btn-cta",
+    "x": 925,
+    "y": 1821,
+    "w": 350,
+    "h": 45,
+    "n": 382,
+    "text": "apply now",
+    "href": "/admission"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 165,
+    "y": 2082,
+    "w": 540,
+    "h": 98,
+    "n": 393,
+    "level": 2,
+    "text": "discover how snhu can help you spend less"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 165,
+    "y": 2188,
+    "w": 540,
+    "h": 109,
+    "n": 395,
+    "text": "Affordability is at the heart of what we do. For example, earning a bachelor’s d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 165,
+    "y": 2313,
+    "w": 540,
+    "h": 82,
+    "n": 397,
+    "text": "Plus, you could save even more by transferring up to 90 credits – something 68% "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > a.btn.btn-primary",
+    "x": 165,
+    "y": 2406,
+    "w": 246,
+    "h": 45,
+    "n": 401,
+    "text": "see more ways to save",
+    "href": "/tuition-and-financial-aid/online"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-media > div.ytplaceholder.embed-responsive > img.ytcover",
+    "x": 735,
+    "y": 2115,
+    "w": 540,
+    "h": 304,
+    "n": 405,
+    "text": "affordable college tuition",
+    "file": "video-thumbnail-affordable"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.testimonials-group-wrap > h2.display-3",
+    "x": 355,
+    "y": 2603,
+    "w": 730,
+    "h": 39,
+    "n": 413,
+    "level": 2,
+    "text": "what snhu graduates are saying"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonial-thumbnails > img#teaser-img-{24155E84-11B3-4F42-96AC-ADA377C1CB97}",
+    "x": 355,
+    "y": 2658,
+    "w": 44,
+    "h": 44,
+    "n": 416,
+    "text": "thumbnail of. click to access testimonial."
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonial-thumbnails > img#teaser-img-{24155E84-11B3-4F42-96AC-ADA377C1CB97}",
+    "x": 355,
+    "y": 2658,
+    "w": 44,
+    "h": 44,
+    "n": 416,
+    "label": "thumbnail of. click to access testimonial.",
+    "value": "thumbnail of. click to access testimonial.",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonial-thumbnails > img#teaser-img-{82B25C3E-C76D-4E1D-8217-7DFC90BDC287}",
+    "x": 355,
+    "y": 2718,
+    "w": 44,
+    "h": 44,
+    "n": 417,
+    "text": "thumbnail of. click to access testimonial."
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonial-thumbnails > img#teaser-img-{82B25C3E-C76D-4E1D-8217-7DFC90BDC287}",
+    "x": 355,
+    "y": 2718,
+    "w": 44,
+    "h": 44,
+    "n": 417,
+    "label": "thumbnail of. click to access testimonial.",
+    "value": "thumbnail of. click to access testimonial.",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonial-thumbnails > img#teaser-img-{B54E514C-54B0-445D-BA04-F184FF961250}",
+    "x": 355,
+    "y": 2778,
+    "w": 44,
+    "h": 44,
+    "n": 418,
+    "text": "thumbnail of. click to access testimonial."
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonial-thumbnails > img#teaser-img-{B54E514C-54B0-445D-BA04-F184FF961250}",
+    "x": 355,
+    "y": 2778,
+    "w": 44,
+    "h": 44,
+    "n": 418,
+    "label": "thumbnail of. click to access testimonial.",
+    "value": "thumbnail of. click to access testimonial.",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonial-image-wrap.flex-shrink-0 > div.position-relative > img.testimonial-image.img-fluid",
+    "x": 425,
+    "y": 2658,
+    "w": 320,
+    "h": 240,
+    "n": 422,
+    "text": "keyon tuiteleleapaga '22 '24g, ba in human services & ms in ",
+    "file": "keyon-tuiteleleapaga-hp-testimonial"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#testimonial-{24155E84-11B3-4F42-96AC-ADA377C1CB97} > div.testimonial-quote-wrap > div.testimonial-quote.display-5",
+    "x": 787,
+    "y": 2740,
+    "w": 298,
+    "h": 91,
+    "n": 425,
+    "text": "If I was back at the beginning, I’d choose SNHU all over again."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonial-quote-wrap > div.testimonial-name.font-weight-bolder > a",
+    "x": 787,
+    "y": 2834,
+    "w": 167,
+    "h": 20,
+    "n": 427,
+    "text": "keyon tuiteleleapaga",
+    "href": "/about-us/newsroom/social-sciences/snhu-spotlight-keyon-tuiteleleapaga"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonial-quote-wrap > div.testimonial-name.font-weight-bolder > strong",
+    "x": 954,
+    "y": 2834,
+    "w": 71,
+    "h": 20,
+    "n": 429,
+    "text": "'22 '24G"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 165,
+    "y": 3237,
+    "w": 540,
+    "h": 49,
+    "n": 462,
+    "level": 2,
+    "text": "programs for every passion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 165,
+    "y": 3294,
+    "w": 540,
+    "h": 82,
+    "n": 464,
+    "text": "From aeronautical engineering to sociology and beyond, SNHU helps students turn "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > a.btn.btn-primary",
+    "x": 165,
+    "y": 3388,
+    "w": 266,
+    "h": 45,
+    "n": 468,
+    "text": "explore all areas of study",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 735,
+    "y": 3281,
+    "w": 257,
+    "h": 25,
+    "n": 472,
+    "level": 2,
+    "text": "business & mba"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 751,
+    "y": 3281,
+    "w": 155,
+    "h": 24,
+    "n": 473,
+    "text": "business & mba",
+    "href": "/online-degrees/business"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 735,
+    "y": 3076,
+    "w": 257,
+    "h": 205,
+    "n": 474,
+    "text": "jean besson, 2014 graduate of the online bachelor's in busin",
+    "file": "clickable-card-image-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 1018,
+    "y": 3281,
+    "w": 257,
+    "h": 25,
+    "n": 478,
+    "level": 2,
+    "text": "technology"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 1034,
+    "y": 3281,
+    "w": 111,
+    "h": 24,
+    "n": 479,
+    "text": "technology",
+    "href": "/online-degrees/technology-engineering"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 1018,
+    "y": 3076,
+    "w": 257,
+    "h": 205,
+    "n": 480,
+    "text": "two workers wearing hard hats and high visibility vests look",
+    "file": "clickable-card-image-2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 735,
+    "y": 3553,
+    "w": 257,
+    "h": 25,
+    "n": 484,
+    "level": 2,
+    "text": "social sciences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 751,
+    "y": 3553,
+    "w": 150,
+    "h": 24,
+    "n": 485,
+    "text": "social sciences",
+    "href": "/online-degrees/social-sciences"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 735,
+    "y": 3348,
+    "w": 257,
+    "h": 205,
+    "n": 486,
+    "text": "an snhu student holding a pen while looking at a laptop at h",
+    "file": "clickable-card-image-3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 1018,
+    "y": 3553,
+    "w": 257,
+    "h": 25,
+    "n": 490,
+    "level": 2,
+    "text": "nursing & healthcare"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 1034,
+    "y": 3553,
+    "w": 202,
+    "h": 24,
+    "n": 491,
+    "text": "nursing & healthcare",
+    "href": "/online-degrees/health"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-grid > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 1018,
+    "y": 3348,
+    "w": 257,
+    "h": 205,
+    "n": 492,
+    "text": "kristina libby, 2017 graduate of snhu’s bs in nursing progra",
+    "file": "clickable-card-image-4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-8 > div.my-3.contentCopy > h2",
+    "x": 355,
+    "y": 3730,
+    "w": 730,
+    "h": 49,
+    "n": 500,
+    "level": 2,
+    "text": "recognized and respected for decades"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col > h3",
+    "x": 192,
+    "y": 3889,
+    "w": 486,
+    "h": 39,
+    "n": 508,
+    "level": 3,
+    "text": "education you can count on"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col > p",
+    "x": 192,
+    "y": 3944,
+    "w": 486,
+    "h": 109,
+    "n": 509,
+    "text": "SNHU is accredited by the institutional accreditor the New England Commission of"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > p > a",
+    "x": 192,
+    "y": 4072,
+    "w": 275,
+    "h": 20,
+    "n": 511,
+    "text": "discover why accreditation matters",
+    "href": "/about-us/accreditations"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.text-center > div.col > img.img-fluid",
+    "x": 192,
+    "y": 4112,
+    "w": 228,
+    "h": 228,
+    "n": 514,
+    "text": "neche logo",
+    "file": "neche"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.text-center > div.col > img.img-fluid",
+    "x": 450,
+    "y": 4112,
+    "w": 228,
+    "h": 217,
+    "n": 516,
+    "text": "best colleges - most innovative 2026 badge from u.s. news & ",
+    "file": "best-colleges-most-innovative-homepage"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col > h3",
+    "x": 762,
+    "y": 3889,
+    "w": 486,
+    "h": 39,
+    "n": 523,
+    "level": 3,
+    "text": "supporting military since wwii"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row > div.col > p",
+    "x": 762,
+    "y": 3944,
+    "w": 486,
+    "h": 109,
+    "n": 524,
+    "text": "We offer tuition discounts to active duty and their spouses, National Guard and "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col > p > a",
+    "x": 762,
+    "y": 4072,
+    "w": 205,
+    "h": 20,
+    "n": 527,
+    "text": "see how we can serve you",
+    "href": "/student-experience/military-student-experience"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.text-center > div.col > img.img-fluid",
+    "x": 762,
+    "y": 4112,
+    "w": 228,
+    "h": 228,
+    "n": 530,
+    "text": "military times 2024 'best for vets: colleges' logo.",
+    "file": "best-for-vets-2024"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.text-center > div.col > img.img-fluid",
+    "x": 1020,
+    "y": 4112,
+    "w": 228,
+    "h": 228,
+    "n": 532,
+    "text": "military friendly school '25-26 gold badge",
+    "file": "military-friendly-school-badge-25-26"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-6 > div.my-3.contentCopy > h2",
+    "x": 165,
+    "y": 4644,
+    "w": 540,
+    "h": 98,
+    "n": 538,
+    "level": 2,
+    "text": "faculty focused on your success"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-6 > div.my-3.contentCopy > p",
+    "x": 165,
+    "y": 4757,
+    "w": 540,
+    "h": 163,
+    "n": 539,
+    "text": "Our educators have years of experience behind them – and now they're focused on "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-5.col-sm-4 > img.rounded.w-100",
+    "x": 735,
+    "y": 4518,
+    "w": 160,
+    "h": 160,
+    "n": 543,
+    "text": "dr. josh garrin",
+    "file": "josh-garrin-blog"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-7.col-sm-8 > h3.display-4",
+    "x": 925,
+    "y": 4518,
+    "w": 350,
+    "h": 31,
+    "n": 545,
+    "level": 3,
+    "text": "dr. josh garrin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-7.col-sm-8 > p",
+    "x": 925,
+    "y": 4565,
+    "w": 350,
+    "h": 27,
+    "n": 546,
+    "text": "Associate Dean of Psychology"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-7.col-sm-8 > p > a",
+    "x": 925,
+    "y": 4611,
+    "w": 169,
+    "h": 20,
+    "n": 548,
+    "text": "read dr. garrin's q&a",
+    "href": "/about-us/newsroom/social-sciences/academic-spotlight-josh-garrin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-5.col-sm-4 > img.rounded.w-100",
+    "x": 735,
+    "y": 4710,
+    "w": 160,
+    "h": 160,
+    "n": 551,
+    "text": "dr. james winfield, associate dean of academic strategy mana",
+    "file": "james-winfield-card-image-resize"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-7.col-sm-8 > h3.display-4",
+    "x": 925,
+    "y": 4710,
+    "w": 350,
+    "h": 31,
+    "n": 553,
+    "level": 3,
+    "text": "dr. james winfield"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-7.col-sm-8 > p",
+    "x": 925,
+    "y": 4757,
+    "w": 350,
+    "h": 54,
+    "n": 554,
+    "text": "Associate Dean of Academic Strategy Management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-7.col-sm-8 > p > a",
+    "x": 925,
+    "y": 4830,
+    "w": 185,
+    "h": 20,
+    "n": 556,
+    "text": "read dr. winfield’s q&a",
+    "href": "/about-us/newsroom/education/academic-spotlight-james-winfield"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-5.col-sm-4 > img.rounded.w-100",
+    "x": 735,
+    "y": 4903,
+    "w": 160,
+    "h": 160,
+    "n": 559,
+    "text": "dr. jolivette wallace, associate dean of business",
+    "file": "jolivette-wallace-card-image-resize"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-7.col-sm-8 > h3.display-4",
+    "x": 925,
+    "y": 4903,
+    "w": 350,
+    "h": 31,
+    "n": 561,
+    "level": 3,
+    "text": "dr. jolivette wallace"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.py-3 > div.col-7.col-sm-8 > p",
+    "x": 925,
+    "y": 4950,
+    "w": 350,
+    "h": 27,
+    "n": 562,
+    "text": "Associate Dean of Business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-7.col-sm-8 > p > a",
+    "x": 925,
+    "y": 4996,
+    "w": 182,
+    "h": 20,
+    "n": 564,
+    "text": "read dr. wallace's q&a",
+    "href": "/about-us/newsroom/business/snhu-spotlight-jolivette-wallace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-deck > div.card-deck-header.row > h2",
+    "x": 165,
+    "y": 5231,
+    "w": 454,
+    "h": 49,
+    "n": 571,
+    "level": 2,
+    "text": "learning that fits your life"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-media > div.ytplaceholder.embed-responsive > img.ytcover",
+    "x": 165,
+    "y": 5298,
+    "w": 540,
+    "h": 304,
+    "n": 580,
+    "text": "the snhu online experience",
+    "file": "sddefault"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 165,
+    "y": 5614,
+    "w": 540,
+    "h": 49,
+    "n": 584,
+    "level": 2,
+    "text": "online"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > div.card-text",
+    "x": 165,
+    "y": 5670,
+    "w": 540,
+    "h": 82,
+    "n": 585,
+    "text": "No set class times, 24/7 coursework access, on-demand tutoring and tech support "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > a.btn.btn-cta",
+    "x": 165,
+    "y": 5764,
+    "w": 164,
+    "h": 45,
+    "n": 589,
+    "text": "learn online",
+    "href": "/online-degrees"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-media > div.ytplaceholder.embed-responsive > img.ytcover",
+    "x": 735,
+    "y": 5298,
+    "w": 540,
+    "h": 304,
+    "n": 597,
+    "text": "at snhu, you’re one of us",
+    "file": "sddefault"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > h2",
+    "x": 735,
+    "y": 5614,
+    "w": 540,
+    "h": 49,
+    "n": 601,
+    "level": 2,
+    "text": "on campus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.card-content > div > div.card-text",
+    "x": 735,
+    "y": 5670,
+    "w": 540,
+    "h": 82,
+    "n": 602,
+    "text": "Our 300-acre campus offers 70+ academic programs, state-of-the-art living and le"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col > a.btn.btn-cta",
+    "x": 735,
+    "y": 5764,
+    "w": 204,
+    "h": 45,
+    "n": 606,
+    "text": "learn on campus",
+    "href": "/programs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-8 > div.my-3.my-spacing-0 > h3.text-center",
+    "x": 355,
+    "y": 5961,
+    "w": 730,
+    "h": 39,
+    "n": 612,
+    "level": 3,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6016,
+    "w": 730,
+    "h": 60,
+    "n": 615,
+    "text": "are online universities legitimate?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6016,
+    "w": 730,
+    "h": 60,
+    "n": 615,
+    "label": "trigger",
+    "value": "are online universities legitimate?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6076,
+    "w": 730,
+    "h": 60,
+    "n": 621,
+    "text": "is it more affordable to attend college online?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6076,
+    "w": 730,
+    "h": 60,
+    "n": 621,
+    "label": "trigger",
+    "value": "is it more affordable to attend college online?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6137,
+    "w": 730,
+    "h": 60,
+    "n": 627,
+    "text": "how much is an online degree?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6137,
+    "w": 730,
+    "h": 60,
+    "n": 627,
+    "label": "trigger",
+    "value": "how much is an online degree?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6197,
+    "w": 730,
+    "h": 60,
+    "n": 640,
+    "text": "are online college classes worth it?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6197,
+    "w": 730,
+    "h": 60,
+    "n": 640,
+    "label": "trigger",
+    "value": "are online college classes worth it?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6257,
+    "w": 730,
+    "h": 60,
+    "n": 647,
+    "text": "do employers take online degrees seriously?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6257,
+    "w": 730,
+    "h": 60,
+    "n": 647,
+    "label": "trigger",
+    "value": "do employers take online degrees seriously?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6317,
+    "w": 730,
+    "h": 60,
+    "n": 653,
+    "text": "how fast can i get a degree online?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6317,
+    "w": 730,
+    "h": 60,
+    "n": 653,
+    "label": "trigger",
+    "value": "how fast can i get a degree online?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6377,
+    "w": 730,
+    "h": 60,
+    "n": 665,
+    "text": "how long is a college semester/term?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6377,
+    "w": 730,
+    "h": 60,
+    "n": 665,
+    "label": "trigger",
+    "value": "how long is a college semester/term?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6437,
+    "w": 730,
+    "h": 60,
+    "n": 674,
+    "text": "what's the easiest online degree to get?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6437,
+    "w": 730,
+    "h": 60,
+    "n": 674,
+    "label": "trigger",
+    "value": "what's the easiest online degree to get?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6498,
+    "w": 730,
+    "h": 60,
+    "n": 682,
+    "text": "what does nonprofit mean?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6498,
+    "w": 730,
+    "h": 60,
+    "n": 682,
+    "label": "trigger",
+    "value": "what does nonprofit mean?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6558,
+    "w": 730,
+    "h": 60,
+    "n": 690,
+    "text": "what’s the best online university?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#a501a3bbeab34071bbb33bf1eeebb3e6 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 6558,
+    "w": 730,
+    "h": 60,
+    "n": 690,
+    "label": "trigger",
+    "value": "what’s the best online university?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12 > section.card-deck.related-articles > h2.card-deck-header.pt-spacing-0",
+    "x": 150,
+    "y": 6712,
+    "w": 1140,
+    "h": 49,
+    "n": 702,
+    "level": 2,
+    "text": "the latest snhu news"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 165,
+    "y": 7014,
+    "w": 350,
+    "h": 50,
+    "n": 706,
+    "level": 2,
+    "text": "6 jobs in business management to consider"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 181,
+    "y": 7014,
+    "w": 307,
+    "h": 49,
+    "n": 707,
+    "text": "6 jobs in business management to consider",
+    "href": "/about-us/newsroom/business/what-to-do-with-a-business-management-degree"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > small.teaser-meta.text-muted",
+    "x": 165,
+    "y": 6986,
+    "w": 350,
+    "h": 28,
+    "n": 708,
+    "text": "Business | 8min Read"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 165,
+    "y": 6777,
+    "w": 350,
+    "h": 209,
+    "n": 709,
+    "text": "a blue snhu folder and a pad of paper with a to-do list near",
+    "file": "business-management-degree-homepage-new"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 545,
+    "y": 7014,
+    "w": 350,
+    "h": 50,
+    "n": 714,
+    "level": 2,
+    "text": "what can you do with a master’s in organizational leadership?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 561,
+    "y": 7014,
+    "w": 318,
+    "h": 49,
+    "n": 715,
+    "text": "what can you do with a master’s in organizational leadership?",
+    "href": "/about-us/newsroom/business/advantages-online-masters-organizational-leadership"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > small.teaser-meta.text-muted",
+    "x": 545,
+    "y": 6986,
+    "w": 350,
+    "h": 28,
+    "n": 716,
+    "text": "Business | 8min Read"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 545,
+    "y": 6777,
+    "w": 350,
+    "h": 209,
+    "n": 717,
+    "text": "business professionals discussing the advantages of an onlin",
+    "file": "masters-organizational-leadership-homepa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > h2.teaser-title.display-5",
+    "x": 925,
+    "y": 7014,
+    "w": 350,
+    "h": 75,
+    "n": 722,
+    "level": 2,
+    "text": "mba vs. master’s in management: which is right for you?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.article-teaser.card > h2.teaser-title.display-5 > a.teaser-title-link.text-inkblue",
+    "x": 941,
+    "y": 7014,
+    "w": 304,
+    "h": 74,
+    "n": 723,
+    "text": "mba vs. master’s in management: which is right for you?",
+    "href": "/about-us/newsroom/business/mba-vs-masters-in-management"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > small.teaser-meta.text-muted",
+    "x": 925,
+    "y": 6986,
+    "w": 350,
+    "h": 28,
+    "n": 724,
+    "text": "Business | 4min Read"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-4 > article.article-teaser.card > img.teaser-image.order-0",
+    "x": 925,
+    "y": 6777,
+    "w": 350,
+    "h": 209,
+    "n": 725,
+    "text": "two people seated at a table during a business meeting, havi",
+    "file": "mba-vs-ms-management-homepage"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > h2",
+    "x": 355,
+    "y": 7273,
+    "w": 730,
+    "h": 49,
+    "n": 739,
+    "level": 2,
+    "text": "ready to get started?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.card-text > p",
+    "x": 355,
+    "y": 7330,
+    "w": 730,
+    "h": 27,
+    "n": 740,
+    "text": "Our admission counselors are here to help you every step of the way."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.row.no-gutters > div.col.text-center > a.btn.btn-cta",
+    "x": 638,
+    "y": 7369,
+    "w": 163,
+    "h": 45,
+    "n": 744,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-12.col-lg-8 > div.my-3.my-spacing-0 > h3",
+    "x": 355,
+    "y": 7566,
+    "w": 730,
+    "h": 39,
+    "n": 750,
+    "level": 3,
+    "text": "references"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#26a8e24f8cab44568fb5d16f7d68b0c1 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 7621,
+    "w": 730,
+    "h": 60,
+    "n": 753,
+    "text": "sources & citations"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#26a8e24f8cab44568fb5d16f7d68b0c1 > div > div.accordion-trigger.accordion-chevron--small",
+    "x": 355,
+    "y": 7621,
+    "w": 730,
+    "h": 60,
+    "n": 753,
+    "label": "trigger",
+    "value": "sources & citations",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 384,
+    "y": 7791,
+    "w": 145,
+    "h": 34,
+    "n": 775,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 529,
+    "y": 7791,
+    "w": 175,
+    "h": 34,
+    "n": 777,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 704,
+    "y": 7791,
+    "w": 149,
+    "h": 34,
+    "n": 779,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 853,
+    "y": 7791,
+    "w": 203,
+    "h": 34,
+    "n": 781,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 512,
+    "y": 7825,
+    "w": 93,
+    "h": 34,
+    "n": 784,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 605,
+    "y": 7825,
+    "w": 123,
+    "h": 34,
+    "n": 786,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 728,
+    "y": 7825,
+    "w": 121,
+    "h": 34,
+    "n": 788,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 849,
+    "y": 7825,
+    "w": 79,
+    "h": 34,
+    "n": 790,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 502,
+    "y": 7891,
+    "w": 148,
+    "h": 27,
+    "n": 795,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > b",
+    "x": 655,
+    "y": 7894,
+    "w": 282,
+    "h": 20,
+    "n": 796,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 535,
+    "y": 7918,
+    "w": 183,
+    "h": 27,
+    "n": 798,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.main-rows > div",
+    "x": 722,
+    "y": 7918,
+    "w": 183,
+    "h": 27,
+    "n": 799,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 249,
+    "y": 7978,
+    "w": 110,
+    "h": 34,
+    "n": 804,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 359,
+    "y": 7978,
+    "w": 199,
+    "h": 34,
+    "n": 806,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 558,
+    "y": 7978,
+    "w": 92,
+    "h": 34,
+    "n": 808,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 650,
+    "y": 7978,
+    "w": 133,
+    "h": 34,
+    "n": 810,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 783,
+    "y": 7978,
+    "w": 193,
+    "h": 34,
+    "n": 812,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.mb-spacing-0.link-list > li > a.flex-shrink-1",
+    "x": 976,
+    "y": 7978,
+    "w": 215,
+    "h": 34,
+    "n": 814,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 535,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "n": 818,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 612,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "n": 821,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 689,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "n": 824,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 767,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "n": 827,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav > li.nav-item > a.nav-link",
+    "x": 844,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "n": 830,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 165,
+    "controls": 74,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.page/",
+  "at": "2026-12-15T18:46:42.909Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8093,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.container.header-top > a.brand",
+    "x": 165,
+    "y": 19,
+    "w": 370,
+    "h": 61,
+    "text": "southern new hampshire university",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > a.brand > img.brand-desktop",
+    "x": 165,
+    "y": 19,
+    "w": 220,
+    "h": 61,
+    "text": "southern new hampshire university",
+    "file": "media_166e8e436aeb809cef84c6e5114acbddde"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 708,
+    "y": 30,
+    "w": 163,
+    "h": 42,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 887,
+    "y": 30,
+    "w": 150,
+    "h": 42,
+    "text": "apply now",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1053,
+    "y": 30,
+    "w": 148,
+    "h": 42,
+    "text": "snhu campus",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > div.header-actions > button.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "text": "search snhu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container.header-top > div.header-actions > button.search-toggle",
+    "x": 1241,
+    "y": 35,
+    "w": 33,
+    "h": 33,
+    "label": "search snhu",
+    "value": "search snhu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 211,
+    "y": 108,
+    "w": 157,
+    "h": 27,
+    "text": "academic programs",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 373,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "academic programs"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 373,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "academic programs",
+    "value": "academic programs",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 526,
+    "y": 108,
+    "w": 82,
+    "h": 27,
+    "text": "admission",
+    "href": "/admission"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 613,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "admission"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 613,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "admission",
+    "value": "admission",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 759,
+    "y": 108,
+    "w": 172,
+    "h": 27,
+    "text": "tuition & financial aid",
+    "href": "/tuition-and-financial-aid"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 935,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "tuition & financial aid"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 935,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "tuition & financial aid",
+    "value": "tuition & financial aid",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > a.nav-link",
+    "x": 1073,
+    "y": 108,
+    "w": 97,
+    "h": 27,
+    "text": "about snhu",
+    "href": "/about-us"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 1175,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "text": "about snhu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-list > li.nav-item > button.nav-sub-toggle",
+    "x": 1175,
+    "y": 108,
+    "w": 21,
+    "h": 27,
+    "label": "about snhu",
+    "value": "about snhu",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 1291,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "text": "virtual assistant"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.chatbot > button#open-ai-chat",
+    "x": 1291,
+    "y": 819,
+    "w": 120,
+    "h": 49,
+    "label": "trigger",
+    "value": "virtual assistant",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-media > picture > img",
+    "x": 0,
+    "y": 148,
+    "w": 1440,
+    "h": 603,
+    "text": "a collage of snhu students",
+    "file": "media_154eb0004a3044b51ab06a21c7742b6f34"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-heading > h1#get-your-degree-your-way",
+    "x": 762,
+    "y": 316,
+    "w": 458,
+    "h": 122,
+    "level": 1,
+    "text": "get your degree, your way"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-box > div.hero-lede > p",
+    "x": 762,
+    "y": 454,
+    "w": 458,
+    "h": 50,
+    "text": "As an on-campus and online university, we offer the flexibility you need to succ"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.accent",
+    "x": 762,
+    "y": 536,
+    "w": 221,
+    "h": 45,
+    "text": "find a program",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-buttons > p.button-wrapper > a.button.secondary",
+    "x": 999,
+    "y": 536,
+    "w": 221,
+    "h": 47,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-media > picture > img",
+    "x": 165,
+    "y": 835,
+    "w": 350,
+    "h": 152,
+    "text": "icon of hands shaking and a briefcase",
+    "file": "media_156b4aa492d41ed27bb1ef1dc451b625b6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value > div.cards-body > h2#career-focused",
+    "x": 165,
+    "y": 999,
+    "w": 350,
+    "h": 39,
+    "level": 2,
+    "text": "career-focused"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-body > h2#career-focused > span.display",
+    "x": 227,
+    "y": 999,
+    "w": 226,
+    "h": 38,
+    "text": "Career-focused"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value > div.cards-body > p",
+    "x": 165,
+    "y": 1046,
+    "w": 350,
+    "h": 54,
+    "text": "Gain real-world experience to help yourself stand out to future employers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-media > picture > img",
+    "x": 545,
+    "y": 835,
+    "w": 350,
+    "h": 152,
+    "text": "icon of a thumbs up and money",
+    "file": "media_1d25a372a9d09b518100959d680332a1e0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value > div.cards-body > h2#affordable",
+    "x": 545,
+    "y": 999,
+    "w": 350,
+    "h": 39,
+    "level": 2,
+    "text": "affordable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-body > h2#affordable > span.display",
+    "x": 645,
+    "y": 999,
+    "w": 150,
+    "h": 38,
+    "text": "Affordable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value > div.cards-body > p",
+    "x": 545,
+    "y": 1046,
+    "w": 350,
+    "h": 54,
+    "text": "Enjoy some of the most affordable tuition rates in the nation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-media > picture > img",
+    "x": 925,
+    "y": 835,
+    "w": 350,
+    "h": 152,
+    "text": "icon of two arrows pointed in opposite directions",
+    "file": "media_17ea74dad266776532ed867f0636c98606"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value > div.cards-body > h2#transfer-friendly",
+    "x": 925,
+    "y": 999,
+    "w": 350,
+    "h": 39,
+    "level": 2,
+    "text": "transfer-friendly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-body > h2#transfer-friendly > span.display",
+    "x": 979,
+    "y": 999,
+    "w": 241,
+    "h": 38,
+    "text": "Transfer-friendly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value > div.cards-body > p",
+    "x": 925,
+    "y": 1046,
+    "w": 350,
+    "h": 54,
+    "text": "Save time and money by transferring up to 90 academic, military or experiential "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video.block > picture > img",
+    "x": 165,
+    "y": 1252,
+    "w": 540,
+    "h": 304,
+    "text": "learn anywhere. | snhu commercial :60 (12/30/24)",
+    "file": "media_1aaf578aed1d5a88ce129710832bf2f2c1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.split.section > div.default-content-wrapper > h2#pursue-your-dream-job",
+    "x": 735,
+    "y": 1292,
+    "w": 540,
+    "h": 49,
+    "level": 2,
+    "text": "pursue your dream job"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.split.section > div.default-content-wrapper > p",
+    "x": 735,
+    "y": 1349,
+    "w": 540,
+    "h": 109,
+    "text": "Our programs are constantly updated to match the demands of today's workforce, s"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p.button-wrapper > a.button.primary",
+    "x": 735,
+    "y": 1470,
+    "w": 207,
+    "h": 45,
+    "text": "view all programs",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.terms.block > div.terms-intro > h2#learn-on-your-schedule",
+    "x": 165,
+    "y": 1692,
+    "w": 350,
+    "h": 98,
+    "level": 2,
+    "text": "learn on your schedule"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.terms.block > div.terms-intro > p",
+    "x": 165,
+    "y": 1805,
+    "w": 350,
+    "h": 109,
+    "text": "With no set class times and multiple term starts per year, SNHU makes it easy to"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term > div.term-body > h3#online-term-starts",
+    "x": 545,
+    "y": 1708,
+    "w": 350,
+    "h": 39,
+    "level": 3,
+    "text": "online term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term-body > h3#online-term-starts > span",
+    "x": 592,
+    "y": 1708,
+    "w": 257,
+    "h": 38,
+    "text": "Online term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term > div.term-body > p",
+    "x": 545,
+    "y": 1755,
+    "w": 350,
+    "h": 54,
+    "text": "Undergraduate: Graduate:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term-body > p.button-wrapper > a.button.accent",
+    "x": 545,
+    "y": 1821,
+    "w": 350,
+    "h": 45,
+    "text": "apply now",
+    "href": "/admission/apply-now/application"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term > div.term-body > h3#campus-term-starts",
+    "x": 925,
+    "y": 1708,
+    "w": 350,
+    "h": 39,
+    "level": 3,
+    "text": "campus term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term-body > h3#campus-term-starts > span",
+    "x": 958,
+    "y": 1708,
+    "w": 285,
+    "h": 38,
+    "text": "Campus term starts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term > div.term-body > p",
+    "x": 925,
+    "y": 1755,
+    "w": 350,
+    "h": 54,
+    "text": "Undergraduate and graduate:"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.term-body > p.button-wrapper > a.button.accent",
+    "x": 925,
+    "y": 1821,
+    "w": 350,
+    "h": 45,
+    "text": "apply now",
+    "href": "/admission"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.split.section > div.default-content-wrapper > h2#discover-how-snhu-can-help-you-spend-less",
+    "x": 165,
+    "y": 2082,
+    "w": 540,
+    "h": 98,
+    "level": 2,
+    "text": "discover how snhu can help you spend less"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.split.section > div.default-content-wrapper > p",
+    "x": 165,
+    "y": 2188,
+    "w": 540,
+    "h": 109,
+    "text": "Affordability is at the heart of what we do. For example, earning a bachelor’s d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.split.section > div.default-content-wrapper > p",
+    "x": 165,
+    "y": 2313,
+    "w": 540,
+    "h": 82,
+    "text": "Plus, you could save even more by transferring up to 90 credits – something 68% "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p.button-wrapper > a.button.primary",
+    "x": 165,
+    "y": 2406,
+    "w": 246,
+    "h": 45,
+    "text": "see more ways to save",
+    "href": "/tuition-and-financial-aid/online"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video.block > picture > img",
+    "x": 735,
+    "y": 2115,
+    "w": 540,
+    "h": 304,
+    "text": "affordable college tuition",
+    "file": "media_1499ad981bcc07a0fe09cd395f7d592130"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials.block > div.testimonials-title > h2#what-snhu-graduates-are-saying",
+    "x": 355,
+    "y": 2603,
+    "w": 730,
+    "h": 39,
+    "level": 2,
+    "text": "what snhu graduates are saying"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonials-thumbs > button.testimonials-thumb.is-active",
+    "x": 355,
+    "y": 2658,
+    "w": 44,
+    "h": 44,
+    "text": "keyon tuiteleleapaga '22 '24g, ba in human services & ms in psychology graduate."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-thumbs > button.testimonials-thumb.is-active > img",
+    "x": 355,
+    "y": 2658,
+    "w": 44,
+    "h": 44,
+    "text": "keyon tuiteleleapaga '22 '24g, ba in human services & ms in ",
+    "file": "media_1c5171a49734ff44b2b1b24f9b02a84be2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonials-thumbs > button.testimonials-thumb",
+    "x": 355,
+    "y": 2718,
+    "w": 44,
+    "h": 44,
+    "text": "ali lamoureux '22, bs in healthcare administration student."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-thumbs > button.testimonials-thumb > img",
+    "x": 355,
+    "y": 2718,
+    "w": 44,
+    "h": 44,
+    "text": "ali lamoureux '22, bs in healthcare administration student.",
+    "file": "media_14f8e6a9a4664894d68524e4420015700e"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-group > div.testimonials-thumbs > button.testimonials-thumb",
+    "x": 355,
+    "y": 2778,
+    "w": 44,
+    "h": 44,
+    "text": "fatma pease salem '19, ma in clinical mental health counseling student"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonials-thumbs > button.testimonials-thumb > img",
+    "x": 355,
+    "y": 2778,
+    "w": 44,
+    "h": 44,
+    "text": "fatma pease salem '19, ma in clinical mental health counseli",
+    "file": "media_18f07b74786139ba2b7756691b39c1d75f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonial-media > picture > img",
+    "x": 425,
+    "y": 2658,
+    "w": 320,
+    "h": 240,
+    "text": "keyon tuiteleleapaga '22 '24g, ba in human services & ms in ",
+    "file": "media_1c5171a49734ff44b2b1b24f9b02a84be2"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonial-body > div.testimonial-quote > p",
+    "x": 787,
+    "y": 2740,
+    "w": 298,
+    "h": 91,
+    "text": "If I was back at the beginning, I’d choose SNHU all over again."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.testimonial-name > p > strong",
+    "x": 787,
+    "y": 2834,
+    "w": 238,
+    "h": 20,
+    "text": "'22 '24G"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > strong > a",
+    "x": 787,
+    "y": 2834,
+    "w": 167,
+    "h": 20,
+    "text": "keyon tuiteleleapaga",
+    "href": "/about-us/newsroom/social-sciences/snhu-spotlight-keyon-tuiteleleapaga"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teasers.programs > div.teasers-lead > h2#programs-for-every-passion",
+    "x": 165,
+    "y": 3237,
+    "w": 540,
+    "h": 49,
+    "level": 2,
+    "text": "programs for every passion"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teasers-lead > div.teasers-copy > p",
+    "x": 165,
+    "y": 3294,
+    "w": 540,
+    "h": 82,
+    "text": "From aeronautical engineering to sociology and beyond, SNHU helps students turn "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teasers-lead > p.button-wrapper > a.button.primary",
+    "x": 165,
+    "y": 3388,
+    "w": 266,
+    "h": 45,
+    "text": "explore all areas of study",
+    "href": "/program-finder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#business--mba",
+    "x": 735,
+    "y": 3281,
+    "w": 257,
+    "h": 25,
+    "level": 2,
+    "text": "business & mba"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#business--mba > a",
+    "x": 751,
+    "y": 3281,
+    "w": 155,
+    "h": 24,
+    "text": "business & mba",
+    "href": "/online-degrees/business"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 735,
+    "y": 3076,
+    "w": 257,
+    "h": 205,
+    "text": "jean besson, 2014 graduate of the online bachelor's in busin",
+    "file": "media_194b6be7f6708b6cd597b669c7a4b5b85e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#technology",
+    "x": 1018,
+    "y": 3281,
+    "w": 257,
+    "h": 25,
+    "level": 2,
+    "text": "technology"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#technology > a",
+    "x": 1034,
+    "y": 3281,
+    "w": 111,
+    "h": 24,
+    "text": "technology",
+    "href": "/online-degrees/technology-engineering"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 1018,
+    "y": 3076,
+    "w": 257,
+    "h": 205,
+    "text": "two workers wearing hard hats and high visibility vests look",
+    "file": "media_1865f880bd9862d793037a778903b6deff"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#social-sciences",
+    "x": 735,
+    "y": 3553,
+    "w": 257,
+    "h": 25,
+    "level": 2,
+    "text": "social sciences"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#social-sciences > a",
+    "x": 751,
+    "y": 3553,
+    "w": 150,
+    "h": 24,
+    "text": "social sciences",
+    "href": "/online-degrees/social-sciences"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 735,
+    "y": 3348,
+    "w": 257,
+    "h": 205,
+    "text": "an snhu student holding a pen while looking at a laptop at h",
+    "file": "media_1f8e4455af89b601bd6cd066aa14718ef6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#nursing--healthcare",
+    "x": 1018,
+    "y": 3553,
+    "w": 257,
+    "h": 25,
+    "level": 2,
+    "text": "nursing & healthcare"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#nursing--healthcare > a",
+    "x": 1034,
+    "y": 3553,
+    "w": 202,
+    "h": 24,
+    "text": "nursing & healthcare",
+    "href": "/online-degrees/health"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 1018,
+    "y": 3348,
+    "w": 257,
+    "h": 205,
+    "text": "kristina libby, 2017 graduate of snhu’s bs in nursing progra",
+    "file": "media_108453c310c1448db15ce2258d444f6cca"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gray.section > div.default-content-wrapper > h2#recognized-and-respected-for-decades",
+    "x": 355,
+    "y": 3730,
+    "w": 730,
+    "h": 49,
+    "level": 2,
+    "text": "recognized and respected for decades"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.badge-card > div.cards-body > h3#education-you-can-count-on",
+    "x": 192,
+    "y": 3889,
+    "w": 486,
+    "h": 39,
+    "level": 3,
+    "text": "education you can count on"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.badge-card > div.cards-body > p",
+    "x": 192,
+    "y": 3944,
+    "w": 486,
+    "h": 109,
+    "text": "SNHU is accredited by the institutional accreditor the New England Commission of"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-body > p > a",
+    "x": 192,
+    "y": 4072,
+    "w": 275,
+    "h": 20,
+    "text": "discover why accreditation matters",
+    "href": "/about-us/accreditations"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 192,
+    "y": 4112,
+    "w": 228,
+    "h": 228,
+    "text": "neche logo",
+    "file": "media_15d1f41c1d024a2e33e9593770b5b7e339"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 450,
+    "y": 4112,
+    "w": 228,
+    "h": 217,
+    "text": "best colleges - most innovative 2026 badge from u.s. news & ",
+    "file": "media_1e99787ef80621274277d9093372b0a4db"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.badge-card > div.cards-body > h3#supporting-military-since-wwii",
+    "x": 762,
+    "y": 3889,
+    "w": 486,
+    "h": 39,
+    "level": 3,
+    "text": "supporting military since wwii"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.badge-card > div.cards-body > p",
+    "x": 762,
+    "y": 3944,
+    "w": 486,
+    "h": 109,
+    "text": "We offer tuition discounts to active duty and their spouses, National Guard and "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-body > p > a",
+    "x": 762,
+    "y": 4072,
+    "w": 205,
+    "h": 20,
+    "text": "see how we can serve you",
+    "href": "/student-experience/military-student-experience"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 762,
+    "y": 4112,
+    "w": 228,
+    "h": 228,
+    "text": "military times 2024 'best for vets: colleges' logo.",
+    "file": "media_13fdd1a7841018f63bee2680d4939aa963"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 1020,
+    "y": 4112,
+    "w": 228,
+    "h": 228,
+    "text": "military friendly school '25-26 gold badge",
+    "file": "media_1e3de1b19619ead1247d8fdd1c3c8bb7a7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faculty.block > div.faculty-intro > h2#faculty-focused-on-your-success",
+    "x": 165,
+    "y": 4644,
+    "w": 540,
+    "h": 98,
+    "level": 2,
+    "text": "faculty focused on your success"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faculty.block > div.faculty-intro > p",
+    "x": 165,
+    "y": 4757,
+    "w": 540,
+    "h": 163,
+    "text": "Our educators have years of experience behind them – and now they're focused on "
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-media > picture > img",
+    "x": 735,
+    "y": 4518,
+    "w": 160,
+    "h": 160,
+    "text": "dr. josh garrin",
+    "file": "media_1989e87f95333f8dba603cfdd898f86c39"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person > div.person-text > h3#dr-josh-garrin",
+    "x": 925,
+    "y": 4518,
+    "w": 350,
+    "h": 31,
+    "level": 3,
+    "text": "dr. josh garrin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person > div.person-text > p",
+    "x": 925,
+    "y": 4565,
+    "w": 350,
+    "h": 27,
+    "text": "Associate Dean of Psychology"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-text > p > a",
+    "x": 925,
+    "y": 4611,
+    "w": 169,
+    "h": 20,
+    "text": "read dr. garrin's q&a",
+    "href": "/about-us/newsroom/social-sciences/academic-spotlight-josh-garrin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-media > picture > img",
+    "x": 735,
+    "y": 4710,
+    "w": 160,
+    "h": 160,
+    "text": "dr. james winfield, associate dean of academic strategy mana",
+    "file": "media_14de7d02dd64c6a189e3919a2189e18f34"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person > div.person-text > h3#dr-james-winfield",
+    "x": 925,
+    "y": 4710,
+    "w": 350,
+    "h": 31,
+    "level": 3,
+    "text": "dr. james winfield"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person > div.person-text > p",
+    "x": 925,
+    "y": 4757,
+    "w": 350,
+    "h": 54,
+    "text": "Associate Dean of Academic Strategy Management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-text > p > a",
+    "x": 925,
+    "y": 4830,
+    "w": 185,
+    "h": 20,
+    "text": "read dr. winfield’s q&a",
+    "href": "/about-us/newsroom/education/academic-spotlight-james-winfield"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-media > picture > img",
+    "x": 735,
+    "y": 4903,
+    "w": 160,
+    "h": 160,
+    "text": "dr. jolivette wallace, associate dean of business",
+    "file": "media_11e87815b8f651ef7467baf124b0a7c483"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person > div.person-text > h3#dr-jolivette-wallace",
+    "x": 925,
+    "y": 4903,
+    "w": 350,
+    "h": 31,
+    "level": 3,
+    "text": "dr. jolivette wallace"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person > div.person-text > p",
+    "x": 925,
+    "y": 4950,
+    "w": 350,
+    "h": 27,
+    "text": "Associate Dean of Business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-text > p > a",
+    "x": 925,
+    "y": 4996,
+    "w": 182,
+    "h": 20,
+    "text": "read dr. wallace's q&a",
+    "href": "/about-us/newsroom/business/snhu-spotlight-jolivette-wallace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.learning.section > div.default-content-wrapper > h2#learning-that-fits-your-life",
+    "x": 165,
+    "y": 5230,
+    "w": 454,
+    "h": 49,
+    "level": 2,
+    "text": "learning that fits your life"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video.block > picture > img",
+    "x": 165,
+    "y": 5298,
+    "w": 540,
+    "h": 304,
+    "text": "the snhu online experience",
+    "file": "media_1ba9a5307100e499ed6ee55c18283fa139"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.learning.section > div.default-content-wrapper > h2#online",
+    "x": 165,
+    "y": 5613,
+    "w": 540,
+    "h": 49,
+    "level": 2,
+    "text": "online"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.learning.section > div.default-content-wrapper > p",
+    "x": 165,
+    "y": 5670,
+    "w": 540,
+    "h": 82,
+    "text": "No set class times, 24/7 coursework access, on-demand tutoring and tech support "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p.button-wrapper > a.button.accent",
+    "x": 165,
+    "y": 5764,
+    "w": 164,
+    "h": 45,
+    "text": "learn online",
+    "href": "/online-degrees"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video.block > picture > img",
+    "x": 735,
+    "y": 5298,
+    "w": 540,
+    "h": 304,
+    "text": "at snhu, you’re one of us",
+    "file": "media_14fd83d8495314bc7ff733ec84d25acf4f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.learning.section > div.default-content-wrapper > h2#on-campus",
+    "x": 735,
+    "y": 5613,
+    "w": 540,
+    "h": 49,
+    "level": 2,
+    "text": "on campus"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.learning.section > div.default-content-wrapper > p",
+    "x": 735,
+    "y": 5670,
+    "w": 540,
+    "h": 82,
+    "text": "Our 300-acre campus offers 70+ academic programs, state-of-the-art living and le"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p.button-wrapper > a.button.accent",
+    "x": 735,
+    "y": 5764,
+    "w": 204,
+    "h": 45,
+    "text": "learn on campus",
+    "href": "/programs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-title > h3#frequently-asked-questions",
+    "x": 355,
+    "y": 5961,
+    "w": 730,
+    "h": 39,
+    "level": 3,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-0-t",
+    "x": 355,
+    "y": 6016,
+    "w": 730,
+    "h": 60,
+    "text": "are online universities legitimate?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-0-t",
+    "x": 355,
+    "y": 6016,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "are online universities legitimate?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-1-t",
+    "x": 355,
+    "y": 6076,
+    "w": 730,
+    "h": 60,
+    "text": "is it more affordable to attend college online?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-1-t",
+    "x": 355,
+    "y": 6076,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "is it more affordable to attend college online?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-2-t",
+    "x": 355,
+    "y": 6136,
+    "w": 730,
+    "h": 60,
+    "text": "how much is an online degree?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-2-t",
+    "x": 355,
+    "y": 6136,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "how much is an online degree?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-3-t",
+    "x": 355,
+    "y": 6197,
+    "w": 730,
+    "h": 60,
+    "text": "are online college classes worth it?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-3-t",
+    "x": 355,
+    "y": 6197,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "are online college classes worth it?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-4-t",
+    "x": 355,
+    "y": 6257,
+    "w": 730,
+    "h": 60,
+    "text": "do employers take online degrees seriously?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-4-t",
+    "x": 355,
+    "y": 6257,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "do employers take online degrees seriously?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-5-t",
+    "x": 355,
+    "y": 6317,
+    "w": 730,
+    "h": 60,
+    "text": "how fast can i get a degree online?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-5-t",
+    "x": 355,
+    "y": 6317,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "how fast can i get a degree online?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-6-t",
+    "x": 355,
+    "y": 6377,
+    "w": 730,
+    "h": 60,
+    "text": "how long is a college semester/term?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-6-t",
+    "x": 355,
+    "y": 6377,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "how long is a college semester/term?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-7-t",
+    "x": 355,
+    "y": 6437,
+    "w": 730,
+    "h": 60,
+    "text": "what's the easiest online degree to get?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-7-t",
+    "x": 355,
+    "y": 6437,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "what's the easiest online degree to get?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-8-t",
+    "x": 355,
+    "y": 6498,
+    "w": 730,
+    "h": 60,
+    "text": "what does nonprofit mean?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-8-t",
+    "x": 355,
+    "y": 6498,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "what does nonprofit mean?",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-9-t",
+    "x": 355,
+    "y": 6558,
+    "w": 730,
+    "h": 60,
+    "text": "what’s the best online university?"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.faq > div.accordion-items > div#accordion-1-9-t",
+    "x": 355,
+    "y": 6558,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "what’s the best online university?",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teasers.news > div.teasers-lead > h2#the-latest-snhu-news",
+    "x": 165,
+    "y": 6712,
+    "w": 1110,
+    "h": 49,
+    "level": 2,
+    "text": "the latest snhu news"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#jobs-in-business-management-to-consider",
+    "x": 165,
+    "y": 7014,
+    "w": 350,
+    "h": 50,
+    "level": 2,
+    "text": "6 jobs in business management to consider"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#jobs-in-business-management-to-consider > a",
+    "x": 181,
+    "y": 7014,
+    "w": 307,
+    "h": 49,
+    "text": "6 jobs in business management to consider",
+    "href": "/about-us/newsroom/business/what-to-do-with-a-business-management-degree"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-meta > p",
+    "x": 165,
+    "y": 6986,
+    "w": 350,
+    "h": 28,
+    "text": "Business | 8min Read"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 165,
+    "y": 6777,
+    "w": 350,
+    "h": 209,
+    "text": "a blue snhu folder and a pad of paper with a to-do list near",
+    "file": "media_131b42776c5794753a76641b92d42d763d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#what-can-you-do-with-a-masters-in-organizational-leadership",
+    "x": 545,
+    "y": 7014,
+    "w": 350,
+    "h": 50,
+    "level": 2,
+    "text": "what can you do with a master’s in organizational leadership?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#what-can-you-do-with-a-masters-in-organizational-leadership > a",
+    "x": 561,
+    "y": 7014,
+    "w": 318,
+    "h": 49,
+    "text": "what can you do with a master’s in organizational leadership?",
+    "href": "/about-us/newsroom/business/advantages-online-masters-organizational-leadership"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-meta > p",
+    "x": 545,
+    "y": 6986,
+    "w": 350,
+    "h": 28,
+    "text": "Business | 8min Read"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 545,
+    "y": 6777,
+    "w": 350,
+    "h": 209,
+    "text": "business professionals discussing the advantages of an onlin",
+    "file": "media_1a0a9ff7e72811993f38ddebc408b8ec65"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-title > h2#mba-vs-masters-in-management-which-is-right-for-you",
+    "x": 925,
+    "y": 7014,
+    "w": 350,
+    "h": 75,
+    "level": 2,
+    "text": "mba vs. master’s in management: which is right for you?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-title > h2#mba-vs-masters-in-management-which-is-right-for-you > a",
+    "x": 941,
+    "y": 7014,
+    "w": 304,
+    "h": 74,
+    "text": "mba vs. master’s in management: which is right for you?",
+    "href": "/about-us/newsroom/business/mba-vs-masters-in-management"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.teaser > div.teaser-meta > p",
+    "x": 925,
+    "y": 6986,
+    "w": 350,
+    "h": 28,
+    "text": "Business | 4min Read"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-image > picture > img",
+    "x": 925,
+    "y": 6777,
+    "w": 350,
+    "h": 209,
+    "text": "two people seated at a table during a business meeting, havi",
+    "file": "media_1eeedcfd39cd5edcdd2719413ec0dbc075"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.section > div.default-content-wrapper > h2#ready-to-get-started",
+    "x": 370,
+    "y": 7273,
+    "w": 700,
+    "h": 49,
+    "level": 2,
+    "text": "ready to get started?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.section > div.default-content-wrapper > p",
+    "x": 370,
+    "y": 7329,
+    "w": 700,
+    "h": 27,
+    "text": "Our admission counselors are here to help you every step of the way."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p.button-wrapper > a.button.accent",
+    "x": 638,
+    "y": 7369,
+    "w": 163,
+    "h": 45,
+    "text": "request info",
+    "href": "/admission/request-information"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.references > div.accordion-title > h3#references",
+    "x": 355,
+    "y": 7566,
+    "w": 730,
+    "h": 39,
+    "level": 3,
+    "text": "references"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.references > div.accordion-items > div#accordion-2-0-t",
+    "x": 355,
+    "y": 7621,
+    "w": 730,
+    "h": 60,
+    "text": "sources & citations"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accordion.references > div.accordion-items > div#accordion-2-0-t",
+    "x": 355,
+    "y": 7621,
+    "w": 730,
+    "h": 60,
+    "label": "trigger",
+    "value": "sources & citations",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 384,
+    "y": 7791,
+    "w": 145,
+    "h": 34,
+    "text": "my.snhu login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 529,
+    "y": 7791,
+    "w": 175,
+    "h": 34,
+    "text": "academic catalogs",
+    "href": "/admission/academic-catalogs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 704,
+    "y": 7791,
+    "w": 149,
+    "h": 34,
+    "text": "university store",
+    "href": "/about-us/university-store"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 853,
+    "y": 7791,
+    "w": 203,
+    "h": 34,
+    "text": "admission portal login",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 512,
+    "y": 7825,
+    "w": 93,
+    "h": 34,
+    "text": "athletics",
+    "href": "/landing/index"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 605,
+    "y": 7825,
+    "w": 123,
+    "h": 34,
+    "text": "international",
+    "href": "/student-life/international"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 728,
+    "y": 7825,
+    "w": 121,
+    "h": 34,
+    "text": "employment",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 849,
+    "y": 7825,
+    "w": 79,
+    "h": 34,
+    "text": "library",
+    "href": "/student-life/library"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 502,
+    "y": 7891,
+    "w": 148,
+    "h": 27,
+    "text": "Copyright © 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > strong",
+    "x": 655,
+    "y": 7894,
+    "w": 282,
+    "h": 20,
+    "text": "Southern New Hampshire University"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 535,
+    "y": 7918,
+    "w": 183,
+    "h": 27,
+    "text": "2500 North River Road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "address.signature > div.signature-row > span",
+    "x": 722,
+    "y": 7918,
+    "w": 183,
+    "h": 27,
+    "text": "Manchester, NH 03106"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 249,
+    "y": 7978,
+    "w": 110,
+    "h": 34,
+    "text": "contact us",
+    "href": "/about-us/contact-us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 359,
+    "y": 7978,
+    "w": 199,
+    "h": 34,
+    "text": "consumer information",
+    "href": "/consumer-information"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 558,
+    "y": 7978,
+    "w": 92,
+    "h": 34,
+    "text": "site map",
+    "href": "/sitemap"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 650,
+    "y": 7978,
+    "w": 133,
+    "h": 34,
+    "text": "privacy policy",
+    "href": "/privacy-policy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 783,
+    "y": 7978,
+    "w": 193,
+    "h": 34,
+    "text": "accessibility at snhu",
+    "href": "/about-us/accessibility"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.link-list > li > a",
+    "x": 976,
+    "y": 7978,
+    "w": 215,
+    "h": 34,
+    "text": "sms terms & conditions",
+    "href": "/privacy-policy/sms-terms-and-conditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 535,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "text": "follow us on facebook",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 612,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "text": "follow us on linkedin",
+    "href": "/school/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 689,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "text": "follow us on youtube",
+    "href": "/channel/UCcyOlIJee-Q1cGD2Dmf1rCA"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 767,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "text": "follow us on instagram",
+    "href": "/snhu"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 844,
+    "y": 8027,
+    "w": 61,
+    "h": 65,
+    "text": "follow us on tiktok",
+    "href": "/@snhu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 165,
+    "controls": 78,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "get your degree, your way",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 3
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "career-focused",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "affordable",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "transfer-friendly",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "pursue your dream job",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "learn on your schedule",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "online term starts",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "campus term starts",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "discover how snhu can help you spend less",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "what snhu graduates are saying",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 3,
+    "text": 2,
+    "image": 3
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 3,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "MISSING BUTTON",
+    "COUNT IMAGES",
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 11,
+   "heading": "programs for every passion",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "business & mba",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "technology",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 1,
+    "image": 2
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "social sciences",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "nursing & healthcare",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "recognized and respected for decades",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "education you can count on",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "supporting military since wwii",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 4
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 19,
+   "heading": "dr. josh garrin",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "faculty focused on your success",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 21,
+   "heading": "dr. james winfield",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 22,
+   "heading": "dr. jolivette wallace",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 23,
+   "heading": "learning that fits your life",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 24,
+   "heading": "online",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 25,
+   "heading": "on campus",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 26,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 10,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 10,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 27,
+   "heading": "the latest snhu news",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 3
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 28,
+   "heading": "6 jobs in business management to consider",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 29,
+   "heading": "what can you do with a master’s in organizational leadership?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 30,
+   "heading": "mba vs. master’s in management: which is right for you?",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 31,
+   "heading": "ready to get started?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 32,
+   "heading": "references",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "×3 \"thumbnail of. click to access testimonial.\" in band \"what snhu graduates are saying\" (origin y 2658) not on the served page",
+   "band": 10,
+   "n": 3,
+   "text": "thumbnail of. click to access testimonial."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"keyon tuiteleleapaga '22 '24g, ba in human services & ms in psychology graduate.\" served in band \"what snhu graduates are saying\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "keyon tuiteleleapaga '22 '24g, ba in human services & ms in psychology graduate."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"ali lamoureux '22, bs in healthcare administration student.\" served in band \"what snhu graduates are saying\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "ali lamoureux '22, bs in healthcare administration student."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"fatma pease salem '19, ma in clinical mental health counseling student\" served in band \"what snhu graduates are saying\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "fatma pease salem '19, ma in clinical mental health counseling student"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"what snhu graduates are saying\": 3 origin → 6 served visible",
+   "band": 10,
+   "origin": 3,
+   "eds": 6,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "×3 thumbnail of. click to access testimonial. = \"thumbnail of. click to access testimonial.\" (band \"what snhu graduates are saying\") has no served counterpart",
+   "band": 10,
+   "label": "thumbnail of. click to access testimonial.",
+   "value": "thumbnail of. click to access testimonial.",
+   "n": 3
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 3,
+  "missingButtons": 3,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 6,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 741,
+    "y": 41,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 920,
+    "y": 41,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 1086,
+    "y": 41,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 211,
+    "y": 111,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 526,
+    "y": 111,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 759,
+    "y": 111,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 1074,
+    "y": 111,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 1339,
+    "y": 827,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 1330,
+    "y": 843,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 317,
+    "w": 369,
+    "h": 59
+   },
+   {
+    "x": 762,
+    "y": 378,
+    "w": 202,
+    "h": 59
+   },
+   {
+    "x": 762,
+    "y": 454,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 762,
+    "y": 479,
+    "w": 324,
+    "h": 24
+   },
+   {
+    "x": 814,
+    "y": 548,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 1061,
+    "y": 549,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 227,
+    "y": 999,
+    "w": 226,
+    "h": 38
+   },
+   {
+    "x": 178,
+    "y": 1049,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 230,
+    "y": 1076,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 645,
+    "y": 999,
+    "w": 150,
+    "h": 38
+   },
+   {
+    "x": 546,
+    "y": 1049,
+    "w": 349,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 1076,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 979,
+    "y": 999,
+    "w": 242,
+    "h": 38
+   },
+   {
+    "x": 929,
+    "y": 1049,
+    "w": 343,
+    "h": 20
+   },
+   {
+    "x": 949,
+    "y": 1076,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1293,
+    "w": 400,
+    "h": 47
+   },
+   {
+    "x": 735,
+    "y": 1352,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1380,
+    "w": 529,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1407,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1434,
+    "w": 422,
+    "h": 20
+   },
+   {
+    "x": 768,
+    "y": 1482,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1692,
+    "w": 244,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 1741,
+    "w": 162,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 1808,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1836,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1863,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1890,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 592,
+    "y": 1708,
+    "w": 257,
+    "h": 38
+   },
+   {
+    "x": 596,
+    "y": 1758,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 718,
+    "y": 1758,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 627,
+    "y": 1785,
+    "w": 78,
+    "h": 20
+   },
+   {
+    "x": 705,
+    "y": 1785,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 679,
+    "y": 1833,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 958,
+    "y": 1708,
+    "w": 285,
+    "h": 38
+   },
+   {
+    "x": 990,
+    "y": 1758,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 1037,
+    "y": 1785,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 1059,
+    "y": 1833,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2082,
+    "w": 518,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 2131,
+    "w": 264,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 2191,
+    "w": 488,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2218,
+    "w": 530,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2245,
+    "w": 481,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2272,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 413,
+    "y": 2270,
+    "w": 5,
+    "h": 15
+   },
+   {
+    "x": 165,
+    "y": 2316,
+    "w": 486,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2343,
+    "w": 527,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2370,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 2418,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 482,
+    "y": 2603,
+    "w": 476,
+    "h": 38
+   },
+   {
+    "x": 787,
+    "y": 2740,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 787,
+    "y": 2765,
+    "w": 232,
+    "h": 24
+   },
+   {
+    "x": 787,
+    "y": 2790,
+    "w": 56,
+    "h": 24
+   },
+   {
+    "x": 787,
+    "y": 2834,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 954,
+    "y": 2834,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 3237,
+    "w": 487,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 3297,
+    "w": 516,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 3324,
+    "w": 518,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 3352,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 3400,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 751,
+    "y": 3281,
+    "w": 155,
+    "h": 24
+   },
+   {
+    "x": 1034,
+    "y": 3281,
+    "w": 111,
+    "h": 24
+   },
+   {
+    "x": 751,
+    "y": 3553,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 1034,
+    "y": 3553,
+    "w": 202,
+    "h": 24
+   },
+   {
+    "x": 373,
+    "y": 3730,
+    "w": 693,
+    "h": 47
+   },
+   {
+    "x": 192,
+    "y": 3889,
+    "w": 396,
+    "h": 38
+   },
+   {
+    "x": 192,
+    "y": 3947,
+    "w": 435,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3974,
+    "w": 479,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 4001,
+    "w": 477,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 4028,
+    "w": 403,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 4072,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 3889,
+    "w": 443,
+    "h": 38
+   },
+   {
+    "x": 762,
+    "y": 3947,
+    "w": 440,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 3974,
+    "w": 482,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 4001,
+    "w": 408,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 4028,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 905,
+    "y": 4026,
+    "w": 8,
+    "h": 15
+   },
+   {
+    "x": 913,
+    "y": 4028,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 4072,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4644,
+    "w": 428,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 4693,
+    "w": 147,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 4760,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4788,
+    "w": 530,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4815,
+    "w": 523,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4842,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4869,
+    "w": 530,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4896,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4518,
+    "w": 173,
+    "h": 30
+   },
+   {
+    "x": 925,
+    "y": 4568,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4611,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4710,
+    "w": 218,
+    "h": 30
+   },
+   {
+    "x": 925,
+    "y": 4760,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4787,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4830,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4903,
+    "w": 236,
+    "h": 30
+   },
+   {
+    "x": 925,
+    "y": 4953,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4996,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 5231,
+    "w": 454,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 5614,
+    "w": 115,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 5673,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 5701,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 5728,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 5776,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 5614,
+    "w": 210,
+    "h": 47
+   },
+   {
+    "x": 735,
+    "y": 5673,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 5701,
+    "w": 515,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 5728,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 768,
+    "y": 5776,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 523,
+    "y": 5961,
+    "w": 395,
+    "h": 38
+   },
+   {
+    "x": 371,
+    "y": 6035,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6095,
+    "w": 337,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6156,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6216,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6276,
+    "w": 335,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6336,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6396,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6456,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6517,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6577,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 6712,
+    "w": 399,
+    "h": 47
+   },
+   {
+    "x": 181,
+    "y": 7014,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 181,
+    "y": 7039,
+    "w": 110,
+    "h": 24
+   },
+   {
+    "x": 181,
+    "y": 6988,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 561,
+    "y": 7014,
+    "w": 318,
+    "h": 24
+   },
+   {
+    "x": 561,
+    "y": 7039,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 561,
+    "y": 6988,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 941,
+    "y": 7014,
+    "w": 187,
+    "h": 24
+   },
+   {
+    "x": 941,
+    "y": 7039,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 941,
+    "y": 7064,
+    "w": 47,
+    "h": 24
+   },
+   {
+    "x": 941,
+    "y": 6988,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 528,
+    "y": 7273,
+    "w": 384,
+    "h": 47
+   },
+   {
+    "x": 461,
+    "y": 7333,
+    "w": 518,
+    "h": 20
+   },
+   {
+    "x": 671,
+    "y": 7381,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 355,
+    "y": 7566,
+    "w": 163,
+    "h": 38
+   },
+   {
+    "x": 371,
+    "y": 7640,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 7797,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 541,
+    "y": 7797,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 716,
+    "y": 7797,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 865,
+    "y": 7797,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 524,
+    "y": 7831,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 617,
+    "y": 7831,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 740,
+    "y": 7831,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 861,
+    "y": 7831,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 502,
+    "y": 7894,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 655,
+    "y": 7894,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 535,
+    "y": 7921,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 722,
+    "y": 7921,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 7984,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 7984,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 570,
+    "y": 7984,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 662,
+    "y": 7984,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 795,
+    "y": 7984,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 988,
+    "y": 7984,
+    "w": 191,
+    "h": 20
+   }
+  ],
+  "eds": [
+   {
+    "x": 741,
+    "y": 41,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 920,
+    "y": 41,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 1086,
+    "y": 41,
+    "w": 114,
+    "h": 20
+   },
+   {
+    "x": 211,
+    "y": 111,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 526,
+    "y": 111,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 759,
+    "y": 111,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 1073,
+    "y": 111,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 1339,
+    "y": 827,
+    "w": 46,
+    "h": 17
+   },
+   {
+    "x": 1330,
+    "y": 843,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 762,
+    "y": 317,
+    "w": 369,
+    "h": 59
+   },
+   {
+    "x": 762,
+    "y": 378,
+    "w": 202,
+    "h": 59
+   },
+   {
+    "x": 762,
+    "y": 454,
+    "w": 449,
+    "h": 24
+   },
+   {
+    "x": 762,
+    "y": 479,
+    "w": 324,
+    "h": 24
+   },
+   {
+    "x": 814,
+    "y": 548,
+    "w": 116,
+    "h": 20
+   },
+   {
+    "x": 1061,
+    "y": 549,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 227,
+    "y": 999,
+    "w": 226,
+    "h": 38
+   },
+   {
+    "x": 178,
+    "y": 1049,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 230,
+    "y": 1076,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 645,
+    "y": 999,
+    "w": 150,
+    "h": 38
+   },
+   {
+    "x": 546,
+    "y": 1049,
+    "w": 349,
+    "h": 20
+   },
+   {
+    "x": 674,
+    "y": 1076,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 979,
+    "y": 999,
+    "w": 241,
+    "h": 38
+   },
+   {
+    "x": 929,
+    "y": 1049,
+    "w": 343,
+    "h": 20
+   },
+   {
+    "x": 949,
+    "y": 1076,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1292,
+    "w": 400,
+    "h": 47
+   },
+   {
+    "x": 735,
+    "y": 1352,
+    "w": 531,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1380,
+    "w": 529,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1407,
+    "w": 517,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 1434,
+    "w": 422,
+    "h": 20
+   },
+   {
+    "x": 768,
+    "y": 1482,
+    "w": 141,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1692,
+    "w": 244,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 1741,
+    "w": 162,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 1808,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1836,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1863,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 1890,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 592,
+    "y": 1708,
+    "w": 257,
+    "h": 38
+   },
+   {
+    "x": 559,
+    "y": 1758,
+    "w": 122,
+    "h": 20
+   },
+   {
+    "x": 681,
+    "y": 1758,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 807,
+    "y": 1758,
+    "w": 74,
+    "h": 20
+   },
+   {
+    "x": 666,
+    "y": 1785,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 679,
+    "y": 1833,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 958,
+    "y": 1708,
+    "w": 285,
+    "h": 38
+   },
+   {
+    "x": 990,
+    "y": 1758,
+    "w": 221,
+    "h": 20
+   },
+   {
+    "x": 1037,
+    "y": 1785,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 1059,
+    "y": 1833,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2082,
+    "w": 518,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 2131,
+    "w": 264,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 2191,
+    "w": 488,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2218,
+    "w": 530,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2245,
+    "w": 481,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2272,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 413,
+    "y": 2270,
+    "w": 5,
+    "h": 15
+   },
+   {
+    "x": 165,
+    "y": 2316,
+    "w": 486,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2343,
+    "w": 527,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 2370,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 2418,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 482,
+    "y": 2603,
+    "w": 476,
+    "h": 38
+   },
+   {
+    "x": 787,
+    "y": 2740,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 787,
+    "y": 2765,
+    "w": 232,
+    "h": 24
+   },
+   {
+    "x": 787,
+    "y": 2790,
+    "w": 56,
+    "h": 24
+   },
+   {
+    "x": 787,
+    "y": 2834,
+    "w": 167,
+    "h": 20
+   },
+   {
+    "x": 954,
+    "y": 2834,
+    "w": 71,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 3237,
+    "w": 487,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 3297,
+    "w": 516,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 3324,
+    "w": 518,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 3352,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 3400,
+    "w": 200,
+    "h": 20
+   },
+   {
+    "x": 751,
+    "y": 3281,
+    "w": 155,
+    "h": 24
+   },
+   {
+    "x": 1034,
+    "y": 3281,
+    "w": 111,
+    "h": 24
+   },
+   {
+    "x": 751,
+    "y": 3553,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 1034,
+    "y": 3553,
+    "w": 202,
+    "h": 24
+   },
+   {
+    "x": 373,
+    "y": 3730,
+    "w": 693,
+    "h": 47
+   },
+   {
+    "x": 192,
+    "y": 3889,
+    "w": 396,
+    "h": 38
+   },
+   {
+    "x": 192,
+    "y": 3947,
+    "w": 435,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 3974,
+    "w": 479,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 4001,
+    "w": 477,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 4028,
+    "w": 403,
+    "h": 20
+   },
+   {
+    "x": 192,
+    "y": 4072,
+    "w": 275,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 3889,
+    "w": 443,
+    "h": 38
+   },
+   {
+    "x": 762,
+    "y": 3947,
+    "w": 440,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 3974,
+    "w": 482,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 4001,
+    "w": 408,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 4028,
+    "w": 143,
+    "h": 20
+   },
+   {
+    "x": 905,
+    "y": 4026,
+    "w": 8,
+    "h": 15
+   },
+   {
+    "x": 913,
+    "y": 4028,
+    "w": 4,
+    "h": 20
+   },
+   {
+    "x": 762,
+    "y": 4072,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4644,
+    "w": 428,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 4693,
+    "w": 147,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 4760,
+    "w": 536,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4788,
+    "w": 530,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4815,
+    "w": 523,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4842,
+    "w": 533,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4869,
+    "w": 530,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 4896,
+    "w": 124,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4518,
+    "w": 173,
+    "h": 30
+   },
+   {
+    "x": 925,
+    "y": 4568,
+    "w": 228,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4611,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4710,
+    "w": 218,
+    "h": 30
+   },
+   {
+    "x": 925,
+    "y": 4760,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4787,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4830,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4903,
+    "w": 236,
+    "h": 30
+   },
+   {
+    "x": 925,
+    "y": 4953,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 925,
+    "y": 4996,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 5230,
+    "w": 454,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 5613,
+    "w": 115,
+    "h": 47
+   },
+   {
+    "x": 165,
+    "y": 5673,
+    "w": 521,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 5700,
+    "w": 510,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 5728,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 198,
+    "y": 5776,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 5613,
+    "w": 210,
+    "h": 47
+   },
+   {
+    "x": 735,
+    "y": 5673,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 5700,
+    "w": 515,
+    "h": 20
+   },
+   {
+    "x": 735,
+    "y": 5728,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 768,
+    "y": 5776,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 523,
+    "y": 5961,
+    "w": 395,
+    "h": 38
+   },
+   {
+    "x": 371,
+    "y": 6035,
+    "w": 250,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6095,
+    "w": 337,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6155,
+    "w": 235,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6216,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6276,
+    "w": 335,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6336,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6396,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6456,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6517,
+    "w": 207,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 6577,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 165,
+    "y": 6712,
+    "w": 399,
+    "h": 47
+   },
+   {
+    "x": 181,
+    "y": 7014,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 181,
+    "y": 7039,
+    "w": 110,
+    "h": 24
+   },
+   {
+    "x": 181,
+    "y": 6988,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 561,
+    "y": 7014,
+    "w": 318,
+    "h": 24
+   },
+   {
+    "x": 561,
+    "y": 7039,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 561,
+    "y": 6988,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 941,
+    "y": 7014,
+    "w": 187,
+    "h": 24
+   },
+   {
+    "x": 941,
+    "y": 7039,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 941,
+    "y": 7064,
+    "w": 47,
+    "h": 24
+   },
+   {
+    "x": 941,
+    "y": 6988,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 528,
+    "y": 7273,
+    "w": 384,
+    "h": 47
+   },
+   {
+    "x": 461,
+    "y": 7332,
+    "w": 518,
+    "h": 20
+   },
+   {
+    "x": 671,
+    "y": 7381,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 355,
+    "y": 7566,
+    "w": 163,
+    "h": 38
+   },
+   {
+    "x": 371,
+    "y": 7640,
+    "w": 144,
+    "h": 20
+   },
+   {
+    "x": 396,
+    "y": 7797,
+    "w": 121,
+    "h": 20
+   },
+   {
+    "x": 541,
+    "y": 7797,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 716,
+    "y": 7797,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 865,
+    "y": 7797,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 524,
+    "y": 7831,
+    "w": 69,
+    "h": 20
+   },
+   {
+    "x": 617,
+    "y": 7831,
+    "w": 99,
+    "h": 20
+   },
+   {
+    "x": 740,
+    "y": 7831,
+    "w": 97,
+    "h": 20
+   },
+   {
+    "x": 861,
+    "y": 7831,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 502,
+    "y": 7894,
+    "w": 136,
+    "h": 20
+   },
+   {
+    "x": 655,
+    "y": 7894,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 535,
+    "y": 7921,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 722,
+    "y": 7921,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 261,
+    "y": 7984,
+    "w": 86,
+    "h": 20
+   },
+   {
+    "x": 371,
+    "y": 7984,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 570,
+    "y": 7984,
+    "w": 68,
+    "h": 20
+   },
+   {
+    "x": 662,
+    "y": 7984,
+    "w": 109,
+    "h": 20
+   },
+   {
+    "x": 795,
+    "y": 7984,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 988,
+    "y": 7984,
+    "w": 191,
+    "h": 20
+   }
+  ]
+ }
+}

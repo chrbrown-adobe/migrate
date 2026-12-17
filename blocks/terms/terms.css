@@ -1,0 +1,64 @@
+.terms .terms-intro h2 {
+  margin-bottom: 1rem;
+}
+
+.terms .terms-intro p {
+  margin-bottom: 1rem;
+}
+
+.terms .terms-cards {
+  display: flex;
+  flex-direction: column;
+  padding-top: 1rem;
+}
+
+.terms .term {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.terms .term-body {
+  display: contents;
+}
+
+.terms .term h3 {
+  margin: 0 0 0.5rem;
+  color: var(--goldenyellow);
+}
+
+.terms .term p {
+  margin: 0;
+}
+
+.terms .term strong {
+  color: #fff;
+}
+
+.terms .term a.button {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+}
+
+@media (width >= 992px) {
+  .terms {
+    display: flex;
+    margin: 0 -15px;
+  }
+
+  .terms .terms-intro {
+    flex: 0 0 33.3333%;
+    padding: 0 15px;
+  }
+
+  .terms .terms-cards {
+    flex: 0 0 66.6667%;
+    flex-direction: row;
+    padding-top: 0;
+  }
+
+  .terms .term {
+    flex: 1 1 0;
+    margin: 1rem 15px;
+  }
+}

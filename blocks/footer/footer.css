@@ -1,20 +1,78 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* stylelint-disable no-descending-specificity, number-max-precision */
+
+/* footer */
+footer .site-footer { background-color: var(--gray); width: 100%; }
+footer .site-footer nav { padding: 1rem 0; text-align: center; }
+footer .site-footer ul { list-style: none; margin: 0; padding: 0; }
+
+footer .site-footer .link-list a {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  color: var(--brightblue);
+  font-weight: 700;
+  text-decoration: none;
+}
+footer .site-footer .link-list a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+footer .site-footer hr { width: 95%; margin: 0 auto; border: 0; border-top: 1px solid rgb(0 0 0 / 10%); }
+footer .signature { text-align: center; margin: 1rem 0; font-style: normal; }
+footer .signature-row span { display: block; }
+footer .signature strong { color: var(--text-strong); }
+
+footer .social-links { background-color: #727577; padding: 0; }
+footer .social-links ul { display: flex; flex-wrap: wrap; justify-content: center; }
+
+footer .social-links a {
+  display: block;
+  padding: 0.5rem 1rem;
+  margin: 0 0.25rem;
+  color: rgb(255 255 255 / 85%);
+  font-size: 1.81625rem;
+  line-height: 1.7;
+  transition: all 0.1s ease;
+}
+footer .social-links a:hover { color: #fff; }
+
+@media (width >= 992px) {
+  footer .site-footer .link-list { display: flex; flex-wrap: wrap; justify-content: center; }
+  footer .signature-row span { display: inline-block; padding-right: 0.75rem; }
+  footer .social-links a { margin: 0 0.5rem; }
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+@media (prefers-reduced-motion: reduce) {
+  footer .social-links a { transition: none; }
 }
 
-footer .footer p {
-  margin: 0;
+/* social icons: authored :name: icons, the source vectors served from /icons */
+footer .icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
-  }
+footer .icon-facebook-white {
+  background-image: url('/icons/facebook-white.svg');
 }
+
+footer .icon-linkedin-white {
+  background-image: url('/icons/linkedin-white.svg');
+}
+
+footer .icon-youtube-white {
+  background-image: url('/icons/youtube-white.svg');
+}
+
+footer .icon-instagram-white {
+  background-image: url('/icons/instagram-white.svg');
+}
+
+footer .icon-tiktok-white {
+  background-image: url('/icons/tiktok-white.svg');
+}
+
+/* the "classic" SNHU template (page metadata `template: classic`): the same footer, re-themed */
+body.classic footer { margin-top: 100px; }
+body.classic footer .signature strong { color: var(--text); }
+body.classic footer .social-links a { font-size: 20px; line-height: 34px; }

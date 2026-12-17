@@ -1,0 +1,217 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/consumer-information-withdrawal-policy-360/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/consumer-information-withdrawal-policy-360/live-snapshot.json (frozen 2026-12-15T20:27:15.795Z) — no live navigation; proto-full.png = stardust/replica/gates/consumer-information-withdrawal-policy-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 13942,
+  "textLen": 17265,
+  "images": [
+   {
+    "src": "snhu-desktop-header.svg?h=72&iar=0&w=260&hash=C9A2AFF835D2E828080577C68FA5435F",
+    "natural": "300x83",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header.svg?h=72&iar=0&w=239&hash=051D16C60D9E6F5F88024A058A829545",
+    "natural": "300x90",
+    "rendered": "90x27",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Withdrawal & Refunds Policies",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Withdrawal from SNHU",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Course Withdrawal Policy",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Withdrawal and Refunds",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Course/Institutional Withdrawal",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Financial Aid Disbursements",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Participation Policy Unofficial ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Consumer Information",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "my-3",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "col",
+    "width": 330,
+    "left": 15
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 13942,
+  "textLen": 17265,
+  "images": [
+   {
+    "src": "snhu-desktop-header-6283591f.svg",
+    "natural": "300x83",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "snhu-mobile-header-e97fa58f.svg",
+    "natural": "300x90",
+    "rendered": "90x27",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Withdrawal & Refunds Policies",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "32px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Withdrawal from SNHU",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Course Withdrawal Policy",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Withdrawal and Refunds",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Course/Institutional Withdrawal",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Financial Aid Disbursements",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Participation Policy Unofficial ",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "28px",
+    "family": "Oswald",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Consumer Information",
+    "color": "rgb(10, 51, 112)",
+    "fontSize": "30px",
+    "family": "Oswald",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "copy",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "related",
+    "width": 330,
+    "left": 15
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/university-store",
+  "width": 2560,
+  "vh": 900,
+  "height": 1999,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 8,
+    "chains": 5,
+    "delays": [
+      3000,
+      4000,
+      5000,
+      180000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/about-us-university-store/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T19:46:37.652Z",
+    "contentHash": "sha256:d3a4ada584b498b7ba9b4c968ade478c241cfc92ed899f9d99ed534cb93fbe58"
+  },
+  "at": "2026-12-16T19:46:41.384Z"
+}

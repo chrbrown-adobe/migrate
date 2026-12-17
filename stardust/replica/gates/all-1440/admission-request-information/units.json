@@ -1,0 +1,569 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-16T16:01:22.709Z",
+  "tol": 4,
+  "n": 7,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.snhu.edu/admission/request-information",
+  "at": "2026-12-15T20:59:03.884Z",
+  "docH": 1346
+ },
+ "eds": {
+  "url": "https://main--e6d01cfb--aemcoder.aem.live/admission/request-information",
+  "at": "2026-12-16T16:01:22.591Z",
+  "docH": 1346
+ },
+ "results": [
+  {
+   "sel": "#vue-app .form-row input.form-control[autocomplete]=.lead-form .lead-form-input[autocomplete]",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-6 > input#inqAppFirstname"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppFirstname"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 412,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 412,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-6 > input#inqAppLastname"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppLastname"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 586,
+       "y": 412,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 586,
+       "y": 412,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-6 > input#inqAppPhone"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppPhone"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 473,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 473,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-6 > input#inqAppEmail"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppEmail"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 586,
+       "y": 473,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 586,
+       "y": 473,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-6 > input#inqAppStAddress"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppStAddress"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 534,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 534,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-6 > input#inqAppCity"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppCity"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 586,
+       "y": 534,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 586,
+       "y": 534,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "div.form-row > div.form-group.col-lg-3 > input#inqAppZip"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > input#inqAppZip"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 375,
+       "y": 595,
+       "w": 194,
+       "h": 41
+      },
+      "eds": {
+       "x": 375,
+       "y": 595,
+       "w": 194,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#vue-app .custom-select[required]=.lead-form .lead-form-select[required]",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#inqAppModality"
+     },
+     "eds": {
+      "path": "form.lead-form-form > div.lead-form-group.field > select#inqAppModality"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 167,
+       "w": 825,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 167,
+       "w": 825,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#inqAppProgramGroup"
+     },
+     "eds": {
+      "path": "form.lead-form-form > div.lead-form-group.field > select#inqAppProgramGroup"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 228,
+       "w": 825,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 228,
+       "w": 825,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#inqAppCategory"
+     },
+     "eds": {
+      "path": "form.lead-form-form > div.lead-form-group.field > select#inqAppCategory"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 289,
+       "w": 825,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 289,
+       "w": 825,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.form-group.valid-form-group > div.select-group.d-lg-flex > select#inqAppExpAchievement"
+     },
+     "eds": {
+      "path": "form.lead-form-form > div.lead-form-group.field > select#inqAppExpAchievement"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 350,
+       "w": 825,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 350,
+       "w": 825,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.form-group.col-lg-3 > div.select-group.d-lg-flex > select#inqAppState"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > select#inqAppState"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 165,
+       "y": 595,
+       "w": 194,
+       "h": 41
+      },
+      "eds": {
+       "x": 165,
+       "y": 595,
+       "w": 194,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.form-group.col-lg-6 > div.select-group.d-lg-flex > select#inqAppCountry"
+     },
+     "eds": {
+      "path": "div.lead-form-row > div.lead-form-group.field > select#inqAppCountry"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 586,
+       "y": 595,
+       "w": 405,
+       "h": 41
+      },
+      "eds": {
+       "x": 586,
+       "y": 595,
+       "w": 405,
+       "h": 41
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 13,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

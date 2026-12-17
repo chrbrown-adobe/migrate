@@ -1,0 +1,73 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "grid",
+  "title": "Grid row",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "cols-3-9",
+      "class": "cols-3-9"
+    },
+    {
+      "name": "cols-6-6",
+      "class": "cols-6-6"
+    },
+    {
+      "name": "cols-8-4",
+      "class": "cols-8-4"
+    },
+    {
+      "name": "cols-9-3",
+      "class": "cols-9-3"
+    },
+    {
+      "name": "links",
+      "class": "links"
+    },
+    {
+      "name": "flow",
+      "class": "flow"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ".grid-row",
+      "repeats": true,
+      "description": "one source col-lg row"
+    },
+    {
+      "part": "column",
+      "selector": ".grid-col",
+      "repeats": true,
+      "description": "one cell = one column (spans from cols-A-B)"
+    },
+    {
+      "part": "expect",
+      "selector": ".grid-expect .grid-expect-item",
+      "repeats": true,
+      "description": "icon heading cards (:expect-*: icon + h4)"
+    },
+    {
+      "part": "logos",
+      "selector": ".grid-col.grid-logos",
+      "description": "a column of pictures only"
+    }
+  ],
+  "properties": [
+    {
+      "name": "columns",
+      "type": "list",
+      "part": "column",
+      "of": [
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "vtabs",
+  "title": "Vertical tabs",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "nav",
+      "selector": "nav.vtabs-nav .vtabs-tab",
+      "repeats": true,
+      "description": "desktop tabs (presentational clones of the labels)"
+    },
+    {
+      "part": "toggle",
+      "selector": ".vtabs-toggle",
+      "repeats": true,
+      "description": "phone toggle holding the authored label"
+    },
+    {
+      "part": "pane",
+      "selector": ".vtabs-pane",
+      "repeats": true,
+      "description": "tab content"
+    },
+    {
+      "part": "course",
+      "selector": ".vtabs-courses .vtabs-course",
+      "repeats": true,
+      "description": "code | title row opening a description"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tabs",
+      "type": "list",
+      "part": "pane",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "courses",
+      "type": "list",
+      "part": "course",
+      "of": [
+        {
+          "name": "code",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext"
+        }
+      ]
+    }
+  ]
+}

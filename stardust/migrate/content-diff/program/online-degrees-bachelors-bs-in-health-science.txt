@@ -1,0 +1,29 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 401 text nodes — 23 headings, 0 eyebrows, 49 CTAs, 329 body; 18 img
+  build: 401 text nodes — 23 headings, 0 eyebrows, 49 CTAs, 329 body; 18 img
+  editable texts (outermost h*/p/ul/ol): source 135 / build 149
+  attributes (placeholder/aria-label/title): source 26 / build 27; icons: source 16 / build 13
+  accepted (invisible, nothing lost): 3 SAME IMAGE — "piggy-bank.svg ↔ piggy-bank-dec5545f.svg", "lashaun-d-lewis.jpg ↔ lashaun-d-lewis-aa53502a.jpg", "jamie-carter.jpg ↔ jamie-carter-878b78c8.jpg"
+root "header"
+  source: 84 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 18 body; 2 img
+  build: 85 text nodes — 4 headings, 0 eyebrows, 62 CTAs, 19 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 25 / build 26; icons: source 5 / build 5
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 14 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 5 / build 5
+
+Findings: 8 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 3 (owner 0, auto 3) · advisory 7
+  🔴 ICON DIFF [main]: source image erin-deleski.jpg (44×44) vs build image erin-deleski-28dafe6a.jpg (44×44) at "thumbnail of. click to access testimonia". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 EXTRA ARIA-LABEL [main]: build <nav> aria-label="On this page" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON DIFF [main]: source image flow-chart.svg (20×20) vs build image flow-chart-44b2bae9.svg (20×20) at "increase nationally in medical and healt". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [main]: source empty icon box (60×60) at "in order to advance in my career as a me" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "my degree and the health sciences progra" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source empty icon box (0×0) at "if you want to be in the medical field b" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA [header]: build body "Send" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Message" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

@@ -1,0 +1,35 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.snhu.edu/about-us/newsroom",
+  "width": 1440,
+  "vh": 900,
+  "height": 4796,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 6,
+    "chains": 7,
+    "delays": [
+      3000,
+      5000,
+      10000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/all-1440/about-us-newsroom/ref-1.snapshot.json",
+    "capturedAt": "2026-12-16T11:33:21.231Z",
+    "contentHash": "sha256:1ff0e4aab7e573d6f1d0fedabc989f16dada4d7f236b7df42d0cecb56dbb1779"
+  },
+  "at": "2026-12-16T11:33:24.316Z"
+}

@@ -1,0 +1,150 @@
+{
+  "a": "stardust/replica/gates/wide-2560/about-us-media-library/origin.png",
+  "b": "stardust/replica/gates/wide-2560/about-us-media-library/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1735,
+    "mode": "overlap"
+  },
+  "heightDelta": -16,
+  "differingPixels": 143640,
+  "pct": 3.23,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/about-us-media-library/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.4
+    },
+    {
+      "y0": 1500,
+      "y1": 1735,
+      "pct": 8.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.98,
+    "differingPixels": 43885,
+    "compared": {
+      "width": 2560,
+      "height": 1751,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 940,
+        "shift": 8,
+        "cumulative": 8
+      },
+      {
+        "y": 1272,
+        "shift": 8,
+        "cumulative": 16
+      }
+    ],
+    "maxOffset": 16,
+    "totalShift": 16,
+    "insertedRows": 16,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.6,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 1500,
+        "y1": 1735,
+        "pct": 0,
+        "unaligned": 8.5
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/about-us-media-library/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 17,
+    "totalShift": 16,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e6d01cfb--aemcoder.aem.live/about-us/media-library",
+    "key": {
+      "v": 3,
+      "build": "https://main--e6d01cfb--aemcoder.aem.live/about-us/media-library",
+      "source": "https://www.snhu.edu/about-us/media-library",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "b3780ca87c2cfcc2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "32847cd6e499b876",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f1a83487856b5fc9",
+      "shared code": "e01a88f195c9ab96",
+      "block breadcrumb": "ab6917a14137b78c",
+      "block carousel": "a3eae2b1261d1d12",
+      "block contact": "d0ed3e6323fb3d30",
+      "block deck": "0ea7693c4ae15ceb"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 52,
+          "controls": 46,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-16T19:41:39.189Z"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-16T05-06-31-233Z",
+          "at": "2026-12-16T05:56:25.824Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-16T07-04-05-278Z",
+          "at": "2026-12-16T07:16:39.157Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T08-24-40-863Z",
+          "at": "2026-12-16T08:38:45.197Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T09-50-51-528Z",
+          "at": "2026-12-16T10:03:27.550Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-16T15-51-12-770Z",
+          "at": "2026-12-16T16:42:19.770Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "at the cap: trigger title dy 6 px inside identical 255x40 boxes (units off 3); pixel aligned 0.31 %, Δh 34, content 0/0; overrides.json waives units only",
+          "at": "2026-12-16T08:39:26.392Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}
